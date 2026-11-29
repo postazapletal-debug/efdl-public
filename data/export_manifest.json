@@ -4,7 +4,7 @@
   "historical_anchor": "2026-Q3",
   "files": {
     "foc_market_series.csv": "8729233765a9558d520f1895d9f73129aba5820360b2d0d9c4ae84c10f8fc691",
-    "efdl_explorer_facts.csv": "34ad3ce49c386638a92239224114da70e435e11700655d1be4d86fcdfb809de4",
+    "efdl_explorer_facts.csv": "81b35a0dc69df95d5bfe64986675df266d33bcf7ff1ab77bacd877e5d1fd3d6f",
     "foc_eur31_series.csv": "5ed1d0463b5737c708078f755206a85e826e40379149d51a7a4e9d13ee9695df",
     "foc_public_series.csv": "2cb43587c922fc647276c8f2f6b406529bcc8bba9eb2d2dd0a19ff457623ea34",
     "foc_dhev_flags.csv": "ed971c7231473de664c881824521bdb4bb0b762d25faaafe15da858a9c88cca9",
@@ -24,7 +24,7 @@
   },
   "rows": {
     "foc_market_series.csv": 45702,
-    "efdl_explorer_facts.csv": 40164,
+    "efdl_explorer_facts.csv": 40738,
     "foc_eur31_series.csv": 813,
     "foc_public_series.csv": 46515,
     "foc_dhev_flags.csv": 2720,
