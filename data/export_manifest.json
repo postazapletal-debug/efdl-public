@@ -4,7 +4,7 @@
   "historical_anchor": "2026-Q3",
   "files": {
     "foc_market_series.csv": "8729233765a9558d520f1895d9f73129aba5820360b2d0d9c4ae84c10f8fc691",
-    "efdl_explorer_facts.csv": "0c16c06847cdabdab22fcfcae81f54cdc25d79c19c1b27074f67f5848ffefc6f",
+    "efdl_explorer_facts.csv": "829c0d7102c557c5aa85557f12c18125364a306ed53b9af75b8dfd82f9b42fbd",
     "foc_eur31_series.csv": "5ed1d0463b5737c708078f755206a85e826e40379149d51a7a4e9d13ee9695df",
     "foc_public_series.csv": "2cb43587c922fc647276c8f2f6b406529bcc8bba9eb2d2dd0a19ff457623ea34",
     "foc_dhev_flags.csv": "ed971c7231473de664c881824521bdb4bb0b762d25faaafe15da858a9c88cca9",
@@ -14,7 +14,7 @@
     "foc_baseline_level_2026q3.csv": "865dda9a3e37d2d1b79a86a2000d696221bbf41f56f320e6ce0462941aea32b4",
     "foc_market_weights.csv": "d66d45c9b755e079e06bab752e3b8b0e44a49d29c433f040276a0a07cafca48f",
     "foc_fleet_shares.csv": "ab7a239a29dea8b7abaf94397e96ac8bac843932e1f16a09d1834f80f5dbc477",
-    "foc_used_import_shares.csv": "9b6cf604700abc3b637111d5f41d5518c9861e556180ac93941b443ffaf699c2",
+    "foc_used_import_shares.csv": "a0f10a710303dee5befa44f14a58c3bb9d88c9cf3c441e79edaef01ef4fbdd8c",
     "foc_baseline_v1_1.csv": "c838649afc2d90108fc390bc9aacd57db06ce4964bc11b3d1670ff1f21bb0df0",
     "foc_baseline_v1_1_markets.csv": "b7506c3ada13377653921843ff8c037bac211d49b929df778fd5ab3673f086fe",
     "foc_baseline_v1_1_analog.csv": "d8921e85fdf391fcdbec680f04446a62a0851aae952e3137d7190885c4470cd4",
@@ -24,7 +24,7 @@
   },
   "rows": {
     "foc_market_series.csv": 45702,
-    "efdl_explorer_facts.csv": 40938,
+    "efdl_explorer_facts.csv": 41119,
     "foc_eur31_series.csv": 813,
     "foc_public_series.csv": 46515,
     "foc_dhev_flags.csv": 2720,
@@ -34,7 +34,7 @@
     "foc_baseline_level_2026q3.csv": 186,
     "foc_market_weights.csv": 155,
     "foc_fleet_shares.csv": 1088,
-    "foc_used_import_shares.csv": 313,
+    "foc_used_import_shares.csv": 318,
     "foc_baseline_v1_1.csv": 672
   },
   "rows_public": 46515,
