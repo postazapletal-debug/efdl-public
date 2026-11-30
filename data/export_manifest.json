@@ -5,6 +5,7 @@
   "files": {
     "foc_market_series.csv": "8729233765a9558d520f1895d9f73129aba5820360b2d0d9c4ae84c10f8fc691",
     "efdl_explorer_facts.csv": "a6531d84797c3d3810c4a0d2b24a52d2cb6f0a728081248b422f3005d6d3d93c",
+    "efdl_mhev_share_by_market.csv": "7f301d5f4b215bdf04bba5393163671bfbe019582490cd0d64eb031ebb8fb62f",
     "foc_eur31_series.csv": "5ed1d0463b5737c708078f755206a85e826e40379149d51a7a4e9d13ee9695df",
     "foc_public_series.csv": "2cb43587c922fc647276c8f2f6b406529bcc8bba9eb2d2dd0a19ff457623ea34",
     "foc_dhev_flags.csv": "ed971c7231473de664c881824521bdb4bb0b762d25faaafe15da858a9c88cca9",
@@ -25,6 +26,7 @@
   "rows": {
     "foc_market_series.csv": 45702,
     "efdl_explorer_facts.csv": 41329,
+    "efdl_mhev_share_by_market.csv": 173,
     "foc_eur31_series.csv": 813,
     "foc_public_series.csv": 46515,
     "foc_dhev_flags.csv": 2720,
