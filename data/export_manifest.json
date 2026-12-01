@@ -6,6 +6,7 @@
     "foc_market_series.csv": "8729233765a9558d520f1895d9f73129aba5820360b2d0d9c4ae84c10f8fc691",
     "efdl_explorer_facts.csv": "22da0775fa142bee7a0450318141652ab791ba659229055d66537478851a9e96",
     "foc_mhev_share_by_market.csv": "a25880efde6e3fe4d337d22c9381a4900845df5a156c14d215a1a369296cec0a",
+    "foc_fleet_projection.csv": "605caae84bd3e6caf58314f4e0b529845ecda6deb338fcbe70810665b76929bf",
     "foc_market_bev_t5.csv": "7e010402a0a5a69f3db309d88669e03d51f28b7d2522149336298710647bb751",
     "foc_powertrain_split_ytd.csv": "5d2031b265606cdb2cee4274c3f5dc13da0826985277ad815ca601a456b36283",
     "efdl_mhev_share_by_market.csv": "babe72bfd84d4d53d44fc3c301945ef3bf77bc4812fbbdf3cb16cc5639e9099f",
@@ -24,12 +25,13 @@
     "foc_baseline_v1_1_analog.csv": "d8921e85fdf391fcdbec680f04446a62a0851aae952e3137d7190885c4470cd4",
     "foc_map_europe.json": "176b2a4f263bd6b771e14dd51e88111ae549948ee63d84b73dcd5d91839ce542",
     "foc_texts_v1_1_podzim2026.json": "856eb02d79162e1730aa0525b9923d89f638c761d7e28fb8211bd92d5f719d01",
-    "foc_texts.json": "c46519c9a8df165e42ba4faf483573fb42a91fea45c9a05ad924ea00c1c90f7b"
+    "foc_texts.json": "f61189d446d3942de467ea8d48e34d807697957941f82d5c3fbbaa16c36ed658"
   },
   "rows": {
     "foc_market_series.csv": 45702,
     "efdl_explorer_facts.csv": 41412,
     "foc_mhev_share_by_market.csv": 32,
+    "foc_fleet_projection.csv": 14544,
     "foc_market_bev_t5.csv": 2430,
     "foc_powertrain_split_ytd.csv": 319,
     "efdl_mhev_share_by_market.csv": 184,
@@ -64,7 +66,8 @@
     "export_manifest.json",
     "foc_mhev_share_by_market.csv",
     "foc_powertrain_split_ytd.csv",
-    "foc_market_bev_t5.csv"
+    "foc_market_bev_t5.csv",
+    "foc_fleet_projection.csv"
   ],
   "estimated_rows": [
     {
