@@ -8,6 +8,7 @@
     "foc_mhev_share_by_market.csv": "6af69ce88cb08384e1068033f5cdb35355851c3195b9c4191b443e7710a8ad0a",
     "foc_fleet_projection.csv": "e4314ed6147ae08cbe06d4880494d9a45fceb656894c6960efd10e756268b77b",
     "foc_market_bev_t5.csv": "7e010402a0a5a69f3db309d88669e03d51f28b7d2522149336298710647bb751",
+    "foc_market_bev_ytd.csv": "129e927a8dc82cf84614f5f5885f1ff5a47d6c89df38dc5b8d4ac1a235ae482e",
     "foc_powertrain_split_ytd.csv": "5d2031b265606cdb2cee4274c3f5dc13da0826985277ad815ca601a456b36283",
     "efdl_mhev_share_by_market.csv": "babe72bfd84d4d53d44fc3c301945ef3bf77bc4812fbbdf3cb16cc5639e9099f",
     "foc_eur31_series.csv": "5ed1d0463b5737c708078f755206a85e826e40379149d51a7a4e9d13ee9695df",
@@ -25,7 +26,8 @@
     "foc_baseline_v1_1_analog.csv": "d8921e85fdf391fcdbec680f04446a62a0851aae952e3137d7190885c4470cd4",
     "foc_map_europe.json": "176b2a4f263bd6b771e14dd51e88111ae549948ee63d84b73dcd5d91839ce542",
     "foc_texts_v1_1_podzim2026.json": "856eb02d79162e1730aa0525b9923d89f638c761d7e28fb8211bd92d5f719d01",
-    "foc_texts.json": "7360b1df81c551847439b6fed116784291c9b7dfcdac95a27c34f70907881d5a"
+    "foc_waterfall_v1_1.csv": "ad3739bbb5df9827b98eac3701ad621e04631d9037ab5c59c67b8afcb4b9b2e5",
+    "foc_texts.json": "d783521b72ef1646e6d06650729969cd4ff213814d9a8cc0016baf2ea3a8d466"
   },
   "rows": {
     "foc_market_series.csv": 45702,
@@ -33,6 +35,7 @@
     "foc_mhev_share_by_market.csv": 32,
     "foc_fleet_projection.csv": 15168,
     "foc_market_bev_t5.csv": 2430,
+    "foc_market_bev_ytd.csv": 218,
     "foc_powertrain_split_ytd.csv": 319,
     "efdl_mhev_share_by_market.csv": 184,
     "foc_eur31_series.csv": 813,
@@ -62,11 +65,13 @@
     "foc_baseline_v1_1_analog.csv",
     "foc_map_europe.json",
     "foc_texts_v1_1_podzim2026.json",
+    "foc_waterfall_v1_1.csv",
     "foc_texts.json",
     "export_manifest.json",
     "foc_mhev_share_by_market.csv",
     "foc_powertrain_split_ytd.csv",
     "foc_market_bev_t5.csv",
+    "foc_market_bev_ytd.csv",
     "foc_fleet_projection.csv"
   ],
   "estimated_rows": [
