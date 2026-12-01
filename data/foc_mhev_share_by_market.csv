@@ -1,0 +1,33 @@
+﻿country_code;reference_period;mhev_share_pct;low_pct;high_pct;basis;method;hybrid_weight_pct;mhev_share_of_acea_hev_pct;estimate_version
+AT;2026-09;65.0;60.0;70.0;assumed;Výchozí odhad 65 % pro trhy bez údajů (rozhodnutí Jana 1. 12. 2026);1.8;65.0;mhev-2026-12-01-v1
+BE;2026-09;65.3;65.3;65.3;derived;DIV hybridy bez nabíjení − ACEA HEV (ACEA u BE jen plné hybridy);2.7;0.0;mhev-2026-12-01-v1
+BG;2026-09;65.0;60.0;70.0;assumed;Výchozí odhad 65 % pro trhy bez údajů (rozhodnutí Jana 1. 12. 2026);0.1;65.0;mhev-2026-12-01-v1
+CH;2026-09;65.0;60.0;70.0;assumed;Výchozí odhad 65 % pro trhy bez údajů (rozhodnutí Jana 1. 12. 2026);1.6;65.0;mhev-2026-12-01-v1
+CY;2026-09;65.0;60.0;70.0;assumed;Výchozí odhad 65 % pro trhy bez údajů (rozhodnutí Jana 1. 12. 2026);0.1;65.0;mhev-2026-12-01-v1
+CZ;2026-09;65.0;60.0;70.0;assumed;Výchozí odhad 65 % pro trhy bez údajů (rozhodnutí Jana 1. 12. 2026);1.2;65.0;mhev-2026-12-01-v1
+DE;2026-09;83.0;83.0;83.0;derived;KBA: hybridy bez nabíjení − Voll-Hybrid;16.3;83.0;mhev-2026-12-01-v1
+DK;2026-09;65.0;60.0;70.0;assumed;Výchozí odhad 65 % pro trhy bez údajů (rozhodnutí Jana 1. 12. 2026);0.4;65.0;mhev-2026-12-01-v1
+EE;2026-09;45.1;41.5;49.4;converter;Transpordiamet po vozidlech + převodník RDW (KBA 20 kW/t);0.2;45.1;mhev-2026-12-01-v1
+ES;2026-09;51.3;46.5;55.8;converter;DGT mikrodata po vozidlech + převodník RDW (KBA 20 kW/t);11.0;51.3;mhev-2026-12-01-v1
+FI;2026-09;49.0;45.1;53.2;converter;"Traficom registr + párování na RDW (schválení, varianta, verze; KBA 20 kW/t)";0.4;49.0;mhev-2026-12-01-v1
+FR;2026-09;51.3;50.8;51.9;official_partial;"AAA Data duben–září; leden–březen jen zaokrouhleně (50–53 %)";13.7;51.3;mhev-2026-12-01-v1
+GR;2026-09;65.0;60.0;70.0;assumed;Výchozí odhad 65 % pro trhy bez údajů (rozhodnutí Jana 1. 12. 2026);1.7;65.0;mhev-2026-12-01-v1
+HR;2026-09;65.0;60.0;70.0;assumed;Výchozí odhad 65 % pro trhy bez údajů (rozhodnutí Jana 1. 12. 2026);0.6;65.0;mhev-2026-12-01-v1
+HU;2026-09;65.0;60.0;70.0;assumed;Výchozí odhad 65 % pro trhy bez údajů (rozhodnutí Jana 1. 12. 2026);1.4;65.0;mhev-2026-12-01-v1
+IE;2026-09;65.0;60.0;70.0;assumed;Výchozí odhad 65 % pro trhy bez údajů (rozhodnutí Jana 1. 12. 2026);0.8;65.0;mhev-2026-12-01-v1
+IS;2026-09;65.0;60.0;70.0;assumed;Výchozí odhad 65 % pro trhy bez údajů (rozhodnutí Jana 1. 12. 2026);0.1;65.0;mhev-2026-12-01-v1
+IT;2026-09;67.5;67.5;67.5;measured;UNRAE: mild a full hybrid;16.0;67.5;mhev-2026-12-01-v1
+LT;2026-09;65.0;60.0;70.0;assumed;Výchozí odhad 65 % pro trhy bez údajů (rozhodnutí Jana 1. 12. 2026);0.5;65.0;mhev-2026-12-01-v1
+LU;2026-09;65.0;60.0;70.0;assumed;Výchozí odhad 65 % pro trhy bez údajů (rozhodnutí Jana 1. 12. 2026);0.3;65.0;mhev-2026-12-01-v1
+LV;2026-09;65.0;60.0;70.0;assumed;Výchozí odhad 65 % pro trhy bez údajů (rozhodnutí Jana 1. 12. 2026);;65.0;mhev-2026-12-01-v1
+MT;2026-09;65.0;60.0;70.0;assumed;Výchozí odhad 65 % pro trhy bez údajů (rozhodnutí Jana 1. 12. 2026);0.0;65.0;mhev-2026-12-01-v1
+NL;2026-09;45.9;45.9;45.9;measured;RDW: výkon elektromotoru / prázdná hmotnost (KBA 20 kW/t);1.9;45.9;mhev-2026-12-01-v1
+NO;2026-09;65.0;60.0;70.0;assumed;Výchozí odhad 65 % pro trhy bez údajů (rozhodnutí Jana 1. 12. 2026);0.0;65.0;mhev-2026-12-01-v1
+PL;2026-09;50.8;50.8;50.8;measured;PZPM: MHEV a FHEV;6.0;50.8;mhev-2026-12-01-v1
+PT;2026-09;65.0;60.0;70.0;assumed;Výchozí odhad 65 % pro trhy bez údajů (rozhodnutí Jana 1. 12. 2026);1.3;65.0;mhev-2026-12-01-v1
+RO;2026-09;46.7;46.5;46.8;official_rounded;APIA: MHEV 18,2 % a FHEV 20,8 % trhu (zaokrouhlené podíly);1.4;46.7;mhev-2026-12-01-v1
+SE;2026-09;65.0;60.0;70.0;assumed;Výchozí odhad 65 % pro trhy bez údajů (rozhodnutí Jana 1. 12. 2026);1.2;0.0;mhev-2026-12-01-v1
+SI;2026-09;65.0;60.0;70.0;assumed;Výchozí odhad 65 % pro trhy bez údajů (rozhodnutí Jana 1. 12. 2026);0.2;65.0;mhev-2026-12-01-v1
+SK;2026-09;65.0;60.0;70.0;assumed;Výchozí odhad 65 % pro trhy bez údajů (rozhodnutí Jana 1. 12. 2026);0.6;65.0;mhev-2026-12-01-v1
+UK;2026-10;62.3;62.3;62.3;derived;ACEA HEV − SMMT HEV (SMMT počítá mild do benzínu a nafty);16.4;62.3;mhev-2026-12-01-v1
+EUR31;2026-09;62.9;61.6;64.2;aggregate;vážený průměr trhů (váha = hybridy bez nabíjení podle ACEA, u BE a SE dopočtené);100.0;;mhev-2026-12-01-v1
