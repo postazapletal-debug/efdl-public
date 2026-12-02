@@ -11,7 +11,12 @@ Updated automatically from the EuroFleet Data Lab database.
 - [Eurostat](https://ec.europa.eu/eurostat/databrowser/view/road_eqr_carpda/default/table): registrations, car fleet and fleet age
 - National vehicle registries and statistical offices, for example [KBA](https://www.kba.de/), [SDA](https://portal.sda-cia.cz/), [RDW](https://opendata.rdw.nl/), [Statistics Denmark](https://www.statbank.dk/), [SSB](https://www.ssb.no/en/), [SCB](https://www.scb.se/en/), [Statistics Finland](https://pxdata.stat.fi/), [DGT](https://www.dgt.es/) and [DfT](https://www.gov.uk/government/statistical-data-sets/vehicle-licensing-statistics-data-tables)
 
-Source statistics remain the property of their publishers. Derived shares, the fleet model and the v1.1 forecast are by Jan Zapletal. Please cite as: *Jan Zapletal, FutureOfCars.eu / EuroFleet Data Lab, based on ACEA, Eurostat and national registries.*
+## License
+
+- **Derived shares, the fleet model, the v1.1 forecast and the page texts** by Jan Zapletal are licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
+- **Source statistics** remain the property of their publishers (ACEA, Eurostat, national registries and statistical offices) and are subject to their terms of use. They are not relicensed here; only percentage shares derived from them are published, with the source named.
+
+Please cite as: *Jan Zapletal, FutureOfCars.eu / EuroFleet Data Lab, based on ACEA, Eurostat and national registries.*
 
 ## Files (data/)
 
