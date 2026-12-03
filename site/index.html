@@ -27,7 +27,7 @@
 <meta property="og:site_name" content="Future of Cars Europe">
 <meta property="og:url" content="https://futureofcars.eu/">
 <meta property="og:title" content="Electric Cars in Europe 2020–2050 | Interactive Market Analysis">
-<meta property="og:description" content="Explore all 31 European car markets (EU + EFTA + UK) through 2050 with live data from ACEA, Eurostat and national registries: mild hybrids separated from real hybrids, the 20% BEV tipping point, a fleet model to 2050, and the autumn 2026 forecast (v1.1) compared with reality.">
+<meta property="og:description" content="Explore all 31 European car markets (EU + EFTA + UK) through 2050 with live data from ACEA, Eurostat and national registries: mild hybrids separated from real hybrids, the 20% BEV tipping point, a fleet model to 2050, and the October 2026 forecast compared with reality.">
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="cs_CZ">
 <meta property="og:locale:alternate" content="de_DE">
@@ -71,7 +71,7 @@
       "datePublished": "2026-11-21",
       "dateModified": "2026-12-03",
       "author": { "@id": "https://futureofcars.eu/#author" },
-      "description": "Interactive 15-slide analytical deck and 31-country European map on live registration data: passenger car powertrain transition (BEV, PHEV, FHEV, MHEV, ICE), fleet model to 2050, road fuel demand and excise tax impacts, compared with the author's autumn 2026 forecast (v1.1).",
+      "description": "Interactive 15-slide analytical deck and 31-country European map on live registration data: passenger car powertrain transition (BEV, PHEV, FHEV, MHEV, ICE), fleet model to 2050, road fuel demand and excise tax impacts, compared with the author's October 2026 forecast.",
       "about": { "@type": "Thing", "name": "Electric vehicle adoption in Europe (2020–2050)" },
       "isBasedOn": { "@id": "https://futureofcars.eu/#dataset" }
     },
@@ -79,7 +79,7 @@
       "@type": "Dataset",
       "@id": "https://futureofcars.eu/#dataset",
       "name": "EuroFleet Data Lab: powertrain shares, fleet model and S-curve forecast for 31 European car markets (2020–2050)",
-      "description": "Shares of new passenger car registrations by powertrain (quarterly and monthly from 2020), BEV share in the car fleet (Eurostat) with a stock-flow fleet model to 2050, mild-hybrid shares by market, and the author's frozen autumn 2026 S-curve forecast (v1.1) in Slow, Base and Fast scenarios. Updated automatically from ACEA, Eurostat and national vehicle registries. Shares only; source unit counts are not republished.",
+      "description": "Shares of new passenger car registrations by powertrain (quarterly and monthly from 2020), BEV share in the car fleet (Eurostat) with a stock-flow fleet model to 2050, mild-hybrid shares by market, and the author's frozen autumn 2026 S-curve forecast in Slow, Base and Fast scenarios. Updated automatically from ACEA, Eurostat and national vehicle registries. Shares only; source unit counts are not republished.",
       "url": "https://futureofcars.eu/",
       "sameAs": "https://github.com/postazapletal-debug/efdl-public",
       "creator": { "@id": "https://futureofcars.eu/#author" },
@@ -120,7 +120,7 @@
         { "@type": "DataDownload", "name": "Mild-hybrid share by market", "encodingFormat": "text/csv", "contentUrl": "https://postazapletal-debug.github.io/efdl-public/data/foc_mhev_share_by_market.csv" },
         { "@type": "DataDownload", "name": "Used combustion car trade index (Eurostat Comext, 2017 = 100)", "encodingFormat": "text/csv", "contentUrl": "https://postazapletal-debug.github.io/efdl-public/data/foc_used_trade_index.csv" },
         { "@type": "DataDownload", "name": "EV subsidy policy events (official sources)", "encodingFormat": "text/csv", "contentUrl": "https://postazapletal-debug.github.io/efdl-public/data/foc_policy_events.csv" },
-        { "@type": "DataDownload", "name": "Forecast v1.1 (autumn 2026)", "encodingFormat": "text/csv", "contentUrl": "https://postazapletal-debug.github.io/efdl-public/data/foc_baseline_v1_1.csv" }
+        { "@type": "DataDownload", "name": "Forecast (October 2026)", "encodingFormat": "text/csv", "contentUrl": "https://postazapletal-debug.github.io/efdl-public/data/foc_baseline_v1_1.csv" }
       ]
     }
   ]
@@ -377,6 +377,7 @@
   .efdl-prov a { color: var(--cyan); margin-left: 8px; }
   .efdl-num { white-space: nowrap; }
   .efdl-v11 { font-size: 0.8em; font-weight: 500; color: #cbd5e1; white-space: nowrap; margin-left: 2px; }
+  .big-num .efdl-v11 { display: block; font-size: 0.32em; margin: 2px 0 0; }   /* karty parku: predikce pod číslem, ne vedle (mobil) */
   .efdl-sm { display: none; }
   #efdlUsedCard td, #efdlUsedCard th { text-align: left; white-space: nowrap; }
   .efdl-barrow { display: flex; align-items: center; gap: 8px; }
@@ -585,21 +586,21 @@
 <!-- Semantic Plain-Text Summary for Search Engines & AI Crawlers -->
 <article class="sr-summary" aria-label="Executive Summary for Search Engines and AI">
   <h2>Electric Cars in Europe 2020–2050: Interactive S-Curve, Fleet, Energy &amp; Fiscal Analysis (EU + EFTA + UK)</h2>
-  <p>Version 2.1, updated 3 December 2026, by <a href="mailto:zapletal.jan@centrum.cz">Jan Zapletal</a>. This interactive presentation analyzes new passenger car registrations, total vehicle fleet turnover, road fuel consumption, electricity demand, and excise tax revenues across 31 European markets (EU27, Norway, Iceland, Switzerland/Liechtenstein, and the United Kingdom) from 2020 to 2050. The history is read live from the open EuroFleet Data Lab files, updated automatically from <a href="https://www.acea.auto/nav/?content=passenger-car-registrations">ACEA</a>, <a href="https://ec.europa.eu/eurostat/databrowser/view/road_eqr_carpda/default/table">Eurostat</a> and national vehicle registries (for example <a href="https://www.kba.de/">KBA Germany</a>, <a href="https://portal.sda-cia.cz/">SDA Czechia</a>, <a href="https://opendata.rdw.nl/">RDW Netherlands</a>, <a href="https://www.gov.uk/government/statistical-data-sets/vehicle-licensing-statistics-data-tables">DfT United Kingdom</a>). The author's autumn 2026 forecast (v1.1) stays visible next to the real data, so the forecast can be checked against reality.</p>
-  <p>Open data (shares only): <a href="https://github.com/postazapletal-debug/efdl-public">EuroFleet Data Lab public files</a> · <a href="https://postazapletal-debug.github.io/efdl-public/data/foc_public_series.csv">powertrain shares by market</a> · <a href="https://postazapletal-debug.github.io/efdl-public/data/foc_fleet_projection.csv">fleet model to 2050</a> · <a href="https://postazapletal-debug.github.io/efdl-public/data/foc_baseline_v1_1.csv">forecast v1.1</a>. Original version 1.1 of the presentation: <a href="https://futureofcars.eu/?v11">futureofcars.eu/?v11</a>.</p>
+  <p>Version 2.1, updated 3 December 2026, by <a href="mailto:zapletal.jan@centrum.cz">Jan Zapletal</a>. This interactive presentation analyzes new passenger car registrations, total vehicle fleet turnover, road fuel consumption, electricity demand, and excise tax revenues across 31 European markets (EU27, Norway, Iceland, Switzerland/Liechtenstein, and the United Kingdom) from 2020 to 2050. The history is read live from the open EuroFleet Data Lab files, updated automatically from <a href="https://www.acea.auto/nav/?content=passenger-car-registrations">ACEA</a>, <a href="https://ec.europa.eu/eurostat/databrowser/view/road_eqr_carpda/default/table">Eurostat</a> and national vehicle registries (for example <a href="https://www.kba.de/">KBA Germany</a>, <a href="https://portal.sda-cia.cz/">SDA Czechia</a>, <a href="https://opendata.rdw.nl/">RDW Netherlands</a>, <a href="https://www.gov.uk/government/statistical-data-sets/vehicle-licensing-statistics-data-tables">DfT United Kingdom</a>). The author's October 2026 forecast stays visible next to the real data, so the forecast can be checked against reality.</p>
+  <p>Open data (shares only): <a href="https://github.com/postazapletal-debug/efdl-public">EuroFleet Data Lab public files</a> · <a href="https://postazapletal-debug.github.io/efdl-public/data/foc_public_series.csv">powertrain shares by market</a> · <a href="https://postazapletal-debug.github.io/efdl-public/data/foc_fleet_projection.csv">fleet model to 2050</a> · <a href="https://postazapletal-debug.github.io/efdl-public/data/foc_baseline_v1_1.csv">forecast (October 2026)</a>. Original version 1.1 of the presentation: <a href="https://futureofcars.eu/?v11">futureofcars.eu/?v11</a>.</p>
   <h3>What the presentation shows</h3>
   <ul>
-    <li><strong>1. ACEA Statistical Illusion (MHEV Reclassification):</strong> In the v1.1 baseline (Q1–Q3 2026), official ACEA statistics report 24.2% BEV, 35.9% HEV, 10.7% PHEV, and 29.2% pure ICE. However, <a href="https://www.jato.com/resources/media-and-press-releases/">JATO Dynamics</a> data shows 61.6% of ACEA's HEV category consists of 48V mild hybrids (MHEVs) that cannot drive solely on electric power. When MHEVs (22.1%) are grouped with internal combustion vehicles (29.2%), combustion cars still account for 51.3% of new registrations, true hybrids (FHEV + PHEV) for 24.5%, and pure BEVs for 24.2%.</li>
+    <li><strong>1. ACEA Statistical Illusion (MHEV Reclassification):</strong> In the forecast baseline (Q1–Q3 2026), official ACEA statistics report 24.2% BEV, 35.9% HEV, 10.7% PHEV, and 29.2% pure ICE. However, <a href="https://www.jato.com/resources/media-and-press-releases/">JATO Dynamics</a> data shows 61.6% of ACEA's HEV category consists of 48V mild hybrids (MHEVs) that cannot drive solely on electric power. When MHEVs (22.1%) are grouped with internal combustion vehicles (29.2%), combustion cars still account for 51.3% of new registrations, true hybrids (FHEV + PHEV) for 24.5%, and pure BEVs for 24.2%.</li>
     <li><strong>2. The Empirical 20% BEV Tipping Point Rule:</strong> Across all 31 European markets, once pure BEV share exceeds roughly 20% of new car registrations, adoption accelerates rapidly on a logit scale and exceeds 80% within 10 years (averaging ~6.9 years at Europe's base pace of 0.40 logit/year). Hybrids consistently peak at the exact moment BEVs reach 20–25%.</li>
-    <li><strong>3. Three 4Q 2030 Scenarios for Europe (EU + EFTA + UK), forecast v1.1:</strong> In the Base Scenario, pure BEVs reach 53.3% of new car sales in 4Q 2030 (crossing 50% sustainably in 4Q 2030). The Slow Scenario (modeled on the Netherlands' tax brake) reaches 41.9% in 4Q 2030, while the Fast Scenario (Denmark benchmark) reaches 62.8%.</li>
-    <li><strong>4. The Empty Middle 2030 (17 vs. 14 States), forecast v1.1:</strong> In the 2030 Base Scenario, Europe splits into two blocs with zero countries between 35% and 50% BEV: 17 countries exceed 50% BEV, while 14 countries remain below 35% BEV.</li>
+    <li><strong>3. Three 4Q 2030 Scenarios for Europe (EU + EFTA + UK), forecast:</strong> In the Base Scenario, pure BEVs reach 53.3% of new car sales in 4Q 2030 (crossing 50% sustainably in 4Q 2030). The Slow Scenario (modeled on the Netherlands' tax brake) reaches 41.9% in 4Q 2030, while the Fast Scenario (Denmark benchmark) reaches 62.8%.</li>
+    <li><strong>4. The Empty Middle 2030 (17 vs. 14 States), forecast:</strong> In the 2030 Base Scenario, Europe splits into two blocs with zero countries between 35% and 50% BEV: 17 countries exceed 50% BEV, while 14 countries remain below 35% BEV.</li>
     <li><strong>5. EV subsidies bend the curve but do not change its direction:</strong> Germany (end of the Umweltbonus in December 2023), the Netherlands (company-car tax steps every January), Sweden (end of the Klimatbonus in November 2022) and Italy (Ecobonus waves) show short pull-forward peaks and drops in the BEV share of new registrations, after which the trend resumes. Policy events are taken from official government sources only.</li>
     <li><strong>6. What happens to used combustion cars:</strong> Eurostat Comext trade data (index 2017 = 100, shares and indices only) show Western Europe exporting more used petrol and diesel cars, mostly to Central, Eastern and Southern Europe, while used-car prices (Eurostat HICP) fall in Poland. The hypothesis: cheap, fairly new used combustion cars may slow electrification in the East.</li>
-    <li><strong>7. Energy &amp; Fiscal Impact (v1.1):</strong> European passenger car road fuel demand falls by only 6.0% between 2024 and 2030 because total fleet growth offsets half the EV fuel savings, and fuel consumption still rises in 13 countries including Czechia (+2.4%). Passenger EV electricity demand rises from 24 TWh (2024) to 96 TWh (2030), representing ~3% of European electricity consumption (compared to ~110 TWh for data centers and AI).</li>
+    <li><strong>7. Energy &amp; Fiscal Impact (forecast):</strong> European passenger car road fuel demand falls by only 6.0% between 2024 and 2030 because total fleet growth offsets half the EV fuel savings, and fuel consumption still rises in 13 countries including Czechia (+2.4%). Passenger EV electricity demand rises from 24 TWh (2024) to 96 TWh (2030), representing ~3% of European electricity consumption (compared to ~110 TWh for data centers and AI).</li>
   </ul>
-  <section lang="cs"><h3>Elektromobily v Evropě 2020–2050</h3><p>Interaktivní datová prezentace Jana Zapletala: podíl elektromobilů (BEV) na registracích nových aut ve 31 evropských zemích ze skutečných dat ACEA, Eurostatu a národních registrů, oddělení mild-hybridů od skutečných hybridů, pravidlo 20 %, tři scénáře pro rok 2030, vliv dotací na prodeje elektroaut, dovoz ojetých spalovacích aut na východ, vozový park do roku 2050 a spotřeba paliva. Prognóza autora z podzimu 2026 (v1.1) zůstává vedle skutečnosti. <a href="https://futureofcars.eu/?lang=cs">Česká verze</a></p></section>
-  <section lang="de"><h3>Elektroautos in Europa 2020–2050</h3><p>Interaktive Datenpräsentation von Jan Zapletal: BEV-Anteil an den Neuzulassungen in 31 europäischen Ländern aus ACEA-, Eurostat- und nationalen Zulassungsdaten, Mild-Hybride getrennt von echten Hybriden, die 20-%-Regel, drei Szenarien für 2030, Wirkung von E-Auto-Förderungen, Export gebrauchter Verbrenner nach Osteuropa, Fahrzeugbestand bis 2050 und Kraftstoffverbrauch. Die Prognose des Autors vom Herbst 2026 (v1.1) bleibt neben den echten Daten sichtbar. <a href="https://futureofcars.eu/?lang=de">Deutsche Version</a></p></section>
-  <section lang="pl"><h3>Samochody elektryczne w Europie 2020–2050</h3><p>Interaktywna prezentacja danych Jana Zapletala: udział samochodów elektrycznych (BEV) w rejestracjach nowych aut w 31 krajach Europy na podstawie danych ACEA, Eurostatu i rejestrów krajowych, miękkie hybrydy oddzielone od prawdziwych hybryd, reguła 20%, trzy scenariusze na 2030 rok, wpływ dopłat do samochodów elektrycznych, import używanych aut spalinowych do Europy Wschodniej, flota do 2050 roku i zużycie paliwa. Prognoza autora z jesieni 2026 (v1.1) pozostaje widoczna obok danych rzeczywistych. <a href="https://futureofcars.eu/?lang=pl">Wersja polska</a></p></section>
+  <section lang="cs"><h3>Elektromobily v Evropě 2020–2050</h3><p>Interaktivní datová prezentace Jana Zapletala: podíl elektromobilů (BEV) na registracích nových aut ve 31 evropských zemích ze skutečných dat ACEA, Eurostatu a národních registrů, oddělení mild-hybridů od skutečných hybridů, pravidlo 20 %, tři scénáře pro rok 2030, vliv dotací na prodeje elektroaut, dovoz ojetých spalovacích aut na východ, vozový park do roku 2050 a spotřeba paliva. Predikce autora z října 2026 zůstává vedle skutečnosti. <a href="https://futureofcars.eu/?lang=cs">Česká verze</a></p></section>
+  <section lang="de"><h3>Elektroautos in Europa 2020–2050</h3><p>Interaktive Datenpräsentation von Jan Zapletal: BEV-Anteil an den Neuzulassungen in 31 europäischen Ländern aus ACEA-, Eurostat- und nationalen Zulassungsdaten, Mild-Hybride getrennt von echten Hybriden, die 20-%-Regel, drei Szenarien für 2030, Wirkung von E-Auto-Förderungen, Export gebrauchter Verbrenner nach Osteuropa, Fahrzeugbestand bis 2050 und Kraftstoffverbrauch. Die Prognose des Autors vom Oktober 2026 bleibt neben den echten Daten sichtbar. <a href="https://futureofcars.eu/?lang=de">Deutsche Version</a></p></section>
+  <section lang="pl"><h3>Samochody elektryczne w Europie 2020–2050</h3><p>Interaktywna prezentacja danych Jana Zapletala: udział samochodów elektrycznych (BEV) w rejestracjach nowych aut w 31 krajach Europy na podstawie danych ACEA, Eurostatu i rejestrów krajowych, miękkie hybrydy oddzielone od prawdziwych hybryd, reguła 20%, trzy scenariusze na 2030 rok, wpływ dopłat do samochodów elektrycznych, import używanych aut spalinowych do Europy Wschodniej, flota do 2050 roku i zużycie paliwa. Prognoza autora z października 2026 pozostaje widoczna obok danych rzeczywistych. <a href="https://futureofcars.eu/?lang=pl">Wersja polska</a></p></section>
 </article>
 
 
@@ -898,6 +899,7 @@ function buildMapSVG() {
 // původ hodnoty na mapě (audit r7, bod 8): park a palivo 2030 jsou vždy předpoklad v1.1, prodeje po 3Q 2026 také
 const mapIsV11 = () => mapLayer !== 'sales' || EFDL.v11 || !EFDL.ok || mapTimeIdx > ANCHOR;
 const mapV11Tag = () => (EFDL_TXT[currentLang] || EFDL_TXT.en || {}).toV11S || 'v1.1';
+const v11Tag = () => (EFDL_TXT[currentLang] || EFDL_TXT.en || {}).v11Tag || 'v1.1';   // značka „predikce“ u čísel z textu (Jan 3. 12. 2026)
 function renderMapReadout(code) {
   const t = UI_STRINGS[currentLang];
   const m = EV_DB.countries[code];
@@ -1319,7 +1321,7 @@ function efdlToggleUrl(v11) {
 }
 function efdlV11Mark(orig) {
   if (!EFDL.ok || orig === undefined) return '';
-  return `<span class="efdl-v11"> · ${fmt(orig) === fmt(EV_DB.countries[selectedCountry]?.b26) ? '= v1.1' : 'v1.1 ' + fmt(orig)}</span>`;
+  return `<span class="efdl-v11"> · ${fmt(orig) === fmt(EV_DB.countries[selectedCountry]?.b26) ? '= ' + v11Tag() : v11Tag() + ' ' + fmt(orig)}</span>`;
 }
 function efdlFillNumbers() {
   if (!EFDL.ok) return;
@@ -1331,7 +1333,7 @@ function efdlFillNumbers() {
     sp.textContent = fmt(v);
     const m = document.createElement('span');
     const same = fmt(v).replace(/\s/g, '') === orig.replace(/\s/g, '');
-    m.className = 'efdl-v11'; m.textContent = same ? ' · = v1.1' : ' · v1.1 ' + orig;
+    m.className = 'efdl-v11'; m.textContent = same ? ' · = ' + v11Tag() : ' · ' + v11Tag() + ' ' + orig;
     sp.appendChild(m);
   });
 }
@@ -1450,7 +1452,7 @@ function efdlRenderFleetProj(slide, t) {
     return;
   }
   efdlTableCard(slide, 'efdlFleetCard', escTxt(t.fpT), [...th(t.fM, t.fpU, t.fpS), `<th class="efdl-col-v11">${t.f30}</th>`], rows, t.fpNote,
-    `<div class="efdl-s11-bar"><button type="button" class="play-btn" aria-label="Play" onclick="togglePlayS11()">${s11PlayTimer ? '❚❚' : '▶'}</button>
+    `<div class="efdl-s11-bar"><button type="button" class="play-btn" aria-label="${escTxt(dT().play || 'Play')}" onclick="togglePlayS11()">${s11PlayTimer ? '❚❚' : '▶'}</button>
       <span class="efdl-s11-period">${escTxt(showPeriod(idx))}</span>
       <input type="range" aria-label="${escTxt(t.fpT)}" min="0" max="${EV_DB.periods.length - 1}" value="${idx}" oninput="onS11TimeSlide(this.value)">
       <span class="efdl-s11-eu">${euTxt}</span></div>`);
@@ -1658,6 +1660,10 @@ async function bootV2() {
       EFDL.ok = true;
       EFDL_USED = efdlUsedLatest(used);
       for (const r of proj) EFDL_PROJ[`${r.country_code}|${r.scenario}|${r.period}|${r.powertrain}`] = r;
+      // čísla v textech (Jan 3. 12. 2026): podíl BEV v parku 4Q 2030 ze základního scénáře modelu, vedle zůstane predikce
+      const FLEET_P = { '2024-Q4': 24, '2030-Q4': 30, 2040: 40, 2050: 50 };
+      for (const r of proj) if (r.scenario === 'BASE' && FLEET_P[r.period] && r.powertrain === 'BEV' && efdlNum(r.share_pct) !== null)
+        EFDL_NUM[`fleet${FLEET_P[r.period]}${r.country_code}`] = Math.round(Number(r.share_pct) * 10) / 10;
       EFDL_FLEET = efdlFleetLatest(fleet);
       for (const r of mhev) MHEV[r.country_code] = r;
       for (const r of split) {
@@ -2226,6 +2232,10 @@ function dynMiddle() {
   const D = dT(), box = el('d9Box');
   if (!box) return;
   const sc = [0, 1, 2].map(s => dynMidCounts(s, TARGET));
+  // nadpis podle zvoleného scénáře (Jan 3. 12. 2026): „prázdný střed“ platí jen tam, kde je pásmo 35–50 % opravdu prázdné
+  const h2 = document.querySelector('[data-slide="middle"] h2'), nm = sc[DYN.s9Scen].n[1], scN = D.scen[DYN.s9Scen];
+  if (h2 && D.h9Zero) h2.textContent = tpl(nm ? D.h9Some : D.h9Zero, { n: nm, sc: currentLang === 'de' ? scN : scN.toLowerCase(),
+    ...Object.fromEntries([['w', D.h9Forms], ['v', D.h9Verb]].map(([k, f]) => [k, (f || {})[new Intl.PluralRules(currentLang).select(nm)] ?? (f || {}).other ?? ''])) });
   box.innerHTML = `<div class="d9-scen">${D.scen.map((s, i) => `<button type="button" class="${i === DYN.s9Scen ? 'on' : ''}" onclick="DYN.s9Scen=${i};dynMiddle()" aria-pressed="${i === DYN.s9Scen}">
       <div class="dyn-muted">${escTxt(s)} · 4Q 2030</div><div class="dyn-big c-amber" style="font-size:1.6rem">${sc[i].n[1]}</div><div class="dyn-muted">${escTxt(tpl(D.inMid, { lo: sc[i].n[0], hi: sc[i].n[2] }))}</div></button>`).join('')}</div>
     <div class="dyn-row"><button type="button" class="dyn-btn" id="d9Play" onclick="dynPlay9()">${DYN.s9Timer ? '❚❚' : '▶'} ${escTxt(D.play)}</button><b id="d9Per"></b></div>
