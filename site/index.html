@@ -1,0 +1,2316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Electric Cars in Europe 2020–2050 | Interactive Market Analysis</title>
+<meta name="description" content="Interactive data presentation on electric cars in Europe 2020–2050: BEV share in 31 countries from ACEA and national registries, mild hybrids, subsidies, used-car flows and the 2030 outlook.">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<link rel="canonical" id="canonical" href="https://futureofcars.eu/">
+<script>
+  // každá jazyková verze je kanonická sama pro sebe (Search Console 1. 12. 2026: ?lang=… vyřazeno jako alternativa); ?v11 → hlavní stránka
+  (() => { const q = new URLSearchParams(location.search), l = q.get('lang');
+    if (!q.has('v11') && ['cs', 'en', 'de', 'pl'].includes(l)) document.getElementById('canonical').href = 'https://futureofcars.eu/?lang=' + l; })();
+</script>
+<link rel="alternate" hreflang="x-default" href="https://futureofcars.eu/">
+<link rel="alternate" hreflang="en" href="https://futureofcars.eu/?lang=en">
+<link rel="alternate" hreflang="cs" href="https://futureofcars.eu/?lang=cs">
+<link rel="alternate" hreflang="de" href="https://futureofcars.eu/?lang=de">
+<link rel="alternate" hreflang="pl" href="https://futureofcars.eu/?lang=pl">
+<meta name="author" content="Jan Zapletal">
+<link rel="author" href="mailto:zapletal.jan@centrum.cz">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+<!-- Open Graph / Social Sharing -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Future of Cars Europe">
+<meta property="og:url" content="https://futureofcars.eu/">
+<meta property="og:title" content="Electric Cars in Europe 2020–2050 | Interactive Market Analysis">
+<meta property="og:description" content="Explore all 31 European car markets (EU + EFTA + UK) through 2050 with live data from ACEA, Eurostat and national registries: mild hybrids separated from real hybrids, the 20% BEV tipping point, a fleet model to 2050, and the autumn 2026 forecast (v1.1) compared with reality.">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="cs_CZ">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="pl_PL">
+<meta property="og:image" content="https://futureofcars.eu/og-preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="European Car Market 2020–2050 S-Curve & 31-Country Interactive Atlas">
+
+<!-- Twitter / X Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Electric Cars in Europe 2020–2050 | Interactive Market Analysis">
+<meta name="twitter:description" content="Interactive data presentation on electric cars in Europe 2020–2050: BEV share in 31 countries from ACEA and national registries, mild hybrids, subsidies, used-car flows and the 2030 outlook.">
+<meta name="twitter:image" content="https://futureofcars.eu/og-preview.png">
+
+<!-- Structured Data (JSON-LD) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://futureofcars.eu/#author",
+      "name": "Jan Zapletal",
+      "email": "mailto:zapletal.jan@centrum.cz",
+      "url": "https://futureofcars.eu/"
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://futureofcars.eu/#app",
+      "name": "Electric Cars in Europe 2020–2050 | Interactive Market Analysis",
+      "url": "https://futureofcars.eu/",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "All",
+      "keywords": ["electric cars Europe", "EV market share Europe", "BEV share 2030", "battery electric vehicles", "new car registrations Europe", "ACEA registrations", "mild hybrid MHEV", "plug-in hybrid", "EV adoption S-curve", "EV tipping point 20%", "EV subsidies Europe", "used car exports Eastern Europe", "car fleet forecast 2050", "ICE phase-out 2035",
+        "elektromobily Evropa", "podíl elektromobilů", "registrace nových aut", "prodeje elektroaut 2030", "dotace na elektromobily", "dovoz ojetých aut", "vozový park 2050",
+        "Elektroautos Europa", "Elektroauto Anteil", "Neuzulassungen Europa", "E-Auto Förderung", "Gebrauchtwagenexport Osteuropa", "Fahrzeugbestand 2050", "Verbrenner-Aus 2035",
+        "samochody elektryczne Europa", "udział samochodów elektrycznych", "rejestracje nowych samochodów", "dopłaty do samochodów elektrycznych", "import używanych samochodów", "flota samochodów 2050"],
+      "inLanguage": ["en", "cs", "de", "pl"],
+      "version": "2.1",
+      "datePublished": "2026-11-21",
+      "dateModified": "2026-12-03",
+      "author": { "@id": "https://futureofcars.eu/#author" },
+      "description": "Interactive 15-slide analytical deck and 31-country European map on live registration data: passenger car powertrain transition (BEV, PHEV, FHEV, MHEV, ICE), fleet model to 2050, road fuel demand and excise tax impacts, compared with the author's autumn 2026 forecast (v1.1).",
+      "about": { "@type": "Thing", "name": "Electric vehicle adoption in Europe (2020–2050)" },
+      "isBasedOn": { "@id": "https://futureofcars.eu/#dataset" }
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://futureofcars.eu/#dataset",
+      "name": "EuroFleet Data Lab: powertrain shares, fleet model and S-curve forecast for 31 European car markets (2020–2050)",
+      "description": "Shares of new passenger car registrations by powertrain (quarterly and monthly from 2020), BEV share in the car fleet (Eurostat) with a stock-flow fleet model to 2050, mild-hybrid shares by market, and the author's frozen autumn 2026 S-curve forecast (v1.1) in Slow, Base and Fast scenarios. Updated automatically from ACEA, Eurostat and national vehicle registries. Shares only; source unit counts are not republished.",
+      "url": "https://futureofcars.eu/",
+      "sameAs": "https://github.com/postazapletal-debug/efdl-public",
+      "creator": { "@id": "https://futureofcars.eu/#author" },
+      "datePublished": "2026-11-21",
+      "dateModified": "2026-12-03",
+      "version": "2.1",
+      "keywords": ["electric cars Europe", "EV market share Europe", "BEV share 2030", "battery electric vehicles", "new car registrations Europe", "ACEA registrations", "mild hybrid MHEV", "plug-in hybrid", "EV adoption S-curve", "EV tipping point 20%", "EV subsidies Europe", "used car exports Eastern Europe", "car fleet forecast 2050", "ICE phase-out 2035",
+        "elektromobily Evropa", "podíl elektromobilů", "registrace nových aut", "prodeje elektroaut 2030", "dotace na elektromobily", "dovoz ojetých aut", "vozový park 2050",
+        "Elektroautos Europa", "Elektroauto Anteil", "Neuzulassungen Europa", "E-Auto Förderung", "Gebrauchtwagenexport Osteuropa", "Fahrzeugbestand 2050", "Verbrenner-Aus 2035",
+        "samochody elektryczne Europa", "udział samochodów elektrycznych", "rejestracje nowych samochodów", "dopłaty do samochodów elektrycznych", "import używanych samochodów", "flota samochodów 2050"],
+      "spatialCoverage": "Europe (EU27, EFTA, United Kingdom)",
+      "temporalCoverage": "2020/2050",
+      "isAccessibleForFree": true,
+      "license": "https://github.com/postazapletal-debug/efdl-public#license",
+      "creditText": "Jan Zapletal, FutureOfCars.eu / EuroFleet Data Lab; source data ACEA, Eurostat and national vehicle registries",
+      "copyrightNotice": "Derived shares, fleet model and forecast: Jan Zapletal, CC BY 4.0. Source statistics remain the property of their publishers (ACEA, Eurostat, national registries) under their own terms.",
+      "isBasedOn": [
+        "https://www.acea.auto/nav/?content=passenger-car-registrations",
+        "https://ec.europa.eu/eurostat/databrowser/view/road_eqr_carpda/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/road_eqs_carpda/default/table",
+        "https://www.kba.de/",
+        "https://portal.sda-cia.cz/",
+        "https://opendata.rdw.nl/",
+        "https://www.statbank.dk/",
+        "https://www.ssb.no/en/",
+        "https://www.scb.se/en/",
+        "https://pxdata.stat.fi/",
+        "https://www.dgt.es/",
+        "https://www.gov.uk/government/statistical-data-sets/vehicle-licensing-statistics-data-tables",
+        "https://www.jato.com/resources/media-and-press-releases/",
+        "https://ec.europa.eu/eurostat/web/international-trade-in-goods/database",
+        "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table"
+      ],
+      "distribution": [
+        { "@type": "DataDownload", "name": "Powertrain shares by market and quarter", "encodingFormat": "text/csv", "contentUrl": "https://postazapletal-debug.github.io/efdl-public/data/foc_public_series.csv" },
+        { "@type": "DataDownload", "name": "Monthly BEV share, 5-month average", "encodingFormat": "text/csv", "contentUrl": "https://postazapletal-debug.github.io/efdl-public/data/foc_market_bev_t5.csv" },
+        { "@type": "DataDownload", "name": "Fleet model to 2050", "encodingFormat": "text/csv", "contentUrl": "https://postazapletal-debug.github.io/efdl-public/data/foc_fleet_projection.csv" },
+        { "@type": "DataDownload", "name": "Mild-hybrid share by market", "encodingFormat": "text/csv", "contentUrl": "https://postazapletal-debug.github.io/efdl-public/data/foc_mhev_share_by_market.csv" },
+        { "@type": "DataDownload", "name": "Used combustion car trade index (Eurostat Comext, 2017 = 100)", "encodingFormat": "text/csv", "contentUrl": "https://postazapletal-debug.github.io/efdl-public/data/foc_used_trade_index.csv" },
+        { "@type": "DataDownload", "name": "EV subsidy policy events (official sources)", "encodingFormat": "text/csv", "contentUrl": "https://postazapletal-debug.github.io/efdl-public/data/foc_policy_events.csv" },
+        { "@type": "DataDownload", "name": "Forecast v1.1 (autumn 2026)", "encodingFormat": "text/csv", "contentUrl": "https://postazapletal-debug.github.io/efdl-public/data/foc_baseline_v1_1.csv" }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  :root {
+    --bg: #0b111e;
+    --bg-card: #131c2e;
+    --bg-card-alt: #19253c;
+    --border: #263552;
+    --text: #f1f5f9;
+    --text-muted: #94a3b8;
+    --cyan: #06b6d4;
+    --cyan-soft: rgba(6, 182, 212, 0.15);
+    --emerald: #10b981;
+    --emerald-soft: rgba(16, 185, 129, 0.15);
+    --amber: #f59e0b;
+    --amber-soft: rgba(245, 158, 11, 0.15);
+    --rose: #f43f5e;
+    --rose-soft: rgba(244, 63, 94, 0.15);
+    --slate-bar: #64748b;
+    --navy-bar: #1e3a8a;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    overflow-x: hidden;
+    line-height: 1.5;
+  }
+
+  :focus-visible { outline: 2px solid #67e8f9; outline-offset: 2px; }
+
+  /* Top Navigation Bar */
+  .topbar {
+    position: fixed; top: 0; left: 0; right: 0; height: 54px;
+    background: rgba(11, 17, 30, 0.95);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border);
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 0 20px; z-index: 100;
+  }
+  .brand { font-weight: 700; font-size: 0.95rem; letter-spacing: 0.03em; color: var(--cyan); display: flex; align-items: center; gap: 10px; }
+  .brand span { color: var(--text-muted); font-weight: 400; font-size: 0.82rem; }
+  .nav-controls { display: flex; align-items: center; gap: 8px; }
+  .btn {
+    background: var(--bg-card-alt); color: var(--text); border: 1px solid var(--border);
+    padding: 6px 13px; border-radius: 6px; cursor: pointer; font-size: 0.85rem; font-weight: 600;
+    transition: all 0.15s ease; display: inline-flex; align-items: center; gap: 6px;
+  }
+  .btn:hover:not(:disabled) { border-color: var(--cyan); color: var(--cyan); }
+  .btn:disabled { opacity: 0.45; cursor: default; }
+  .btn-primary { background: var(--cyan); color: #06101d; border-color: var(--cyan); }
+  .btn-primary:hover:not(:disabled) { background: #22d3ee; color: #06101d; }
+  .btn-deep { background: var(--amber-soft); border-color: var(--amber); color: #fcd34d; }
+  .btn-deep:hover { background: var(--amber); color: #0b111e; }
+  .slide-counter { font-variant-numeric: tabular-nums; font-size: 0.9rem; color: var(--text-muted); min-width: 62px; text-align: center; }
+
+  /* Progress Bar */
+  .progress-track { position: fixed; top: 54px; left: 0; right: 0; height: 3px; background: var(--bg-card); z-index: 100; }
+  .progress-fill { height: 100%; background: linear-gradient(90deg, var(--cyan), var(--emerald)); transition: width 0.25s ease; }
+
+  /* Slide Container */
+  .deck { padding-top: 66px; min-height: 100vh; display: flex; flex-direction: column; }
+  .slide {
+    display: none; max-width: 1360px; width: 100%; margin: 0 auto;
+    padding: 18px 28px 36px; flex: 1; flex-direction: column; justify-content: space-between;
+    animation: fadeIn 0.25s ease;
+  }
+  .slide.active { display: flex; }
+  @keyframes fadeIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+
+  /* Slide Header */
+  .slide-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; margin-bottom: 18px; border-bottom: 1px solid var(--border); padding-bottom: 12px; }
+  .kicker { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--cyan); font-weight: 700; margin-bottom: 4px; }
+  h1 { font-size: 2.05rem; line-height: 1.18; font-weight: 800; }
+  h2 { font-size: 1.62rem; line-height: 1.22; font-weight: 800; }
+  .subtitle { color: var(--text-muted); font-size: 0.98rem; margin-top: 4px; }
+
+  /* Grids & Cards */
+  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+  .card {
+    background: var(--bg-card); border: 1px solid var(--border); border-radius: 12px; padding: 18px;
+  }
+  .card-title { font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--text-muted); font-weight: 700; margin-bottom: 8px; }
+  .big-num { font-size: 2.25rem; font-weight: 800; line-height: 1.1; margin: 6px 0; }
+  .c-cyan { color: var(--cyan); }
+  .c-emerald { color: var(--emerald); }
+  .c-amber { color: var(--amber); }
+  .c-rose { color: var(--rose); }
+
+  /* Bottom Takeaway Strip */
+  .takeaway-strip {
+    margin-top: 18px; background: linear-gradient(90deg, #0f172a, #172554);
+    border-left: 4px solid var(--cyan); border-radius: 8px; padding: 13px 18px;
+    font-size: 0.96rem; display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  }
+  .takeaway-strip strong { color: #38bdf8; }
+
+  /* Toggle Pills */
+  .pill-group { display: inline-flex; background: var(--bg); border: 1px solid var(--border); border-radius: 8px; padding: 3px; gap: 3px; flex-wrap: wrap; }
+  .pill {
+    padding: 5px 12px; border-radius: 6px; font-size: 0.82rem; font-weight: 600;
+    cursor: pointer; border: none; background: transparent; color: var(--text-muted); transition: 0.15s;
+  }
+  .pill:hover:not(:disabled) { color: var(--text); }
+  .pill:disabled { opacity: 0.4; cursor: default; }
+  .pill.active { background: var(--cyan); color: #06101d; }
+  .pill.active-amber { background: var(--amber); color: #06101d; }
+
+  /* Tables */
+  .table-wrap { width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  table { width: 100%; border-collapse: collapse; font-size: 0.88rem; }
+  th, td { padding: 8px 10px; border-bottom: 1px solid var(--border); text-align: right; }
+  th:first-child, td:first-child { text-align: left; }
+  th { color: var(--text-muted); font-weight: 700; font-size: 0.78rem; text-transform: uppercase; }
+  tr:hover td { background: rgba(255,255,255,0.03); }
+
+  /* Interactive Geographic Map Layout */
+  .map-workspace { display: grid; grid-template-columns: 1.25fr 1fr; gap: 18px; align-items: stretch; }
+  .map-box {
+    background: radial-gradient(ellipse at 55% 42%, #172741, var(--bg-card) 72%);
+    border: 1px solid var(--border); border-radius: 12px; padding: 14px; position: relative; display: flex; flex-direction: column;
+  }
+  .geo-map {
+    width: 100%; height: clamp(330px, 55vh, 520px); background: #08101e; border-radius: 8px; border: 1px solid #1e293b; user-select: none;
+  }
+  .geo-background { fill: #1c2a40; stroke: #334663; stroke-width: 1; pointer-events: none; }
+  .country-node { cursor: pointer; }
+  .market-shape { stroke: #0c1626; stroke-width: 1.25; stroke-linejoin: round; transition: fill 0.18s ease; }
+  .country-node:hover .market-shape,
+  .country-node:focus-visible .market-shape { stroke: #ffffff; stroke-width: 2.3; }
+  .country-node.selected .market-shape { stroke: #fbbf24; stroke-width: 2.6; }
+  .country-label {
+    font-size: 10px; font-weight: 700; fill: #ffffff; pointer-events: none; text-anchor: middle; dominant-baseline: central;
+    paint-order: stroke fill; stroke: #08101e; stroke-width: 2.3; stroke-linejoin: round;
+  }
+  .map-leader { fill: none; stroke: #94a3b8; stroke-width: 0.9; pointer-events: none; }
+  .map-hit { fill: transparent; stroke: none; }
+  .map-readout { min-height: 26px; padding: 6px 4px 0; color: #dbeafe; font-size: 0.85rem; font-weight: 600; }
+
+  /* Slider & Play Button */
+  .time-bar { display: flex; align-items: center; gap: 10px; margin-top: 8px; background: var(--bg); padding: 8px 12px; border-radius: 8px; border: 1px solid var(--border); }
+  .play-btn {
+    width: 30px; height: 30px; border-radius: 50%; border: none; background: var(--amber); color: #06101d;
+    font-weight: 800; font-size: 0.8rem; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; flex: none;
+  }
+  .play-btn:hover { background: #fbbf24; }
+  input[type=range] { flex: 1; accent-color: var(--cyan); cursor: pointer; min-width: 80px; }
+
+  .map-tools { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; margin-top: 10px; padding-top: 8px; border-top: 1px solid var(--border); font-size: 0.84rem; color: var(--text-muted); }
+  .map-tools select { font: inherit; color: var(--text); background: var(--bg); border: 1px solid var(--border); border-radius: 6px; padding: 5px 8px; }
+
+  /* Charts SVG */
+  .chart-svg { width: 100%; height: 240px; display: block; }
+  .chart-note { color: var(--text-muted); font-size: 0.8rem; margin-top: 6px; }
+
+  /* Deep Dive Drawer ("Chcete vědět víc?") */
+  .drawer-backdrop {
+    position: fixed; inset: 0; background: rgba(2, 6, 23, 0.78); backdrop-filter: blur(4px);
+    display: none; justify-content: flex-end; z-index: 200;
+  }
+  .drawer-backdrop.open { display: flex; }
+  .drawer {
+    width: min(680px, 94vw); background: #0f172a; border-left: 1px solid var(--border);
+    height: 100%; overflow-y: auto; padding: 28px 30px; box-shadow: -12px 0 40px rgba(0,0,0,0.6);
+  }
+  .drawer h3 { font-size: 1.35rem; color: var(--amber); margin-bottom: 12px; }
+  .drawer h4 { font-size: 1.02rem; color: var(--cyan); margin: 18px 0 6px; }
+  .drawer p, .drawer li { color: #cbd5e1; font-size: 0.94rem; margin-bottom: 10px; }
+  .drawer ul, .drawer ol { padding-left: 20px; }
+  .drawer .opponent-box {
+    background: rgba(244, 63, 94, 0.1); border-left: 3px solid var(--rose);
+    padding: 12px 14px; border-radius: 6px; margin: 14px 0;
+  }
+
+  .drawer .src-box {
+    background: rgba(6, 182, 212, 0.08); border: 1px solid var(--border);
+    padding: 11px 14px; border-radius: 8px; margin-top: 18px; font-size: 0.86rem; color: var(--text-muted);
+  }
+  .drawer .src-box a, .slide-src a { color: #38bdf8; text-decoration: underline; text-underline-offset: 2px; }
+  .drawer .src-box a:hover, .slide-src a:hover { color: #7dd3fc; }
+  .foc-support { margin-top: 12px; padding: 10px 12px; border: 1px solid var(--border); border-radius: 8px; font-size: 0.82rem; color: var(--text-muted); }
+  .foc-support p { margin: 0 0 8px; }
+  .foc-support-btns { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+  .foc-support .pill { text-decoration: none; border: 1px solid var(--border); background: var(--bg); color: var(--text); padding: 5px 14px; }
+  .foc-support .pill:hover, .foc-support .pill:focus-visible { border-color: var(--cyan); color: var(--cyan); }
+  .slide-src { margin-top: 10px; font-size: 0.78rem; color: var(--text-muted); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; border-top: 1px solid rgba(38, 53, 82, 0.6); padding-top: 6px; }
+
+  /* Slide Index Menu */
+  .toc-modal {
+    position: fixed; top: 58px; left: 20px; width: 370px; max-width: calc(100vw - 40px); max-height: 80vh; overflow-y: auto;
+    background: var(--bg-card); border: 1px solid var(--border); border-radius: 10px;
+    padding: 10px; display: none; z-index: 150; box-shadow: 0 12px 32px rgba(0,0,0,0.6);
+  }
+  .toc-modal.open { display: block; }
+  .toc-item { display: block; width: 100%; text-align: left; background: none; border: none; font: inherit; padding: 7px 10px; border-radius: 6px; cursor: pointer; font-size: 0.85rem; color: var(--text-muted); }
+  .toc-item:hover, .toc-item.active { background: var(--bg-card-alt); color: var(--cyan); font-weight: 600; }
+
+  @media (max-width: 980px) {
+    .grid-2, .grid-3, .grid-4, .map-workspace { grid-template-columns: 1fr; }
+    h1 { font-size: 1.55rem; }
+    .brand span:last-child { display: none; }
+  }
+  @media (max-width: 640px) {
+    .topbar { padding: 0 8px; gap: 6px; }
+    .brand { font-size: 0.82rem; gap: 5px; min-width: 0; }
+    .brand strong { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 112px; }
+    .nav-controls { gap: 4px; flex-shrink: 0; }
+    .nav-controls .btn-deep { display: none; }
+    .nav-controls .btn { padding: 5px 8px; font-size: 0.78rem; }
+    .slide-counter { min-width: 44px; font-size: 0.8rem; }
+    .slide { padding: 14px 12px 26px; }
+    .geo-map { height: clamp(270px, 85vw, 400px); }
+    table { font-size: 0.8rem; }
+    th, td { padding: 6px 7px; }
+  }
+  @media (max-width: 420px) {
+    .brand { display: none; }
+    .topbar { justify-content: center; }
+    .nav-controls { width: 100%; justify-content: space-between; }
+  }
+
+  /* Language Switcher */
+  .lang-switch {
+    display: inline-flex; background: var(--bg); border: 1px solid var(--border);
+    border-radius: 6px; padding: 2px; gap: 2px;
+  }
+  .lang-btn {
+    background: transparent; border: none; color: var(--text-muted);
+    font-size: 0.78rem; font-weight: 700; padding: 4px 7px; border-radius: 4px;
+    cursor: pointer; transition: 0.15s; letter-spacing: 0.03em;
+  }
+  .lang-btn:hover { color: var(--text); }
+  .lang-btn.active { background: var(--cyan); color: #06101d; }
+  @media (max-width: 780px) {
+    .brand span:nth-child(2) { display: none; }
+    .lang-btn { padding: 4px 5px; font-size: 0.74rem; }
+  }
+  .sr-summary {
+    position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+    overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+  }
+  .efdl-prov + .deck { padding-top: 6px; }
+  .efdl-prov { margin: 66px 16px 0; border-radius: 8px; border: 1px solid var(--border); padding: 6px 12px; font-size: 12px; line-height: 1.4; color: var(--text-muted); background: var(--bg-card); }
+  .efdl-prov::before { content: "●"; color: var(--emerald); margin-right: 6px; }
+  .efdl-prov.fallback::before { color: var(--amber); }
+  .efdl-prov.v11::before { color: var(--cyan); }
+  .efdl-prov a { color: var(--cyan); margin-left: 8px; }
+  .efdl-num { white-space: nowrap; }
+  .efdl-v11 { font-size: 0.8em; font-weight: 500; color: #cbd5e1; white-space: nowrap; margin-left: 2px; }
+  .efdl-sm { display: none; }
+  #efdlUsedCard td, #efdlUsedCard th { text-align: left; white-space: nowrap; }
+  .efdl-barrow { display: flex; align-items: center; gap: 8px; }
+  .efdl-barrow b { min-width: 3.6em; text-align: right; font-weight: 700; }
+  .efdl-bar { flex: 1; min-width: 70px; height: 12px; background: var(--bg); border-radius: 0 4px 4px 0; }
+  .efdl-bar i { display: block; height: 100%; background: var(--cyan); border-radius: 0 4px 4px 0; }
+  .efdl-bar-m { position: relative; }
+  .efdl-note { font-size: 0.8rem; color: var(--text-muted); margin-top: 8px; }
+  @media (max-width: 600px) { #efdlFleetCard th { white-space: normal; } #efdlFleetCard .efdl-bar { min-width: 36px; } #efdlFleetCard td, #efdlFleetCard th { padding-left: 4px; padding-right: 4px; } }
+  /* Gemini, posudek r2 (25. 11. 2026): tabulky kap. 10 a 11 na mobilu bez ořezu, kompaktní hlavičky */
+  @media (max-width: 640px) {
+    #efdlUsedCard th, #efdlFleetCard th { white-space: normal; font-size: 0.7rem; line-height: 1.25; vertical-align: bottom; }
+    #efdlUsedCard td, #efdlUsedCard th, #efdlFleetCard td, #efdlFleetCard th { padding: 5px 5px; font-size: 0.74rem; }
+    #efdlUsedCard td:first-child, #efdlUsedCard th:first-child, #efdlFleetCard td:first-child, #efdlFleetCard th:first-child { padding-left: 0; }
+    #efdlUsedCard td:last-child, #efdlUsedCard th:last-child, #efdlFleetCard td:last-child, #efdlFleetCard th:last-child { padding-right: 0; }
+    .grid-2 > *, .grid-3 > *, .grid-4 > *, .map-workspace > * { min-width: 0; }
+    .map-tools { flex-wrap: wrap; }
+    .time-bar { flex-wrap: wrap; } .time-bar input[type=range] { flex: 1 1 140px; min-width: 0; }  /* kap. 8 na mobilu */  /* karty v mřížce nesmí přetéct okraj (kap. 10) */
+    #efdlUsedCard .efdl-bar { display: none; }
+    #efdlUsedCard .efdl-barrow b { min-width: 0; }
+    #efdlFleetCard .efdl-barrow { gap: 5px; } #efdlFleetCard .efdl-barrow b { min-width: 3.2em; }
+  }
+  @media (max-width: 420px) {
+    #efdlFleetCard .efdl-bar { min-width: 24px; }
+    .topbar .btn { white-space: nowrap; }
+  }
+  /* Model vozového parku (Gemini 1. 12. 2026, upravil Claude): slajd 8 dlaždice, slajd 11 jezdec */
+  .efdl-fleet-tag { font-size: 0.68rem; font-weight: 700; padding: 1px 5px; border-radius: 4px; border: 1px solid var(--border); white-space: nowrap; }
+  .efdl-fleet-tag--obs { color: var(--emerald); border-color: var(--emerald); background: rgba(16, 185, 129, 0.12); }
+  .efdl-fleet-tag--est { color: var(--amber); border-color: var(--amber); background: rgba(245, 158, 11, 0.12); }
+  .efdl-fleet-sub { font-size: 0.72rem; font-weight: 500; color: var(--text-muted); margin-top: 2px; line-height: 1.25; }
+  .efdl-s11-bar { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; background: var(--bg); border: 1px solid var(--border); border-radius: 8px; padding: 9px 12px; margin-bottom: 10px; }
+  .efdl-s11-bar input[type=range] { flex: 1 1 160px; min-width: 0; }
+  .efdl-s11-period { font-size: 0.86rem; font-weight: 700; color: var(--cyan); min-width: 66px; }
+  .efdl-s11-eu { font-size: 0.86rem; flex-basis: 100%; }
+  @media (max-width: 600px) { #efdlFleetCard .efdl-col-v11 { display: none; } }
+  /* revize r5 (Gemini 1. 12. 2026): užší buňky tabulky parku na mobilu, kusy se nezalamují */
+  @media (max-width: 640px) { #efdlFleetCard th, #efdlFleetCard td { padding-left: 4px; padding-right: 4px; } #efdlFleetCard td:nth-child(2) { white-space: nowrap; } }
+  .efdl-bar-m s { position: absolute; top: -3px; bottom: -3px; width: 2px; background: #cbd5e1; text-decoration: none; }
+  @media (max-width: 768px) {
+    .efdl-lg { display: none; }
+    .efdl-sm { display: inline; }
+    .efdl-prov { margin: 62px 10px 0; padding: 6px 10px; font-size: 0.75rem; line-height: 1.3; }
+    .topbar .btn { white-space: nowrap; padding: 5px 9px; font-size: 0.78rem; }
+  }
+  @media (max-width: 420px) {
+    .topbar { gap: 4px; padding: 0 6px; }
+    .topbar .nav-controls { gap: 4px; }
+    .topbar .btn { padding: 5px 7px; }
+    .lang-btn { padding: 4px 5px; }
+  }
+  @media (max-width: 360px) {
+    .slide-counter { display: none; }
+    .topbar .btn { font-size: 0.72rem; padding: 4px 6px; }
+    .lang-btn { padding: 3px 4px; font-size: 0.7rem; }
+  }
+  /* Slajd 2, podíl MHEV po trzích (Gemini 1. 12. 2026, napojil Claude) */
+  .mhev-compare-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin: 0 0 14px; }
+  .mhev-compare-card { border: 1px solid var(--border, #263248); border-radius: 8px; padding: 12px 14px; background: rgba(15, 23, 42, 0.45); }
+  .mhev-compare-val { font-size: 1.45rem; font-weight: 700; line-height: 1.2; margin-top: 4px; }
+  .mhev-compare-sub { font-size: 0.82rem; opacity: 0.82; margin-top: 4px; }
+  .mhev-table-wrap { width: 100%; margin: 10px 0 14px; }
+  .mhev-table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+  .mhev-table th, .mhev-table td { padding: 6px 8px; border-bottom: 1px solid var(--border, #263248); text-align: left; vertical-align: middle; }
+  .mhev-table .num { text-align: right; white-space: nowrap; }
+  .mhev-table tr.mhev-sum { font-weight: 700; background: rgba(148, 163, 184, 0.12); }
+  .mhev-bar-cell { width: 40%; }
+  .mhev-bar-track { height: 10px; border-radius: 5px; background: rgba(148, 163, 184, 0.16); }
+  .mhev-bar-fill { height: 100%; border-radius: 5px; background: var(--cyan, #38bdf8); }
+  @media (max-width: 640px) {
+    .mhev-compare-grid { grid-template-columns: 1fr; }
+    .mhev-table .mhev-col-w, .mhev-table .mhev-bar-cell { display: none; }
+  }
+  /* FOC v2.1 (Claude 3. 12. 2026): dynamické slajdy 1, 2, 3, 4, 6, 7, 9 – vše ovladatelné ťuknutím */
+  .dyn-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+  .dyn-sel { font: inherit; font-size: 0.86rem; color: var(--text); background: var(--bg); border: 1px solid var(--cyan); border-radius: 8px; padding: 6px 10px; max-width: 100%; }
+  .dyn-btn { font: inherit; font-size: 0.84rem; font-weight: 600; color: var(--text-muted); background: var(--bg); border: 1px solid var(--border); border-radius: 999px; padding: 5px 13px; cursor: pointer; }
+  .dyn-btn.on { color: var(--cyan); border-color: var(--cyan); background: var(--cyan-soft); }
+  .dyn-btn:hover { color: var(--text); }
+  .dyn-muted { color: var(--text-muted); font-size: 0.84rem; }
+  .dyn-tag { color: #c4b5fd; }
+  .dyn-svg { width: 100%; height: auto; display: block; overflow: visible; }
+  .dyn-svg text { font-family: inherit; }
+  .dyn-hit { cursor: pointer; }
+  .dyn-big { font-size: 2.1rem; font-weight: 800; line-height: 1.1; margin: 4px 0; font-variant-numeric: tabular-nums; }
+  /* slajd 1: ukazatel sázky */
+  .d1-track { position: relative; height: 14px; border-radius: 7px; background: var(--bg-card-alt); margin: 46px 6px 52px; }
+  .d1-fill { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 7px; background: linear-gradient(90deg, #0e7490, var(--cyan)); width: 0; transition: width 1.2s ease-out; }
+  .d1-now { position: absolute; top: 50%; width: 20px; height: 20px; margin: -10px 0 0 -10px; border-radius: 50%; background: var(--cyan); border: 3px solid #0b111e; box-shadow: 0 0 0 2px var(--cyan); transition: left 1.2s ease-out; }
+  .d1-lab { position: absolute; transform: translateX(-50%); white-space: nowrap; font-size: 0.78rem; color: var(--text-muted); }
+  .d1-ago { position: absolute; top: 50%; width: 10px; height: 10px; margin: -5px 0 0 -5px; border-radius: 50%; border: 2px solid #94a3b8; background: #0b111e; }
+  .d1-bet { position: absolute; top: -26px; bottom: -6px; border-left: 2px dashed #fbbf24; }
+  .d1-v11 { position: absolute; top: 18px; width: 0; height: 0; margin-left: -6px; border: 6px solid transparent; border-bottom: 9px solid #a78bfa; transition: left .4s; }
+  .d1-mini { margin-top: 8px; }
+  .d1-bar { display: flex; height: 22px; border-radius: 4px; overflow: hidden; font-size: 0.72rem; font-weight: 700; color: #06101d; transition: opacity .3s; }
+  .d1-bar span { display: flex; align-items: center; justify-content: center; white-space: nowrap; overflow: hidden; }
+  .d1-bar.dim { opacity: 0.35; }
+  .d1-cap { font-size: 0.74rem; color: var(--text-muted); margin: 6px 0 3px; }
+  /* slajd 2: přesun MHEV */
+  .d2-wrap { position: relative; padding: 4px 0 2px; }
+  .d2-bar { position: relative; height: 38px; margin: 4px 0 26px; }
+  .d2-seg { position: absolute; top: 0; height: 100%; display: flex; align-items: center; justify-content: center; border-radius: 4px; font-size: 0.82rem; font-weight: 700; color: #06101d; overflow: hidden; white-space: nowrap; transition: left .9s ease, width .9s ease, background-color .9s ease, transform .9s ease; }
+  .d2-box { position: absolute; top: -4px; height: calc(100% + 8px); border: 2px dashed #94a3b8; border-radius: 6px; pointer-events: none; transition: left .9s ease, width .9s ease, border-color .9s; }
+  .d2-box.ice { border: 2px solid #fbbf24; }
+  .d2-under { position: absolute; top: 100%; margin-top: 6px; font-size: 0.8rem; white-space: nowrap; transform: translateX(-50%); transition: left .9s ease; }
+  .d2-half { position: absolute; top: -18px; bottom: -6px; border-left: 1px dashed #cbd5e1; opacity: .7; }
+  .d2-flow { font-size: 0.9rem; font-weight: 700; color: #fb923c; text-align: center; min-height: 1.3em; transition: opacity .6s; }
+  .d2-details summary { cursor: pointer; color: var(--cyan); font-weight: 700; padding: 12px 14px; list-style: none; }
+  .d2-details summary::-webkit-details-marker { display: none; }
+  .d2-details summary::before { content: "▸ "; } .d2-details[open] summary::before { content: "▾ "; }
+  .d2-details { border: 1px solid var(--border); border-radius: 10px; margin-top: 14px; background: var(--bg-card); }
+  .d2-details > div { padding: 0 14px 14px; }
+  .d2-tab { display: grid; grid-template-columns: 2.6em minmax(60px, 1fr) minmax(120px, 2.4fr) auto; gap: 6px 10px; align-items: center; font-size: 0.82rem; }
+  .d2-w { height: 8px; background: #475569; border-radius: 3px; }
+  .d2-dot { position: relative; height: 14px; }
+  .d2-dot i { position: absolute; top: 6px; height: 2px; background: #38bdf8; opacity: .5; }
+  .d2-dot b { position: absolute; top: 2px; width: 10px; height: 10px; margin-left: -5px; border-radius: 50%; }
+  .d2-dot span { position: absolute; top: -2px; font-size: 0.76rem; white-space: nowrap; padding-left: 9px; }
+  /* slajd 3: jezdec a milníky */
+  .d3-grid { display: grid; grid-template-columns: minmax(0, 2.6fr) minmax(200px, 1fr); gap: 16px; }
+  .d3-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+  .d3-stack { display: flex; flex-direction: column-reverse; height: 260px; width: 74px; gap: 3px; }
+  .d3-stack i { display: block; border-radius: 4px; transition: height .25s; }
+  .d3-vals { display: flex; flex-direction: column-reverse; height: 260px; gap: 3px; font-weight: 700; }
+  .d3-vals span { display: flex; align-items: center; transition: height .25s; overflow: hidden; }
+  .dyn-range { width: 100%; accent-color: var(--cyan); }
+  /* slajd 6: tři zásahy */
+  .d6-ev { cursor: pointer; }
+  .d6-ev circle { transition: r .15s; }
+  .d6-ev.on circle { stroke: #fff; stroke-width: 2.5; }
+  .d6-card { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 16px; margin-top: 16px; }
+  .d6-nums { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 14px 22px; }
+  .d6-pair { display: grid; grid-template-columns: 5.2em 1fr 3.6em 1fr 3.6em; gap: 4px 8px; align-items: center; font-size: 0.84rem; }
+  .d6-pair .on { color: #fbbf24; font-weight: 700; }
+  /* slajd 7: toky ojetin */
+  .d7-steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-bottom: 14px; }
+  .d7-step { text-align: left; font: inherit; color: var(--text-muted); background: var(--bg-card); border: 1px solid var(--border); border-top: 3px solid var(--border); border-radius: 10px; padding: 10px 12px; cursor: pointer; }
+  .d7-step b { display: block; color: var(--text); font-size: 0.92rem; margin: 2px 0 4px; }
+  .d7-step small { font-size: 0.72rem; text-transform: uppercase; letter-spacing: .06em; }
+  .d7-step span { font-size: 0.8rem; line-height: 1.35; display: block; }
+  .d7-step.on { border-top-color: var(--cyan); background: var(--bg-card-alt); }
+  .d7-step.on small { color: var(--cyan); }
+  .d7-main { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 16px; }
+  .d7-bars { display: grid; grid-template-columns: 7.5em 1fr 2.6em; gap: 5px 8px; align-items: center; font-size: 0.82rem; }
+  .d7-bar { position: relative; height: 12px; background: var(--bg); border-radius: 3px; }
+  .d7-bar i { position: absolute; top: 0; bottom: 0; border-radius: 3px; transition: left .3s, width .3s; }
+  .d7-bar::after { content: ""; position: absolute; left: 50%; top: -3px; bottom: -3px; border-left: 1px solid #cbd5e1; }
+  .d7-tiles { display: flex; gap: 22px; flex-wrap: wrap; }
+  /* slajd 9: bubliny v pohybu */
+  .d9-scen { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 12px; }
+  .d9-scen button { font: inherit; text-align: left; color: var(--text); background: var(--bg-card); border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px; cursor: pointer; }
+  .d9-scen button.on { border-color: #fbbf24; box-shadow: inset 0 0 0 1px #fbbf24; }
+  .d9-cnt { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 10px 0; }
+  .d9-cnt > div { background: var(--bg-card); border: 1px solid var(--border); border-radius: 10px; padding: 8px 12px; }
+  .d9-cnt > .mid { border: 2px dashed #fbbf24; text-align: center; }
+  .d9-b { transition: transform .35s ease; cursor: pointer; outline: none; }
+  .d9-b.sel circle { stroke: #fff; stroke-width: 3; }
+  .d9-card { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); gap: 14px; margin-top: 12px; }
+  @media (max-width: 980px) {
+    .d3-grid, .d6-card, .d7-main, .d9-card { grid-template-columns: 1fr; }
+    .d7-steps { grid-template-columns: repeat(2, 1fr); }
+    .d3-stack, .d3-vals { height: 150px; }
+  }
+  @media (max-width: 640px) {
+    .dyn-big { font-size: 1.7rem; }
+    .d9-cnt > div, .d9-scen button { padding: 7px 8px; }
+    .d2-seg { font-size: 0.66rem; } .d2-under { font-size: 0.7rem; } .d2-rh { display: none; } .d1-agol { display: none; }
+    .d2-tab { grid-template-columns: 2.4em 1fr; } .d2-tab .d2-w, .d2-tab .d2-wl { display: none; }
+    .d7-steps { grid-template-columns: 1fr 1fr; gap: 6px; } .d7-step span { display: none; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .d1-fill, .d1-now, .d2-seg, .d2-box, .d2-under, .d9-b, .d3-stack i, .d3-vals span, .d7-bar i { transition: none !important; }
+    .slide { animation: none; }
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">
+    <span>⚡</span> <strong id="brandTitle">EUROPE BEV 2030–2050</strong> <span id="brandSub">| S-Curve, Fiscal &amp; Policy Analysis (EU + EFTA + UK)</span>
+  </div>
+  <div class="nav-controls">
+    <div class="lang-switch" role="group" aria-label="Language switcher">
+      <button type="button" class="lang-btn" data-lang="cs" onclick="setLang('cs')" title="Čeština">CZ</button>
+      <button type="button" class="lang-btn active" data-lang="en" onclick="setLang('en')" title="English">EN</button>
+      <button type="button" class="lang-btn" data-lang="de" onclick="setLang('de')" title="Deutsch">DE</button>
+      <button type="button" class="lang-btn" data-lang="pl" onclick="setLang('pl')" title="Polski">PL</button>
+    </div>
+    <button class="btn" id="tocToggle" aria-expanded="false" onclick="toggleTOC()">☰ Contents</button>
+    <button class="btn btn-deep" id="topDeepBtn" onclick="openDeepDive()">+ Deep Dive</button>
+    <button class="btn" id="prevBtn" onclick="prevSlide()">← Back</button>
+    <span class="slide-counter" id="slideCounter" aria-live="polite">1 / 15</span>
+    <button class="btn btn-primary" id="nextBtn" onclick="nextSlide()">Next →</button>
+  </div>
+</header>
+<div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+
+<nav class="toc-modal" id="tocModal" aria-label="Presentation contents"></nav>
+
+<div class="efdl-prov" id="efdlProv" role="status"></div>
+<main class="deck" id="deck">
+<noscript><p style="padding:24px">Interaktivní prezentace vyžaduje JavaScript. · This interactive presentation requires JavaScript.</p></noscript>
+</main>
+
+<!-- Semantic Plain-Text Summary for Search Engines & AI Crawlers -->
+<article class="sr-summary" aria-label="Executive Summary for Search Engines and AI">
+  <h2>Electric Cars in Europe 2020–2050: Interactive S-Curve, Fleet, Energy &amp; Fiscal Analysis (EU + EFTA + UK)</h2>
+  <p>Version 2.1, updated 3 December 2026, by <a href="mailto:zapletal.jan@centrum.cz">Jan Zapletal</a>. This interactive presentation analyzes new passenger car registrations, total vehicle fleet turnover, road fuel consumption, electricity demand, and excise tax revenues across 31 European markets (EU27, Norway, Iceland, Switzerland/Liechtenstein, and the United Kingdom) from 2020 to 2050. The history is read live from the open EuroFleet Data Lab files, updated automatically from <a href="https://www.acea.auto/nav/?content=passenger-car-registrations">ACEA</a>, <a href="https://ec.europa.eu/eurostat/databrowser/view/road_eqr_carpda/default/table">Eurostat</a> and national vehicle registries (for example <a href="https://www.kba.de/">KBA Germany</a>, <a href="https://portal.sda-cia.cz/">SDA Czechia</a>, <a href="https://opendata.rdw.nl/">RDW Netherlands</a>, <a href="https://www.gov.uk/government/statistical-data-sets/vehicle-licensing-statistics-data-tables">DfT United Kingdom</a>). The author's autumn 2026 forecast (v1.1) stays visible next to the real data, so the forecast can be checked against reality.</p>
+  <p>Open data (shares only): <a href="https://github.com/postazapletal-debug/efdl-public">EuroFleet Data Lab public files</a> · <a href="https://postazapletal-debug.github.io/efdl-public/data/foc_public_series.csv">powertrain shares by market</a> · <a href="https://postazapletal-debug.github.io/efdl-public/data/foc_fleet_projection.csv">fleet model to 2050</a> · <a href="https://postazapletal-debug.github.io/efdl-public/data/foc_baseline_v1_1.csv">forecast v1.1</a>. Original version 1.1 of the presentation: <a href="https://futureofcars.eu/?v11">futureofcars.eu/?v11</a>.</p>
+  <h3>What the presentation shows</h3>
+  <ul>
+    <li><strong>1. ACEA Statistical Illusion (MHEV Reclassification):</strong> In the v1.1 baseline (Q1–Q3 2026), official ACEA statistics report 24.2% BEV, 35.9% HEV, 10.7% PHEV, and 29.2% pure ICE. However, <a href="https://www.jato.com/resources/media-and-press-releases/">JATO Dynamics</a> data shows 61.6% of ACEA's HEV category consists of 48V mild hybrids (MHEVs) that cannot drive solely on electric power. When MHEVs (22.1%) are grouped with internal combustion vehicles (29.2%), combustion cars still account for 51.3% of new registrations, true hybrids (FHEV + PHEV) for 24.5%, and pure BEVs for 24.2%.</li>
+    <li><strong>2. The Empirical 20% BEV Tipping Point Rule:</strong> Across all 31 European markets, once pure BEV share exceeds roughly 20% of new car registrations, adoption accelerates rapidly on a logit scale and exceeds 80% within 10 years (averaging ~6.9 years at Europe's base pace of 0.40 logit/year). Hybrids consistently peak at the exact moment BEVs reach 20–25%.</li>
+    <li><strong>3. Three 4Q 2030 Scenarios for Europe (EU + EFTA + UK), forecast v1.1:</strong> In the Base Scenario, pure BEVs reach 53.3% of new car sales in 4Q 2030 (crossing 50% sustainably in 4Q 2030). The Slow Scenario (modeled on the Netherlands' tax brake) reaches 41.9% in 4Q 2030, while the Fast Scenario (Denmark benchmark) reaches 62.8%.</li>
+    <li><strong>4. The Empty Middle 2030 (17 vs. 14 States), forecast v1.1:</strong> In the 2030 Base Scenario, Europe splits into two blocs with zero countries between 35% and 50% BEV: 17 countries exceed 50% BEV, while 14 countries remain below 35% BEV.</li>
+    <li><strong>5. EV subsidies bend the curve but do not change its direction:</strong> Germany (end of the Umweltbonus in December 2023), the Netherlands (company-car tax steps every January), Sweden (end of the Klimatbonus in November 2022) and Italy (Ecobonus waves) show short pull-forward peaks and drops in the BEV share of new registrations, after which the trend resumes. Policy events are taken from official government sources only.</li>
+    <li><strong>6. What happens to used combustion cars:</strong> Eurostat Comext trade data (index 2017 = 100, shares and indices only) show Western Europe exporting more used petrol and diesel cars, mostly to Central, Eastern and Southern Europe, while used-car prices (Eurostat HICP) fall in Poland. The hypothesis: cheap, fairly new used combustion cars may slow electrification in the East.</li>
+    <li><strong>7. Energy &amp; Fiscal Impact (v1.1):</strong> European passenger car road fuel demand falls by only 6.0% between 2024 and 2030 because total fleet growth offsets half the EV fuel savings, and fuel consumption still rises in 13 countries including Czechia (+2.4%). Passenger EV electricity demand rises from 24 TWh (2024) to 96 TWh (2030), representing ~3% of European electricity consumption (compared to ~110 TWh for data centers and AI).</li>
+  </ul>
+  <section lang="cs"><h3>Elektromobily v Evropě 2020–2050</h3><p>Interaktivní datová prezentace Jana Zapletala: podíl elektromobilů (BEV) na registracích nových aut ve 31 evropských zemích ze skutečných dat ACEA, Eurostatu a národních registrů, oddělení mild-hybridů od skutečných hybridů, pravidlo 20 %, tři scénáře pro rok 2030, vliv dotací na prodeje elektroaut, dovoz ojetých spalovacích aut na východ, vozový park do roku 2050 a spotřeba paliva. Prognóza autora z podzimu 2026 (v1.1) zůstává vedle skutečnosti. <a href="https://futureofcars.eu/?lang=cs">Česká verze</a></p></section>
+  <section lang="de"><h3>Elektroautos in Europa 2020–2050</h3><p>Interaktive Datenpräsentation von Jan Zapletal: BEV-Anteil an den Neuzulassungen in 31 europäischen Ländern aus ACEA-, Eurostat- und nationalen Zulassungsdaten, Mild-Hybride getrennt von echten Hybriden, die 20-%-Regel, drei Szenarien für 2030, Wirkung von E-Auto-Förderungen, Export gebrauchter Verbrenner nach Osteuropa, Fahrzeugbestand bis 2050 und Kraftstoffverbrauch. Die Prognose des Autors vom Herbst 2026 (v1.1) bleibt neben den echten Daten sichtbar. <a href="https://futureofcars.eu/?lang=de">Deutsche Version</a></p></section>
+  <section lang="pl"><h3>Samochody elektryczne w Europie 2020–2050</h3><p>Interaktywna prezentacja danych Jana Zapletala: udział samochodów elektrycznych (BEV) w rejestracjach nowych aut w 31 krajach Europy na podstawie danych ACEA, Eurostatu i rejestrów krajowych, miękkie hybrydy oddzielone od prawdziwych hybryd, reguła 20%, trzy scenariusze na 2030 rok, wpływ dopłat do samochodów elektrycznych, import używanych aut spalinowych do Europy Wschodniej, flota do 2050 roku i zużycie paliwa. Prognoza autora z jesieni 2026 (v1.1) pozostaje widoczna obok danych rzeczywistych. <a href="https://futureofcars.eu/?lang=pl">Wersja polska</a></p></section>
+</article>
+
+
+<!-- Deep Dive Drawer -->
+<div class="drawer-backdrop" id="drawerBackdrop" onclick="if(event.target===this) closeDeepDive()">
+  <div class="drawer" id="drawerDialog" role="dialog" aria-modal="true" aria-label="Methodology and context">
+    <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:16px; border-bottom:1px solid var(--border); padding-bottom:12px;">
+      <span class="kicker" id="drawerKicker">DEEPER CONTEXT · METHODOLOGY &amp; COUNTERARGUMENTS</span>
+      <button class="btn" id="drawerClose" onclick="closeDeepDive()">✕ Close</button>
+    </div>
+    <div id="drawerContent"></div>
+  </div>
+</div>
+
+<script>
+// FOC v2.1 beta (Claude, 3. 12. 2026; základ v2.0 beta 25. 11. 2026): žádná data v kódu. Řady, parametry trhů i mapa se načítají z efdl-public.
+const EV_DB = {
+  periods: [...Array.from({ length: 64 }, (_, i) => `${2020 + Math.floor(i / 4)}Q${i % 4 + 1}`),
+            ...Array.from({ length: 15 }, (_, i) => String(2036 + i))],
+  countries: {}
+};
+const EUROPE = { geo: [], bg: [] };   // naplní foc_map_europe.json
+const ANALOG_DATA = [];               // naplní efdlBuild() z dat (kap. 4)
+// Texty (Claude, 25. 11. 2026): celá textová vrstva se načítá z foc_texts.json, v kódu žádná není.
+let SLIDES_HTML = {}, ALL_DEEP_DIVES = {}, UI_STRINGS = {}, COUNTRY_I18N = {};
+
+
+
+
+const TARGET = EV_DB.periods.indexOf('2030Q4');
+const ANCHOR = EV_DB.periods.indexOf('2026Q3');
+const el = id => document.getElementById(id);
+
+const calendar = EV_DB.periods.map(p => {
+  const [y, q] = p.split('Q').map(Number);
+  return y + (q ? (q - 0.5) / 4 : 0.5);
+});
+const timeRatio = idx => (calendar[idx] - calendar[0]) / (calendar[calendar.length - 1] - calendar[0]);
+const showPeriod = idx => EV_DB.periods[idx].replace(/(\d{4})Q(\d)/, '$2Q $1');
+
+let currentLang = 'en';
+let currentSlide = 0;
+let slides = [];
+// Stálé názvy slajdů (audit r7, bod 6): kód hledá slajd podle data-slide, ne podle pořadí. Texty bez názvu
+// (zapečetěných 15 slajdů v1.1) dostanou názvy z tohoto pevného pořadí. Nový slajd = nová sekce v textech
+// s vlastním data-slide a případně jeden řádek v SLIDE_RENDER.
+const SLIDE_IDS = ['intro', 'mhev', 'powertrain', 'rule20', 'hybrids', 'subsidies', 'model', 'map', 'middle', 'used',
+  'fleet', 'energy', 'politics', 'fiscal', 'stations'];
+const slideEl = id => document.querySelector(`#deck > .slide[data-slide="${id}"]`);
+const SLIDE_RENDER = {
+  intro: () => dynIntro(),
+  mhev: () => dynMhev(),
+  powertrain: () => dynPowertrain(),
+  rule20: () => dynRule20(),
+  subsidies: () => dynSubsidies(),
+  flows: () => dynFlows(),
+  map: () => { buildMapSVG(); updateMapColors(); selectCountry(selectedCountry); },
+  middle: () => dynMiddle(),
+  energy: () => renderWaterfall(),
+  used: () => efdlRenderUsed(),
+  fleet: () => efdlRenderFleet()
+};
+let slideRenderJob = null;
+// Aktuální slajd hned, ostatní až po prvním vykreslení (audit r7, bod 10: rychlejší start)
+// stránky států (3. 12. 2026): ?trh=CZ otevře prezentaci rovnou s vybraným státem (slajdy 2, 3, 4, 9 a mapa)
+let trhDone = false;
+function applyTrh() {
+  if (trhDone) return; trhDone = true;
+  const t = (new URLSearchParams(location.search).get('trh') || '').toUpperCase();
+  if (!/^[A-Z]{2}$/.test(t) || !EV_DB.countries[t] || t === 'EU') return;
+  Object.assign(DYN, { s2: t, s3: t, s4: t, s9Sel: t }); selectedCountry = t;
+}
+function renderSlides() {
+  clearTimeout(slideRenderJob);
+  applyTrh();
+  const ids = [...slides].map(s => s.dataset.slide), cur = ids[currentSlide];
+  const safe = id => { try { SLIDE_RENDER[id]?.(); } catch (e) { console.warn('[slajd]', id, e); } };
+  safe(cur);
+  slideRenderJob = setTimeout(() => ids.forEach(id => { if (id !== cur) safe(id); }), 0);
+}
+let mapLayer = 'sales', mapScen = 1, mapTimeIdx = TARGET;
+let selectedCountry = 'CZ', countryMet = 'logic';
+let playTimer = null;
+let drawerOpener = null;
+
+function detectInitialLang() {
+  const params = new URLSearchParams(location.search);
+  const qLang = (params.get('lang') || '').toLowerCase();
+  if (['cs', 'en', 'de', 'pl'].includes(qLang)) return qLang;
+  try {
+    const saved = localStorage.getItem('foc_lang');
+    if (['cs', 'en', 'de', 'pl'].includes(saved)) return saved;
+  } catch (e) {}
+  return 'en';
+}
+
+// sdílené formátovače čísel, jeden na jazyk a druh (audit r7, bod 10); znak % podle zvyklostí jazyka (CLDR)
+const NF = {}, NF_OPT = { pct: { minimumFractionDigits: 1, maximumFractionDigits: 1 }, int: { maximumFractionDigits: 0 },
+  compact: { notation: 'compact', maximumFractionDigits: 1 } };
+const numFmt = (kind, lang = currentLang) => NF[kind + lang] ??=
+  new Intl.NumberFormat({ cs: 'cs-CZ', de: 'de-DE', pl: 'pl-PL' }[lang] || 'en-GB', NF_OPT[kind]);
+const pctSign = (num, lang = currentLang) => num + (lang === 'en' || lang === 'pl' ? '%' : ' %');
+const fmt = v => pctSign(numFmt('pct').format(v));
+function cName(code) {
+  return (COUNTRY_I18N[code] && COUNTRY_I18N[code].name[currentLang]) || EV_DB.countries[code].name;
+}
+function cNote(code) {
+  return (COUNTRY_I18N[code] && COUNTRY_I18N[code].note[currentLang]) || EV_DB.countries[code].note;
+}
+
+function setLang(lang, persist = true) {
+  if (!['cs', 'en', 'de', 'pl'].includes(lang)) return;
+  if (playTimer) stopPlayMap();
+  currentLang = lang;
+  document.documentElement.lang = lang;
+
+  if (persist) {
+    try { localStorage.setItem('foc_lang', lang); } catch (e) {}
+    try {
+      const url = new URL(location.href);
+      url.searchParams.set('lang', lang);
+      history.replaceState(null, '', url.pathname + url.search + url.hash);
+    } catch (e) {}
+  }
+
+  document.querySelectorAll('.lang-btn').forEach(b => {
+    const active = b.dataset.lang === lang;
+    b.classList.toggle('active', active);
+    b.setAttribute('aria-pressed', String(active));
+  });
+
+  const t = UI_STRINGS[lang];
+  document.title = t.pageTitle;
+  const meta = (sel, v) => { const m = document.querySelector(sel); if (m && v) m.setAttribute('content', v); };
+  meta('meta[name="description"]', t.metaDesc); meta('meta[property="og:title"]', t.pageTitle); meta('meta[property="og:description"]', t.metaDesc);
+  meta('meta[name="twitter:title"]', t.pageTitle); meta('meta[name="twitter:description"]', t.metaDesc);
+  meta('meta[property="og:locale"]', { cs: 'cs_CZ', en: 'en_US', de: 'de_DE', pl: 'pl_PL' }[lang]);
+  el('brandTitle').textContent = t.brandTitle;
+  el('brandSub').innerHTML = t.brandSub;
+  el('tocToggle').textContent = t.tocBtn;
+  el('tocModal').setAttribute('aria-label', t.tocAria);
+  el('topDeepBtn').textContent = t.deepBtn;
+  el('prevBtn').textContent = t.prevBtn;
+  el('nextBtn').textContent = t.nextBtn;
+  el('drawerDialog').setAttribute('aria-label', t.drawerAria);
+  el('drawerKicker').innerHTML = t.drawerKicker;
+  el('drawerClose').textContent = t.drawerClose;
+
+  // Inject translated slides HTML
+  stopPlayS11();
+  el('deck').innerHTML = SLIDES_HTML[lang];
+  slides = document.querySelectorAll('#deck > .slide');
+  slides.forEach((s, i) => { if (!s.dataset.slide && SLIDE_IDS[i]) s.dataset.slide = SLIDE_IDS[i]; });
+  focSupport();
+
+  // Restore interactive controls state inside new DOM
+  document.querySelectorAll('#mapLayerGroup .pill').forEach((p, i) => p.classList.toggle('active', ['sales', 'fleet', 'fuel'][i] === mapLayer));
+  document.querySelectorAll('#mapScenGroup .pill').forEach((p, i) => p.classList.toggle('active-amber', i === mapScen));
+  if (el('cMetLogic')) el('cMetLogic').classList.toggle('active', countryMet === 'logic');
+  if (el('cMetAcea')) el('cMetAcea').classList.toggle('active', countryMet === 'acea');
+  if (el('timeSlider')) {
+    el('timeSlider').value = mapTimeIdx;
+    el('timeLabel').textContent = showPeriod(mapTimeIdx);
+  }
+
+  buildTOC();
+  populateCountryPicker();
+  showSlide(currentSlide, false);
+  renderSlides();
+
+  if (el('drawerBackdrop').classList.contains('open')) {
+    el('drawerContent').innerHTML = dynDeep(ALL_DEEP_DIVES[currentLang][currentSlide]);
+  }
+}
+
+function init() {
+  const h = /^#(?:slajd|slide)-(\d+)$/.exec(location.hash);
+  currentSlide = h ? Math.max(0, Number(h[1]) - 1) : 0;   // horní mez hlídá showSlide podle počtu slajdů
+  setLang(detectInitialLang(), false);
+  window.addEventListener('hashchange', () => {
+    const m = /^#(?:slajd|slide)-(\d+)$/.exec(location.hash);
+    if (m) showSlide(Number(m[1]) - 1);
+  });
+}
+
+function buildTOC() {
+  const toc = el('tocModal');
+  toc.innerHTML = Array.from(slides).map((s, idx) =>
+    `<button type="button" class="toc-item" id="toc-${idx}" onclick="showSlide(${idx}); toggleTOC(false);">${s.dataset.title}</button>`
+  ).join('');
+}
+
+function toggleTOC(force) {
+  const toc = el('tocModal');
+  const open = typeof force === 'boolean' ? force : !toc.classList.contains('open');
+  toc.classList.toggle('open', open);
+  el('tocToggle').setAttribute('aria-expanded', String(open));
+}
+
+function showSlide(n, scrollTop = true) {
+  if (playTimer && n !== 7) stopPlayMap();
+  if (n !== 10) stopPlayS11();
+  dynStop9();
+  currentSlide = Math.max(0, Math.min(slides.length - 1, n));
+  if (slides[currentSlide]?.dataset.slide === 'middle') setTimeout(dynMiddleTick, 0);   // šířka osy podle displeje až u viditelného slajdu
+  if (slides[currentSlide]?.dataset.slide === 'mhev' && !DYN.s2Moved && el('d2Box'))
+    setTimeout(() => { DYN.s2Moved = true; dynMhev(); }, RM() ? 0 : 700);
+  slides.forEach((s, i) => s.classList.toggle('active', i === currentSlide));
+  el('slideCounter').textContent = `${currentSlide + 1} / ${slides.length}`;
+  el('progressFill').style.width = `${((currentSlide + 1) / slides.length) * 100}%`;
+  document.querySelectorAll('.toc-item').forEach((item, i) => item.classList.toggle('active', i === currentSlide));
+  el('prevBtn').disabled = currentSlide === 0;
+  el('nextBtn').disabled = currentSlide === slides.length - 1;
+  try {
+    const url = new URL(location.href);
+    url.hash = '#slide-' + (currentSlide + 1);
+    history.replaceState(null, '', url.pathname + url.search + url.hash);
+  } catch (e) {}
+  if (scrollTop) window.scrollTo(0, 0);
+}
+
+function nextSlide() { showSlide(currentSlide + 1); }
+function prevSlide() { showSlide(currentSlide - 1); }
+
+document.addEventListener('keydown', (e) => {
+  if (el('drawerBackdrop').classList.contains('open')) {
+    if (e.key === 'Escape') closeDeepDive();
+    return;
+  }
+  if (el('tocModal').classList.contains('open') && e.key === 'Escape') {
+    toggleTOC(false);
+    return;
+  }
+  if (e.altKey || e.ctrlKey || e.metaKey || e.target.closest('input, select, textarea, .country-node')) return;
+  if (e.key === 'ArrowRight' || (e.key === ' ' && !e.target.closest('button'))) { e.preventDefault(); nextSlide(); }
+  if (e.key === 'ArrowLeft') { e.preventDefault(); prevSlide(); }
+});
+
+function openDeepDive() {
+  drawerOpener = document.activeElement;
+  el('drawerContent').innerHTML = dynDeep(ALL_DEEP_DIVES[currentLang][currentSlide]);
+  el('drawerBackdrop').querySelector('.drawer').scrollTop = 0;
+  el('drawerBackdrop').classList.add('open');
+  el('drawerClose').focus();
+}
+function closeDeepDive() {
+  el('drawerBackdrop').classList.remove('open');
+  if (drawerOpener) drawerOpener.focus();
+}
+
+// --- SLIDE 8: INTERACTIVE GEOGRAPHIC MAP ---
+const externalLabels = {
+  LU: [249, 333],
+  SI: [331, 379],
+  MT: [385, 506],
+  CY: [567, 504]
+};
+
+function populateCountryPicker() {
+  const picker = el('countryPicker');
+  picker.innerHTML = '';
+  const markets = Object.values(EV_DB.countries)
+    .filter(m => m.code !== 'EU')
+    .sort((a, b) => cName(a.code).localeCompare(cName(b.code), currentLang));
+  markets.unshift(EV_DB.countries.EU);
+  markets.forEach(m => picker.add(new Option(cName(m.code), m.code)));
+  picker.value = selectedCountry;
+}
+
+function buildMapSVG() {
+  const svg = el('euMapSvg');
+  if (!svg.dataset.kbd) { svg.dataset.kbd = '1'; svg.addEventListener('keydown', efdlMapArrow); }
+  const bg = '<g class="geo-background" aria-hidden="true">' + EUROPE.bg.map(d => `<path d="${d}"/>`).join('') + '</g>';
+  const paths = EUROPE.geo.map(f => {
+    const [lx, ly] = externalLabels[f.code] || [f.lx, f.ly];
+    const callout = externalLabels[f.code] ? `<path class="map-leader" d="M${f.lx},${f.ly}L${lx},${ly}"/>` : '';
+    const hit = ['LU', 'MT', 'CY'].includes(f.code) ? `<circle class="map-hit" cx="${f.lx}" cy="${f.ly}" r="8"/>` : '';
+    return `<g class="country-node" id="node-${f.code}" tabindex="0" role="button" onclick="selectCountry('${f.code}')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();selectCountry('${f.code}');}">
+      <title>${cName(f.code)}</title>
+      <path class="market-shape" d="${f.d}" fill="#263552"/>
+      ${hit}${callout}
+      <text class="country-label" x="${lx}" y="${ly}">${f.code}</text>
+    </g>`;
+  }).join('');
+  svg.innerHTML = bg + paths;
+
+  EUROPE.geo.forEach(f => {
+    const node = el('node-' + f.code);
+    node.addEventListener('pointerenter', () => renderMapReadout(f.code));
+    node.addEventListener('pointerleave', () => renderMapReadout(selectedCountry));
+    node.addEventListener('focus', () => renderMapReadout(f.code));
+    node.addEventListener('blur', () => renderMapReadout(selectedCountry));
+  });
+}
+
+// původ hodnoty na mapě (audit r7, bod 8): park a palivo 2030 jsou vždy předpoklad v1.1, prodeje po 3Q 2026 také
+const mapIsV11 = () => mapLayer !== 'sales' || EFDL.v11 || !EFDL.ok || mapTimeIdx > ANCHOR;
+const mapV11Tag = () => (EFDL_TXT[currentLang] || EFDL_TXT.en || {}).toV11S || 'v1.1';
+function renderMapReadout(code) {
+  const t = UI_STRINGS[currentLang];
+  const m = EV_DB.countries[code];
+  const val = mapLayer === 'sales' ? m.scenarios[mapScen].logic.bev[mapTimeIdx] : mapLayer === 'fleet' ? m.fleet30 : m.fuel30;
+  const suffix = mapLayer === 'sales' ? `${t.mapReadoutSales} (${showPeriod(mapTimeIdx)})`
+    : mapLayer === 'fleet' ? t.mapReadoutFleet : t.mapReadoutFuel;
+  const sign = mapLayer === 'fuel' && val > 0 ? '+' : '';
+  el('mapReadout').textContent = `${cName(code)}: ${sign}${fmt(val)} — ${suffix}${mapIsV11() ? ' · ' + mapV11Tag() : ''}`;
+}
+
+function getColorForValue(layer, val) {
+  if (layer === 'sales') {
+    if (val >= 65) return '#059669';
+    if (val >= 50) return '#10b981';
+    if (val >= 35) return '#f59e0b';
+    if (val >= 20) return '#e11d48';
+    return '#9f1239';
+  }
+  if (layer === 'fleet') {
+    if (val >= 18) return '#059669';
+    if (val >= 12) return '#10b981';
+    if (val >= 6)  return '#f59e0b';
+    return '#be123c';
+  }
+  if (layer === 'fuel') {
+    if (val <= -20) return '#059669';
+    if (val <= -5)  return '#10b981';
+    if (val <= 0)   return '#0284c7';
+    return '#e11d48';
+  }
+}
+
+function updateMapColors() {
+  const t = UI_STRINGS[currentLang];
+  const leg = el('mapLegend');
+  const timeBar = el('mapTimeBar');
+  el('mapScenGroup').querySelectorAll('button').forEach(b => b.disabled = mapLayer !== 'sales');
+
+  if (mapLayer === 'sales') {
+    timeBar.style.display = 'flex';
+    leg.innerHTML = `<span style="color:#059669">■ &gt;65%</span> &nbsp;<span style="color:#10b981">■ 50–65%</span> &nbsp;<span style="color:#f59e0b">■ 35–50%</span> &nbsp;<span style="color:#e11d48">■ 20–35%</span> &nbsp;<span style="color:#9f1239">■ &lt;20%</span>`;
+  } else if (mapLayer === 'fleet') {
+    stopPlayMap();
+    timeBar.style.display = 'none';
+    leg.innerHTML = `<span class="efdl-v11">${escTxt(mapV11Tag())}</span> · ${t.mapLegFleet}: <span style="color:#059669">■ &gt;18%</span> &nbsp;<span style="color:#10b981">■ 12–18%</span> &nbsp;<span style="color:#f59e0b">■ 6–12%</span> &nbsp;<span style="color:#be123c">■ &lt;6%</span>`;
+  } else {
+    stopPlayMap();
+    timeBar.style.display = 'none';
+    leg.innerHTML = `<span class="efdl-v11">${escTxt(mapV11Tag())}</span> · ${t.mapLegFuel}: <span style="color:#059669">■ &lt;−20%</span> &nbsp;<span style="color:#10b981">■ −5 / −20%</span> &nbsp;<span style="color:#0284c7">■ 0 / −5%</span> &nbsp;<span style="color:#e11d48">■ ${t.mapLegFuelGrow}</span>`;
+  }
+
+  EUROPE.geo.forEach(f => {
+    const c = EV_DB.countries[f.code];
+    const val = mapLayer === 'sales' ? c.scenarios[mapScen].logic.bev[mapTimeIdx] : mapLayer === 'fleet' ? c.fleet30 : c.fuel30;
+    const node = el('node-' + f.code);
+    node.querySelector('.market-shape').setAttribute('fill', getColorForValue(mapLayer, val));
+    node.querySelector('title').textContent = `${cName(f.code)}: ${(mapLayer === 'fuel' && val > 0 ? '+' : '')}${fmt(val)}${mapIsV11() ? ' · ' + mapV11Tag() : ''}`;
+  });
+}
+
+function togglePlayMap() {
+  if (playTimer) return stopPlayMap();
+  if (mapTimeIdx >= EV_DB.periods.length - 1) mapTimeIdx = 0;
+  el('playBtn').textContent = '❚❚';
+  playTimer = setInterval(() => {
+    if (mapTimeIdx >= EV_DB.periods.length - 1) return stopPlayMap();
+    mapTimeIdx++;
+    el('timeSlider').value = mapTimeIdx;
+    onTimeSlide(mapTimeIdx);
+  }, 260);
+}
+function stopPlayMap() {
+  if (playTimer) { clearInterval(playTimer); playTimer = null; }
+  if (el('playBtn')) el('playBtn').textContent = '▶';
+}
+
+function setMapLayer(l, btn) {
+  mapLayer = l;
+  document.querySelectorAll('#mapLayerGroup .pill').forEach((p, i) => p.classList.toggle('active', ['sales', 'fleet', 'fuel'][i] === l));
+  updateMapColors();
+  selectCountry(selectedCountry);
+}
+function setMapScen(s, btn) {
+  mapScen = s;
+  document.querySelectorAll('#mapScenGroup .pill').forEach(p => p.classList.remove('active-amber'));
+  btn.classList.add('active-amber');
+  updateMapColors();
+  selectCountry(selectedCountry);
+  efdlRenderFleet();
+}
+function onTimeSlide(val) {
+  mapTimeIdx = parseInt(val, 10);
+  el('timeLabel').textContent = showPeriod(mapTimeIdx);
+  updateMapColors();
+  selectCountry(selectedCountry);
+}
+function setTimePreset(idx) {
+  stopPlayMap();
+  el('timeSlider').value = idx;
+  onTimeSlide(idx);
+}
+function setCountryMet(m) {
+  countryMet = m;
+  el('cMetLogic').classList.toggle('active', m === 'logic');
+  el('cMetAcea').classList.toggle('active', m === 'acea');
+  selectCountry(selectedCountry);
+}
+
+// Revize r5 (Gemini 1. 12. 2026, upravil Claude): šipky na mapě přejdou na další/předchozí trh podle názvu
+function efdlMapArrow(e) {
+  const node = e.target.closest('.country-node');
+  if (!node || !['ArrowRight', 'ArrowLeft', 'ArrowDown', 'ArrowUp'].includes(e.key)) return;
+  e.preventDefault();
+  const codes = EUROPE.geo.map(f => f.code).sort((a, b) => cName(a).localeCompare(cName(b), currentLang));
+  const i = codes.indexOf(node.id.slice(5)), d = (e.key === 'ArrowRight' || e.key === 'ArrowDown') ? 1 : -1;
+  const next = codes[(i + d + codes.length) % codes.length];
+  selectCountry(next);
+  el('node-' + next)?.focus();
+}
+function selectCountry(code) {
+  const t = UI_STRINGS[currentLang];
+  selectedCountry = code;
+  el('countryPicker').value = code;
+  document.querySelectorAll('#euMapSvg .country-node').forEach(n => n.classList.remove('selected'));
+  const node = el(`node-${code}`);
+  if (node) node.classList.add('selected');
+  renderMapReadout(code);
+
+  const c = EV_DB.countries[code];
+  el('cName').textContent = cName(code);
+  el('cGroupTag').textContent = code === 'EU' ? t.grpLabels.eu : (t.grpLabels[c.group] || '');
+  el('cVal26').innerHTML = fmt(c.b26) + efdlV11Mark(V11_B26[code]);
+  // kap. 8: číslo jde s jezdcem; zapečetěné texty ?v11 nemají cLab30 → původní význam (4Q 2030, LOGIC) – audit P0
+  const lab30 = el('cLab30'), val30 = el('cVal30');
+  if (!EFDL.v11 && lab30 && val30) {
+    lab30.textContent = `BEV · ${showPeriod(mapTimeIdx)}`;
+    val30.textContent = fmt(c.scenarios[mapScen][countryMet].bev[mapTimeIdx]);
+  } else if (val30) val30.textContent = fmt(c.scenarios[mapScen].logic.bev[TARGET]);
+  efdlFleetTile(code, c);
+
+  const usedTxt = c.used_k === 0 ? t.usedBal
+    : (c.used_k < 0 ? t.usedExp.replace('{n}', Math.abs(c.used_k)) : t.usedImp.replace('{n}', c.used_k));
+  el('cPolicyNote').innerHTML = `<strong>${t.usedPrefix} (${usedTxt}):</strong> ${cNote(code)}`;
+
+  renderCountryChart(c);
+}
+
+function renderCountryChart(c) {
+  const t = UI_STRINGS[currentLang];
+  const svg = el('countryChart');
+  const leg = el('cChartLegend');
+  const data = c.scenarios[mapScen][countryMet];
+  const periods = EV_DB.periods;
+
+  const series = countryMet === 'logic' ? t.cChartLogic : t.cChartAcea;
+
+  leg.innerHTML = series.map(s => `<span style="display:inline-flex;align-items:center;gap:4px;"><i style="width:9px;height:9px;border-radius:2px;background:${s.color};display:inline-block;"></i>${s.label}</span>`).join('');
+
+  const W = 460, H = 175, padL = 34, padR = 12, padT = 14, padB = 22;
+  const plotW = W - padL - padR, plotH = H - padT - padB;
+  const xAnchor = padL + timeRatio(ANCHOR) * plotW;
+  let html = `<rect x="${xAnchor}" y="${padT}" width="${W - padR - xAnchor}" height="${plotH}" fill="#142034"/>`;
+
+  [0, 50, 100].forEach(v => {
+    const y = padT + plotH - (v / 100) * plotH;
+    html += `<line x1="${padL}" y1="${y}" x2="${W - padR}" y2="${y}" stroke="#1e293b"/>`;
+    html += `<text x="${padL - 5}" y="${y + 3}" fill="#64748b" font-size="9" text-anchor="end">${v}%</text>`;
+  });
+
+  const x30 = padL + timeRatio(TARGET) * plotW;
+  html += `<line x1="${x30}" y1="${padT}" x2="${x30}" y2="${padT + plotH}" stroke="#f59e0b" stroke-dasharray="3,3"/>`;
+
+  ['2020Q1', '2026Q3', '2030Q4', '2040', '2050'].forEach(lbl => {
+    const idx = periods.indexOf(lbl);
+    const x = padL + timeRatio(idx) * plotW;
+    html += `<text x="${x}" y="${H - 6}" fill="#64748b" font-size="9" text-anchor="middle">${lbl.replace('Q1','').replace('Q3','').replace('Q4','')}</text>`;
+  });
+
+  series.forEach(s => {
+    const coords = data[s.key].map((val, i) => {
+      const x = padL + timeRatio(i) * plotW;
+      const y = padT + plotH - (val / 100) * plotH;
+      return `${x.toFixed(1)},${y.toFixed(1)}`;
+    });
+    html += `<polyline points="${coords.slice(0, ANCHOR + 1).join(' ')}" fill="none" stroke="${s.color}" stroke-width="2.1" stroke-dasharray="3,3" opacity="0.85"/>`;
+    html += `<polyline points="${coords.slice(EFDL.ok ? ANCHOR + 1 : ANCHOR).join(' ')}" fill="none" stroke="${s.color}" stroke-width="2.5"/>`;
+    if (EFDL.ok) html += efdlCutDots(coords, s.color, 3);
+  });
+  if (EFDL.ok) html += efdlCutLine(xAnchor, padT, plotH, false);
+
+  if (mapLayer === 'sales') {
+    const cursor = padL + timeRatio(mapTimeIdx) * plotW;
+    html += `<line x1="${cursor}" y1="${padT}" x2="${cursor}" y2="${padT + plotH}" stroke="#e2e8f0" opacity="0.7"/>`;
+    series.forEach(s => {
+      const y = padT + plotH * (1 - data[s.key][mapTimeIdx] / 100);
+      html += `<circle cx="${cursor}" cy="${y}" r="3.2" fill="${s.color}" stroke="#0b111e"/>`;
+    });
+  }
+
+  svg.innerHTML = html;
+}
+
+// --- SLIDE 12: WATERFALL OIL CONSUMPTION ---
+function renderWaterfall() {
+  const t = UI_STRINGS[currentLang];
+  const fmtNum = numFmt('pct');
+  const svg = el('waterfallSvg');
+  const W = 460, H = 225, padL = 44, padR = 14, padT = 22, padB = 34;
+  const plotW = W - padL - padR, plotH = H - padT - padB;
+  // hodnoty ze zapečetěného foc_waterfall_v1_1.csv (audit r7, bod 9); osa po 0,2 kolem rozsahu hodnot
+  const colors = ['#38bdf8', '#10b981', '#06b6d4', '#f43f5e', '#f59e0b'];
+  const steps = WATERFALL.map((r, i) => ({ label: t.wfLabels[i], val: Number(r.value_mbd), type: r.type, color: colors[i] }));
+  if (!svg || !steps.length) { if (svg) svg.innerHTML = ''; return; }
+  const totals = steps.filter(st => st.type === 'total').map(st => st.val);
+  const yMin = Math.floor(Math.min(...totals) * 5) / 5 - 0.3, yMax = Math.ceil(Math.max(...totals) * 5) / 5;
+  const Y = v => padT + plotH - ((v - yMin) / (yMax - yMin)) * plotH;
+
+  let html = '';
+  for (let tick = yMin + 0.1; tick <= yMax + 1e-9; tick += 0.2) {
+    html += `<line x1="${padL}" y1="${Y(tick)}" x2="${W - padR}" y2="${Y(tick)}" stroke="#1e293b"/>`;
+    html += `<text x="${padL - 6}" y="${Y(tick) + 4}" fill="#94a3b8" font-size="10" text-anchor="end">${fmtNum.format(tick)}</text>`;
+  }
+
+  const stepW = plotW / steps.length;
+  let run = 0;
+  steps.forEach((st, i) => {
+    let topV, botV;
+    if (st.type === 'total') {
+      botV = yMin; topV = st.val; run = st.val;
+    } else {
+      botV = Math.min(run, run + st.val);
+      topV = Math.max(run, run + st.val);
+      run += st.val;
+    }
+    const x = padL + i * stepW + 12;
+    const bw = stepW - 24;
+    const yTop = Y(topV), yBot = Y(botV);
+    const valTxt = st.type === 'delta' ? `${st.val > 0 ? '+' : '−'}${fmtNum.format(Math.abs(st.val))}` : fmtNum.format(st.val);
+    html += `<rect x="${x}" y="${yTop}" width="${bw}" height="${Math.max(2, yBot - yTop)}" fill="${st.color}" rx="4"/>`;
+    html += `<text x="${x + bw / 2}" y="${yTop - 6}" fill="${st.color}" font-size="11" font-weight="bold" text-anchor="middle">${valTxt}</text>`;
+    html += `<text x="${x + bw / 2}" y="${H - 12}" fill="#cbd5e1" font-size="10.5" font-weight="600" text-anchor="middle">${st.label}</text>`;
+  });
+
+  svg.innerHTML = html;
+}
+
+// --- CSV EXPORT ---
+function downloadCsv() {
+  const t = UI_STRINGS[currentLang];
+  const sep = currentLang === 'en' ? ',' : ';';
+  const rows = [t.csvHeader];
+  for (const [code, market] of Object.entries(EV_DB.countries)) {
+    market.scenarios.forEach((scen, sIdx) => {
+      for (const [met, seriesObj] of Object.entries(scen)) {
+        for (const [pwr, vals] of Object.entries(seriesObj)) {
+          vals.forEach((v, i) => {
+            const numStr = currentLang === 'en' ? String(v) : String(v).replace('.', ',');
+            const mName = currentLang === 'en' ? `"${cName(code)}"` : cName(code);
+            rows.push([mName, code, t.scenLabels[sIdx], met, pwr, EV_DB.periods[i], i <= ANCHOR ? t.csvHist : t.csvScen, numStr].join(sep));
+          });
+        }
+      }
+    });
+  }
+  const blob = new Blob(['\ufeff', rows.join('\r\n')], { type: 'text/csv;charset=utf-8' });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = t.csvFile;
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
+
+// ===== FOC v2.0 alfa (Claude, 25. 11. 2026): historie do 2026-Q3 z EFDL (efdl-public), předpověď zmrazená v1.1 =====
+const DATA_BASE = (() => {
+  try {
+    const q = new URLSearchParams(location.search).get('data');
+    if (q && /^(\.\/|https:\/\/postazapletal-debug\.github\.io\/)/.test(q)) return q.endsWith('/') ? q : q + '/';
+  } catch (e) {}
+  return 'https://postazapletal-debug.github.io/efdl-public/data/';
+})();
+const EFDL = { ok: false, v11: false, release: '', replaced: 0, partial: 0, kept: 0, analog: 0, error: '' };
+const V11A = {};      // kód → [scénář] → v1.1 na kotvě 3Q 2026 před přepsáním skutečností
+let V11_B26 = {};     // předpoklad v1.1 (podzim 2026) pro „BEV I–IX 2026“
+const EFDL_NUM = {};   // skutečné hodnoty pro čísla v textech kapitol
+let EFDL_USED = [];    // kap. 10: složení dovozu ojetin z foc_used_import_shares.csv
+let EFDL_FLEET = [];
+let EFDL_PROJ = {};     // kap. 8 a 11: model parku z foc_fleet_projection.csv, klíč kód|scénář|období|pohon
+let s11TimeIdx = -1, s11PlayTimer = null;   // kap. 11: podíl BEV ve vozovém parku z foc_fleet_shares.csv (Eurostat)
+let EFDL_TXT = {};    // z foc_texts.json (klíč efdl)
+// Jediný text v kódu: hláška pro případ, že se nenačtou ani texty.
+const TEXTS_VERSION = 2;   // v2.1 potřebuje texty verze 2 (dynamické slajdy)
+const EFDL_FB_VER = { cs: 'Tato verze stránky potřebuje novější texty (foc_texts.json verze 2), zdroj dat má zatím starší.', en: 'This page version needs newer texts (foc_texts.json version 2); the data source still has an older one.', de: 'Diese Seitenversion benötigt neuere Texte (foc_texts.json Version 2); die Datenquelle hat noch eine ältere.', pl: 'Ta wersja strony wymaga nowszych tekstów (foc_texts.json wersja 2), źródło danych ma jeszcze starszą.' };
+const EFDL_FB = { cs: 'Data se nepodařilo načíst. Zkuste stránku obnovit.', en: 'Data could not be loaded. Please reload the page.', de: 'Daten konnten nicht geladen werden. Bitte Seite neu laden.', pl: 'Nie udało się wczytać danych. Odśwież stronę.' };
+
+// Středníkové CSV s BOM, CRLF a uvozovanými poli ("" = uvozovka) – audit ChatGPT r3 (P1: řádek FI se středníkem v textu)
+function efdlCsv(text) {
+  const rows = [];
+  let row = [], cell = '', q = false;
+  const src = String(text || '').replace(/^\uFEFF/, '');
+  for (let i = 0; i < src.length; i++) {
+    const ch = src[i];
+    if (q) {
+      if (ch === '"') { if (src[i + 1] === '"') { cell += '"'; i++; } else q = false; }
+      else cell += ch;
+    } else if (ch === '"') q = true;
+    else if (ch === ';') { row.push(cell); cell = ''; }
+    else if (ch === '\n' || ch === '\r') {
+      if (ch === '\r' && src[i + 1] === '\n') i++;
+      row.push(cell); cell = '';
+      if (row.length > 1 || row[0] !== '') rows.push(row);
+      row = [];
+    } else cell += ch;
+  }
+  if (cell !== '' || row.length) { row.push(cell); if (row.length > 1 || row[0] !== '') rows.push(row); }
+  if (!rows.length) return [];
+  const head = rows.shift();
+  return rows.map(v => { const o = {}; head.forEach((h, i) => o[h] = v[i] ?? ''); return o; });
+}
+async function efdlFetch(name) {
+  if (window.EFDL_INLINE && name in EFDL_INLINE) return EFDL_INLINE[name];   // jen náhled ke kontrole (build_preview.py)
+  const r = await fetch(DATA_BASE + name, { cache: 'no-cache' });
+  if (!r.ok) throw new Error(name + ': HTTP ' + r.status);
+  return r.text();
+}
+const r1 = v => Math.round(v * 10) / 10;
+
+let WATERFALL = [];   // kap. 12, zapečetěný vodopád v1.1
+let T5_LAST = {};   // kód → [období, podíl BEV, průměr 5 měsíců] (slajd 4, pásmo 20 %)
+function efdlOverlay(seriesRows, thrRows, t5Rows = [], ytdRows = []) {
+  const t5 = {};   // kód → [[rok + (měsíc − 1)/12, podíl BEV, průměr aktuálního a 4 předchozích měsíců]]
+  for (const r of t5Rows) {
+    const [y, m] = r.period.split('-').map(Number), code = r.country_code === 'EUR31' ? 'EU' : r.country_code;
+    if (r.bev_share_t5_pct === '') continue;
+    (t5[code] ??= []).push([y + (m - 1) / 12, Number(r.bev_share_t5_pct)]);
+    if (!T5_LAST[code] || r.period > T5_LAST[code][0]) T5_LAST[code] = [r.period, Number(r.bev_share_t5_pct)];
+  }
+  // obs[code][YYYYQn][train] = podíl %, jen ACEA, jen skutečná čtvrtletí do kotvy
+  const obs = {};
+  for (const r of seriesRows) {
+    if (r.classification !== 'ACEA' || r.share_pct === '' || !/^HISTORICAL_ANCHOR|NEW_OBSERVED$/.test(r.data_status)) continue;
+    const m = /^(\d{4})-Q([1-4])$/.exec(r.period);
+    if (!m) continue;
+    const p = m[1] + 'Q' + m[2];
+    const idx = EV_DB.periods.indexOf(p);
+    if (idx < 0 || idx > ANCHOR) continue;
+    const code = r.country_code === 'EUR31' ? 'EU' : r.country_code;
+    ((obs[code] ??= {})[p] ??= {})[r.powertrain] = Number(r.share_pct);
+  }
+  for (const [code, c] of Object.entries(EV_DB.countries)) {
+    const o = obs[code] || {};
+    V11A[code] = c.scenarios.map(s => ({ bev: s.logic.bev[ANCHOR], ice: s.logic.ice[ANCHOR] }));   // v1.1 na švu (slajd 3)
+    for (let idx = 0; idx <= ANCHOR; idx++) {
+      const q = o[EV_DB.periods[idx]] || {};
+      if (q.BEV === undefined) { EFDL.kept++; continue; }
+      const full = q.PHEV !== undefined && q.HEV_COMBINED !== undefined;
+      full ? EFDL.replaced++ : EFDL.partial++;
+      for (const s of c.scenarios) {
+        const a = s.acea, l = s.logic;
+        const oldHyb = a.phev[idx] + a.hev[idx];
+        const ratio = oldHyb > 0 ? l.hyb[idx] / oldHyb : 1;   // logický koeficient v1.1 (FHEV část hybridů)
+        a.bev[idx] = r1(q.BEV);
+        if (full) { a.phev[idx] = r1(q.PHEV); a.hev[idx] = r1(q.HEV_COMBINED); }
+        a.ice[idx] = r1(100 - a.bev[idx] - a.phev[idx] - a.hev[idx]);   // E4: OTHER patří do ICE
+        l.bev[idx] = a.bev[idx];
+        l.hyb[idx] = r1((a.phev[idx] + a.hev[idx]) * ratio);
+        l.ice[idx] = r1(100 - l.bev[idx] - l.hyb[idx]);
+      }
+    }
+    // I–IX 2026 = podíl vážený kusy z exportu (audit r7, bod 7); bez souboru zůstává v1.1 se značkou
+    const ytd = ytdRows.find(r => (r.country_code === 'EUR31' ? 'EU' : r.country_code) === code && r.year === '2026' && r.quarters === 'Q1,Q2,Q3');
+    if (efdlNum(ytd?.bev_share_pct) !== null) { c.b26 = r1(Number(ytd.bev_share_pct)); EFDL_NUM[code] = c.b26; }
+  }
+  EFDL_NUM.EUICE = EV_DB.countries.EU.scenarios[1].logic.ice[ANCHOR];
+  EFDL_NUM.EUICE0 = EV_DB.countries.EU.scenarios[1].logic.ice[0];   // slajd 3: výchozí bod 1Q 2020 ze skutečnosti
+  T5S = t5;   // slajdy 1, 4, 7 (v2.1)
+  // Slajd 4 (Jan 1. 12. 2026): klouzavý průměr aktuálního a 4 předchozích měsíců až po poslední měsíc (před rokem 2022
+  // z čtvrtletí lineárně rozložených na měsíce v exportu); bez souboru skutečná čtvrtletí.
+  // T=0 = trvalé překročení 20 % (varianta A), jinak T=0 v1.1
+  const t20 = {};
+  for (const r of thrRows) if (r.threshold_pct === '20' && r.status === 'REACHED' && r.sustained_crossing) {
+    const [y, m] = r.sustained_crossing.split('-').map(Number);
+    t20[r.country_code] = r1(y + (m - 1) / 12);
+  }
+  for (const a of ANALOG_DATA) {
+    const o = obs[a.code];
+    if (!o) continue;
+    const t0 = t20[a.code] ?? a.t0;
+    const pts = [];
+    for (const [t, v] of t5[a.code] || []) pts.push([t + 1 / 12, v]);
+    if (!pts.length) for (const [p, q] of Object.entries(o).sort()) {
+      const m = /^(\d{4})Q([1-4])$/.exec(p);
+      if (m && q.BEV !== undefined) pts.push([Number(m[1]) + m[2] / 4, q.BEV]);
+    }
+    pts.forEach(pt => { pt[0] = Math.round((pt[0] - t0) * 100) / 100; pt[1] = r1(pt[1]); });
+    if (pts.length >= 3) { a.t0 = t0; a.pts = pts; EFDL.analog++; }
+  }
+}
+
+// Gemini 25. 11. 2026 (posudek alfy), zapojil Claude: zřetelný zlom 3Q 2026 (skutečnost) / 4Q 2026 (předpoklad v1.1)
+function efdlCutLine(x, top, h, labels) {
+  let out = `<line x1="${x.toFixed(1)}" y1="${top}" x2="${x.toFixed(1)}" y2="${top + h}" stroke="#cbd5e1" stroke-width="1" opacity="0.55"/>`;
+  if (labels) {
+    const t = EFDL_TXT[currentLang] || EFDL_TXT.en;
+    out += `<text x="${(x - 6).toFixed(1)}" y="${top + 12}" fill="#cbd5e1" font-size="10.5" text-anchor="end">${t.cutL}</text>`;
+    out += `<text x="${(x + 6).toFixed(1)}" y="${top + 12}" fill="#cbd5e1" font-size="10.5" text-anchor="start">${t.cutR}</text>`;
+  }
+  return out;
+}
+function efdlCutDots(coords, color, r) {
+  const [xa, ya] = coords[ANCHOR].split(','), [xb, yb] = coords[ANCHOR + 1].split(',');
+  return `<circle cx="${xa}" cy="${ya}" r="${r}" fill="${color}" stroke="#0b111e" stroke-width="2"/>` +
+         `<circle cx="${xb}" cy="${yb}" r="${r}" fill="#0b111e" stroke="${color}" stroke-width="2"/>`;
+}
+function efdlToggleUrl(v11) {
+  const u = new URL(location.href);
+  v11 ? u.searchParams.set('v11', '1') : u.searchParams.delete('v11');
+  return u.pathname + u.search + u.hash;
+}
+function efdlV11Mark(orig) {
+  if (!EFDL.ok || orig === undefined) return '';
+  return `<span class="efdl-v11"> · ${fmt(orig) === fmt(EV_DB.countries[selectedCountry]?.b26) ? '= v1.1' : 'v1.1 ' + fmt(orig)}</span>`;
+}
+function efdlFillNumbers() {
+  if (!EFDL.ok) return;
+  document.querySelectorAll('.efdl-num[data-efdl]').forEach(sp => {
+    const v = EFDL_NUM[sp.dataset.efdl];
+    if (v === undefined) return;
+    const orig = sp.dataset.v11 ?? sp.textContent;
+    sp.dataset.v11 = orig;
+    sp.textContent = fmt(v);
+    const m = document.createElement('span');
+    const same = fmt(v).replace(/\s/g, '') === orig.replace(/\s/g, '');
+    m.className = 'efdl-v11'; m.textContent = same ? ' · = v1.1' : ' · v1.1 ' + orig;
+    sp.appendChild(m);
+  });
+}
+// Kap. 10 (Claude): poslední dostupné období pro každý trh, přednost YTD > Q > M
+function efdlUsedLatest(rows) {
+  const by = {};
+  for (const r of rows) {
+    const k = r.country_code + '|' + r.period_type + '|' + r.period;
+    (by[k] ??= { code: r.country_code, type: r.period_type, period: r.period, v: {} }).v[r.powertrain] = Number(r.share_of_used_imports_pct);
+  }
+  const rank = { YTD: 3, Q: 2, M: 1, Y: 0 };
+  const best = {};
+  for (const e of Object.values(by)) {
+    if (e.v.BEV === undefined) continue;
+    const b = best[e.code];
+    if (!b || rank[e.type] > rank[b.type] || (rank[e.type] === rank[b.type] && e.period > b.period)) best[e.code] = e;
+  }
+  return Object.values(best).sort((a, b) => b.v.BEV - a.v.BEV);
+}
+// sdílená kostra karet s tabulkou a pruhy, kap. 10 a 11 (audit r7, bod 11)
+const efdlBar = (v, max, mark = '') => `<div class="efdl-barrow"><b>${fmt(v)}</b><div class="efdl-bar${mark ? ' efdl-bar-m' : ''}"><i style="width:${(v / max * 100).toFixed(1)}%"></i>${mark}</div></div>`;
+const efdlMark = (v, max) => Number.isFinite(v) ? `<s style="left:${(v / max * 100).toFixed(1)}%"></s>` : '';
+const efdlFleetRow = (code, col2, v, f30, max, na, cls = '') => `<tr${code === 'EU' ? ' style="font-weight:700"' : ''}><td>${escTxt(cName(code))}</td><td>${escTxt(col2)}</td>
+      <td>${efdlBar(v, max, efdlMark(f30, max) || ' ')}</td><td${cls}><span class="efdl-v11">${Number.isFinite(f30) ? fmt(f30) : na}</span></td></tr>`;
+function efdlTableCard(slide, id, title, heads, rows, note, bar = '') {
+  const card = document.createElement('div');
+  card.className = 'card'; card.id = id; card.style.marginTop = '16px'; card.dataset.lang = currentLang;
+  card.innerHTML = `<div class="card-title c-cyan">${title}</div>${bar}
+    <div class="table-wrap"><table><thead><tr>${heads.join('')}</tr></thead><tbody>${rows}</tbody></table></div>
+    <p class="efdl-note">${note}</p>`;
+  const old = slide.querySelector('#' + id), anchor = slide.querySelector('.takeaway-strip');
+  old ? old.replaceWith(card) : anchor ? anchor.before(card) : slide.appendChild(card);
+}
+const th = (...h) => h.map(x => `<th>${x}</th>`);
+function efdlRenderUsed() {
+  const slide = slideEl('used');
+  if (!slide || !EFDL.ok || !EFDL_USED.length) return;
+  const t = EFDL_TXT[currentLang] || EFDL_TXT.en;
+  const ROM = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII'];
+  const per = e => e.type === 'YTD' ? `I–${ROM[Number(e.period.slice(5)) - 1]} ${e.period.slice(0, 4)}` : e.type === 'Q' ? `${e.period.slice(6)}Q ${e.period.slice(0, 4)}` : `${e.period.slice(5)}/${e.period.slice(0, 4)}`;
+  const max = Math.max(...EFDL_USED.map(e => e.v.BEV), 1);
+  const rows = EFDL_USED.map(e => {
+    const hyb = e.v.HEV_COMBINED !== undefined || e.v.PHEV !== undefined ? fmt((e.v.HEV_COMBINED || 0) + (e.v.PHEV || 0)) : t.uNa;
+    const nb = EV_DB.countries[e.code]?.b26;
+    return `<tr><td>${escTxt(cName(e.code))}</td><td>${per(e)}</td>
+      <td>${efdlBar(e.v.BEV, max)}</td><td>${hyb}</td><td>${nb !== undefined ? fmt(nb) : t.uNa}</td></tr>`;
+  }).join('');
+  efdlTableCard(slide, 'efdlUsedCard', t.uT, th(t.uM, t.uP, t.uB, t.uH, t.uN), rows, t.uNote);
+}
+// Kap. 8 a 11 (Gemini 1. 12. 2026, upravil Claude): model vozového parku do 2050 (EUROSTAT / INTERPOLATED / MODEL)
+const efdlProjPeriod = idx => (EV_DB.periods[idx] || '').replace(/^(\d{4})Q([1-4])$/, '$1-Q$2');
+const efdlProjScen = () => ['SLOW', 'BASE', 'FAST'][mapScen] || 'BASE';
+function efdlProj(code, idx, pwr = 'BEV') {
+  return EFDL_PROJ[`${code === 'EU' ? 'EUR31' : code}|${efdlProjScen()}|${efdlProjPeriod(idx)}|${pwr}`] || null;
+}
+// prázdná buňka ≠ 0 (audit ChatGPT r7: Number('') = 0)
+const efdlNum = v => v == null || String(v).trim() === '' || !Number.isFinite(Number(v)) ? null : Number(v);
+function efdlUnits(v, compact) {
+  const n = efdlNum(v);
+  if (n === null) return '—';
+  return numFmt(compact ? 'compact' : 'int').format(n);
+}
+function efdlKindTag(kind) {
+  const t = EFDL_TXT[currentLang] || EFDL_TXT.en;
+  const obs = kind === 'EUROSTAT', txt = obs ? t.fpObs : kind === 'INTERPOLATED' ? t.fpInt : t.fpEst;
+  return `<span class="efdl-fleet-tag ${obs || kind === 'INTERPOLATED' ? 'efdl-fleet-tag--obs' : 'efdl-fleet-tag--est'}">${escTxt(txt)}</span>`;
+}
+// Slajd 8, třetí dlaždice místo „Park / Palivo“ (Jan 13:04): BEV na silnicích pro polohu jezdce
+function efdlFleetTile(code, c) {
+  const lab = el('cLabPark'), val = el('cValPark'), t = EFDL_TXT[currentLang] || EFDL_TXT.en;
+  if (!val) return;
+  if (lab) lab.dataset.v11 ??= lab.textContent;   // původní popisek „Park / Palivo 2030“
+  if (!EFDL.ok || EFDL.v11 || !t.fpRoad || !Object.keys(EFDL_PROJ).length) {   // v1.1 nebo bez modelu parku
+    if (lab) lab.textContent = lab.dataset.v11;
+    val.textContent = `${fmt(c.fleet30)} / ${c.fuel30 > 0 ? '+' : ''}${fmt(c.fuel30)}`;
+    return;
+  }
+  // audit ChatGPT r7: popisek, hodnota a původ vždy ze stejného řádku; chybí-li řádek, „n/a“ (ne stará hodnota)
+  const r = efdlProj(code, mapTimeIdx), units = efdlNum(r?.units), share = efdlNum(r?.share_pct);
+  if (lab) lab.textContent = `${t.fpRoad} · ${showPeriod(mapTimeIdx)}`;
+  val.innerHTML = units === null || share === null ? escTxt(t.uNa || '—')
+    : `${escTxt(efdlUnits(units))}<div class="efdl-fleet-sub">${fmt(share)} ${escTxt(t.fpPark)} ${efdlKindTag(r.kind)}</div>`;
+}
+// Slajd 11: jezdec času nad tabulkou trhů; karty v1.1 zůstávají beze změny (Janův předpoklad musí být vidět)
+function stopPlayS11() { if (s11PlayTimer) { clearInterval(s11PlayTimer); s11PlayTimer = null; } }
+function onS11TimeSlide(v) { stopPlayS11(); s11TimeIdx = parseInt(v, 10); efdlRenderFleet(); }
+function togglePlayS11() {
+  if (s11PlayTimer) { stopPlayS11(); efdlRenderFleet(); return; }
+  if (s11TimeIdx >= EV_DB.periods.length - 1) s11TimeIdx = 0;
+  s11PlayTimer = setInterval(() => {
+    if (s11TimeIdx >= EV_DB.periods.length - 1) { clearInterval(s11PlayTimer); s11PlayTimer = null; }
+    else s11TimeIdx++;
+    efdlRenderFleet();
+  }, 260);
+  efdlRenderFleet();
+}
+function efdlRenderFleetProj(slide, t) {
+  if (s11TimeIdx < 0) s11TimeIdx = Math.max(0, EV_DB.periods.indexOf('2025Q4'));
+  const idx = s11TimeIdx, eu = efdlProj('EU', idx);
+  const codes = ['EU', ...Object.keys(EV_DB.countries).filter(c => c !== 'EU')];
+  const items = codes.map(code => ({ code, r: efdlProj(code, idx), f30: EV_DB.countries[code]?.fleet30 }))
+    .filter(x => x.r).sort((a, b) => (b.code === 'EU') - (a.code === 'EU') || Number(b.r.share_pct) - Number(a.r.share_pct));
+  const max = Math.max(...items.map(x => Math.max(Number(x.r.share_pct), x.f30 || 0)), 1);
+  const rows = items.map(({ code, r, f30 }) =>
+    efdlFleetRow(code, efdlUnits(r.units), Number(r.share_pct), f30, max, t.uNa, ' class="efdl-col-v11"')).join('');
+  const euTxt = eu ? `<strong>${escTxt(t.fpEu)}:</strong> ${escTxt(efdlUnits(eu.units, true))} BEV · ${fmt(Number(eu.share_pct))} ${escTxt(t.fpPark)} ${efdlKindTag(eu.kind)}` : '';
+  const old = slide.querySelector('#efdlFleetCard');
+  if (old?.dataset.lang === currentLang && old.querySelector('.efdl-s11-bar')) {
+    // Claude 1. 12. 2026: jezdec se nesmí překreslovat během tažení (jinak se „zasekává“), mění se jen čísla
+    old.querySelector('.efdl-s11-period').textContent = showPeriod(idx);
+    old.querySelector('.efdl-s11-eu').innerHTML = euTxt;
+    old.querySelector('tbody').innerHTML = rows;
+    old.querySelector('.play-btn').textContent = s11PlayTimer ? '❚❚' : '▶';
+    const range = old.querySelector('input[type=range]');
+    if (Number(range.value) !== idx) range.value = idx;
+    return;
+  }
+  efdlTableCard(slide, 'efdlFleetCard', escTxt(t.fpT), [...th(t.fM, t.fpU, t.fpS), `<th class="efdl-col-v11">${t.f30}</th>`], rows, t.fpNote,
+    `<div class="efdl-s11-bar"><button type="button" class="play-btn" aria-label="Play" onclick="togglePlayS11()">${s11PlayTimer ? '❚❚' : '▶'}</button>
+      <span class="efdl-s11-period">${escTxt(showPeriod(idx))}</span>
+      <input type="range" aria-label="${escTxt(t.fpT)}" min="0" max="${EV_DB.periods.length - 1}" value="${idx}" oninput="onS11TimeSlide(this.value)">
+      <span class="efdl-s11-eu">${euTxt}</span></div>`);
+}
+// Kap. 11 (Claude): poslední rok podílu BEV ve vozovém parku pro každý trh; EUR31 = Evropa (31) jako EU v EV_DB
+function efdlFleetLatest(rows) {
+  const best = {};
+  for (const r of rows) {
+    if (r.powertrain !== 'BEV' || r.country_code === 'EU') continue;  // EU = EU27, v kapitole se nepoužívá
+    const code = r.country_code === 'EUR31' ? 'EU' : r.country_code === 'CH_LI' ? 'CH' : r.country_code;
+    if (!EV_DB.countries[code]) continue;
+    const v = Number(r.share_pct);
+    if (!Number.isFinite(v)) continue;
+    if (!best[code] || r.year > best[code].year) best[code] = { code, year: r.year, v };
+  }
+  return Object.values(best).sort((a, b) => (b.code === 'EU') - (a.code === 'EU') || b.v - a.v);
+}
+function efdlRenderFleet() {
+  const slide = slideEl('fleet');
+  if (!slide || !EFDL.ok) return;
+  const t = EFDL_TXT[currentLang] || EFDL_TXT.en;
+  if (Object.keys(EFDL_PROJ).length && t.fpT) { efdlRenderFleetProj(slide, t); return; }
+  if (!EFDL_FLEET.length) return;
+  const max = Math.max(...EFDL_FLEET.map(e => Math.max(e.v, EV_DB.countries[e.code]?.fleet30 || 0)), 1);
+  const rows = EFDL_FLEET.map(e => efdlFleetRow(e.code, e.year, e.v, EV_DB.countries[e.code]?.fleet30, max, t.uNa)).join('');
+  efdlTableCard(slide, 'efdlFleetCard', t.fT, th(t.fM, t.fY, t.fB, t.f30), rows, t.fNote);
+}
+function escTxt(v) { return String(v).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]); }
+function renderProvenance() {
+  const box = el('efdlProv');
+  if (!box) return;
+  const t = EFDL_TXT[currentLang] || EFDL_TXT.en || { fb: EFDL_FB[currentLang] || EFDL_FB.en };
+  box.textContent = '';
+  const add = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; e.textContent = text; box.appendChild(e); return e; };
+  if (EFDL.v11) add('span', '', t.v11);
+  else if (EFDL.ok) { add('span', 'efdl-lg', `${t.ok} · ${t.rel} ${EFDL.release}`); add('span', 'efdl-sm', t.okS); }
+  else add('span', '', t.fb);
+  if (EFDL.v11 || EFDL.ok) {
+    const a = add('a', '', '');
+    a.href = efdlToggleUrl(!EFDL.v11);
+    a.append(Object.assign(document.createElement('span'), { className: 'efdl-lg', textContent: EFDL.v11 ? t.toEfdl : t.toV11 }),
+             Object.assign(document.createElement('span'), { className: 'efdl-sm', textContent: EFDL.v11 ? t.toEfdlS : t.toV11S }));
+  }
+  box.classList.toggle('fallback', !EFDL.ok && !EFDL.v11);
+  box.classList.toggle('v11', EFDL.v11);
+}
+
+// Sestaví EV_DB a ANALOG_DATA z veřejných souborů: zmrazený předpoklad v1.1 + parametry trhů.
+function efdlBuild(baselineRows, marketRows, analogRows) {
+  const SCEN = { SLOW: 0, BASE: 1, FAST: 2 };
+  const KEY = { BEV: 'bev', PHEV: 'phev', HEV_COMBINED: 'hev', ICE_COMBINED: 'ice', HYB: 'hyb', ICE: 'ice' };
+  const cols = EV_DB.periods.map(p => /Q/.test(p) ? p.replace('Q', '-Q') : p);
+  for (const m of marketRows) {
+    const code = m.country_code === 'EUR31' ? 'EU' : m.country_code;
+    EV_DB.countries[code] = {
+      code, name: code, note: '', group: m.group,
+      b26: Number(m.bev_2026_ytd_pct),
+      fleet30: Number(m.fleet_bev_2030_pct), fuel30: Number(m.fuel_change_2030_pct), used_k: Number(m.used_net_import_k),
+      scenarios: [0, 1, 2].map(() => ({ acea: {}, logic: {} }))
+    };
+    if (m.t20_year_v1_1 && code !== 'EU') ANALOG_DATA.push({ code, t0: Number(m.t20_year_v1_1), pts: [] });
+  }
+  for (const r of analogRows) ANALOG_DATA.find(a => a.code === r.country_code)?.pts.push([Number(r.years_from_t20), Number(r.bev_share_pct)]);
+  for (const r of baselineRows) {
+    const c = EV_DB.countries[r.country_code === 'EUR31' ? 'EU' : r.country_code];
+    if (!c) continue;
+    c.scenarios[SCEN[r.scenario]][r.classification.toLowerCase()][KEY[r.powertrain]] = cols.map(p => Number(r[p]));
+  }
+  for (const c of Object.values(EV_DB.countries)) {
+    const s = c.scenarios[1].logic.bev;
+    if (!s) throw new Error('chybí předpoklad v1.1 pro ' + c.code);
+    V11_B26[c.code] = c.b26;
+  }
+}
+
+// ===== Slajd 2: podíl MHEV a členění pohonů (Gemini 1. 12. 2026, napojil Claude). Čísla jen ze souborů EFDL:
+// foc_mhev_share_by_market.csv (podíl MHEV po trzích) a foc_powertrain_split_ytd.csv (ACEA vs. logika FOC, EUR31). =====
+let MHEV = {}, SPLIT = {};       // MHEV: kód trhu → řádek; SPLIT: 'ACEA.BEV' → podíl, period → období
+const MHEV_TOP = 5;              // tabulka: největší trhy podle váhy, zbytek souhrnně
+const MHEV_RE = /\{\{(mhev|split|band20)\.([A-Za-z0-9_]+)(?:\.([A-Za-z_]+))?\}\}/g;
+const BAND20 = { limit: 20, n: 3 };   // slajd 4 (Jan 1. 12. 2026): 3 trhy nejblíž pod a 3 nejblíž nad 20 % BEV, poslední průměr 5 měsíců
+function band20(field, lang) {
+  // jen trhy se společným posledním obdobím (audit r3): pořadí kolem hranice za jeden měsíc
+  const all = Object.entries(T5_LAST).filter(([c]) => c !== 'EU');
+  const last = all.reduce((p, r) => (r[1][0] > p ? r[1][0] : p), '');
+  const rows = all.filter(r => r[1][0] === last);
+  if (!rows.length) return '';
+  if (field === 'period') {
+    const [y, m] = last.split('-').map(Number);
+    return new Intl.DateTimeFormat({ cs: 'cs-CZ', en: 'en-GB', de: 'de-DE', pl: 'pl-PL' }[lang] || 'en-GB', { month: 'long', year: 'numeric' }).format(new Date(y, m - 1, 15));
+  }
+  const item = ([c, [, v]]) => `${((COUNTRY_I18N[c] || {}).name || {})[lang] || c} (${mhevPct(v, lang)})`;
+  const v = r => r[1][1];
+  if (field === 'below') return rows.filter(r => v(r) < BAND20.limit).sort((a, b) => v(b) - v(a)).slice(0, BAND20.n).map(item).join(', ') || '–';
+  if (field === 'above') return rows.filter(r => v(r) >= BAND20.limit).sort((a, b) => v(a) - v(b)).slice(0, BAND20.n).map(item).join(', ') || '–';
+  return '';
+}
+function mhevNum(v, lang) {
+  const n = Number(v);
+  if (v === '' || v == null || !Number.isFinite(n)) return '';
+  return numFmt('pct', lang).format(n);
+}
+function mhevPct(v, lang) { const n = mhevNum(v, lang); return n && pctSign(n, lang); }
+// Kumulace '2026-10' → „I–X 2026“ (cs, pl), „Jan–Oct 2026“ (en), „Jan.–Okt. 2026“ (de)
+function mhevPeriod(p, lang) {
+  const m = /^(\d{4})-(\d{2})$/.exec(p || '');
+  if (!m) return '';
+  const i = Number(m[2]) - 1, y = m[1];
+  const names = { en: 'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec', de: 'Jan. Feb. März Apr. Mai Juni Juli Aug. Sep. Okt. Nov. Dez.' }[lang];
+  const list = (names || 'I II III IV V VI VII VIII IX X XI XII').split(' ');
+  return (i ? list[0] + '–' : '') + list[i] + ' ' + y;
+}
+function mhevTable(lang) {
+  const t = (UI_STRINGS[lang] || {}).mhev || {};
+  const w = r => Number(r.hybrid_weight_pct) || 0;
+  const all = Object.values(MHEV).filter(r => r.country_code !== 'EUR31').sort((a, b) => w(b) - w(a));
+  const rest = all.slice(MHEV_TOP).filter(w), rw = rest.reduce((s, r) => s + w(r), 0);
+  const rows = all.slice(0, MHEV_TOP).map(r => [((COUNTRY_I18N[r.country_code] || {}).name || {})[lang] || r.country_code, r.mhev_share_pct, r.hybrid_weight_pct, '']);
+  if (rw) rows.push([t.others || '', rest.reduce((s, r) => s + w(r) * Number(r.mhev_share_pct), 0) / rw, rw, '']);
+  if (MHEV.EUR31) rows.push([t.europe || 'EUR31', MHEV.EUR31.mhev_share_pct, MHEV.EUR31.hybrid_weight_pct, 'mhev-sum']);
+  const body = rows.map(([name, share, weight, cls]) => `<tr class="${cls}"><td>${escTxt(name)}</td><td class="num">${mhevPct(share, lang)}</td>`
+    + `<td class="num mhev-col-w">${mhevPct(weight, lang)}</td>`
+    + `<td class="mhev-bar-cell"><div class="mhev-bar-track"><div class="mhev-bar-fill" style="width:${Math.max(0, Math.min(100, Number(share) || 0))}%"></div></div></td></tr>`).join('');
+  return `<div class="mhev-table-wrap"><table class="mhev-table"><thead><tr><th>${escTxt(t.market || '')}</th><th class="num">${escTxt(t.share || '')}</th>`
+    + `<th class="num mhev-col-w">${escTxt(t.weight || '')}</th><th class="mhev-bar-cell"></th></tr></thead><tbody>${body}</tbody></table></div>`;
+}
+function mhevApply(html, lang) {
+  return html.replace(MHEV_RE, (m, kind, code, field) => {
+    if (kind === 'band20') return band20(code, lang) || m;
+    if (kind === 'split') return code === 'period' ? (mhevPeriod(SPLIT.period, lang) || m) : (mhevNum(SPLIT[code + '.' + field], lang) || m);
+    if (code === 'table') return Object.keys(MHEV).length ? mhevTable(lang) : m;
+    const r = MHEV[code];
+    if (!r) return m;
+    const v = { share: mhevNum(r.mhev_share_pct, lang), low: mhevNum(r.low_pct, lang), high: mhevNum(r.high_pct, lang),
+      weight: mhevNum(r.hybrid_weight_pct, lang), period: mhevPeriod(r.reference_period, lang) }[field];
+    return v || m;
+  });
+}
+// Slajd 2 se zástupnými značkami: s daty doplnit čísla; bez dat (nebo když značka nejde doplnit) vrátit text v1.1.
+function mhevSlides(sealed) {
+  const hasMarks = s => typeof s === 'string' && /\{\{(mhev|split|band20)\./.test(s);
+  let left = 0;
+  for (const lang of Object.keys(SLIDES_HTML)) {
+    const parts = SLIDES_HTML[lang].split(/(?=<section)/);
+    const deep = ALL_DEEP_DIVES[lang] || [];
+    parts.forEach((sec, i) => { if (hasMarks(sec)) parts[i] = mhevApply(sec, lang); });
+    deep.forEach((d, i) => { if (hasMarks(d)) deep[i] = mhevApply(d, lang); });
+    const sealedParts = sealed && sealed.slides && sealed.slides[lang] ? sealed.slides[lang].split(/(?=<section)/) : null;
+    // záloha v1.1 podle názvu slajdu (zapečetěné texty názvy nemají → pevné pořadí SLIDE_IDS)
+    const idOf = (sec, i) => (/data-slide="([^"]+)"/.exec(sec) || [])[1] || SLIDE_IDS[i];
+    parts.forEach((sec, i) => { const k = SLIDE_IDS.indexOf(idOf(sec, i)); if (hasMarks(sec) && sealedParts && sealedParts[k]) parts[i] = sealedParts[k]; });
+    deep.forEach((d, i) => { if (hasMarks(d) && sealed && sealed.deep && sealed.deep[lang]) deep[i] = sealed.deep[lang][i]; });
+    SLIDES_HTML[lang] = parts.join('');
+    left += parts.filter(hasMarks).length + deep.filter(hasMarks).length;
+  }
+  return left;   // počet sekcí, kde zůstala nevyřešená značka
+}
+
+function efdlTexts(t) {
+  if (!t || t.format !== 'foc_texts' || !t.slides || !t.ui) throw new Error('foc_texts: neplatný soubor');
+  if (!EFDL.v11 && (t.version || 1) < TEXTS_VERSION) throw new Error('foc_texts_version');
+  SLIDES_HTML = t.slides; ALL_DEEP_DIVES = t.deep || {}; UI_STRINGS = t.ui; COUNTRY_I18N = t.countries || {};
+  if (t.efdl) EFDL_TXT = t.efdl;
+  SUPPORT = t.support || {};
+}
+// Slajd 15 (Jan 1. 12. 2026): dobrovolný příspěvek přes PayPal.Me; bez vyplněného odkazu zůstane blok skrytý
+let SUPPORT = {};
+function focSupport() {
+  const box = el('focSupport'), me = SUPPORT.paypal_me || '';
+  if (!box || !/^[A-Za-z0-9]{1,20}$/.test(me)) return;
+  box.querySelectorAll('a[data-amount]').forEach(a => { a.href = `https://paypal.me/${me}${a.dataset.amount ? '/' + a.dataset.amount + 'EUR' : ''}`; });
+  box.hidden = false;
+}
+
+async function bootV2() {
+  EFDL.v11 = new URLSearchParams(location.search).has('v11');
+  try {
+    // ?v11: rovnou zapečetěné texty z podzimu 2026 (stejné jako publikovaná v1.1); manifest jen doplňkově (audit r3 P1)
+    const [base, markets, analog, map, texts, man, wf] = await Promise.all([
+      efdlFetch('foc_baseline_v1_1.csv'), efdlFetch('foc_baseline_v1_1_markets.csv'),
+      efdlFetch('foc_baseline_v1_1_analog.csv'), efdlFetch('foc_map_europe.json'),
+      efdlFetch(EFDL.v11 ? 'foc_texts_v1_1_podzim2026.json' : 'foc_texts.json'),
+      efdlFetch('export_manifest.json').catch(() => '{}'),
+      efdlFetch('foc_waterfall_v1_1.csv').then(efdlCsv, e => (console.warn('[EFDL] vodopád:', e), []))
+    ]);
+    WATERFALL = wf;
+    efdlTexts(JSON.parse(texts));
+    // ?v11: popisky lišty původu (klíč efdl) jen z aktuálních textů, když jsou dostupné
+    if (EFDL.v11) try { EFDL_TXT = JSON.parse(await efdlFetch('foc_texts.json')).efdl || {}; } catch (e) {}
+    Object.assign(EUROPE, JSON.parse(map));
+    efdlBuild(efdlCsv(base), efdlCsv(markets), efdlCsv(analog));
+    try { EFDL.release = JSON.parse(man).release || ''; } catch (e) {}
+    if (!EFDL.v11) {
+      // povinné soubory selžou celé, volitelné (částečný export) vrátí prázdný seznam; vše souběžně (audit r7, bod 10)
+      const opt = name => efdlFetch(name).then(efdlCsv, e => (console.warn('[EFDL]', name, e), []));
+      const [seriesTxt, thrTxt, t5, ytd, used, proj, fleet, mhev, split, eur31, weights, policy, uIdx, uBal, uFlows, uHicp, uUv] = await Promise.all([
+        efdlFetch('foc_public_series.csv'), efdlFetch('foc_thresholds.csv'),
+        ...['market_bev_t5', 'market_bev_ytd', 'used_import_shares', 'fleet_projection', 'fleet_shares',
+          'mhev_share_by_market', 'powertrain_split_ytd', 'eur31_monthly_public', 'market_weights', 'policy_events',
+          'used_trade_index', 'used_trade_balance', 'used_trade_flows', 'used_price_index', 'used_unit_value'].map(n => opt(`foc_${n}.csv`))]);
+      const series = efdlCsv(seriesTxt), thr = efdlCsv(thrTxt);
+      efdlOverlay(series, thr, t5, ytd);
+      YTD_ROWS = ytd;
+      dynIngest(series, thr, eur31, weights, policy, uIdx, uBal, uFlows, uHicp, uUv);
+      EFDL.ok = true;
+      EFDL_USED = efdlUsedLatest(used);
+      for (const r of proj) EFDL_PROJ[`${r.country_code}|${r.scenario}|${r.period}|${r.powertrain}`] = r;
+      EFDL_FLEET = efdlFleetLatest(fleet);
+      for (const r of mhev) MHEV[r.country_code] = r;
+      for (const r of split) {
+        (SPLITM[r.country_code] ??= { period: r.reference_period })[r.classification + '.' + r.powertrain] = r.share_pct;
+        if (r.country_code === 'EUR31') { SPLIT[r.classification + '.' + r.powertrain] = r.share_pct; SPLIT.period = r.reference_period; }
+      }
+      let sealed = null;
+      // nejdřív doplnit čísla; kde zůstane nevyřešená značka (i částečný export), vrátit sekci v1.1 (audit r3 P1)
+      if (mhevSlides(null)) try { sealed = JSON.parse(await efdlFetch('foc_texts_v1_1_podzim2026.json')); } catch (e) {}
+      if (sealed) mhevSlides(sealed);
+    }
+  } catch (e) {
+    EFDL.error = String(e && e.message || e);
+    console.warn('[EFDL] data nenačtena:', EFDL.error);
+    EFDL.v11 = false;
+    currentLang = (typeof detectInitialLang === 'function' && detectInitialLang()) || 'cs';
+    renderProvenance();
+    const deck = el('deck');
+    const fb = EFDL.error === 'foc_texts_version' ? EFDL_FB_VER : EFDL_FB;
+    if (deck) deck.innerHTML = `<div class="card" style="margin:24px 16px;">${escTxt(fb[currentLang] || fb.en)}</div>`;
+    return;
+  }
+  window.EFDL_STATUS = EFDL;
+  const origSetLang = setLang;
+  setLang = function (lang, persist) { origSetLang(lang, persist); efdlFillNumbers(); renderProvenance(); };
+  init();
+}
+
+// ===== FOC v2.1 (Claude, 3. 12. 2026): dynamické slajdy schválené Janem 3. 12. 2026 =====
+// Slajd 1 sázka + živé karty, 2 přesun MHEV, 3 jezdec s milníky, 4 pravidlo 20 % (Janův návrh v2), 6 tři zásahy,
+// 7 toky ojetin (pilot Comext), 9 bubliny v pohybu. Žádná čísla v kódu: vše z exportu EFDL, texty z foc_texts.json (ui.<jazyk>.dyn).
+// Ovládání jen ťuknutím (tlačítka, menu, jezdce), bez najetí myší; prefers-reduced-motion vypne animace a přehrávání.
+const DYN = { s1: 1, s1Card: 'logic', s1Dk: 'DK', s1List: false, s2: 'EU', s2Moved: false, s2All: false, s3: 'EU', s3Met: 'logic', s3Scen: 1, s3Idx: ANCHOR, s3Cmp: false,
+  s4: 'EU', s6: { DE: 3, NL: 3, IT: 1 }, s6Cur: 'DE', s7Step: 1, s7Year: 0, s9Scen: 1, s9Idx: ANCHOR, s9Sel: 'CZ', s9Timer: null };
+const MON = {}, EU31M = [], T20 = {}, T50 = {}, WEIGHT = {}, POLICY = [], USED = { idx: [], bal: [], flows: [], hicp: {}, uv: [] };
+let T5S = {};
+// Pravidlo 20 % (Jan, slajd 4): z 20 % na 80 % za 5 / 6,9 / 10 let (rychlý / základní / pomalý); parametry pravidla, ne data
+const RULE20 = { fast: 5, base: 6.9, slow: 10 };
+const MID = [35, 50];   // prázdný střed: 35 % a 50 % včetně do středu
+const LOC = { cs: 'cs-CZ', en: 'en-GB', de: 'de-DE', pl: 'pl-PL' };
+const dT = () => (UI_STRINGS[currentLang] || {}).dyn || {};
+const tpl = (s, o) => String(s ?? '').replace(/\{(\w+)\}/g, (m, k) => (o[k] ?? m));
+const pp = v => (Number.isFinite(v) ? fmt(v) : '–');
+const pb = v => (v > 0 ? '+' : v < 0 ? '−' : '±') + numFmt('pct').format(Math.abs(v)) + ' ' + (dT().pb || 'pp');
+const RM = () => window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+const mAdd = (p, k) => { const [y, m] = p.split('-').map(Number), n = y * 12 + m - 1 + k; return `${Math.floor(n / 12)}-${String(n % 12 + 1).padStart(2, '0')}`; };
+const mNum = p => { const [y, m] = p.split('-').map(Number); return y + (m - 1) / 12; };
+const monLong = p => { const [y, m] = p.split('-').map(Number); return new Intl.DateTimeFormat(LOC[currentLang], { month: 'long', year: 'numeric' }).format(new Date(y, m - 1, 15)); };
+const monShort = p => `${Number(p.slice(5))}/${p.slice(0, 4)}`;
+const mkName = c => (c === 'EU' ? dT().europe : cName(c));
+const markets = () => Object.keys(EV_DB.countries).filter(c => c !== 'EU').sort((a, b) => cName(a).localeCompare(cName(b), currentLang));
+const opts = (list, cur) => list.map(c => `<option value="${c}"${c === cur ? ' selected' : ''}>${escTxt(mkName(c))}</option>`).join('');
+const bev = (c, s, i) => EV_DB.countries[c].scenarios[s].logic.bev[i];
+const tagOf = idx => (idx <= ANCHOR ? dT().real : dT().v11);
+const zone = v => (v < MID[0] ? 0 : v <= MID[1] ? 1 : 2);
+const ZCOL = ['#fb7185', '#fbbf24', '#34d399'];
+function fill(id, html) { const e = el(id); if (e) e.innerHTML = html; return e; }
+
+// Načtení nových souborů (volá bootV2); chybějící volitelný soubor jen vypne příslušnou část slajdu
+function dynIngest(series, thr, eur31, weights, policy, uIdx, uBal, uFlows, uHicp, uUv) {
+  for (const r of series) {
+    if (r.classification !== 'ACEA' || r.powertrain !== 'BEV' || r.share_pct === '' || r.scenario || !/^(HISTORICAL_ANCHOR|NEW_OBSERVED)$/.test(r.data_status) || !/^\d{4}-\d{2}$/.test(r.period)) continue;
+    (MON[r.country_code] ??= {})[r.period] = Number(r.share_pct);
+  }
+  for (const r of thr) if (r.status === 'REACHED' && r.sustained_crossing) (r.threshold_pct === '20' ? T20 : r.threshold_pct === '50' ? T50 : {})[r.country_code === 'EUR31' ? 'EU' : r.country_code] = r.sustained_crossing;
+  for (const r of eur31) if (r.share_month_pct !== '') EU31M.push({ p: r.period, v: Number(r.share_month_pct), est: r.estimate_flag === 'true' });
+  for (const r of weights) if (!WEIGHT[r.country_code] || r.year > WEIGHT[r.country_code].year) WEIGHT[r.country_code] = { year: r.year, w: Number(r.weight_pct), size: r.market_size || '' };
+  POLICY.push(...policy);
+  USED.idx = uIdx; USED.bal = uBal; USED.flows = uFlows; USED.uv = uUv;
+  for (const r of uHicp) (USED.hicp[r.country_code] ??= []).push([r.period, Number(r.hicp_2025_100)]);
+}
+// Hlubší kontext: dynamické tabulky {{dyn.*}} se doplní při otevření (slajd 6 události, slajd 9 doba ve středu)
+// zástupné značky v textech „Chcete vědět víc?“: vše se počítá z exportu, v textech nejsou čísla
+const DEEP_TOKENS = { events: () => dynEventsTable(), dwell: () => dynDwellTable(), ms: () => dynDeep3(), gap: () => dynGap3(), zero: () => dynZero(),
+  dkno: () => dynDkNo(), map9: () => dynMap9(), mid30: () => dynMid30(), cz30: () => pp(bev('CZ', 1, TARGET)), czNow: () => `${showPeriod(ANCHOR)}: ${pp(bev('CZ', 1, ANCHOR))}`,
+  pl30: () => pp(bev('PL', 1, TARGET)), nl30: () => pp(bev('NL', 1, TARGET)) };
+function dynDeep(html) {
+  return String(html || '').replace(/\{\{dyn\.(\w+)\}\}/g, (m, k) => { try { return DEEP_TOKENS[k] ? DEEP_TOKENS[k]() : ''; } catch (e) { console.warn('[dyn]', k, e); return ''; } });
+}
+// slajd 3, detail: milníky Evropy (základní scénář) ze spojené řady skutečnost + v1.1
+function dynDeep3() {
+  const D = dT(), c = EV_DB.countries.EU, d = c.scenarios[1], L = d.logic, i35 = EV_DB.periods.indexOf('2035'), i40 = EV_DB.periods.indexOf('2040');
+  const li = [tpl(D.d3Hist, { p0: showPeriod(0), p1: showPeriod(ANCHOR), a: pp(L.ice[0]), b: pp(L.ice[ANCHOR]), c: pp(L.hyb[0]), d: pp(L.hyb[ANCHOR]) }),
+    ...dynMilestones(d).filter(([, lab]) => lab !== D.msToday).map(([i, lab]) => `<strong>${escTxt(lab)}:</strong> ${showPeriod(i)} (${i <= ANCHOR ? escTxt(D.msReal) : escTxt(D.v11Short)})`),
+    i35 > 0 && i40 > 0 ? tpl(D.d3Post, { a: pp(L.bev[i35]), b: pp(L.bev[i40]) }) : ''];
+  return `<ul>${li.filter(Boolean).map(t => `<li>${t}</li>`).join('')}</ul>`;
+}
+// slajd 3, detail (návrh 4): ICE podle ACEA vs FOC v čase, mezera = MHEV
+function dynGap3() {
+  const D = dT(), d = EV_DB.countries.EU.scenarios[1], N = EV_DB.periods.length, W = 640, H = 220, L = 34, R = 10, T = 12, B = 22;
+  const X = i => L + timeRatio(i) * (W - L - R), Y = v => T + (H - T - B) * (1 - v / 100), line = a => a.map((v, i) => `${X(i).toFixed(1)},${Y(v).toFixed(1)}`).join(' ');
+  const band = `${line(d.logic.ice)} ${d.acea.ice.map((v, i) => `${X(i).toFixed(1)},${Y(v).toFixed(1)}`).reverse().join(' ')}`;
+  let g = [0, 50, 100].map(v => `<line x1="${L}" x2="${W - R}" y1="${Y(v)}" y2="${Y(v)}" stroke="#334155"/><text x="${L - 4}" y="${Y(v) + 4}" fill="#94a3b8" font-size="10" text-anchor="end">${v}</text>`).join('');
+  g += `<polygon points="${band}" fill="#fb923c" opacity=".35"/><polyline points="${line(d.logic.ice)}" fill="none" stroke="#f59e0b" stroke-width="2.5"/><polyline points="${line(d.acea.ice)}" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="5,4"/>`;
+  g += efdlCutLine(X(ANCHOR), T, H - T - B, false);
+  ['2020Q1', '2030Q1', '2040', '2050'].forEach(p => { const i = EV_DB.periods.indexOf(p); if (i >= 0) g += `<text x="${X(i)}" y="${H - 6}" fill="#94a3b8" font-size="10" text-anchor="middle">${p.slice(0, 4)}</text>`; });
+  const t = TARGET;
+  return `<svg class="dyn-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="${escTxt(D.gapT)}">${g}</svg>
+    <p class="dyn-muted">${tpl(D.gapNote, { p: showPeriod(t), f: pp(d.logic.ice[t]), a: pp(d.acea.ice[t]), g: pb(d.logic.ice[t] - d.acea.ice[t]) })}</p>`;
+}
+// slajd 6, detail (návrh 2): měsíc nula, konce podpory na společné ose, index 100 = průměr 6 měsíců před (bez posledního)
+function dynZero() {
+  const D = dT(), cases = POLICY.filter(e => e.event_kind === 'end' && e.buyer_scope !== 'company');
+  if (!cases.length) return '';
+  const cols = ['#22d3ee', '#fb923c', '#a78bfa', '#4ade80'], W = 640, H = 240, L = 36, R = 10, T = 12, B = 24, X = k => L + (k + 6) / 24 * (W - L - R);
+  const rows = cases.map(e => { const d = e.event_date, first = d.endsWith('-01') ? d.slice(0, 7) : mAdd(d.slice(0, 7), 1), r = dynReturn(e.country_code, first), m = MON[e.country_code] || {};
+    if (!r) return null; const pts = []; for (let k = -6; k <= 18; k++) { const v = m[mAdd(first, k)]; if (Number.isFinite(v)) pts.push([k, v / r.base * 100]); }
+    const low = pts.filter(q => q[0] >= 0).reduce((a, q) => (q[1] < a[1] ? q : a), [0, 1e9]); return { e, first, r, pts, low }; }).filter(Boolean);
+  const vmax = Math.max(160, ...rows.flatMap(r => r.pts.map(q => q[1]))), Y = v => T + (H - T - B) * (1 - v / vmax);
+  let g = [0, 50, 100, 150].filter(v => v <= vmax).map(v => `<line x1="${L}" x2="${W - R}" y1="${Y(v)}" y2="${Y(v)}" stroke="${v === 100 ? '#cbd5e1' : '#334155'}" ${v === 100 ? 'stroke-dasharray="4,3"' : ''}/><text x="${L - 4}" y="${Y(v) + 4}" fill="#94a3b8" font-size="10" text-anchor="end">${v}</text>`).join('');
+  g += `<line x1="${X(0)}" x2="${X(0)}" y1="${T}" y2="${H - B}" stroke="#fbbf24" stroke-dasharray="4,3"/>`;
+  [-6, 0, 6, 12, 18].forEach(k => { g += `<text x="${X(k)}" y="${H - 6}" fill="#94a3b8" font-size="10" text-anchor="middle">${k > 0 ? '+' : ''}${k}</text>`; });
+  rows.forEach((r, i) => { g += `<polyline points="${r.pts.map(([k, v]) => `${X(k).toFixed(1)},${Y(v).toFixed(1)}`).join(' ')}" fill="none" stroke="${cols[i % 4]}" stroke-width="2.2"/>`; });
+  const legend = rows.map((r, i) => `<span style="color:${cols[i % 4]};font-weight:700;margin-right:12px">● ${escTxt(cName(r.e.country_code))} ${monShort(r.first)}</span>`).join('');
+  const table = `<div class="table-wrap"><table><thead><tr><th>${escTxt(D.market)}</th><th>${escTxt(D.zeroM)}</th><th>${escTxt(D.zeroLow)}</th><th>${escTxt(D.zeroBack)}</th></tr></thead><tbody>${rows.map(r =>
+    `<tr><td>${escTxt(cName(r.e.country_code))}</td><td>${monShort(r.first)}</td><td>${Math.round(r.low[1])} (+${r.low[0]})</td><td>${r.r.n} (${monShort(r.r.p)})</td></tr>`).join('')}</tbody></table></div>`;
+  return `<h4>${escTxt(D.zeroT)}</h4><svg class="dyn-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="${escTxt(D.zeroT)}">${g}</svg><p class="dyn-muted">${legend}</p><p class="dyn-muted">${escTxt(D.zeroNote)}</p>${table}`;
+}
+// slajd 7, detail (návrh 3): zkouška DK / NO
+function dynDkNo() {
+  const D = dT(), dk = USED.idx.filter(r => r.region === 'DK_EXPORT'), no = USED.idx.filter(r => r.region === 'NO_TO_EU');
+  if (!dk.length) return '';
+  const y0 = dk[0].year, row = (lab, a) => `<tr><td>${escTxt(lab)}</td>${a.map(r => `<td>${r.index_2017_100}</td>`).join('')}</tr>`;
+  return `<h4>${escTxt(D.dkT)}</h4><p>${tpl(D.dkText, { dk: T50.DK ? monShort(T50.DK) : '–' })}</p>
+    <div class="table-wrap"><table><thead><tr><th>${escTxt(tpl(D.flowT, { y0 }))}</th>${dk.map(r => `<th>${r.year}</th>`).join('')}</tr></thead><tbody>${row(D.dkRow, dk)}${no.length ? row(D.noRow, no) : ''}</tbody></table></div>
+    <p class="dyn-muted">${escTxt(D.noText)}</p>`;
+}
+// slajd 9, detail: mapa pásem dnes a ve 4Q 2030 (základní scénář)
+function dynMap9() {
+  const D = dT(), geo = EUROPE.geo || [], one = (i, lab) => `<div><div class="card-title">${escTxt(lab)}</div><svg class="dyn-svg" viewBox="0 0 650 560" role="img" aria-label="${escTxt(lab)}">
+    ${(EUROPE.bg || []).map(d => `<path d="${d}" class="geo-background"/>`).join('')}
+    ${geo.map(g => { const v = EV_DB.countries[g.code] ? bev(g.code, 1, i) : null; return `<path d="${g.d}" fill="${v == null ? '#1c2a40' : ZCOL[zone(v)]}" stroke="#0c1626" stroke-width="1"><title>${escTxt(cName(g.code))}${v != null ? ' ' + pp(v) : ''}</title></path>`; }).join('')}</svg></div>`;
+  return `<h4>${escTxt(D.map9T)}</h4><div class="grid-2">${one(ANCHOR, `${showPeriod(ANCHOR)} · ${D.real}`)}${one(TARGET, `${showPeriod(TARGET)} · ${D.v11Short} · ${D.scen[1]}`)}</div>`;
+}
+function dynMid30() {
+  const D = dT(), v = markets().map(c => bev(c, 1, TARGET)), hi = v.filter(x => x > 50), lo = v.filter(x => x < 35);
+  return tpl(D.mid30, { mid: v.length - hi.length - lo.length, hi: hi.length, lo: lo.length, hiMin: pp(Math.min(...hi)), loMax: pp(Math.max(...lo)) });
+}
+
+// ---------- SLAJD 1: sázka + živé karty ----------
+function dynIntro() {
+  const D = dT(), box = el('d1Bet');
+  if (!box || !EU31M.length) return;
+  const last = EU31M[EU31M.length - 1], ago = EU31M.find(r => r.p === mAdd(last.p, -12));
+  const MAX = 70, X = v => `${Math.min(100, v / MAX * 100).toFixed(2)}%`, v11 = bev('EU', DYN.s1, TARGET);
+  const scen = D.scen.map((s, i) => `<button type="button" class="dyn-btn${i === DYN.s1 ? ' on' : ''}" onclick="DYN.s1=${i};dynIntro()">${escTxt(s)}</button>`).join('');
+  const ticks = [0, 10, 20, 30, 40, 50, 60, 70].map(t => `<span class="d1-lab" style="left:${X(t)};top:22px">${pctSign(t)}</span>`).join('');
+  const old = box.querySelector('.d1-fill');
+  box.innerHTML = `<div class="dyn-row"><div class="card-title" style="margin:0">${escTxt(D.betQ)}</div><div>${scen}</div></div>
+    <div class="d1-track" role="img" aria-label="${escTxt(tpl(D.betAria, { now: pp(last.v), v11: pp(v11) }))}">
+      <div class="d1-fill" style="width:${old ? X(last.v) : 0}"></div>${ticks}
+      ${ago ? `<span class="d1-ago" style="left:${X(ago.v)}"></span><span class="d1-lab d1-agol" style="left:${X(ago.v)};top:-24px">${escTxt(D.yearAgo)} ${pp(ago.v)}</span>` : ''}
+      <span class="d1-bet" style="left:${X(50)}"></span><span class="d1-lab" style="left:${X(50)};top:-44px;color:#fbbf24;font-weight:700">${escTxt(D.bet)} ${pctSign(50)}</span>
+      <span class="d1-now" style="left:${old ? X(last.v) : 0}"></span><span class="d1-lab" style="left:${X(last.v)};top:-26px;color:#fff;font-weight:800;font-size:.95rem">${escTxt(D.today)} ${pp(last.v)}</span>
+      <span class="d1-v11" style="left:${X(v11)}"></span><span class="d1-lab" style="left:${X(v11)};top:36px;color:#c4b5fd;font-weight:700;transform:translateX(${v11 > 45 ? -80 : -50}%)">${escTxt(D.v11Short)} · 4Q 2030: ${pp(v11)}</span>
+    </div>
+    <p class="dyn-muted">${tpl(escTxt(D.betLine), { month: monLong(last.p), now: `<b style="color:#fff">${pp(last.v)}</b>`, delta: ago ? pb(last.v - ago.v) : '–', gap: pb(50 - last.v).replace(/^[+−±]/, ''), est: last.est ? ` (${D.est})` : '' })}</p>`;
+  const go = () => { box.querySelector('.d1-fill').style.width = X(last.v); box.querySelector('.d1-now').style.left = X(last.v); };
+  RM() || old ? go() : requestAnimationFrame(() => requestAnimationFrame(go));
+  dynIntroCards();
+}
+function dynIntroCards() {
+  const D = dT(), c = el('d1Cards');
+  if (!c) return;
+  const S = k => Number(SPLIT[k]);
+  const seg = (list) => list.filter(([, v]) => v > 0).map(([lab, v, col]) => `<span style="width:${v}%;background:${col}">${v >= 7 ? `${lab} ${numFmt('pct').format(v)}` : ''}</span>`).join('');
+  const acea = seg([['ICE', S('ACEA.ICE'), '#f59e0b'], ['HEV', S('ACEA.HEV'), '#94a3b8'], ['', S('ACEA.PHEV'), '#cbd5e1'], ['BEV', S('ACEA.BEV'), '#22d3ee']]);
+  const foc = seg([[D.iceMhev, S('LOGIC.ICE'), '#f59e0b'], ['HEV', S('LOGIC.HYB'), '#94a3b8'], ['BEV', S('LOGIC.BEV'), '#22d3ee']]);
+  const lg = DYN.s1Card === 'logic';
+  // karta 2: trh od trvalého překročení 20 % (průměr 5 měsíců), 10 let
+  const reach = Object.keys(T20).filter(k => k !== 'EU' && T5S[k]);
+  if (!reach.includes(DYN.s1Dk)) DYN.s1Dk = reach[0];
+  const k = DYN.s1Dk, t0 = k ? mNum(T20[k]) : 0, pts = (T5S[k] || []).filter(([t]) => t >= t0 - 1e-6);
+  const W = 300, H = 110, X = y => 6 + y / 10 * (W - 12), Y = v => H - 8 - v / 100 * (H - 22);
+  const lastPt = pts[pts.length - 1] || [t0, 20];
+  const line = pts.map(([t, v]) => `${X(t - t0).toFixed(1)},${Y(v).toFixed(1)}`).join(' ');
+  const c2 = !k ? `<p class="dyn-muted">${escTxt(D.noData)}</p>` : `<svg class="dyn-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="${escTxt(cName(k))}">
+    <rect x="${X(0)}" y="${Y(100)}" width="${X(10) - X(0)}" height="${Y(0) - Y(100)}" fill="rgba(16,185,129,.06)"/>
+    <line x1="${X(0)}" x2="${X(10)}" y1="${Y(80)}" y2="${Y(80)}" stroke="#10b981" stroke-dasharray="4,3"/>
+    <text x="${X(10)}" y="${Y(80) - 4}" fill="#10b981" font-size="10" text-anchor="end">${pctSign(80)}</text>
+    <text x="${X(0) + 2}" y="${Y(80) - 4}" fill="#10b981" font-size="10">${escTxt(D.tenYears)}</text>
+    <polyline points="${line}" fill="none" stroke="#10b981" stroke-width="2.4"/>
+    <circle cx="${X(lastPt[0] - t0)}" cy="${Y(lastPt[1])}" r="3.5" fill="#10b981"/>
+    <text x="${Math.min(X(lastPt[0] - t0) + 6, W - 60)}" y="${Y(lastPt[1]) - 6}" fill="#fff" font-size="11" font-weight="700">${k} ${pp(lastPt[1])}</text></svg>`;
+  // karta 3: 31 trhů ve 4Q 2030 (základní scénář v1.1)
+  const items = markets().map(m => ({ m, v: bev(m, 1, TARGET) })).sort((a, b) => a.v - b.v);
+  const n = [0, 0, 0]; items.forEach(i => n[zone(i.v)]++);
+  const W3 = 300, H3 = 96, X3 = v => 8 + v / 100 * (W3 - 16), lanes = [];
+  const dots = items.map(i => { let l = 0; while (lanes[l] != null && i.v - lanes[l] < 3.2) l++; lanes[l] = i.v;
+    return `<circle cx="${X3(i.v).toFixed(1)}" cy="${62 - l * 9}" r="3.8" fill="${ZCOL[zone(i.v)]}"/>`; }).join('');
+  const c3 = `<svg class="dyn-svg" viewBox="0 0 ${W3} ${H3}" role="img" aria-label="${escTxt(tpl(D.c3Aria, { hi: n[2], mid: n[1], lo: n[0] }))}">
+    <rect x="${X3(MID[0])}" y="8" width="${X3(MID[1]) - X3(MID[0])}" height="62" fill="rgba(244,63,94,.12)"/>${dots}
+    <text x="${(X3(MID[0]) + X3(MID[1])) / 2}" y="82" fill="#fb7185" font-size="10" text-anchor="middle">${tpl(escTxt(D.midCount), { n: n[1] })}</text>
+    ${[0, MID[0], MID[1], 100].map(t => `<text x="${X3(t)}" y="94" fill="#64748b" font-size="9" text-anchor="middle">${t}</text>`).join('')}</svg>`;
+  const list = DYN.s1List ? `<p class="dyn-muted" style="margin-top:6px">${[2, 1, 0].map(z => `<b style="color:${ZCOL[z]}">${escTxt(D.zone[z])}:</b> ${items.filter(i => zone(i.v) === z).reverse().map(i => i.m).join(', ') || '–'}`).join('<br>')}</p>` : '';
+  c.innerHTML = `
+    <div class="card" style="border-top:3px solid var(--amber)"><div class="card-title">${escTxt(D.c1T)}</div>
+      <div class="dyn-big c-amber">${pp(S('LOGIC.ICE'))} ICE</div>
+      <div class="dyn-muted">${tpl(escTxt(D.c1Sub), { period: mhevPeriod(SPLIT.period, currentLang), acea: pp(S('ACEA.ICE')) })}</div>
+      <div class="d1-mini"><div class="d1-cap">ACEA</div><div class="d1-bar${lg ? ' dim' : ''}">${acea}</div>
+      <div class="d1-cap">${escTxt(D.focBar)}</div><div class="d1-bar${lg ? '' : ' dim'}">${foc}</div></div>
+      <div style="margin-top:10px"><button type="button" class="dyn-btn${lg ? '' : ' on'}" onclick="DYN.s1Card='acea';dynIntroCards()">ACEA</button>
+      <button type="button" class="dyn-btn${lg ? ' on' : ''}" onclick="DYN.s1Card='logic';dynIntroCards()">FutureOfCars</button></div></div>
+    <div class="card" style="border-top:3px solid var(--emerald)"><div class="card-title">${escTxt(D.c2T)}</div>
+      <div class="dyn-big c-emerald">${pctSign(20)} → &gt;${pctSign(80)}</div>${c2}
+      <div class="dyn-muted"${k ? '' : ' hidden'}>${k ? tpl(escTxt(D.c2Sub), { t0: monShort(T20[k]) }) : ''} <select class="dyn-sel" aria-label="${escTxt(D.pick)}" onchange="DYN.s1Dk=this.value;dynIntroCards()">${opts(reach.sort((a, b) => cName(a).localeCompare(cName(b), currentLang)), k)}</select></div></div>
+    <div class="card" style="border-top:3px solid var(--rose)"><div class="card-title">${escTxt(D.c3T)}</div>
+      <div class="dyn-big c-rose">${n[2]} vs. ${n[0]}</div>${c3}
+      <div class="dyn-muted">${escTxt(D.c3Sub)} <button type="button" class="dyn-btn" aria-expanded="${DYN.s1List}" onclick="DYN.s1List=!DYN.s1List;dynIntroCards()">${escTxt(DYN.s1List ? D.hide : D.showStates)}</button></div>${list}</div>`;
+}
+
+// ---------- SLAJD 2: přesun bloku MHEV, výběr trhu ----------
+let SPLITM = {};   // trh → {ACEA.BEV, …} z foc_powertrain_split_ytd.csv
+function dynMhev(play) {
+  const D = dT(), box = el('d2Box');
+  if (!box || !SPLITM.EUR31) return;
+  const code = DYN.s2 === 'EU' ? 'EUR31' : DYN.s2, s = SPLITM[code] || SPLITM.EUR31, g = k => Number(s[k]) || 0;
+  const ice = g('ACEA.ICE'), mhev = g('LOGIC.MHEV'), fhev = Math.max(0, g('ACEA.HEV') - mhev), phev = g('ACEA.PHEV'), bv = g('ACEA.BEV');
+  const sum = ice + mhev + fhev + phev + bv || 100, P = v => v / sum * 100, mv = DYN.s2Moved;
+  const segs = [['ICE', ice, '#f59e0b'], ['MHEV', mhev, '#fb923c'], ['FHEV', fhev, '#94a3b8'], ['PHEV', phev, '#a3b1c6'], ['BEV', bv, '#22d3ee']];
+  let x = 0; const pos = segs.map(([k, v, col]) => { const o = { k, v, col, l: P(x), w: P(v) }; x += v; return o; });
+  const bar = (lower) => pos.map(o => o.w > 0 ? `<div class="d2-seg" style="left:${o.l}%;width:calc(${o.w}% - 3px);background:${lower && o.k === 'MHEV' && !mv ? '#475569' : o.col}${lower && o.k === 'MHEV' ? `;transform:translateY(${mv ? 0 : -76}px)` : ''}">${o.w >= 6 ? `${lower && o.k === 'MHEV' ? '+ ' : ''}${o.k} ${numFmt('pct').format(o.v)}` : ''}</div>` : '').join('');
+  const hyb = { l: pos[1].l, w: pos[1].w + pos[2].w }, iceBox = { l: 0, w: pos[0].w + pos[1].w }, real = { l: pos[2].l, w: pos[2].w + pos[3].w };
+  const half = 50 / sum * 100 > 100 ? 100 : 50 / sum * 100, hidden = mhev === 0;
+  const markets31 = Object.keys(SPLITM).filter(c => c !== 'EUR31' && EV_DB.countries[c]).sort((a, b) => cName(a).localeCompare(cName(b), currentLang));
+  dynMorph(box, DYN.s2 + currentLang, `<div class="dyn-row" style="margin-bottom:10px"><div class="card-title" style="margin:0">${escTxt(tpl(D.s2T, { name: mkName(DYN.s2), period: mhevPeriod(s.period, currentLang) }))}</div>
+    <div><select class="dyn-sel" aria-label="${escTxt(D.pick)}" onchange="DYN.s2=this.value;DYN.s2Moved=false;dynMhev(true)">${opts(['EU', ...markets31], DYN.s2)}</select>
+    <button type="button" class="dyn-btn${mv ? '' : ' on'}" onclick="DYN.s2Moved=false;dynMhev()">ACEA</button>
+    <button type="button" class="dyn-btn${mv ? ' on' : ''}" onclick="dynMhevPlay()">▶ ${escTxt(D.move)}</button></div></div>
+    <div class="d2-wrap">
+      <div class="dyn-muted">${escTxt(D.aceaOff)}</div>
+      <div class="d2-bar"><span class="d2-half" style="left:${half}%"></span>${bar(false)}
+        ${hidden ? '' : `<div class="d2-box" style="left:${hyb.l}%;width:${hyb.w}%"></div><div class="d2-under dyn-muted" style="left:${hyb.l + hyb.w / 2}%">${escTxt(tpl(D.hevAcea, { v: pp(g('ACEA.HEV')) }))}</div>`}</div>
+      <div class="d2-flow" style="opacity:${mv && !hidden ? 1 : 0}">${escTxt(tpl(D.flow, { v: numFmt('pct').format(mhev) }))}</div>
+      <div class="dyn-muted">${escTxt(D.focOff)}</div>
+      <div class="d2-bar">${bar(true)}
+        <div class="d2-box${mv ? ' ice' : ''}" style="left:${mv ? iceBox.l : hyb.l}%;width:${mv ? iceBox.w : hyb.w}%"></div>
+        <div class="d2-under" style="left:${mv ? iceBox.w / 2 : hyb.l + hyb.w / 2}%;color:#fbbf24;font-weight:700">${escTxt(mv ? tpl(D.iceTot, { v: pp(g('LOGIC.ICE')) }) : '')}</div>
+        <div class="d2-under d2-rh dyn-muted" style="left:${real.l + real.w / 2}%">${escTxt(mv ? tpl(D.realHyb, { v: pp(g('LOGIC.HYB')) }) : '')}</div></div>
+    </div>
+    <p class="dyn-muted">${escTxt(hidden ? D.mhevHidden : tpl(D.s2Line, { share: pp(g('LOGIC.MHEV_OF_HEV')), mhev: pp(mhev), gap: pb(g('LOGIC.ICE') - 50) }))}</p>`);
+  if (play && !RM() && !mv) setTimeout(() => { if (DYN.s2 === (code === 'EUR31' ? 'EU' : code)) { DYN.s2Moved = true; dynMhev(); } }, 700);
+  dynMhevDetail();
+}
+// přesun MHEV: při opakovaném ťuknutí nejdřív zpět na ACEA, pak plynule přesunout (prvky zůstávají, proto animace)
+function dynMhevPlay() {
+  if (DYN.s2Moved && !RM()) { DYN.s2Moved = false; dynMhev(); setTimeout(() => { DYN.s2Moved = true; dynMhev(); }, 450); return; }
+  DYN.s2Moved = true; dynMhev();
+}
+// překreslení na místě: stejná struktura → změní se jen atributy a texty, takže CSS přechody běží
+function dynMorph(box, key, html) {
+  const t = document.createElement('div'); t.innerHTML = html;
+  const a = box.querySelectorAll('*'), b = t.querySelectorAll('*');
+  if (box.dataset.key !== key || a.length !== b.length || [...b].some((n, i) => n.tagName !== a[i].tagName)) { box.innerHTML = html; box.dataset.key = key; return; }
+  b.forEach((n, i) => { const o = a[i];
+    for (const at of n.attributes) if (o.getAttribute(at.name) !== at.value) o.setAttribute(at.name, at.value);
+    if (!n.children.length && o.textContent !== n.textContent) o.textContent = n.textContent; });
+}
+function dynMhevDetail() {
+  const D = dT(), box = el('d2Detail'), e = MHEV.EUR31;
+  if (!box || !e) return;
+  const AX = v => `${Math.max(0, Math.min(100, (v - 40) / 55 * 100))}%`;
+  const rows = Object.values(MHEV).filter(r => r.country_code !== 'EUR31').sort((a, b) => Number(b.hybrid_weight_pct) - Number(a.hybrid_weight_pct));
+  const show = DYN.s2All ? rows : rows.slice(0, 10), wmax = Number(rows[0]?.hybrid_weight_pct) || 1;
+  const covered = rows.filter(r => r.basis !== 'assumed').reduce((s, r) => s + Number(r.hybrid_weight_pct || 0), 0);
+  const col = b => (b === 'measured' ? '#10b981' : b === 'assumed' ? '#64748b' : '#22d3ee');
+  box.innerHTML = `<div class="card-title" style="margin-top:6px">${escTxt(D.jatoT)}</div>
+    <div class="d2-dot" style="height:44px;margin:8px 8% 4px">
+      <i style="left:${AX(Number(e.low_pct))};width:calc(${AX(Number(e.high_pct))} - ${AX(Number(e.low_pct))});top:8px;height:8px;border-radius:4px"></i>
+      <b style="left:${AX(Number(e.mhev_share_pct))};top:7px;background:#22d3ee"></b><span style="left:${AX(Number(e.mhev_share_pct))};top:2px;font-weight:700">EFDL ${pp(Number(e.mhev_share_pct))} (${numFmt('pct').format(Number(e.low_pct))}–${numFmt('pct').format(Number(e.high_pct))}) · ${mhevPeriod(e.reference_period, currentLang)}</span>
+      ${D.jatoPct ? `<span style="left:${AX(Number(D.jatoPct))};top:24px;color:#c4b5fd;font-weight:700">◆ ${escTxt(D.jato)}</span>` : ''}</div>
+    <div class="dyn-row" style="margin:12px 0 8px"><div class="card-title" style="margin:0">${escTxt(tpl(D.originT, { w: pp(covered) }))}</div>
+      <button type="button" class="dyn-btn" aria-expanded="${DYN.s2All}" onclick="DYN.s2All=!DYN.s2All;dynMhevDetail()">${escTxt(DYN.s2All ? D.top10 : D.all31)}</button></div>
+    <div class="d2-tab">${show.map(r => { const v = Number(r.mhev_share_pct), lo = Number(r.low_pct), hi = Number(r.high_pct);
+      return `<b>${r.country_code}</b><span class="d2-wl" style="display:flex;gap:6px;align-items:center"><i class="d2-w" style="width:${(Number(r.hybrid_weight_pct) / wmax * 70).toFixed(0)}%"></i><small>${pp(Number(r.hybrid_weight_pct))}</small></span>
+        <span class="d2-dot">${hi > lo ? `<i style="left:${AX(lo)};width:calc(${AX(hi)} - ${AX(lo)})"></i>` : ''}<b style="left:${AX(v)};background:${col(r.basis)}"></b><span style="left:${AX(v)}">${pp(v)}</span></span>
+        <small style="color:${col(r.basis)}">${escTxt((D.basis || {})[r.basis] || r.basis)}</small>`; }).join('')}</div>
+    <p class="dyn-muted" style="margin-top:8px">${escTxt(D.originNote)}</p>`;
+}
+
+// ---------- SLAJD 3: plošný graf složení, jezdec, milníky, šev skutečnost / v1.1 ----------
+function dynMilestones(d, met = 'logic') {
+  const P = EV_DB.periods.length, from = cond => { let k = -1; for (let i = P - 1; i >= 0; i--) { if (cond(i)) k = i; else break; } return k; };
+  const L = d[met] || d.logic, D = dT();
+  return [[ANCHOR, D.msToday], [from(i => L.ice[i] < 50), D.msIce50], [from(i => L.bev[i] > 50), D.msBev50], [from(i => L.bev[i] > 80), D.msBev80], [from(i => L.ice[i] < 10), D.msIce10]]
+    .filter(([i]) => i > 0);
+}
+function dynPowertrain() {
+  const D = dT(), box = el('d3Box');
+  if (!box) return;
+  const c = EV_DB.countries[DYN.s3] || EV_DB.countries.EU, d = c.scenarios[DYN.s3Scen], data = d[DYN.s3Met], idx = DYN.s3Idx;
+  const ser = DYN.s3Met === 'logic' ? [['bev', 'BEV', '#22d3ee'], ['hyb', D.realHybS, '#94a3b8'], ['ice', D.iceMhev, '#f59e0b']]
+    : [['bev', 'BEV', '#22d3ee'], ['phev', 'PHEV', '#a3b1c6'], ['hev', 'HEV', '#94a3b8'], ['ice', 'ICE', '#f59e0b']];
+  const W = 900, H = 300, L = 44, R = 12, T = 22, B = 26, pw = W - L - R, ph = H - T - B;
+  const X = i => L + timeRatio(i) * pw, Y = v => T + ph - v / 100 * ph, N = EV_DB.periods.length;
+  let acc = new Array(N).fill(0), areas = '';
+  ser.forEach(([k, , col]) => {
+    const lo = acc.slice(), hi = acc.map((a, i) => a + (data[k][i] || 0)); acc = hi;
+    const top = hi.map((v, i) => `${X(i).toFixed(1)},${Y(Math.min(100, v)).toFixed(1)}`), bot = lo.map((v, i) => `${X(i).toFixed(1)},${Y(Math.min(100, v)).toFixed(1)}`).reverse();
+    areas += `<polygon points="${top.join(' ')} ${bot.join(' ')}" fill="${col}" opacity="0.88"/>`;
+  });
+  const xa = X(ANCHOR), ms = dynMilestones(d, DYN.s3Met), v11 = (V11A[DYN.s3] || V11A.EU || [])[DYN.s3Scen];
+  if (DYN.s3Cmp) {   // návrh 3: tři výhledy BEV naráz a okamžik trvalého překročení 50 %
+    const cols = ['#f87171', '#22d3ee', '#4ade80'];
+    areas = c.scenarios.map((sc, k) => `<polyline points="${sc.logic.bev.map((v, i) => `${X(i).toFixed(1)},${Y(v).toFixed(1)}`).join(' ')}" fill="none" stroke="${cols[k]}" stroke-width="${k === 1 ? 3 : 2}"/>`).join('');
+    c.scenarios.forEach((sc, k) => { const i = dynMilestones(sc).find(m => m[1] === D.msBev50)?.[0];
+      if (i > 0) { const x = X(i), y = Y(sc.logic.bev[i]), [dx, dy, an] = [[8, 18, 'start'], [8, -10, 'start'], [-8, -8, 'end']][k];
+        areas += `<circle cx="${x}" cy="${y}" r="5" fill="${cols[k]}"/><text x="${x + dx}" y="${y + dy}" fill="${cols[k]}" font-size="12" font-weight="700" text-anchor="${an}" paint-order="stroke" stroke="#0b111e" stroke-width="3">${escTxt(D.scen[k])} ${showPeriod(i)}</text>`; } });
+  }
+  let g = `<defs><pattern id="d3hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" stroke="#0b111e" stroke-width="2" opacity=".55"/></pattern></defs>`;
+  [0, 25, 50, 75, 100].forEach(v => { g += `<text x="${L - 6}" y="${Y(v) + 4}" fill="#94a3b8" font-size="11" text-anchor="end">${pctSign(v)}</text>`; });
+  g += areas + `<rect x="${L}" y="${T}" width="${xa - L}" height="${ph}" fill="url(#d3hatch)"/>`;
+  g += `<line x1="${L}" x2="${W - R}" y1="${Y(50)}" y2="${Y(50)}" stroke="#0b111e" stroke-dasharray="5,4" opacity=".6"/>`;
+  g += efdlCutLine(xa, T, ph, true);
+  const bReal = c.scenarios[DYN.s3Scen].logic.bev[ANCHOR];
+  if (v11 && !DYN.s3Cmp) g += `<circle cx="${xa}" cy="${Y(bReal)}" r="5" fill="#22d3ee" stroke="#fff" stroke-width="1.5"/><circle cx="${xa}" cy="${Y(v11.bev)}" r="5" fill="#0b111e" stroke="#c4b5fd" stroke-width="2"/>`;
+  ['2020Q1', '2025Q1', '2030Q1', '2035Q1', '2040', '2045', '2050'].forEach(p => { const i = EV_DB.periods.indexOf(p); if (i >= 0) g += `<text x="${X(i)}" y="${H - 8}" fill="#94a3b8" font-size="11" text-anchor="middle">${p.slice(0, 4)}</text>`; });
+  const xc = X(idx);
+  g += `<line x1="${xc}" x2="${xc}" y1="${T - 6}" y2="${T + ph}" stroke="#fff" stroke-width="2.5"/><text x="${xc}" y="${T - 9}" fill="#fff" font-size="12" font-weight="700" text-anchor="middle">${showPeriod(idx)}</text>`;
+  const stack = ser.map(([k, , col]) => `<i style="height:${(data[k][idx] || 0).toFixed(1)}%;background:${col}"></i>`).join('');
+  const vals = ser.map(([k, lab]) => `<span style="height:${(data[k][idx] || 0).toFixed(1)}%">${(data[k][idx] || 0) >= 4 ? `${numFmt('pct').format(data[k][idx])} <small class="dyn-muted" style="margin-left:6px">${escTxt(lab)}</small>` : ''}</span>`).join('');
+  const hit = ms.find(([i]) => i === idx);
+  const sc = D.scen.map((s, i) => `<button type="button" class="dyn-btn${i === DYN.s3Scen ? ' on' : ''}" onclick="DYN.s3Scen=${i};dynPowertrain()">${escTxt(s)} (${pp(c.scenarios[i].logic.bev[TARGET])})</button>`).join(' ');
+  box.innerHTML = `<div class="dyn-row" style="margin-bottom:10px">
+      <div><select class="dyn-sel" aria-label="${escTxt(D.pick)}" onchange="DYN.s3=this.value;DYN.s3Idx=ANCHOR;dynPowertrain()">${opts(['EU', ...markets()], DYN.s3)}</select>
+      <button type="button" class="dyn-btn${DYN.s3Met === 'logic' ? ' on' : ''}" onclick="DYN.s3Met='logic';dynPowertrain()">${escTxt(D.metLogic)}</button>
+      <button type="button" class="dyn-btn${DYN.s3Met === 'acea' ? ' on' : ''}" onclick="DYN.s3Met='acea';dynPowertrain()">${escTxt(D.metAcea)}</button>
+      <button type="button" class="dyn-btn${DYN.s3Cmp ? ' on' : ''}" aria-pressed="${DYN.s3Cmp}" onclick="DYN.s3Cmp=!DYN.s3Cmp;dynPowertrain()">${escTxt(D.cmp)}</button></div><div>${sc}</div></div>
+    <div class="d3-grid"><div class="card" style="padding:12px">
+      <svg class="dyn-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="${escTxt(D.s3Aria)}">${g}</svg>
+      <input type="range" class="dyn-range" min="0" max="${N - 1}" value="${idx}" aria-label="${escTxt(D.slider)}" oninput="DYN.s3Idx=+this.value;dynPowertrainSide()">
+      ${v11 ? `<p class="dyn-muted" style="margin:6px 0 0">${tpl(D.seam, { p: showPeriod(ANCHOR), a: `<b style="color:#22d3ee">${pp(bReal)}</b>`, b: `<b class="dyn-tag">${pp(v11.bev)}</b>`, d: `<b>${pb(bReal - v11.bev)}</b>` })}</p>` : ''}
+      <div class="d3-chips">${ms.map(([i, lab]) => `<button type="button" class="dyn-btn${i === idx ? ' on' : ''}" onclick="DYN.s3Idx=${i};dynPowertrain()">◆ ${escTxt(lab)} · ${showPeriod(i)}${i <= ANCHOR && lab !== D.msToday ? ` <small>(${escTxt(D.msReal)})</small>` : ''}</button>`).join('')}</div>
+    </div><div class="card" id="d3Side">${dynSideHtml(stack, vals, idx, hit)}</div></div>
+    <p class="dyn-muted" style="margin-top:8px">${escTxt(DYN.s3 === 'EU' ? D.s3NoteEU : D.s3Note)}</p>`;
+}
+function dynSideHtml(stack, vals, idx, hit) {
+  const D = dT();
+  return `<div class="card-title" style="margin:0">${showPeriod(idx)} · ${escTxt(D.scen[DYN.s3Scen])}</div>
+    <div class="${idx <= ANCHOR ? 'c-cyan' : 'dyn-tag'}" style="font-size:.86rem;margin-bottom:10px">${escTxt(tagOf(idx))}</div>
+    <div style="display:flex;gap:12px"><div class="d3-stack">${stack}</div><div class="d3-vals">${vals}</div></div>
+    <p class="dyn-muted" style="margin-top:10px">${hit ? `◆ ${escTxt(hit[1])}` : ''}</p>`;
+}
+// při tažení jezdcem se překreslí jen čára a pravý panel (jezdec se nesmí překreslovat, jinak se „zasekává“)
+function dynPowertrainSide() {
+  const box = el('d3Box'); if (!box) return;
+  const svg = box.querySelector('svg'), idx = DYN.s3Idx, W = 900, L = 44, R = 12, xc = L + timeRatio(idx) * (W - L - R);
+  const ln = svg.querySelector('line[stroke="#fff"]'), tx = ln?.nextElementSibling;
+  if (ln) { ln.setAttribute('x1', xc); ln.setAttribute('x2', xc); tx.setAttribute('x', xc); tx.textContent = showPeriod(idx); }
+  const D = dT(), c = EV_DB.countries[DYN.s3] || EV_DB.countries.EU, d = c.scenarios[DYN.s3Scen], data = d[DYN.s3Met];
+  const ser = DYN.s3Met === 'logic' ? [['bev', 'BEV', '#22d3ee'], ['hyb', D.realHybS, '#94a3b8'], ['ice', D.iceMhev, '#f59e0b']]
+    : [['bev', 'BEV', '#22d3ee'], ['phev', 'PHEV', '#a3b1c6'], ['hev', 'HEV', '#94a3b8'], ['ice', 'ICE', '#f59e0b']];
+  const stack = ser.map(([k, , col]) => `<i style="height:${(data[k][idx] || 0).toFixed(1)}%;background:${col}"></i>`).join('');
+  const vals = ser.map(([k, lab]) => `<span style="height:${(data[k][idx] || 0).toFixed(1)}%">${(data[k][idx] || 0) >= 4 ? `${numFmt('pct').format(data[k][idx])} <small class="dyn-muted" style="margin-left:6px">${escTxt(lab)}</small>` : ''}</span>`).join('');
+  const ms = dynMilestones(d, DYN.s3Met);
+  el('d3Side').innerHTML = dynSideHtml(stack, vals, idx, ms.find(([i]) => i === idx));
+  box.querySelectorAll('.d3-chips .dyn-btn').forEach((b, k) => b.classList.toggle('on', ms[k] && ms[k][0] === idx));
+}
+
+// ---------- SLAJD 4: pravidlo 20 %, křivky od T = 0 (Janův návrh v2) ----------
+function dynRule20() {
+  const D = dT(), box = el('d4Box');
+  if (!box) return;
+  const W = 640, H = 330, L = 44, R = 14, T = 16, B = 30, pw = W - L - R, ph = H - T - B, x0 = -10, x1 = 10;
+  const X = v => L + (v - x0) / (x1 - x0) * pw, Y = v => T + ph - v / 100 * ph;
+  const logis = yrs => { const r = Math.log(16) / yrs; return y => 100 / (1 + Math.exp(-(Math.log(0.25) + r * y))); };
+  const curve = (f, a = 0, b = 10) => { const p = []; for (let y = a; y <= b + 1e-9; y += 0.25) p.push([X(y), Y(f(y))]); return p; };
+  const fast = curve(logis(RULE20.fast)), slow = curve(logis(RULE20.slow)), base = curve(logis(RULE20.base));
+  const pstr = p => p.map(([a, b]) => `${a.toFixed(1)},${b.toFixed(1)}`).join(' ');
+  let g = '';
+  [0, 20, 40, 60, 80, 100].forEach(v => { g += `<line x1="${L}" x2="${W - R}" y1="${Y(v)}" y2="${Y(v)}" stroke="${v === 80 ? '#10b981' : '#1e293b'}" stroke-dasharray="${v === 80 ? '5,4' : ''}"/><text x="${L - 6}" y="${Y(v) + 4}" fill="${v === 80 ? '#10b981' : '#94a3b8'}" font-size="11" text-anchor="end">${pctSign(v)}</text>`; });
+  [-10, -5, 0, 5, 10].forEach(y => { g += `<line x1="${X(y)}" x2="${X(y)}" y1="${T}" y2="${T + ph}" stroke="${y ? '#1e293b' : '#38bdf8'}" stroke-dasharray="${y ? '' : '4,3'}"/><text x="${X(y)}" y="${H - 9}" fill="${y ? '#94a3b8' : '#38bdf8'}" font-size="11" font-weight="${y ? 400 : 700}" text-anchor="middle">${y ? tpl(D.yrs, { n: (y > 0 ? '+' : '') + y }) : D.t0}</text>`; });
+  g += `<polygon points="${pstr(fast)} ${pstr(slow.slice().reverse())}" fill="rgba(6,182,212,.12)"/>`;
+  g += `<polyline points="${pstr(fast)}" fill="none" stroke="#0891b2" stroke-dasharray="2,3"/><polyline points="${pstr(slow)}" fill="none" stroke="#0891b2" stroke-dasharray="2,3"/>`;
+  g += `<polyline points="${pstr(base)}" fill="none" stroke="#06b6d4" stroke-width="2.4" stroke-dasharray="7,5"/>`;
+  g += `<text x="${X(2.2)}" y="${Y(logis(RULE20.fast)(2.2)) - 8}" fill="#67e8f9" font-size="10.5" text-anchor="end">${escTxt(tpl(D.fastL, { n: RULE20.fast }))}</text>`;
+  g += `<text x="${X(6.4)}" y="${Y(logis(RULE20.slow)(6.4)) + 16}" fill="#67e8f9" font-size="10.5">${escTxt(tpl(D.slowL, { n: RULE20.slow }))}</text>`;
+  const t0 = c => T20[c] ? mNum(T20[c]) : (ANALOG_DATA.find(a => a.code === c)?.t0 ?? null);
+  const list = Object.keys(T5S).filter(c => (c === 'EU' || EV_DB.countries[c]) && t0(c) != null);
+  const pts = c => (T5S[c] || []).map(([t, v]) => [t - t0(c), v]).filter(([y]) => y >= x0 && y <= x1);
+  const sel = DYN.s4 && list.includes(DYN.s4) ? DYN.s4 : 'EU';
+  const lines = list.filter(c => c !== 'EU' && c !== sel).map(c => {
+    const small = (WEIGHT[c] || {}).size === 'under_100k', p = pstr(pts(c).map(([y, v]) => [X(y), Y(v)]));
+    return `<polyline points="${p}" fill="none" stroke="#94a3b8" stroke-width="${small ? 0.6 : 1.2}" opacity="${small ? 0.35 : 0.5}"/><polyline class="dyn-hit" points="${p}" fill="none" stroke="transparent" stroke-width="12" onclick="DYN.s4='${c}';dynRule20()"><title>${escTxt(cName(c))}</title></polyline>`;
+  }).join('');
+  const hl = (c, col, w) => { const p = pts(c); if (!p.length) return ''; const [ly, lv] = p[p.length - 1];
+    return `<polyline points="${pstr(p.map(([y, v]) => [X(y), Y(v)]))}" fill="none" stroke="${col}" stroke-width="${w}" stroke-linejoin="round"/><circle cx="${X(ly)}" cy="${Y(lv)}" r="4" fill="${col}"/>
+      <text x="${Math.min(X(ly) + 6, W - 90)}" y="${Y(lv) - 7}" fill="${col}" font-size="12" font-weight="700" paint-order="stroke" stroke="#0b111e" stroke-width="3">${escTxt(mkName(c))} ${pp(lv)}</text>`; };
+  g += lines + (sel !== 'EU' ? hl('EU', '#e2e8f0', 2) : '') + hl(sel, sel === 'EU' ? '#f8fafc' : '#38bdf8', 3);
+  const t0lab = c => (T20[c] ? monShort(T20[c]) : tpl(D.t0v11, { y: Math.floor(t0(c)) }));
+  box.innerHTML = `<div class="dyn-row" style="margin-bottom:6px"><div class="card-title" style="margin:0">${escTxt(D.s4T)}</div>
+      <span style="font-size:.84rem;font-weight:700;color:var(--cyan)">${escTxt(mkName(sel))} · T=0: ${escTxt(t0lab(sel))}</span></div>
+    <svg class="dyn-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="${escTxt(D.s4T)}">${g}</svg>
+    <div class="dyn-row" style="margin-top:8px"><label class="dyn-muted">${escTxt(D.market)}: <select class="dyn-sel" onchange="DYN.s4=this.value;dynRule20()">${opts(['EU', ...list.filter(c => c !== 'EU').sort((a, b) => cName(a).localeCompare(cName(b), currentLang))], sel)}</select></label></div>
+    <div class="dyn-muted" style="display:flex;gap:14px;flex-wrap:wrap;margin-top:8px">
+      <span><i style="display:inline-block;width:14px;height:3px;background:#f8fafc;vertical-align:middle"></i> ${escTxt(D.europe)}</span>
+      <span><i style="display:inline-block;width:14px;border-top:2px dashed #06b6d4;vertical-align:middle"></i> ${escTxt(tpl(D.baseL, { n: numFmt('pct').format(RULE20.base) }))}</span>
+      <span><i style="display:inline-block;width:14px;height:8px;background:rgba(6,182,212,.3);vertical-align:middle"></i> ${escTxt(tpl(D.bandL, { a: RULE20.fast, b: RULE20.slow }))}</span>
+      <span><i style="display:inline-block;width:14px;height:1.5px;background:#94a3b8;vertical-align:middle"></i> ${escTxt(D.big)}</span>
+      <span><i style="display:inline-block;width:14px;height:1px;background:#94a3b8;opacity:.6;vertical-align:middle"></i> ${escTxt(D.small)}</span></div>${D.t0Note ? `<p class="dyn-muted" style="margin:6px 0 0;font-size:.78rem">${escTxt(D.t0Note)}</p>` : ''}`;
+}
+
+// ---------- SLAJD 6: tři trhy, tři zásahy ----------
+const CASE6 = { DE: 'cliff', NL: 'step', IT: 'wave' };
+const COL6 = { DE: '#22d3ee', NL: '#fb923c', IT: '#34d399' };
+const ytdShare = (c, y) => { const r = YTD_ROWS.find(x => x.country_code === c && x.year === String(y) && x.quarters === 'Q1,Q2,Q3,Q4'); return r ? Number(r.bev_share_pct) : null; };
+let YTD_ROWS = [];
+// Návrat (definice pevně předem, sloučení slajdu 6): první ze tří měsíců po sobě aspoň na průměru 6 měsíců před událostí,
+// bez posledního předzásobovacího měsíce
+function dynReturn(c, first) {
+  const m = MON[c] || {}, pre = [2, 3, 4, 5, 6, 7].map(k => m[mAdd(first, -k)]).filter(Number.isFinite);
+  if (pre.length < 6) return null;
+  const base = pre.reduce((a, b) => a + b, 0) / 6;
+  const last = Object.keys(m).sort().pop();
+  for (let p = first; p <= last; p = mAdd(p, 1)) if ([0, 1, 2].every(k => m[mAdd(p, k)] >= base)) return { p, n: Math.round((mNum(p) - mNum(first)) * 12), base };
+  return null;
+}
+function dynSubsidies() {
+  const D = dT(), box = el('d6Charts');
+  if (!box) return;
+  const ev = c => POLICY.filter(r => r.country_code === c).sort((a, b) => a.marker - b.marker);
+  box.innerHTML = Object.keys(CASE6).map(c => {
+    const m = MON[c] || {}, ps = Object.keys(m).sort().filter(p => p >= '2022-01');
+    if (!ps.length) return '';
+    const W = 300, H = 220, L = 30, R = 8, T = 14, B = 40, a = 2022, b = 2028, ymax = Math.ceil(Math.max(...ps.map(p => m[p])) / 10) * 10 + (c === 'IT' ? 0 : 5);
+    const X = t => L + (t - a) / (b - a) * (W - L - R), Y = v => T + (H - T - B) - v / ymax * (H - T - B);
+    let g = '';
+    for (let v = 0; v <= ymax; v += ymax > 40 ? 20 : ymax > 20 ? 10 : 5) g += `<line x1="${L}" x2="${W - R}" y1="${Y(v)}" y2="${Y(v)}" stroke="#1e293b"/><text x="${L - 4}" y="${Y(v) + 3}" fill="#64748b" font-size="9" text-anchor="end">${v}</text>`;
+    for (let y = a; y < b; y++) g += `<text x="${X(y + 0.5)}" y="${H - B + 13}" fill="#64748b" font-size="9" text-anchor="middle">${y}</text>`;
+    g += `<polyline points="${ps.map(p => `${X(mNum(p) + 1 / 24).toFixed(1)},${Y(m[p]).toFixed(1)}`).join(' ')}" fill="none" stroke="${COL6[c]}" stroke-width="1.8"/>`;
+    const v11 = []; for (let i = ANCHOR + 1; i < EV_DB.periods.length; i++) { const p = EV_DB.periods[i]; if (!/Q/.test(p) || +p.slice(0, 4) >= b) break; v11.push(`${X(calendar[i]).toFixed(1)},${Y(bev(c, 1, i)).toFixed(1)}`); }
+    g += `<polyline points="${v11.join(' ')}" fill="none" stroke="#a78bfa" stroke-width="1.8" stroke-dasharray="4,3"/><text x="${W - R}" y="${T + 8}" fill="#c4b5fd" font-size="9.5" text-anchor="end">${escTxt(D.v11Short)}</text>`;
+    g += ev(c).map(e => { const t = mNum(e.event_date.slice(0, 7)) + (Number(e.event_date.slice(8)) - 1) / 365, on = DYN.s6Cur === c && +DYN.s6[c] === +e.marker;
+      return `<line x1="${X(t)}" x2="${X(t)}" y1="${T}" y2="${H - B}" stroke="#fbbf24" stroke-dasharray="${on ? '' : '2,3'}" opacity="${on ? 1 : 0.7}"/>
+        <g class="d6-ev dyn-hit${on ? ' on' : ''}" role="button" tabindex="0" aria-label="${escTxt((D.ev[e.event_id] || {}).t || e.event_id)}" onclick="dynPick6('${c}',${e.marker})" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();dynPick6('${c}',${e.marker})}">
+        <circle cx="${X(t)}" cy="${H - B + 26}" r="9" fill="#fbbf24"/><text x="${X(t)}" y="${H - B + 30}" fill="#06101d" font-size="10" font-weight="800" text-anchor="middle">${e.marker}</text></g>`; }).join('');
+    return `<div class="card" style="padding:12px${DYN.s6Cur === c ? ';border-color:' + COL6[c] : ''}"><div class="dyn-row"><b>${escTxt(cName(c))}</b><span class="dyn-muted">${escTxt(D.case6[c])}</span></div>
+      <svg class="dyn-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="${escTxt(cName(c))}">${g}</svg></div>`;
+  }).join('');
+  dynCard6();
+}
+function dynPick6(c, k) { DYN.s6Cur = c; DYN.s6[c] = k; dynSubsidies(); }
+function dynCard6() {
+  const D = dT(), box = el('d6Card'), c = DYN.s6Cur, e = POLICY.find(r => r.country_code === c && +r.marker === +DYN.s6[c]);
+  if (!box || !e) { if (box) box.innerHTML = ''; return; }
+  const m = MON[c] || {}, T = D.ev[e.event_id] || {}, date = new Intl.DateTimeFormat(LOC[currentLang], { day: 'numeric', month: 'numeric', year: 'numeric' }).format(new Date(e.event_date));
+  const first = e.event_date.slice(8) === '01' ? e.event_date.slice(0, 7) : mAdd(e.event_date.slice(0, 7), 1), before = mAdd(first, -1);
+  const big = (lab, v, col = '#22d3ee') => `<div><div class="dyn-muted">${escTxt(lab)}</div><div class="dyn-big" style="color:${col}">${pp(v)}</div></div>`;
+  let nums = '', extra = '';
+  if (CASE6[c] === 'step') {
+    const pairs = Object.keys(m).filter(p => p.endsWith('-12') && m[mAdd(p, 1)] != null).sort();
+    nums = `<div class="d6-pair">${pairs.map(p => { const on = mAdd(p, 1) === first;
+      return `<span class="${on ? 'on' : ''}">${p.slice(0, 4)}/${+p.slice(2, 4) + 1}</span><span class="dyn-muted">${escTxt(D.dec)}</span><b>${pp(m[p])}</b><span class="dyn-muted">→ ${escTxt(D.jan)}</span><b class="${on ? 'on' : ''}">${pp(m[mAdd(p, 1)])}</b>`; }).join('')}</div>`;
+  } else if (CASE6[c] === 'wave') {
+    const ps = Object.keys(m).filter(p => p >= e.event_date.slice(0, 7) && p <= mAdd(e.event_date.slice(0, 7), 2)), peak = ps.reduce((a, p) => (m[p] > m[a] ? p : a), ps[0]);
+    if (!peak) { el('d6Card').innerHTML = `<div class="card dyn-muted">${escTxt(D.noData)}</div>`; return; }
+    const y = +peak.slice(0, 4), yr = ytdShare(c, y), yr0 = ytdShare(c, y - 1);
+    nums = `<div class="d6-nums">${big(monLong(mAdd(peak, -1)), m[mAdd(peak, -1)], '#94a3b8')}${big(monLong(peak), m[peak], COL6.IT)}${m[mAdd(peak, 1)] != null ? big(monLong(mAdd(peak, 1)), m[mAdd(peak, 1)], '#94a3b8') : ''}
+      ${yr != null ? `<div><div class="dyn-muted">${escTxt(tpl(D.wholeYear, { a: y - 1, b: y }))}</div><div class="dyn-big">${yr0 != null ? numFmt('pct').format(yr0) + ' → ' : ''}${pp(yr)}</div></div>` : ''}</div>
+      <p style="margin-top:10px;font-weight:700;color:#fcd34d">${escTxt(D.itLine)}</p>`;
+  } else {
+    const y = +first.slice(0, 4), yr = ytdShare(c, y), yr0 = ytdShare(c, y - 1), ret = +e.marker === 3 ? dynReturn(c, first) : null;
+    nums = `<div class="d6-nums">${big(monLong(before), m[before])}<div class="dyn-big" style="color:#64748b">→</div>${big(monLong(first), m[first])}
+      ${yr != null && yr0 != null ? `<div><div class="dyn-muted">${escTxt(tpl(D.wholeYear, { a: y - 1, b: y }))}</div><div class="dyn-big">${numFmt('pct').format(yr0)} → ${pp(yr)}</div></div>` : ''}</div>`;
+    if (ret) extra = `<p style="margin-top:10px"><b style="color:#34d399">${escTxt(tpl(D.ret, { n: ret.n.toFixed(0), p: monShort(ret.p) }))}</b> <span class="dyn-muted">${escTxt(D.retDef)}</span></p>`;
+  }
+  const others = POLICY.filter(r => r.country_code === c && r !== e).sort((a, b) => a.marker - b.marker)
+    .map(r => `<button type="button" class="dyn-btn" onclick="dynPick6('${c}',${r.marker})">${r.marker} ${escTxt((D.ev[r.event_id] || {}).s || '')}</button>`).join(' ');
+  box.innerHTML = `<div class="card d6-card"><div><div class="card-title">${escTxt(D.tapped)}: ${escTxt(cName(c))} ${e.marker} · ${date} · ${escTxt(T.t || '')}</div>${nums}${extra}</div>
+    <div><p><b>${escTxt(D.what)}</b> ${escTxt(T.w || '')}</p><p class="dyn-muted" style="margin-top:8px">${escTxt(D.others)} ${others}</p>
+    <p class="dyn-muted" style="margin-top:8px"><a href="${escTxt(e.source_url)}" target="_blank" rel="noopener" style="color:#38bdf8">${escTxt(D.source)}</a> · ${escTxt(D.verified)} ${escTxt(e.verified_on)}</p></div></div>`;
+}
+function dynEventsTable() {
+  const D = dT();
+  if (!POLICY.length) return '';
+  return `<div class="table-wrap"><table><thead><tr><th>${escTxt(D.market)}</th><th>${escTxt(D.date)}</th><th>${escTxt(D.event)}</th><th>${escTxt(D.source)}</th></tr></thead><tbody>${POLICY.map(e =>
+    `<tr><td>${escTxt(cName(e.country_code))}</td><td style="white-space:nowrap">${escTxt(e.event_date)}</td><td>${escTxt((D.ev[e.event_id] || {}).t || e.event_id)}</td><td><a href="${escTxt(e.source_url)}" target="_blank" rel="noopener" style="color:var(--cyan)">${escTxt(new URL(e.source_url).hostname.replace(/^www\./, ''))}</a></td></tr>`).join('')}</tbody></table></div>`;
+}
+
+// ---------- SLAJD 7: toky ojetých spalováků (pilot Comext + HICP, jen indexy) ----------
+function dynFlows() {
+  const D = dT(), box = el('d7Box');
+  if (!box) return;
+  if (!USED.idx.length) { box.innerHTML = `<div class="card dyn-muted">${escTxt(D.noData)}</div>`; return; }
+  const years = [...new Set(USED.idx.filter(r => /_(EXPORT|RECEIVED)$/.test(r.region) && r.region !== 'DK_EXPORT').map(r => +r.year))].sort();
+  if (!DYN.s7Year) DYN.s7Year = years[years.length - 1];
+  const yl = years[years.length - 1], ix = (g, y) => +(USED.idx.find(r => r.region === g && +r.year === y) || {}).index_2017_100;
+  const pl = USED.hicp.PL || [], pl0 = pl.find(r => r[0] === '2024-01'), plL = pl[pl.length - 1];
+  const step = [D.st1d && tpl(D.st1d, { dk: T50.DK ? monShort(T50.DK) : '–', de: pp((T5S.DE || []).slice(-1)[0]?.[1]) }),
+    tpl(D.st2d, { n: isFinite(ix('WEST_EXPORT', yl)) ? Math.round(ix('WEST_EXPORT', yl) - 100) : '–', y: yl, y0: years[0] }),
+    pl0 && plL ? tpl(D.st3d, { v: (plL[1] < pl0[1] ? '−' : '+') + pp(Math.abs((plL[1] / pl0[1] - 1) * 100)), p: monShort(plL[0]) }) : '', D.st4d];
+  box.innerHTML = `<div class="d7-steps">${D.st.map((t, i) => `<button type="button" class="d7-step${DYN.s7Step === i + 1 ? ' on' : ''}" onclick="DYN.s7Step=${i + 1};dynFlows()"><small>${escTxt(D.step)} ${i + 1}${i < 3 ? ' →' : ''}</small><b>${escTxt(t)}</b><span>${escTxt(step[i] || '')}</span></button>`).join('')}</div>
+    <div id="d7Main" class="d7-main"></div>`;
+  DYN.s7Step <= 2 ? dynFlowsMap(years) : dynFlowsPrice();
+}
+function dynFlowsMap(years, live) {
+  const D = dT(), y = DYN.s7Year, main = el('d7Main');
+  const bal = Object.fromEntries(USED.bal.filter(r => +r.year === y).map(r => [r.country_code, +r.balance_index]));
+  const col = v => { if (v == null) return '#1c2a40'; if (v === 0) return '#64748b'; const a = Math.min(1, Math.abs(v) / 100); return v < 0 ? `rgba(59,130,246,${0.25 + 0.75 * a})` : `rgba(249,115,22,${0.25 + 0.75 * a})`; };
+  const geo = EUROPE.geo || [], at = Object.fromEntries(geo.map(g => [g.code, g]));
+  const arrows = USED.flows.filter(r => +r.year === y).map(r => { const a = at[r.from_code], b = at[r.to_code]; if (!a || !b) return '';
+    const mx = (a.lx + b.lx) / 2, my = (a.ly + b.ly) / 2 - Math.abs(b.lx - a.lx) * 0.25;
+    return `<path d="M${a.lx},${a.ly} Q${mx},${my} ${b.lx},${b.ly}" fill="none" stroke="#fde68a" stroke-width="${(1 + r.relative_index / 100 * 6).toFixed(1)}" opacity=".75" stroke-linecap="round" marker-end="url(#d7arr)"/>`; }).join('');
+  const map = `<svg class="dyn-svg d7-map" viewBox="0 0 650 560" role="img" aria-label="${escTxt(D.mapAria)}" style="max-height:470px">
+    <defs><marker id="d7arr" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0L10,5L0,10z" fill="#fde68a"/></marker>
+    <pattern id="d7h" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#475569" stroke-width="2"/></pattern></defs>
+    ${(EUROPE.bg || []).map(d => `<path d="${d}" class="geo-background"/>`).join('')}
+    ${geo.map(g => `<path d="${g.d}" fill="${bal[g.code] == null ? 'url(#d7h)' : col(bal[g.code])}" stroke="#0c1626" stroke-width="1"><title>${escTxt(cName(g.code))}${bal[g.code] != null ? ' ' + bal[g.code] : ''}</title></path>`).join('')}
+    ${arrows}</svg>`;
+  const big = Object.keys(bal).sort((a, b) => bal[a] - bal[b]);
+  const row = c => { const v = bal[c]; return `<span>${escTxt(cName(c))}</span><span class="d7-bar"><i style="left:${v < 0 ? 50 + v / 2 : 50}%;width:${Math.abs(v) / 2}%;background:${v < 0 ? '#3b82f6' : '#f97316'}"></i></span><b style="color:${v < 0 ? '#60a5fa' : '#fb923c'}">${v > 0 ? '+' : ''}${v}</b>`; };
+  const ix = g => efdlNum((USED.idx.find(r => r.region === g && +r.year === y) || {}).index_2017_100) ?? '–';
+  if (live && main.querySelector('.d7-map')) {
+    main.querySelectorAll('[data-r]').forEach(t => { t.textContent = ix(t.dataset.r); });
+    main.querySelector('.d7-map').outerHTML = map; main.querySelector('.efdl-s11-period').textContent = y;
+    main.querySelector('.d7-balT').textContent = tpl(D.balT, { y });
+    const bars = main.querySelectorAll('.d7-bars'); bars[0].innerHTML = big.filter(c => bal[c] < 0).map(row).join(''); bars[1].innerHTML = big.filter(c => bal[c] >= 0).reverse().map(row).join('');
+    return;
+  }
+  main.innerHTML = `<div class="card" style="padding:12px">${map}
+      <div class="time-bar"><span class="efdl-s11-period">${y}</span><input type="range" min="${years[0]}" max="${years[years.length - 1]}" value="${y}" aria-label="${escTxt(D.year)}" oninput="DYN.s7Year=+this.value;dynFlowsMap([${years}], true)"><span class="dyn-muted" style="border:1px dashed #a78bfa;border-radius:6px;padding:2px 8px;color:#c4b5fd">${escTxt(D.window)}</span></div>
+      <p class="dyn-muted" style="margin-top:6px">${escTxt(D.mapNote)}</p></div>
+    <div><div class="card"><div class="card-title d7-balT">${escTxt(tpl(D.balT, { y }))}</div>
+      <div class="dyn-muted" style="color:#60a5fa;margin:4px 0">${escTxt(D.empty)}</div><div class="d7-bars">${big.filter(c => bal[c] < 0).map(row).join('')}</div>
+      <div class="dyn-muted" style="color:#fb923c;margin:10px 0 4px">${escTxt(D.filling)}</div><div class="d7-bars">${big.filter(c => bal[c] >= 0).reverse().map(row).join('')}</div></div>
+      <div class="card" style="margin-top:12px;border-top:3px solid var(--cyan)"><div class="card-title">${escTxt(tpl(D.flowT, { y0: years[0] }))}</div>
+      <p class="dyn-muted" style="margin:0 0 6px">${escTxt(D.flowDef)}</p><div class="d7-tiles"><div><div class="dyn-big" style="color:#60a5fa" data-r="WEST_EXPORT">${ix('WEST_EXPORT')}</div><div class="dyn-muted">${escTxt(D.west)}</div></div>
+      <div><div class="dyn-big c-amber" data-r="EAST_RECEIVED">${ix('EAST_RECEIVED')}</div><div class="dyn-muted">${escTxt(D.east)}</div></div>
+      <div><div class="dyn-big" style="color:#f9a8d4" data-r="SOUTH_RECEIVED">${ix('SOUTH_RECEIVED')}</div><div class="dyn-muted">${escTxt(D.south)}</div></div></div></div></div>`;
+}
+function dynFlowsPrice() {
+  const D = dT(), main = el('d7Main'), H = USED.hicp;
+  const hasP = (H.PL || []).length > 0;
+  const show = ['PL', 'DE', 'DK', 'CZ', 'RO'].filter(c => H[c]), cols = { PL: '#fb923c', DE: '#60a5fa', DK: '#22d3ee', CZ: '#fcd34d', RO: '#fb7185' };
+  let g = '', ch = null, plL = null;
+  if (hasP) {
+  const all = show.flatMap(c => H[c].map(r => r[1])), lo = Math.floor(Math.min(...all) / 10) * 10, hi = Math.ceil(Math.max(...all) / 10) * 10;
+  const t0 = mNum(H.PL[0][0]), t1 = mNum(H.PL[H.PL.length - 1][0]) + 1;
+  const W = 620, Hh = 330, L = 36, R = 74, T = 14, B = 26, X = t => L + (t - t0) / (t1 - t0) * (W - L - R), Y = v => T + (Hh - T - B) * (1 - (v - lo) / (hi - lo));
+  const peak = H.PL.filter(r => r[0] >= '2022-01').reduce((a, r) => (r[1] > a[1] ? r : a), ['', -1]);
+  g = `<rect x="${X(mNum(peak[0]))}" y="${T}" width="${X(t1) - X(mNum(peak[0]))}" height="${Hh - T - B}" fill="rgba(251,191,36,.10)" stroke="#fbbf24" stroke-dasharray="3,3"/><text x="${(X(mNum(peak[0])) + X(t1)) / 2}" y="${T + 14}" fill="#fbbf24" font-size="11" font-weight="700" text-anchor="middle">${escTxt(D.windowOpen)}</text>`;
+  for (let v = lo; v <= hi; v += 20) g += `<line x1="${L}" x2="${W - R}" y1="${Y(v)}" y2="${Y(v)}" stroke="#1e293b"/><text x="${L - 5}" y="${Y(v) + 4}" fill="#64748b" font-size="10" text-anchor="end">${v}</text>`;
+  for (let y = Math.ceil(t0); y < t1; y += 2) g += `<text x="${X(y)}" y="${Hh - 8}" fill="#64748b" font-size="10" text-anchor="middle">${y}</text>`;
+  const ends = [];
+  show.forEach(c => { const p = H[c]; g += `<polyline points="${p.map(([m, v]) => `${X(mNum(m)).toFixed(1)},${Y(v).toFixed(1)}`).join(' ')}" fill="none" stroke="${cols[c]}" stroke-width="${c === 'PL' ? 3 : 1.6}"/>`; ends.push([Y(p[p.length - 1][1]), c]); });
+  ends.sort((a, b) => a[0] - b[0]).forEach((e, i, a) => { if (i && e[0] - a[i - 1][0] < 13) e[0] = a[i - 1][0] + 13; g += `<text x="${W - R + 4}" y="${e[0] + 4}" fill="${cols[e[1]]}" font-size="11" font-weight="700">${escTxt(cName(e[1]))}</text>`; });
+  const pl0 = H.PL.find(r => r[0] === '2024-01'); plL = H.PL[H.PL.length - 1]; ch = pl0 ? (plL[1] / pl0[1] - 1) * 100 : null;
+  }
+  const uv = USED.uv.filter(r => r.from_code === 'DE' && r.to_code === 'PL').map(r => [+r.year, +r.eur_per_unit]);
+  const uW = 520, uH = 170, ux = y => 30 + (uv.length > 1 ? (y - uv[0][0]) / (uv[uv.length - 1][0] - uv[0][0]) : 0.5) * (uW - 130), umax = Math.max(...uv.map(r => r[1])) * 1.1, uy = v => uH - 22 - v / umax * (uH - 34);
+  const uvL = uv[uv.length - 1];
+  const uSvg = uv.length ? `<svg class="dyn-svg" viewBox="0 0 ${uW} ${uH}" role="img" aria-label="${escTxt(D.uvT)}"><polyline points="${uv.map(([y, v]) => `${ux(y)},${uy(v)}`).join(' ')}" fill="none" stroke="#fde68a" stroke-width="2.4"/>
+    <text x="${ux(uvL[0]) + 6}" y="${uy(uvL[1]) + 4}" fill="#fde68a" font-size="17" font-weight="700">${numFmt('compact').format(uvL[1])} €</text>
+    ${uv.filter((r, i) => i % 2 === 0).map(([y]) => `<text x="${ux(y)}" y="${uH - 6}" fill="#64748b" font-size="14" text-anchor="middle">${y}</text>`).join('')}</svg>` : '';
+  main.innerHTML = `<div class="card" style="border-top:3px solid var(--amber)"><div class="card-title">${escTxt(D.hicpT)}</div>
+      ${hasP ? `<svg class="dyn-svg" viewBox="0 0 620 330" role="img" aria-label="${escTxt(D.hicpT)}">${g}</svg><p class="dyn-muted">${escTxt(D.hicpNote)}</p>` : `<p class="dyn-muted">${escTxt(D.noData)}</p>`}</div>
+    <div><div class="card" style="border-top:3px solid var(--amber)"><div class="card-title">${escTxt(D.plT)}</div>
+      <div class="dyn-big c-amber">${ch == null ? '–' : (ch < 0 ? '−' : '+') + pp(Math.abs(ch))}</div><div class="dyn-muted">${plL ? escTxt(tpl(D.plSub, { p: monShort(plL[0]) })) : ''}</div></div>
+      <div class="card" style="margin-top:12px"><div class="card-title">${escTxt(D.uvT)}</div>${uSvg || `<p class="dyn-muted">${escTxt(D.noData)}</p>`}<div class="dyn-muted">${escTxt(D.uvNote)}</div></div>
+      <div class="card" style="margin-top:12px;border-top:3px solid #a78bfa${DYN.s7Step === 4 ? ';box-shadow:inset 0 0 0 1px #a78bfa' : ''}"><div class="card-title" style="color:#c4b5fd">${escTxt(D.st4T)}</div><p>${escTxt(D.st4Text)}</p></div></div>`;
+}
+
+// ---------- SLAJD 9: bubliny v pohybu, tři karty scénářů, čára počtu, karta státu ----------
+function dynMidCounts(scen, idx, mL = markets()) { const n = [0, 0, 0], list = [[], [], []]; mL.forEach(c => { const z = zone(bev(c, scen, idx)); n[z]++; list[z].push(c); }); return { n, list }; }
+function dynMiddle() {
+  const D = dT(), box = el('d9Box');
+  if (!box) return;
+  const sc = [0, 1, 2].map(s => dynMidCounts(s, TARGET));
+  box.innerHTML = `<div class="d9-scen">${D.scen.map((s, i) => `<button type="button" class="${i === DYN.s9Scen ? 'on' : ''}" onclick="DYN.s9Scen=${i};dynMiddle()" aria-pressed="${i === DYN.s9Scen}">
+      <div class="dyn-muted">${escTxt(s)} · 4Q 2030</div><div class="dyn-big c-amber" style="font-size:1.6rem">${sc[i].n[1]}</div><div class="dyn-muted">${escTxt(tpl(D.inMid, { lo: sc[i].n[0], hi: sc[i].n[2] }))}</div></button>`).join('')}</div>
+    <div class="dyn-row"><button type="button" class="dyn-btn" id="d9Play" onclick="dynPlay9()">${DYN.s9Timer ? '❚❚' : '▶'} ${escTxt(D.play)}</button><b id="d9Per"></b></div>
+    <div class="d9-cnt" id="d9Cnt"></div>
+    <div class="card" style="padding:10px"><svg class="dyn-svg" id="d9Svg" viewBox="0 0 1000 340" role="img" aria-label="${escTxt(D.s9Aria)}"></svg>
+      <svg class="dyn-svg" id="d9Line" viewBox="0 0 1000 54" aria-hidden="true"></svg>
+      <input type="range" class="dyn-range" id="d9Range" min="0" max="${TARGET}" value="${DYN.s9Idx}" aria-label="${escTxt(D.slider)}" oninput="dynStop9();DYN.s9Idx=+this.value;dynMiddleTick()"></div>
+    <p id="d9Now" style="margin-top:8px"></p>
+    <div class="d9-card"><div class="card"><label class="dyn-muted">${escTxt(D.market)}: <select id="d9Sel" class="dyn-sel" onchange="DYN.s9Sel=this.value;dynCard9()">${opts(markets(), DYN.s9Sel)}</select></label><div id="d9Card"></div></div>
+      <div class="card" id="d9Opp"></div></div>`;
+  dynMiddleTick(true);
+}
+function dynMiddleTick(full) {
+  const D = dT(), svg = el('d9Svg'); if (!svg) return;
+  const sw = svg.getBoundingClientRect().width, W = sw && sw < 560 ? 520 : 1000;
+  if (svg.getAttribute('viewBox') !== `0 0 ${W} 340`) { svg.setAttribute('viewBox', `0 0 ${W} 340`); full = true; }
+  const idx = DYN.s9Idx, s = DYN.s9Scen, L = 20, R = 20, X = v => L + v / 100 * (W - L - R), cy = 165;
+  const items = markets().map(c => ({ c, v: bev(c, s, idx), r: 4 + Math.sqrt((WEIGHT[c] || {}).w || 0.1) * 8 })).sort((a, b) => b.r - a.r);
+  const placed = [];
+  items.forEach(it => { const x = X(it.v); let y = cy, k = 0;
+    while (placed.some(p => (p.x - x) ** 2 + (p.y - y) ** 2 < (p.r + it.r + 1.5) ** 2) && k < 60) { k++; y = cy + (k % 2 ? 1 : -1) * Math.ceil(k / 2) * 6; }
+    placed.push({ ...it, x, y }); });
+  if (full || !svg.querySelector('.d9-b')) {
+    let g = `<rect x="${X(MID[0])}" y="16" width="${X(MID[1]) - X(MID[0])}" height="290" fill="rgba(251,191,36,.07)" stroke="#fbbf24" stroke-dasharray="5,4"/>
+      <text x="${(X(MID[0]) + X(MID[1])) / 2}" y="32" fill="#fbbf24" font-size="13" font-weight="700" text-anchor="middle">${pctSign(MID[0])}–${pctSign(MID[1])}</text>`;
+    for (let t = 0; t <= 100; t += W < 1000 ? 20 : 10) g += `<text x="${X(t)}" y="330" fill="#94a3b8" font-size="12" text-anchor="middle">${pctSign(t)}</text>`;
+    g += placed.map(p => `<g class="d9-b${p.c === DYN.s9Sel ? ' sel' : ''}" data-c="${p.c}" role="button" tabindex="0" aria-label="${escTxt(cName(p.c))}" onclick="DYN.s9Sel='${p.c}';dynCard9()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();event.stopPropagation();DYN.s9Sel='${p.c}';dynCard9()}">
+      <circle r="${p.r.toFixed(1)}"/><text y="4" font-size="${p.r > 16 ? 12 : 9}" font-weight="800" text-anchor="middle" fill="#06101d">${p.r > 11 ? p.c : ''}</text></g>`).join('');
+    svg.innerHTML = g;
+  }
+  placed.forEach(p => { const n = svg.querySelector(`.d9-b[data-c="${p.c}"]`); if (!n) return; n.style.transform = `translate(${p.x.toFixed(1)}px,${p.y.toFixed(1)}px)`; n.querySelector('circle').setAttribute('fill', ZCOL[zone(p.v)]); n.classList.toggle('sel', p.c === DYN.s9Sel); });
+  const cnt = dynMidCounts(s, idx);
+  el('d9Per').innerHTML = `${showPeriod(idx)} · <span class="${idx <= ANCHOR ? 'c-cyan' : 'dyn-tag'}">${escTxt(tagOf(idx))}</span>`;
+  el('d9Cnt').innerHTML = [0, 1, 2].map(z => `<div class="${z === 1 ? 'mid' : ''}" style="border-top:3px solid ${ZCOL[z]}"><div class="card-title" style="color:${ZCOL[z]};margin:0">${escTxt(D.zone[z])}</div><div class="dyn-big"${z === 1 ? ' style="color:#fbbf24"' : ''}>${cnt.n[z]}</div></div>`).join('');
+  const nx = dynMidCounts(s, Math.min(TARGET, idx + 4)).n[1];
+  el('d9Now').innerHTML = `${escTxt(D.nowMid)} <b>${cnt.list[1].join(', ') || '–'}</b>.${idx + 4 <= TARGET ? ' ' + escTxt(tpl(D.nextMid, { n: nx })) : ''}`;
+  if (el('d9Range') && +el('d9Range').value !== idx) el('d9Range').value = idx;
+  if (full) { dynLine9(); dynCard9(); }
+  else { const m = el('d9Line')?.querySelector('circle'); if (m) m.setAttribute('cx', (10 + idx / TARGET * 980).toFixed(1)); }
+}
+function dynLine9() {
+  const D = dT(), s = DYN.s9Scen, n = [], mL = markets();
+  for (let i = 0; i <= TARGET; i++) n.push(dynMidCounts(s, i, mL).n[1]);
+  const mx = Math.max(...n, 1), X = i => 10 + i / TARGET * 980, Y = v => 46 - v / mx * 26;
+  const pts = n.map((v, i) => `${X(i).toFixed(1)},${Y(v).toFixed(1)}`);
+  el('d9Line').innerHTML = `<polyline points="${pts.slice(0, ANCHOR + 1).join(' ')}" fill="none" stroke="#22d3ee" stroke-width="2"/>
+    <polyline points="${pts.slice(ANCHOR).join(' ')}" fill="none" stroke="#a78bfa" stroke-width="2" stroke-dasharray="4,3"/>
+    <text x="${X(ANCHOR) - 6}" y="12" fill="#67e8f9" font-size="11" text-anchor="end">← ${escTxt(D.real)}</text><text x="${X(ANCHOR) + 6}" y="12" fill="#c4b5fd" font-size="11">${escTxt(D.v11Short)} →</text>
+    <text x="4" y="12" fill="#64748b" font-size="11">${escTxt(D.lineCap)}</text>
+    <circle cx="${X(DYN.s9Idx)}" cy="50" r="4" fill="#fff"/>`;
+}
+function dynCard9() {
+  const D = dT(), c = DYN.s9Sel, box = el('d9Card'); if (!box) return;
+  const now = bev(c, 1, ANCHOR), v = [0, 1, 2].map(s => bev(c, s, TARGET)), z = zone(v[DYN.s9Scen]);
+  const sel = el('d9Sel'); if (sel) sel.value = c;
+  box.innerHTML = `<div class="dyn-big" style="font-size:1.5rem;color:${ZCOL[z]}">${escTxt(cName(c))}</div>
+    <div class="dyn-muted">${escTxt(D.todayQ)} (${showPeriod(ANCHOR)}): <b style="color:#fff">${pp(now)}</b></div>
+    <div class="dyn-muted" style="margin-top:6px">${escTxt(D.v11Short)} · 4Q 2030: ${D.scen.map((s, i) => `${escTxt(s)} <b style="color:${ZCOL[zone(v[i])]}">${pp(v[i])}</b>`).join(' · ')}</div>`;
+  const opp = el('d9Opp');
+  if (opp) opp.innerHTML = `<div class="card-title c-rose">${escTxt(D.oppT)}</div><p class="dyn-muted">${escTxt(z === 0 ? D.oppLow : z === 2 ? D.oppHigh : D.oppMid)}</p>
+    ${z === 0 ? `<button type="button" class="dyn-btn on" style="margin-top:8px" onclick="showSlide([...slides].findIndex(s=>s.dataset.slide==='flows'))">${escTxt(D.toS7)}</button>` : ''}`;
+  el('d9Svg')?.querySelectorAll('.d9-b').forEach(n => n.classList.toggle('sel', n.dataset.c === c));
+}
+function dynStop9() { if (DYN.s9Timer) { clearInterval(DYN.s9Timer); DYN.s9Timer = null; const b = el('d9Play'); if (b) b.textContent = '▶ ' + dT().play; } }
+function dynPlay9() {
+  if (DYN.s9Timer) { dynStop9(); return; }
+  if (RM()) { DYN.s9Idx = DYN.s9Idx >= TARGET ? ANCHOR : TARGET; dynMiddleTick(); return; }   // bez animace rovnou konec
+  if (DYN.s9Idx >= TARGET) DYN.s9Idx = 0;
+  el('d9Play').textContent = '❚❚ ' + dT().play;
+  DYN.s9Timer = setInterval(() => { if (DYN.s9Idx >= TARGET || !el('d9Svg')) return dynStop9(); DYN.s9Idx++; dynMiddleTick(); }, 260);
+}
+function dynDwellTable() {
+  const D = dT(), rows = [];
+  markets().forEach(c => { const q = []; for (let i = 0; i <= ANCHOR; i++) if (zone(bev(c, 1, i)) === 1) q.push(i);
+    let out = -1; for (let i = ANCHOR + 1; i <= EV_DB.periods.indexOf('2035Q4'); i++) if (zone(bev(c, 1, i)) === 2 && zone(bev(c, 1, i - 1)) !== 2) { out = i; break; }
+    if (q.length) rows.push([c, q.length, showPeriod(q[0]), showPeriod(q[q.length - 1]), out > 0 ? showPeriod(out) : '–']); });
+  rows.sort((a, b) => b[1] - a[1]);
+  return `<div class="table-wrap"><table><thead><tr><th>${escTxt(D.market)}</th><th>${escTxt(D.dwQ)}</th><th>${escTxt(D.dwFrom)}</th><th>${escTxt(D.dwTo)}</th><th>${escTxt(D.dwOut)}</th></tr></thead><tbody>${rows.map(r =>
+    `<tr><td>${escTxt(cName(r[0]))}</td><td>${r[1]}</td><td>${r[2]}</td><td>${r[3]}</td><td>${r[4]}</td></tr>`).join('')}</tbody></table></div>`;
+}
+
+bootV2();
+
+
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "327c374548844401a227344fc083fc97"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

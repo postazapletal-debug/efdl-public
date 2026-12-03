@@ -397,7 +397,70 @@
     "flowDef": "Západ = vývoz ojetých spalováků do všech zemí; východ a jih = příjem podle vývozů zemí EU (zrcadlově).",
     "t0Note": "T = 0: trvalé překročení 20 % podle pravidla 20 % (centrovaný průměr 5 měsíců). Křivky: průměr posledních 5 měsíců, proto mohou v T = 0 ležet těsně pod 20 %."
    },
-   "metaDesc": "Interaktivní datová prezentace o elektromobilech v Evropě 2020–2050: podíl BEV v 31 zemích z registrací ACEA a národních registrů, mild-hybridy, dotace, ojeté spalováky a výhled do roku 2030."
+   "metaDesc": "Interaktivní datová prezentace o elektromobilech v Evropě 2020–2050: podíl BEV v 31 zemích z registrací ACEA a národních registrů, mild-hybridy, dotace, ojeté spalováky a výhled do roku 2030.",
+   "cp": {
+    "title": "Elektromobily {in} {y}: podíl BEV na nových autech | FutureOfCars",
+    "desc": "Podíl elektromobilů (BEV) na registracích nových aut {in}: {q} ve {qp}, {rank}. místo z 31 evropských trhů a výhled do roku 2030. Data ACEA a EuroFleet Data Lab, aktualizováno automaticky.",
+    "kicker": "Elektromobily {in} · data EFDL do {qp}",
+    "h1": "Elektromobily {in}: {q} nových aut je čistě elektrických",
+    "lead": "Ve {qp} tvořily bateriové elektromobily (BEV) {q} registrací nových osobních aut {in}. Za {ytdp} to bylo {ytd}, {rank}. místo z 31 evropských trhů. Evropský průměr je {eu}.",
+    "tShare": "podíl BEV, {qp}",
+    "tRank": "{rank}. z 31",
+    "tRankL": "pořadí v Evropě, {ytdp}",
+    "tIce": "spalovací auta vč. mild-hybridů, {ytdp}",
+    "tV11": "předpoklad v1.1 na 4Q 2030 (Evropa {eu30})",
+    "chartT": "Podíl BEV na nových autech · {name} vs. Evropa (31 trhů)",
+    "real": "← skutečnost",
+    "v11": "předpoklad v1.1 →",
+    "v11was": "v1.1 čekal {v}",
+    "europe": "Evropa",
+    "chartNote": "Plná čára: skutečnost (ACEA, čtvrtletně). Čárkovaně: autorův předpoklad z podzimu 2026 (v1.1), pásmo = pomalý až rychlý scénář ({slow}–{fast} ve 4Q 2030). Šedě: Evropa.",
+    "t20yes": "{In} byla hranice 20 % BEV trvale překročena {m}. Od této hranice se v Evropě podíl elektromobilů obvykle začne rychle zvyšovat.",
+    "t20early": "{In} byla hranice 20 % BEV překročena už před rokem 2022.",
+    "t20no": "{In} zatím hranice 20 % BEV překročena nebyla. Od ní se v Evropě podíl elektromobilů obvykle začne rychle zvyšovat.",
+    "mhev": "Ze „hybridů“ v oficiální statistice je podle EFDL asi {m} mild-hybridů, tedy aut, která elektricky jet neumí.",
+    "mhevEst": "Pro tento trh jde zatím o odhad, národní data chybí.",
+    "btn": "Otevřít interaktivní prezentaci →",
+    "btnSub": "Prezentace se otevře rovnou s tímto státem.",
+    "src": "Zdroj: ACEA, registrace nových osobních aut; výpočty EuroFleet Data Lab. Aktualizuje se automaticky. Autor: Jan Zapletal.",
+    "others": "Další státy",
+    "states": "Státy",
+    "hubTitle": "Elektromobily v Evropě podle států: podíl BEV v 31 zemích | FutureOfCars",
+    "hubDesc": "Podíl elektromobilů (BEV) na registracích nových aut ve 31 evropských zemích, pořadí a výhled do roku 2030. Data ACEA a EuroFleet Data Lab, aktualizováno automaticky.",
+    "hubH1": "Elektromobily v Evropě podle států",
+    "hubLead": "Podíl bateriových elektromobilů (BEV) na registracích nových osobních aut, {ytdp}. Evropa (31 trhů): {eu}.",
+    "monthIn": [
+     "v lednu",
+     "v únoru",
+     "v březnu",
+     "v dubnu",
+     "v květnu",
+     "v červnu",
+     "v červenci",
+     "v srpnu",
+     "v září",
+     "v říjnu",
+     "v listopadu",
+     "v prosinci"
+    ],
+    "months": [
+     "leden",
+     "únor",
+     "březen",
+     "duben",
+     "květen",
+     "červen",
+     "červenec",
+     "srpen",
+     "září",
+     "říjen",
+     "listopad",
+     "prosinec"
+    ],
+    "ytdFmt": "{a}–{b} {y}",
+    "qFmt": "{q}Q {y}",
+    "qpFmt": "{q}. čtvrtletí {y}"
+   }
   },
   "en": {
    "pageTitle": "Electric Cars in Europe 2020–2050 | Interactive Market Analysis",
@@ -718,7 +781,70 @@
     "flowDef": "West = used combustion car exports to all countries; East and South = receipts based on EU countries’ exports (mirrored).",
     "t0Note": "T = 0: sustained crossing of 20% under the 20% rule (centred 5-month average). Curves: average of the last 5 months, so at T = 0 they may sit just below 20%."
    },
-   "metaDesc": "Interactive data presentation on electric cars in Europe 2020–2050: BEV share in 31 countries from ACEA and national registries, mild hybrids, subsidies, used-car flows and the 2030 outlook."
+   "metaDesc": "Interactive data presentation on electric cars in Europe 2020–2050: BEV share in 31 countries from ACEA and national registries, mild hybrids, subsidies, used-car flows and the 2030 outlook.",
+   "cp": {
+    "title": "Electric Cars {in} {y}: BEV Share of New Cars | FutureOfCars",
+    "desc": "Battery electric (BEV) share of new car registrations {in}: {q} in {qp}, rank {rank} of 31 European markets, and the outlook to 2030. ACEA and EuroFleet Data Lab data, updated automatically.",
+    "kicker": "Electric cars {in} · EFDL data to {qp}",
+    "h1": "Electric cars {in}: {q} of new cars are fully electric",
+    "lead": "In {qp}, battery electric vehicles (BEV) made up {q} of new passenger car registrations {in}. For {ytdp} the share was {ytd}, rank {rank} of 31 European markets. The European average is {eu}.",
+    "tShare": "BEV share, {qp}",
+    "tRank": "{rank} of 31",
+    "tRankL": "rank in Europe, {ytdp}",
+    "tIce": "combustion cars incl. mild hybrids, {ytdp}",
+    "tV11": "forecast v1.1 for 4Q 2030 (Europe {eu30})",
+    "chartT": "BEV share of new cars · {name} vs. Europe (31 markets)",
+    "real": "← real data",
+    "v11": "forecast v1.1 →",
+    "v11was": "v1.1 expected {v}",
+    "europe": "Europe",
+    "chartNote": "Solid line: real data (ACEA, quarterly). Dashed: the author's autumn 2026 forecast (v1.1), band = slow to fast scenario ({slow}–{fast} in 4Q 2030). Grey: Europe.",
+    "t20yes": "{In} the 20% BEV threshold was crossed for good {m}. Across Europe, BEV shares usually start rising fast from this point.",
+    "t20early": "{In} the 20% BEV threshold was crossed before 2022.",
+    "t20no": "{In} the 20% BEV threshold has not been crossed yet. Across Europe, BEV shares usually start rising fast from this point.",
+    "mhev": "According to EFDL, about {m} of the “hybrids” in official statistics are mild hybrids, cars that cannot drive on electricity.",
+    "mhevEst": "For this market this is still an estimate, as national data is missing.",
+    "btn": "Open the interactive presentation →",
+    "btnSub": "The presentation opens with this country selected.",
+    "src": "Source: ACEA, new passenger car registrations; calculations by EuroFleet Data Lab. Updated automatically. Author: Jan Zapletal.",
+    "others": "Other countries",
+    "states": "Countries",
+    "hubTitle": "Electric Cars in Europe by Country: BEV Share in 31 Markets | FutureOfCars",
+    "hubDesc": "Battery electric (BEV) share of new car registrations in 31 European countries, ranking and outlook to 2030. ACEA and EuroFleet Data Lab data, updated automatically.",
+    "hubH1": "Electric cars in Europe by country",
+    "hubLead": "Battery electric (BEV) share of new passenger car registrations, {ytdp}. Europe (31 markets): {eu}.",
+    "monthIn": [
+     "in January",
+     "in February",
+     "in March",
+     "in April",
+     "in May",
+     "in June",
+     "in July",
+     "in August",
+     "in September",
+     "in October",
+     "in November",
+     "in December"
+    ],
+    "months": [
+     "January",
+     "February",
+     "March",
+     "April",
+     "May",
+     "June",
+     "July",
+     "August",
+     "September",
+     "October",
+     "November",
+     "December"
+    ],
+    "ytdFmt": "{a}–{b} {y}",
+    "qFmt": "{q}Q {y}",
+    "qpFmt": "Q{q} {y}"
+   }
   },
   "de": {
    "pageTitle": "Elektroautos in Europa 2020–2050 | Interaktive Marktanalyse",
@@ -1039,7 +1165,70 @@
     "flowDef": "Westen = Export gebrauchter Verbrenner in alle Länder; Osten und Süden = Zugang laut Exporten der EU-Länder (gespiegelt).",
     "t0Note": "T = 0: dauerhaftes Überschreiten von 20 % nach der 20-%-Regel (zentrierter 5-Monats-Durchschnitt). Kurven: Durchschnitt der letzten 5 Monate, daher können sie bei T = 0 knapp unter 20 % liegen."
    },
-   "metaDesc": "Interaktive Datenpräsentation zu Elektroautos in Europa 2020–2050: BEV-Anteil in 31 Ländern aus ACEA- und nationalen Zulassungsdaten, Mild-Hybride, Förderungen, Gebrauchtwagenströme und Ausblick 2030."
+   "metaDesc": "Interaktive Datenpräsentation zu Elektroautos in Europa 2020–2050: BEV-Anteil in 31 Ländern aus ACEA- und nationalen Zulassungsdaten, Mild-Hybride, Förderungen, Gebrauchtwagenströme und Ausblick 2030.",
+   "cp": {
+    "title": "Elektroautos {in} {y}: BEV-Anteil an Neuwagen | FutureOfCars",
+    "desc": "Anteil reiner Elektroautos (BEV) an den Neuzulassungen {in}: {q} im {qp}, Platz {rank} von 31 europäischen Märkten und Ausblick bis 2030. Daten von ACEA und EuroFleet Data Lab, automatisch aktualisiert.",
+    "kicker": "Elektroautos {in} · EFDL-Daten bis {qp}",
+    "h1": "Elektroautos {in}: {q} der Neuwagen fahren rein elektrisch",
+    "lead": "Im {qp} machten batterieelektrische Autos (BEV) {q} der Pkw-Neuzulassungen {in} aus. Für {ytdp} waren es {ytd}, Platz {rank} von 31 europäischen Märkten. Der europäische Durchschnitt liegt bei {eu}.",
+    "tShare": "BEV-Anteil, {qp}",
+    "tRank": "Platz {rank} von 31",
+    "tRankL": "Rang in Europa, {ytdp}",
+    "tIce": "Verbrenner inkl. Mild-Hybride, {ytdp}",
+    "tV11": "Prognose v1.1 für 4Q 2030 (Europa {eu30})",
+    "chartT": "BEV-Anteil an Neuwagen · {name} vs. Europa (31 Märkte)",
+    "real": "← Ist-Daten",
+    "v11": "Prognose v1.1 →",
+    "v11was": "v1.1 erwartete {v}",
+    "europe": "Europa",
+    "chartNote": "Durchgezogen: Ist-Daten (ACEA, quartalsweise). Gestrichelt: Prognose des Autors vom Herbst 2026 (v1.1), Band = langsames bis schnelles Szenario ({slow}–{fast} im 4Q 2030). Grau: Europa.",
+    "t20yes": "{In} wurde die 20-%-Schwelle für BEV {m} dauerhaft überschritten. Ab dieser Schwelle steigt der BEV-Anteil in Europa meist schnell.",
+    "t20early": "{In} wurde die 20-%-Schwelle für BEV schon vor 2022 überschritten.",
+    "t20no": "{In} ist die 20-%-Schwelle für BEV noch nicht überschritten. Ab dieser Schwelle steigt der BEV-Anteil in Europa meist schnell.",
+    "mhev": "Laut EFDL sind etwa {m} der „Hybride“ in der amtlichen Statistik Mild-Hybride, also Autos, die nicht elektrisch fahren können.",
+    "mhevEst": "Für diesen Markt ist das noch eine Schätzung, nationale Daten fehlen.",
+    "btn": "Interaktive Präsentation öffnen →",
+    "btnSub": "Die Präsentation öffnet sich direkt mit diesem Land.",
+    "src": "Quelle: ACEA, Pkw-Neuzulassungen; Berechnungen EuroFleet Data Lab. Automatisch aktualisiert. Autor: Jan Zapletal.",
+    "others": "Weitere Länder",
+    "states": "Länder",
+    "hubTitle": "Elektroautos in Europa nach Ländern: BEV-Anteil in 31 Märkten | FutureOfCars",
+    "hubDesc": "Anteil reiner Elektroautos (BEV) an den Neuzulassungen in 31 europäischen Ländern, Rangliste und Ausblick bis 2030. Daten von ACEA und EuroFleet Data Lab, automatisch aktualisiert.",
+    "hubH1": "Elektroautos in Europa nach Ländern",
+    "hubLead": "Anteil batterieelektrischer Autos (BEV) an den Pkw-Neuzulassungen, {ytdp}. Europa (31 Märkte): {eu}.",
+    "monthIn": [
+     "im Januar",
+     "im Februar",
+     "im März",
+     "im April",
+     "im Mai",
+     "im Juni",
+     "im Juli",
+     "im August",
+     "im September",
+     "im Oktober",
+     "im November",
+     "im Dezember"
+    ],
+    "months": [
+     "Januar",
+     "Februar",
+     "März",
+     "April",
+     "Mai",
+     "Juni",
+     "Juli",
+     "August",
+     "September",
+     "Oktober",
+     "November",
+     "Dezember"
+    ],
+    "ytdFmt": "{a}–{b} {y}",
+    "qFmt": "{q}Q {y}",
+    "qpFmt": "{q}. Quartal {y}"
+   }
   },
   "pl": {
    "pageTitle": "Samochody elektryczne w Europie 2020–2050 | Interaktywna analiza rynku",
@@ -1360,7 +1549,70 @@
     "flowDef": "Zachód = eksport używanych aut spalinowych do wszystkich krajów; Wschód i Południe = przywóz według eksportu krajów UE (lustrzanie).",
     "t0Note": "T = 0: trwałe przekroczenie 20% według reguły 20% (średnia centrowana z 5 miesięcy). Krzywe: średnia z ostatnich 5 miesięcy, dlatego w T = 0 mogą leżeć tuż poniżej 20%."
    },
-   "metaDesc": "Interaktywna prezentacja danych o samochodach elektrycznych w Europie 2020–2050: udział BEV w 31 krajach z rejestracji ACEA i rejestrów krajowych, miękkie hybrydy, dopłaty, przepływy aut używanych i prognoza na 2030."
+   "metaDesc": "Interaktywna prezentacja danych o samochodach elektrycznych w Europie 2020–2050: udział BEV w 31 krajach z rejestracji ACEA i rejestrów krajowych, miękkie hybrydy, dopłaty, przepływy aut używanych i prognoza na 2030.",
+   "cp": {
+    "title": "Samochody elektryczne {in} {y}: udział BEV w nowych autach | FutureOfCars",
+    "desc": "Udział samochodów elektrycznych (BEV) w rejestracjach nowych aut {in}: {q} w {qp}, {rank}. miejsce na 31 rynków Europy i prognoza do 2030 roku. Dane ACEA i EuroFleet Data Lab, aktualizowane automatycznie.",
+    "kicker": "Samochody elektryczne {in} · dane EFDL do {qp}",
+    "h1": "Samochody elektryczne {in}: {q} nowych aut jest w pełni elektrycznych",
+    "lead": "W {qp} samochody elektryczne na baterie (BEV) stanowiły {q} rejestracji nowych samochodów osobowych {in}. W okresie {ytdp} było to {ytd}, {rank}. miejsce na 31 rynków Europy. Średnia europejska wynosi {eu}.",
+    "tShare": "udział BEV, {qp}",
+    "tRank": "{rank}. na 31",
+    "tRankL": "miejsce w Europie, {ytdp}",
+    "tIce": "auta spalinowe wraz z miękkimi hybrydami, {ytdp}",
+    "tV11": "prognoza v1.1 na 4Q 2030 (Europa {eu30})",
+    "chartT": "Udział BEV w nowych autach · {name} vs. Europa (31 rynków)",
+    "real": "← dane rzeczywiste",
+    "v11": "prognoza v1.1 →",
+    "v11was": "v1.1 zakładała {v}",
+    "europe": "Europa",
+    "chartNote": "Linia ciągła: dane rzeczywiste (ACEA, kwartalnie). Przerywana: prognoza autora z jesieni 2026 (v1.1), pasmo = scenariusz wolny do szybkiego ({slow}–{fast} w 4Q 2030). Szara: Europa.",
+    "t20yes": "{In} próg 20% BEV został trwale przekroczony {m}. Od tego progu udział aut elektrycznych w Europie zwykle zaczyna szybko rosnąć.",
+    "t20early": "{In} próg 20% BEV został przekroczony jeszcze przed 2022 rokiem.",
+    "t20no": "{In} próg 20% BEV nie został jeszcze przekroczony. Od tego progu udział aut elektrycznych w Europie zwykle zaczyna szybko rosnąć.",
+    "mhev": "Według EFDL około {m} „hybryd” w oficjalnych statystykach to miękkie hybrydy, czyli auta, które nie mogą jechać na prądzie.",
+    "mhevEst": "Dla tego rynku to na razie szacunek, brakuje danych krajowych.",
+    "btn": "Otwórz interaktywną prezentację →",
+    "btnSub": "Prezentacja otworzy się od razu z tym krajem.",
+    "src": "Źródło: ACEA, rejestracje nowych samochodów osobowych; obliczenia EuroFleet Data Lab. Aktualizowane automatycznie. Autor: Jan Zapletal.",
+    "others": "Inne kraje",
+    "states": "Kraje",
+    "hubTitle": "Samochody elektryczne w Europie według krajów: udział BEV w 31 krajach | FutureOfCars",
+    "hubDesc": "Udział samochodów elektrycznych (BEV) w rejestracjach nowych aut w 31 krajach Europy, ranking i prognoza do 2030 roku. Dane ACEA i EuroFleet Data Lab, aktualizowane automatycznie.",
+    "hubH1": "Samochody elektryczne w Europie według krajów",
+    "hubLead": "Udział samochodów elektrycznych na baterie (BEV) w rejestracjach nowych samochodów osobowych, {ytdp}. Europa (31 rynków): {eu}.",
+    "monthIn": [
+     "w styczniu",
+     "w lutym",
+     "w marcu",
+     "w kwietniu",
+     "w maju",
+     "w czerwcu",
+     "w lipcu",
+     "w sierpniu",
+     "we wrześniu",
+     "w październiku",
+     "w listopadzie",
+     "w grudniu"
+    ],
+    "months": [
+     "styczeń",
+     "luty",
+     "marzec",
+     "kwiecień",
+     "maj",
+     "czerwiec",
+     "lipiec",
+     "sierpień",
+     "wrzesień",
+     "październik",
+     "listopad",
+     "grudzień"
+    ],
+    "ytdFmt": "{a}–{b} {y}",
+    "qFmt": "{q}Q {y}",
+    "qpFmt": "{q}. kwartale {y}"
+   }
   }
  },
  "countries": {
@@ -1376,6 +1628,21 @@
     "en": "The market is virtually 100% electric. Norway has already introduced road tax and VAT on higher-priced BEVs as fuel excise revenues collapsed.",
     "de": "Der Markt ist praktisch zu 100 % elektrisch. Norwegen hat bereits Kfz-Steuer und MwSt. für teurere BEVs eingeführt, da die Kraftstoffsteuern eingebrochen sind.",
     "pl": "Rynek jest praktycznie w 100% elektryczny. Norwegia wprowadziła już podatek drogowy i VAT na droższe BEV, ponieważ wpływy z akcyzy paliwowej załamały się."
+   },
+   "pageLangs": [
+    "en"
+   ],
+   "inName": {
+    "cs": "v Norsku",
+    "en": "in Norway",
+    "de": "in Norwegen",
+    "pl": "w Norwegii"
+   },
+   "slug": {
+    "cs": "norsko",
+    "en": "norway",
+    "de": "norwegen",
+    "pl": "norwegia"
    }
   },
   "DK": {
@@ -1390,6 +1657,21 @@
     "en": "Gold standard of a fast S-curve: from 7% to >80% in 6 years. Hybrids have already fallen to 10.8%. The government is preparing road tax reform.",
     "de": "Goldstandard einer schnellen S-Kurve: von 7 % auf >80 % in 6 Jahren. Hybride sind bereits auf 10,8 % gefallen. Die Regierung plant eine Reform der Straßenbesteuerung.",
     "pl": "Złoty standard szybkiej krzywej S: z 7% do >80% w 6 lat. Hybrydy spadły już do 10,8%. Rząd przygotowuje reformę opodatkowania dróg."
+   },
+   "pageLangs": [
+    "en"
+   ],
+   "inName": {
+    "cs": "v Dánsku",
+    "en": "in Denmark",
+    "de": "in Dänemark",
+    "pl": "w Danii"
+   },
+   "slug": {
+    "cs": "dansko",
+    "en": "denmark",
+    "de": "daenemark",
+    "pl": "dania"
    }
   },
   "IS": {
@@ -1404,6 +1686,21 @@
     "en": "Textbook proof: scrapping the VAT exemption in 2024 knocked BEVs from 50% to 26% and temporarily boosted PHEVs, yet the market rebounded back to 50%.",
     "de": "Lehrbuchbeweis: Die Abschaffung der MwSt.-Befreiung 2024 drückte BEVs von 50 % auf 26 % und stärkte kurzzeitig PHEVs, doch der Markt kehrte auf 50 % zurück.",
     "pl": "Podręcznikowy dowód: zniesienie ulgi VAT w 2024 r. obniżyło udział BEV z 50% do 26% i chwilowo podbiło PHEV, ale rynek wrócił na 50%."
+   },
+   "pageLangs": [
+    "en"
+   ],
+   "inName": {
+    "cs": "na Islandu",
+    "en": "in Iceland",
+    "de": "in Island",
+    "pl": "na Islandii"
+   },
+   "slug": {
+    "cs": "island",
+    "en": "iceland",
+    "de": "island",
+    "pl": "islandia"
    }
   },
   "FI": {
@@ -1418,6 +1715,21 @@
     "en": "Strong growth in both BEVs and PHEVs driven by corporate fleets. Fuel consumption will drop by ~15% by 2030.",
     "de": "Starkes Wachstum bei BEVs und PHEVs dank Firmenflotten. Bis 2030 sinkt der Kraftstoffverbrauch um ca. 15 %.",
     "pl": "Silny wzrost BEV i PHEV dzięki flotom firmowym. Do 2030 roku zużycie paliwa spadnie o ~15%."
+   },
+   "pageLangs": [
+    "en"
+   ],
+   "inName": {
+    "cs": "ve Finsku",
+    "en": "in Finland",
+    "de": "in Finnland",
+    "pl": "w Finlandii"
+   },
+   "slug": {
+    "cs": "finsko",
+    "en": "finland",
+    "de": "finnland",
+    "pl": "finlandia"
    }
   },
   "MT": {
@@ -1432,6 +1744,21 @@
     "en": "Small island market with short driving distances ideal for BEVs; high share of used imports from the UK and Japan.",
     "de": "Kleiner Inselmarkt mit kurzen Fahrstrecken – ideal für BEVs; hoher Anteil gebrauchter Importe aus Großbritannien und Japan.",
     "pl": "Mały rynek wyspiarski z krótkimi dystansami idealnymi dla BEV; wysoki import aut używanych z Wielkiej Brytanii i Japonii."
+   },
+   "pageLangs": [
+    "en"
+   ],
+   "inName": {
+    "cs": "na Maltě",
+    "en": "in Malta",
+    "de": "in Malta",
+    "pl": "na Malcie"
+   },
+   "slug": {
+    "cs": "malta",
+    "en": "malta",
+    "de": "malta",
+    "pl": "malta"
    }
   },
   "NL": {
@@ -1446,6 +1773,21 @@
     "en": "Historical brake: after passing 20% in 2020, company-car tax hikes slowed growth. Affordable models are now unlocking the S-curve again.",
     "de": "Historische Bremse: Nach Überschreiten der 20 % im Jahr 2020 bremsten höhere Dienstwagensteuern das Wachstum. Günstigere Modelle öffnen die S-Kurve nun wieder.",
     "pl": "Historyczny hamulec: po przekroczeniu 20% w 2020 r. wzrost spowolniły podatki od aut służbowych. Dopiero tańsze modele ponownie odblokowują krzywą S."
+   },
+   "pageLangs": [
+    "en"
+   ],
+   "inName": {
+    "cs": "v Nizozemsku",
+    "en": "in the Netherlands",
+    "de": "in den Niederlanden",
+    "pl": "w Holandii"
+   },
+   "slug": {
+    "cs": "nizozemsko",
+    "en": "netherlands",
+    "de": "niederlande",
+    "pl": "holandia"
    }
   },
   "BE": {
@@ -1460,6 +1802,21 @@
     "en": "After ending tax deductions for corporate PHEVs, PHEVs plunged from 21% to 5.9% and company fleets shifted en masse to pure BEVs.",
     "de": "Nach Streichung der Steuervorteile für Dienstwagen-PHEVs brachen PHEVs von 21 % auf 5,9 % ein und Firmenflotten wechselten massiv zu reinen BEVs.",
     "pl": "Po zniesieniu ulg podatkowych dla firmowych PHEV ich udział spadł z 21% do 5,9%, a floty masowo przeszły na czyste BEV."
+   },
+   "pageLangs": [
+    "en"
+   ],
+   "inName": {
+    "cs": "v Belgii",
+    "en": "in Belgium",
+    "de": "in Belgien",
+    "pl": "w Belgii"
+   },
+   "slug": {
+    "cs": "belgie",
+    "en": "belgium",
+    "de": "belgien",
+    "pl": "belgia"
    }
   },
   "SE": {
@@ -1474,6 +1831,21 @@
     "en": "Scrapping the purchase bonus in 2022 temporarily slowed growth around 40%, but a strong corporate sector keeps Sweden in the top tier.",
     "de": "Die Streichung des Umweltbonus 2022 bremste das Wachstum vorübergehend bei ca. 40 %, doch der starke Firmensektor hält das Land in der Spitzengruppe.",
     "pl": "Zniesienie dopłat w 2022 r. chwilowo spowolniło wzrost w okolicach 40%, ale silny sektor flotowy utrzymuje kraj w czołówce."
+   },
+   "pageLangs": [
+    "en"
+   ],
+   "inName": {
+    "cs": "ve Švédsku",
+    "en": "in Sweden",
+    "de": "in Schweden",
+    "pl": "w Szwecji"
+   },
+   "slug": {
+    "cs": "svedsko",
+    "en": "sweden",
+    "de": "schweden",
+    "pl": "szwecja"
    }
   },
   "FR": {
@@ -1488,6 +1860,21 @@
     "en": "Crossed 20% in 2025 and jumped to 31.4% in 2026 (social leasing + small French BEVs). HEVs are peaking right now.",
     "de": "Überschritt 2025 die 20-%-Marke und sprang 2026 auf 31,4 % (Sozial-Leasing + kleine französische BEVs). HEVs erreichen gerade ihren Höhepunkt.",
     "pl": "Przekroczyła 20% w 2025 r., a w 2026 r. skoczyła do 31,4% (leasing socjalny + małe francuskie BEV). HEV właśnie osiągają szczyt."
+   },
+   "pageLangs": [
+    "en"
+   ],
+   "inName": {
+    "cs": "ve Francii",
+    "en": "in France",
+    "de": "in Frankreich",
+    "pl": "we Francji"
+   },
+   "slug": {
+    "cs": "francie",
+    "en": "france",
+    "de": "frankreich",
+    "pl": "francja"
    }
   },
   "PT": {
@@ -1502,6 +1889,21 @@
     "en": "Follows the base scenario almost identically after crossing the 20% threshold. Significantly faster than neighboring Spain.",
     "de": "Folgt nach Überschreiten der 20-%-Schwelle nahezu exakt dem Basisszenario. Deutlich schneller als das Nachbarland Spanien.",
     "pl": "Dokładnie podąża za scenariuszem bazowym po przekroczeniu progu 20%. Znacznie szybsza niż sąsiednia Hiszpania."
+   },
+   "pageLangs": [
+    "en"
+   ],
+   "inName": {
+    "cs": "v Portugalsku",
+    "en": "in Portugal",
+    "de": "in Portugal",
+    "pl": "w Portugalii"
+   },
+   "slug": {
+    "cs": "portugalsko",
+    "en": "portugal",
+    "de": "portugal",
+    "pl": "portugalia"
    }
   },
   "LU": {
@@ -1516,6 +1918,22 @@
     "en": "High purchasing power and corporate fleets push BEVs rapidly above 70% by 2030, driving a sharp drop in fuel sales.",
     "de": "Hohe Kaufkraft und Firmenflotten treiben BEVs bis 2030 rasch über 70 % und lassen den Kraftstoffabsatz deutlich sinken.",
     "pl": "Wysoka siła nabywcza i floty firmowe szybko wypychają BEV powyżej 70% w 2030 r. Wyraźny spadek sprzedaży paliw."
+   },
+   "pageLangs": [
+    "en",
+    "de"
+   ],
+   "inName": {
+    "cs": "v Lucembursku",
+    "en": "in Luxembourg",
+    "de": "in Luxemburg",
+    "pl": "w Luksemburgu"
+   },
+   "slug": {
+    "cs": "lucembursko",
+    "en": "luxembourg",
+    "de": "luxemburg",
+    "pl": "luksemburg"
    }
   },
   "DE": {
@@ -1530,6 +1948,22 @@
     "en": "Europe's engine: after ending subsidies in 2024, it returned to the S-curve in 2026 (27.2%). Alone accounts for 40% of EU fuel reduction and exports 1.1M used cars/year.",
     "de": "Motor Europas: Nach dem Förderstopp 2024 kehrte der Markt 2026 auf die S-Kurve zurück (27,2 %). Allein verantwortlich für 40 % des EU-Kraftstoffrückgangs und 1,1 Mio. Gebrauchtwagenexporte/Jahr.",
     "pl": "Silnik Europy: po zniesieniu dopłat w 2024 r. wrócił na krzywą S w 2026 r. (27,2%). Odpowiada za 40% spadku zużycia paliw w UE i eksportuje 1,1 mln aut używanych rocznie."
+   },
+   "pageLangs": [
+    "en",
+    "de"
+   ],
+   "inName": {
+    "cs": "v Německu",
+    "en": "in Germany",
+    "de": "in Deutschland",
+    "pl": "w Niemczech"
+   },
+   "slug": {
+    "cs": "nemecko",
+    "en": "germany",
+    "de": "deutschland",
+    "pl": "niemcy"
    }
   },
   "UK": {
@@ -1544,6 +1978,21 @@
     "en": "The ZEV mandate pushes automakers higher, but the model projects 61.7% in 2030—below the 80% government target. Pay-per-mile EV taxation is already being prepared.",
     "de": "Das ZEV-Mandat treibt Hersteller an, doch das Modell zeigt 61,7 % für 2030 – unter dem Regierungsziel von 80 %. Eine streckenbezogene EV-Steuer wird bereits vorbereitet.",
     "pl": "Mandat ZEV napędza producentów, ale model wskazuje 61,7% w 2030 r. – poniżej rządowego celu 80%. Przygotowywany jest już podatek od przejechanych mil dla EV."
+   },
+   "pageLangs": [
+    "en"
+   ],
+   "inName": {
+    "cs": "ve Velké Británii",
+    "en": "in the United Kingdom",
+    "de": "im Vereinigten Königreich",
+    "pl": "w Wielkiej Brytanii"
+   },
+   "slug": {
+    "cs": "velka-britanie",
+    "en": "united-kingdom",
+    "de": "vereinigtes-koenigreich",
+    "pl": "wielka-brytania"
    }
   },
   "IE": {
@@ -1558,6 +2007,21 @@
     "en": "Currently crossing the 20% tipping point while simultaneously managing massive power grid demand from AI data centers.",
     "de": "Überschreitet gerade den 20-%-Kipppunkt und bewältigt gleichzeitig den enormen Strombedarf von KI-Rechenzentren.",
     "pl": "Właśnie przekracza punkt zwrotny 20%, jednocześnie mierząc się z ogromnym obciążeniem sieci energetycznej przez centra danych AI."
+   },
+   "pageLangs": [
+    "en"
+   ],
+   "inName": {
+    "cs": "v Irsku",
+    "en": "in Ireland",
+    "de": "in Irland",
+    "pl": "w Irlandii"
+   },
+   "slug": {
+    "cs": "irsko",
+    "en": "ireland",
+    "de": "irland",
+    "pl": "irlandia"
    }
   },
   "CH": {
@@ -1572,6 +2036,22 @@
     "en": "Strong purchasing power without blanket subsidies confirms a natural S-curve climb above 60% by 2030.",
     "de": "Hohe Kaufkraft ohne flächendeckende Subventionen bestätigt den natürlichen Anstieg der S-Kurve auf über 60 % im Jahr 2030.",
     "pl": "Wysoka siła nabywcza bez powszechnych dopłat potwierdza naturalne wejście na krzywą S powyżej 60% w 2030 r."
+   },
+   "pageLangs": [
+    "en",
+    "de"
+   ],
+   "inName": {
+    "cs": "ve Švýcarsku",
+    "en": "in Switzerland",
+    "de": "in der Schweiz",
+    "pl": "w Szwajcarii"
+   },
+   "slug": {
+    "cs": "svycarsko",
+    "en": "switzerland",
+    "de": "schweiz",
+    "pl": "szwajcaria"
    }
   },
   "SI": {
@@ -1586,6 +2066,21 @@
     "en": "The only Central/Eastern European country already past 20%, set to join the green bloc at 57.5% by 2030.",
     "de": "Das einzige Land Mittel-/Osteuropas, das die 20 % bereits überschritten hat und bis 2030 mit 57,5 % in die grüne Gruppe aufsteigt.",
     "pl": "Jedyny kraj Europy Środkowo-Wschodniej, który przekroczył już 20% i do 2030 r. dołączy do zielonego bloku (57,5%)."
+   },
+   "pageLangs": [
+    "en"
+   ],
+   "inName": {
+    "cs": "ve Slovinsku",
+    "en": "in Slovenia",
+    "de": "in Slowenien",
+    "pl": "w Słowenii"
+   },
+   "slug": {
+    "cs": "slovinsko",
+    "en": "slovenia",
+    "de": "slowenien",
+    "pl": "slowenia"
    }
   },
   "AT": {
@@ -1600,6 +2095,22 @@
     "en": "Steady corporate BEV adoption; a primary source of late-model used EVs for Central European importers.",
     "de": "Stabiles Wachstum bei Firmen-BEVs; Hauptquelle junger gebrauchter Elektroautos für Importeure in Nachbarländern.",
     "pl": "Stabilny wzrost firmowych BEV; główne źródło prawie nowych używanych aut elektrycznych dla importerów z regionu."
+   },
+   "pageLangs": [
+    "en",
+    "de"
+   ],
+   "inName": {
+    "cs": "v Rakousku",
+    "en": "in Austria",
+    "de": "in Österreich",
+    "pl": "w Austrii"
+   },
+   "slug": {
+    "cs": "rakousko",
+    "en": "austria",
+    "de": "oesterreich",
+    "pl": "austria"
    }
   },
   "ES": {
@@ -1614,6 +2125,21 @@
     "en": "Still in the pre-tipping phase (11% in 2026), dominated by hybrids (44.5%). Reaches only 28.7% BEV in 2030, becoming a brake on the 2035 ICE ban.",
     "de": "Noch in der Vorphase (11 % im Jahr 2026), dominiert von Hybriden (44,5 %). Erreicht 2030 nur 28,7 % BEV und bremst das Verbrenner-Aus 2035.",
     "pl": "Wciąż w fazie przed przełomem (11% w 2026 r.), dominują hybrydy (44,5%). W 2030 r. osiągnie tylko 28,7% BEV i będzie hamulcem zakazu 2035."
+   },
+   "pageLangs": [
+    "en"
+   ],
+   "inName": {
+    "cs": "ve Španělsku",
+    "en": "in Spain",
+    "de": "in Spanien",
+    "pl": "w Hiszpanii"
+   },
+   "slug": {
+    "cs": "spanelsko",
+    "en": "spain",
+    "de": "spanien",
+    "pl": "hiszpania"
    }
   },
   "CY": {
@@ -1628,6 +2154,21 @@
     "en": "Small market reliant on used imports; remains below 30% new BEV share in 2030.",
     "de": "Kleiner, von Gebrauchtwagenimporten abhängiger Markt; bleibt 2030 unter 30 % BEV-Neuzulassungen.",
     "pl": "Mały rynek zależny od importu aut używanych; w 2030 r. pozostanie poniżej 30% nowych BEV."
+   },
+   "pageLangs": [
+    "en"
+   ],
+   "inName": {
+    "cs": "na Kypru",
+    "en": "in Cyprus",
+    "de": "in Zypern",
+    "pl": "na Cyprze"
+   },
+   "slug": {
+    "cs": "kypr",
+    "en": "cyprus",
+    "de": "zypern",
+    "pl": "cypr"
    }
   },
   "IT": {
@@ -1642,6 +2183,21 @@
     "en": "The EU's third-largest car market remains far below average (8% in 2026, 24% in 2030), fueling strong political resistance to the 2035 ICE ban.",
     "de": "Der drittgrößte EU-Markt bleibt weit unter dem Durchschnitt (8 % in 2026, 24 % in 2030) – mit starkem politischem Widerstand gegen das Verbrenner-Aus 2035.",
     "pl": "Trzeci co do wielkości rynek UE pozostaje daleko poniżej średniej (8% w 2026 r., 24% w 2030 r.), budząc silny opór wobec zakazu aut spalinowych w 2035 r."
+   },
+   "pageLangs": [
+    "en"
+   ],
+   "inName": {
+    "cs": "v Itálii",
+    "en": "in Italy",
+    "de": "in Italien",
+    "pl": "we Włoszech"
+   },
+   "slug": {
+    "cs": "italie",
+    "en": "italy",
+    "de": "italien",
+    "pl": "wlochy"
    }
   },
   "HU": {
@@ -1656,6 +2212,21 @@
     "en": "Despite massive battery manufacturing investments, domestic demand stays at 23% BEV in 2030 and fuel consumption keeps rising.",
     "de": "Trotz massiver Investitionen in die Batterieproduktion bleibt der Heimatmarkt 2030 bei 23 % BEV und der Kraftstoffverbrauch steigt weiter.",
     "pl": "Mimo ogromnych inwestycji w produkcję baterii rynek krajowy pozostaje na poziomie 23% BEV w 2030 r., a zużycie paliw nadal rośnie."
+   },
+   "pageLangs": [
+    "en"
+   ],
+   "inName": {
+    "cs": "v Maďarsku",
+    "en": "in Hungary",
+    "de": "in Ungarn",
+    "pl": "na Węgrzech"
+   },
+   "slug": {
+    "cs": "madarsko",
+    "en": "hungary",
+    "de": "ungarn",
+    "pl": "wegry"
    }
   },
   "BG": {
@@ -1670,6 +2241,21 @@
     "en": "Market dominated by older used imports (110k/year). Fuel consumption will grow by more than 4% through 2030.",
     "de": "Markt dominiert vom Import älterer Gebrauchtwagen (110 Tsd./Jahr). Der Kraftstoffverbrauch steigt bis 2030 um über 4 %.",
     "pl": "Rynek zdominowany przez import starszych aut używanych (110 tys./rok). Zużycie paliw do 2030 r. wzrośnie o ponad 4%."
+   },
+   "pageLangs": [
+    "en"
+   ],
+   "inName": {
+    "cs": "v Bulharsku",
+    "en": "in Bulgaria",
+    "de": "in Bulgarien",
+    "pl": "w Bułgarii"
+   },
+   "slug": {
+    "cs": "bulharsko",
+    "en": "bulgaria",
+    "de": "bulgarien",
+    "pl": "bulgaria"
    }
   },
   "LV": {
@@ -1684,6 +2270,21 @@
     "en": "Slow start in new registrations; electrification will arrive with a lag via used imports from Scandinavia and Germany.",
     "de": "Langsamer Start bei Neuzulassungen; die Elektrifizierung kommt zeitverzögert über Gebrauchtwagen aus Skandinavien und Deutschland.",
     "pl": "Powolny start nowych rejestracji; elektryfikacja nadejdzie z opóźnieniem poprzez auta używane ze Skandynawii i Niemiec."
+   },
+   "pageLangs": [
+    "en"
+   ],
+   "inName": {
+    "cs": "v Lotyšsku",
+    "en": "in Latvia",
+    "de": "in Lettland",
+    "pl": "na Łotwie"
+   },
+   "slug": {
+    "cs": "lotyssko",
+    "en": "latvia",
+    "de": "lettland",
+    "pl": "lotwa"
    }
   },
   "SK": {
@@ -1698,6 +2299,21 @@
     "en": "World's largest car producer per capita, yet domestic BEV share is just 6.8% (2026) and 20.2% (2030). Strong push to delay or soften 2035.",
     "de": "Größter Autoproduzent pro Kopf, doch der Heimatmarkt liegt bei 6,8 % (2026) und 20,2 % (2030). Starker Druck für Aufschub/Aufweichung von 2035.",
     "pl": "Największy producent aut na mieszkańca, ale rynek krajowy ma tylko 6,8% (2026) i 20,2% (2030). Silna presja na opóźnienie lub złagodzenie celu 2035."
+   },
+   "pageLangs": [
+    "en"
+   ],
+   "inName": {
+    "cs": "na Slovensku",
+    "en": "in Slovakia",
+    "de": "in der Slowakei",
+    "pl": "na Słowacji"
+   },
+   "slug": {
+    "cs": "slovensko",
+    "en": "slovakia",
+    "de": "slowakei",
+    "pl": "slowacja"
    }
   },
   "CZ": {
@@ -1712,6 +2328,22 @@
     "en": "Only 19.7% of new cars and 4.2% of the total fleet in 2030. Fuel demand rises through 2030 (+2.4%); the tipping point arrives after 2032 via used BEVs from the West.",
     "de": "2030 nur 19,7 % der Neuwagen und 4,2 % des Bestands. Kraftstoffverbrauch steigt bis 2030 (+2,4 %); der Umbruch folgt nach 2032 durch gebrauchte BEVs aus dem Westen.",
     "pl": "W 2030 r. tylko 19,7% nowych aut i 4,2% floty. Zużycie paliw do 2030 r. wzrośnie (+2,4%), przełom nastąpi po 2032 r. wraz z falą używanych BEV z Zachodu."
+   },
+   "pageLangs": [
+    "en",
+    "cs"
+   ],
+   "inName": {
+    "cs": "v Česku",
+    "en": "in Czechia",
+    "de": "in Tschechien",
+    "pl": "w Czechach"
+   },
+   "slug": {
+    "cs": "cesko",
+    "en": "czechia",
+    "de": "tschechien",
+    "pl": "czechy"
    }
   },
   "LT": {
@@ -1726,6 +2358,21 @@
     "en": "Major hub for re-exporting used cars eastward; domestic new BEV sales stay under 20% even in 2030.",
     "de": "Starker Re-Export von Gebrauchtwagen nach Osten; heimische BEV-Neuzulassungen bleiben auch 2030 unter 20 %.",
     "pl": "Silny reeksport aut używanych na wschód; krajowa sprzedaż nowych BEV poniżej 20% nawet w 2030 r."
+   },
+   "pageLangs": [
+    "en"
+   ],
+   "inName": {
+    "cs": "v Litvě",
+    "en": "in Lithuania",
+    "de": "in Litauen",
+    "pl": "na Litwie"
+   },
+   "slug": {
+    "cs": "litva",
+    "en": "lithuania",
+    "de": "litauen",
+    "pl": "litwa"
    }
   },
   "GR": {
@@ -1740,6 +2387,21 @@
     "en": "An aging vehicle fleet and lower purchasing power keep BEVs below 19% in 2030; fuel consumption rises by 3.2%.",
     "de": "Ein alternder Fahrzeugbestand und geringere Kaufkraft halten BEVs 2030 unter 19 %; der Kraftstoffverbrauch steigt um 3,2 %.",
     "pl": "Starzejąca się flota i niższa siła nabywcza utrzymują BEV poniżej 19% w 2030 r.; zużycie paliwa rośnie o 3,2%."
+   },
+   "pageLangs": [
+    "en"
+   ],
+   "inName": {
+    "cs": "v Řecku",
+    "en": "in Greece",
+    "de": "in Griechenland",
+    "pl": "w Grecji"
+   },
+   "slug": {
+    "cs": "recko",
+    "en": "greece",
+    "de": "griechenland",
+    "pl": "grecja"
    }
   },
   "RO": {
@@ -1754,6 +2416,21 @@
     "en": "Slashing generous Rabla Plus subsidies slowed the market. Imports of 330k used cars/year keep fuel demand growing.",
     "de": "Nach Kürzung der großzügigen Rabla-Plus-Prämien verlangsamte sich der Markt. 330 Tsd. Gebrauchtwagenimporte/Jahr lassen den Kraftstoffverbrauch steigen.",
     "pl": "Po obcięciu hojnych dopłat Rabla Plus rynek wyhamował. Import 330 tys. aut używanych rocznie podtrzymuje wzrost zużycia paliw."
+   },
+   "pageLangs": [
+    "en"
+   ],
+   "inName": {
+    "cs": "v Rumunsku",
+    "en": "in Romania",
+    "de": "in Rumänien",
+    "pl": "w Rumunii"
+   },
+   "slug": {
+    "cs": "rumunsko",
+    "en": "romania",
+    "de": "rumaenien",
+    "pl": "rumunia"
    }
   },
   "HR": {
@@ -1768,6 +2445,21 @@
     "en": "Reliance on seasonal tourism traffic and used imports keeps the BEV share at 16.8% in 2030.",
     "de": "Abhängigkeit vom Tourismusverkehr und Gebrauchtwagenimporten hält den BEV-Anteil 2030 bei 16,8 %.",
     "pl": "Zależność od ruchu turystycznego i importu aut używanych utrzymuje udział BEV w 2030 r. na poziomie 16,8%."
+   },
+   "pageLangs": [
+    "en"
+   ],
+   "inName": {
+    "cs": "v Chorvatsku",
+    "en": "in Croatia",
+    "de": "in Kroatien",
+    "pl": "w Chorwacji"
+   },
+   "slug": {
+    "cs": "chorvatsko",
+    "en": "croatia",
+    "de": "kroatien",
+    "pl": "chorwacja"
    }
   },
   "EE": {
@@ -1782,6 +2474,21 @@
     "en": "After earlier incentive schemes ended, BEV share stagnated around 6%, reaching only 16.2% in 2030.",
     "de": "Nach dem Auslaufen früherer Förderprogramme stagniert der BEV-Anteil bei 6 % und erreicht 2030 nur 16,2 %.",
     "pl": "Po wygaszeniu wcześniejszych programów wsparcia udział BEV zatrzymał się na 6%, osiągając w 2030 r. zaledwie 16,2%."
+   },
+   "pageLangs": [
+    "en"
+   ],
+   "inName": {
+    "cs": "v Estonsku",
+    "en": "in Estonia",
+    "de": "in Estland",
+    "pl": "w Estonii"
+   },
+   "slug": {
+    "cs": "estonsko",
+    "en": "estonia",
+    "de": "estland",
+    "pl": "estonia"
    }
   },
   "PL": {
@@ -1796,6 +2503,22 @@
     "en": "Ending subsidies in 2026 knocked BEVs down to 5.2%. The EU's largest used-car importer (880k/year), reaching only 15.1% new BEVs in 2030.",
     "de": "Das Förderende 2026 drückte BEVs auf 5,2 %. Größter Gebrauchtwagenimporteur der EU (880 Tsd./Jahr), 2030 nur 15,1 % neue BEVs.",
     "pl": "Koniec dopłat w 2026 r. obniżył udział BEV do 5,2%. Największy importer aut używanych w UE (880 tys./rok), w 2030 r. tylko 15,1% nowych BEV."
+   },
+   "pageLangs": [
+    "en",
+    "pl"
+   ],
+   "inName": {
+    "cs": "v Polsku",
+    "en": "in Poland",
+    "de": "in Polen",
+    "pl": "w Polsce"
+   },
+   "slug": {
+    "cs": "polsko",
+    "en": "poland",
+    "de": "polen",
+    "pl": "polska"
    }
   },
   "EU": {
