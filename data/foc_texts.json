@@ -411,8 +411,8 @@
    },
    "metaDesc": "Interaktivní datová prezentace o elektromobilech v Evropě 2020–2050: podíl BEV v 31 zemích z registrací ACEA a národních registrů, mild-hybridy, dotace, ojeté spalováky a výhled do roku 2030.",
    "cp": {
-    "title": "Elektromobily {in} {y}: podíl BEV na nových autech | FutureOfCars",
-    "desc": "Podíl elektromobilů (BEV) na registracích nových aut {in}: {q} ve {qp}, {rank}. místo z 31 evropských trhů a výhled do roku 2030. Data ACEA a EuroFleet Data Lab, aktualizováno automaticky.",
+    "title": "Elektromobily {in} {y}: podíl BEV na nových autech",
+    "desc": "Podíl elektromobilů (BEV) na nových autech {in}: {q} ve {qp}, {rank}. místo z 31 evropských trhů. Výhled do roku 2030, data ACEA.",
     "kicker": "Elektromobily {in} · data EFDL do {qp}",
     "h1": "Elektromobily {in}: {q} nových aut je čistě elektrických",
     "lead": "Ve {qp} tvořily bateriové elektromobily (BEV) {q} registrací nových osobních aut {in}. Za {ytdp} to bylo {ytd}, {rank}. místo z 31 evropských trhů. Evropský průměr je {eu}.",
@@ -806,8 +806,8 @@
    },
    "metaDesc": "Interactive data presentation on electric cars in Europe 2020–2050: BEV share in 31 countries from ACEA and national registries, mild hybrids, subsidies, used-car flows and the 2030 outlook.",
    "cp": {
-    "title": "Electric Cars {in} {y}: BEV Share of New Cars | FutureOfCars",
-    "desc": "Battery electric (BEV) share of new car registrations {in}: {q} in {qp}, rank {rank} of 31 European markets, and the outlook to 2030. ACEA and EuroFleet Data Lab data, updated automatically.",
+    "title": "Electric Cars {in} {y}: BEV Share of New Cars",
+    "desc": "Battery electric (BEV) share of new cars {in}: {q} in {qp}, rank {rank} of 31 European markets. Outlook to 2030, ACEA data.",
     "kicker": "Electric cars {in} · EFDL data to {qp}",
     "h1": "Electric cars {in}: {q} of new cars are fully electric",
     "lead": "In {qp}, battery electric vehicles (BEV) made up {q} of new passenger car registrations {in}. For {ytdp} the share was {ytd}, rank {rank} of 31 European markets. The European average is {eu}.",
@@ -1201,8 +1201,8 @@
    },
    "metaDesc": "Interaktive Datenpräsentation zu Elektroautos in Europa 2020–2050: BEV-Anteil in 31 Ländern aus ACEA- und nationalen Zulassungsdaten, Mild-Hybride, Förderungen, Gebrauchtwagenströme und Ausblick 2030.",
    "cp": {
-    "title": "Elektroautos {in} {y}: BEV-Anteil an Neuwagen | FutureOfCars",
-    "desc": "Anteil reiner Elektroautos (BEV) an den Neuzulassungen {in}: {q} im {qp}, Platz {rank} von 31 europäischen Märkten und Ausblick bis 2030. Daten von ACEA und EuroFleet Data Lab, automatisch aktualisiert.",
+    "title": "Elektroautos {in} {y}: BEV-Anteil an Neuwagen",
+    "desc": "Anteil der Elektroautos (BEV) an Neuzulassungen {in}: {q} im {qp}, Platz {rank} von 31 Märkten in Europa. Ausblick bis 2030.",
     "kicker": "Elektroautos {in} · EFDL-Daten bis {qp}",
     "h1": "Elektroautos {in}: {q} der Neuwagen fahren rein elektrisch",
     "lead": "Im {qp} machten batterieelektrische Autos (BEV) {q} der Pkw-Neuzulassungen {in} aus. Für {ytdp} waren es {ytd}, Platz {rank} von 31 europäischen Märkten. Der europäische Durchschnitt liegt bei {eu}.",
@@ -1600,8 +1600,8 @@
    },
    "metaDesc": "Interaktywna prezentacja danych o samochodach elektrycznych w Europie 2020–2050: udział BEV w 31 krajach z rejestracji ACEA i rejestrów krajowych, miękkie hybrydy, dopłaty, przepływy aut używanych i prognoza na 2030.",
    "cp": {
-    "title": "Samochody elektryczne {in} {y}: udział BEV w nowych autach | FutureOfCars",
-    "desc": "Udział samochodów elektrycznych (BEV) w rejestracjach nowych aut {in}: {q} w {qp}, {rank}. miejsce na 31 rynków Europy i prognoza do 2030 roku. Dane ACEA i EuroFleet Data Lab, aktualizowane automatycznie.",
+    "title": "Samochody elektryczne {in} {y}: udział BEV",
+    "desc": "Udział samochodów elektrycznych (BEV) w rejestracjach nowych aut {in}: {q} w {qp}, {rank}. miejsce na 31 rynków. Prognoza do 2030.",
     "kicker": "Samochody elektryczne {in} · dane EFDL do {qp}",
     "h1": "Samochody elektryczne {in}: {q} nowych aut jest w pełni elektrycznych",
     "lead": "W {qp} samochody elektryczne na baterie (BEV) stanowiły {q} rejestracji nowych samochodów osobowych {in}. W okresie {ytdp} było to {ytd}, {rank}. miejsce na 31 rynków Europy. Średnia europejska wynosi {eu}.",
@@ -2034,7 +2034,7 @@
    ],
    "inName": {
     "cs": "ve Velké Británii",
-    "en": "in the United Kingdom",
+    "en": "in the UK",
     "de": "im Vereinigten Königreich",
     "pl": "w Wielkiej Brytanii"
    },
