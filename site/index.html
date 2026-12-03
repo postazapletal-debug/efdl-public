@@ -472,6 +472,15 @@
   .d1-bet { position: absolute; top: -26px; bottom: -6px; border-left: 2px dashed #fbbf24; }
   .d1-v11 { position: absolute; top: 18px; width: 0; height: 0; margin-left: -6px; border: 6px solid transparent; border-bottom: 9px solid #a78bfa; transition: left .4s; }
   .d1-mini { margin-top: 8px; }
+  .d1-me { border-top: 3px solid var(--cyan); margin-bottom: 16px; }
+  .d1-me-v { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 10px; }
+  .d1-me-v small, .d7-lab { font-size: 0.74rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: .04em; }
+  .d1-meb { height: 9px; border-radius: 5px; background: var(--bg-card-alt); margin-top: 8px; overflow: hidden; }
+  .d1-meb i { display: block; height: 100%; min-width: 3px; border-radius: 5px; }
+  .tag { display: inline-block; font-size: 0.66rem; font-weight: 700; padding: 1px 7px; border-radius: 999px; margin-left: 6px; text-transform: uppercase; letter-spacing: .03em; vertical-align: middle; }
+  .tag-m { color: #c4b5fd; border: 1px dashed #a78bfa; } .tag-p { color: #fcd34d; border: 1px solid #f59e0b; } .tag-o { color: #6ee7b7; border: 1px solid #10b981; }
+  .d7-hyp { border: 1.5px dashed #a78bfa; border-radius: 12px; padding: 12px 14px; background: rgba(167, 139, 250, .06); }
+  .d7-lead { font-size: 1.05rem; margin: 0 0 12px; }
   .d1-bar { display: flex; height: 22px; border-radius: 4px; overflow: hidden; font-size: 0.72rem; font-weight: 700; color: #06101d; transition: opacity .3s; }
   .d1-bar span { display: flex; align-items: center; justify-content: center; white-space: nowrap; overflow: hidden; }
   .d1-bar.dim { opacity: 0.35; }
@@ -513,7 +522,7 @@
   .d6-pair { display: grid; grid-template-columns: 5.2em 1fr 3.6em 1fr 3.6em; gap: 4px 8px; align-items: center; font-size: 0.84rem; }
   .d6-pair .on { color: #fbbf24; font-weight: 700; }
   /* slajd 7: toky ojetin */
-  .d7-steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-bottom: 14px; }
+  .d7-steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 14px; }
   .d7-step { text-align: left; font: inherit; color: var(--text-muted); background: var(--bg-card); border: 1px solid var(--border); border-top: 3px solid var(--border); border-radius: 10px; padding: 10px 12px; cursor: pointer; }
   .d7-step b { display: block; color: var(--text); font-size: 0.92rem; margin: 2px 0 4px; }
   .d7-step small { font-size: 0.72rem; text-transform: uppercase; letter-spacing: .06em; }
@@ -538,15 +547,15 @@
   .d9-card { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); gap: 14px; margin-top: 12px; }
   @media (max-width: 980px) {
     .d3-grid, .d6-card, .d7-main, .d9-card { grid-template-columns: 1fr; }
-    .d7-steps { grid-template-columns: repeat(2, 1fr); }
     .d3-stack, .d3-vals { height: 150px; }
   }
   @media (max-width: 640px) {
     .dyn-big { font-size: 1.7rem; }
     .d9-cnt > div, .d9-scen button { padding: 7px 8px; }
     .d2-seg { font-size: 0.66rem; } .d2-under { font-size: 0.7rem; } .d2-rh { display: none; } .d1-agol { display: none; }
+    .d1-me-v { grid-template-columns: 1fr; gap: 10px; }
     .d2-tab { grid-template-columns: 2.4em 1fr; } .d2-tab .d2-w, .d2-tab .d2-wl { display: none; }
-    .d7-steps { grid-template-columns: 1fr 1fr; gap: 6px; } .d7-step span { display: none; }
+    .d7-steps { grid-template-columns: repeat(3, 1fr); gap: 6px; } .d7-step { padding: 8px; } .d7-step b { font-size: 0.8rem; } .d7-step span { display: none; }
   }
   @media (prefers-reduced-motion: reduce) {
     .d1-fill, .d1-now, .d2-seg, .d2-box, .d2-under, .d9-b, .d3-stack i, .d3-vals span, .d7-bar i { transition: none !important; }
@@ -671,7 +680,7 @@ function applyTrh() {
   if (trhDone) return; trhDone = true;
   const t = (new URLSearchParams(location.search).get('trh') || '').toUpperCase();
   if (!/^[A-Z]{2}$/.test(t) || !EV_DB.countries[t] || t === 'EU') return;
-  Object.assign(DYN, { s2: t, s3: t, s4: t, s9Sel: t }); selectedCountry = t;
+  dynShare(t);
 }
 function renderSlides() {
   clearTimeout(slideRenderJob);
@@ -1696,7 +1705,7 @@ async function bootV2() {
 // Slajd 1 sázka + živé karty, 2 přesun MHEV, 3 jezdec s milníky, 4 pravidlo 20 % (Janův návrh v2), 6 tři zásahy,
 // 7 toky ojetin (pilot Comext), 9 bubliny v pohybu. Žádná čísla v kódu: vše z exportu EFDL, texty z foc_texts.json (ui.<jazyk>.dyn).
 // Ovládání jen ťuknutím (tlačítka, menu, jezdce), bez najetí myší; prefers-reduced-motion vypne animace a přehrávání.
-const DYN = { s1: 1, s1Card: 'logic', s1Dk: 'DK', s1List: false, s2: 'EU', s2Moved: false, s2All: false, s3: 'EU', s3Met: 'logic', s3Scen: 1, s3Idx: ANCHOR, s3Cmp: false,
+const DYN = { s1: 1, s1Me: '', s1Card: 'logic', s1Dk: 'DK', s1List: false, s2: 'EU', s2Moved: false, s2All: false, s3: 'EU', s3Met: 'logic', s3Scen: 1, s3Idx: ANCHOR, s3Cmp: false,
   s4: 'EU', s6: { DE: 3, NL: 3, IT: 1 }, s6Cur: 'DE', s7Step: 1, s7Year: 0, s9Scen: 1, s9Idx: ANCHOR, s9Sel: 'CZ', s9Timer: null };
 const MON = {}, EU31M = [], T20 = {}, T50 = {}, WEIGHT = {}, POLICY = [], USED = { idx: [], bal: [], flows: [], hicp: {}, uv: [] };
 let T5S = {};
@@ -1824,6 +1833,33 @@ function dynIntro() {
   const go = () => { box.querySelector('.d1-fill').style.width = X(last.v); box.querySelector('.d1-now').style.left = X(last.v); };
   RM() || old ? go() : requestAnimationFrame(() => requestAnimationFrame(go));
   dynIntroCards();
+  dynMe();
+}
+// slajd 1, „Jak si vede moje země?“ (Jan 3. 12. 2026, náhledy 1 + 2): země z ?trh, jinak podle jazyka; výběr platí i pro slajdy 2, 3, 4, 7, 8 a 9
+const lc = t => (currentLang === 'de' ? t : String(t).toLowerCase());
+const meC = () => DYN.s1Me || { cs: 'CZ', de: 'DE', pl: 'PL' }[currentLang] || 'EU';
+function dynShare(c) {
+  DYN.s1Me = c;
+  if (c !== 'EU') { Object.assign(DYN, { s2: c, s3: c, s4: c, s9Sel: c }); selectedCountry = c; }
+}
+function dynMe() {
+  const D = dT(), box = el('d1Me'), c = meC();
+  if (!box || !EV_DB.countries[c]) return;
+  const p = showPeriod(ANCHOR), now = bev(c, 1, ANCHOR), [s0, s1, s2] = [0, 1, 2].map(s => bev(c, s, TARGET));
+  const fl = efdlNum((EFDL_PROJ[`${c === 'EU' ? 'EUR31' : c}|BASE|${EV_DB.periods[ANCHOR].replace('Q', '-Q')}|BEV`] || {}).share_pct);
+  const list = markets().map(m => [m, bev(m, 1, ANCHOR)]).sort((a, b) => b[1] - a[1]), rank = list.findIndex(r => r[0] === c) + 1;
+  const val = (lab, tag, v, col, sub, bar) => `<div><small>${escTxt(lab)}</small>${tag}<div class="dyn-big" style="color:${col}">${pp(v)}</div><div class="dyn-muted">${sub}</div>
+    <div class="d1-meb"><i style="width:${Math.min(100, v || 0)}%;background:${bar}"></i></div></div>`;
+  box.innerHTML = `<div class="dyn-row"><div class="card-title" style="margin:0">${escTxt(D.meT)}</div>
+      <select class="dyn-sel" aria-label="${escTxt(D.pick)}" onchange="dynShare(this.value);renderSlides()">${opts(['EU', ...markets()], c)}</select></div>
+    <div class="d1-me-v">${val(D.meNew, '', now, 'var(--cyan)', escTxt(tpl(D.meNewSub, { p })), 'var(--cyan)')}
+      ${fl == null ? '' : val(D.meFleet, `<span class="tag tag-m">${escTxt(D.meModel)}</span>`, fl, '#c4b5fd', escTxt(tpl(D.meFleetSub, { p })), '#a78bfa')}
+      ${val(D.mePred, `<span class="tag tag-p">${escTxt(D.v11Short)}</span>`, s1, '#fcd34d', escTxt(tpl(D.mePredSub, { b: D.scen[1], a: lc(D.scen[0]), va: pp(s0), c: lc(D.scen[2]), vc: pp(s2) })), 'repeating-linear-gradient(90deg,#f59e0b 0 6px,transparent 6px 9px)')}</div>
+    ${fl == null ? '' : `<p class="dyn-muted" style="margin:10px 0 0">${escTxt(tpl(D.meLine, { n: pp(now), f: pp(fl) }))}</p>`}
+    <details style="margin-top:10px"><summary class="dyn-muted" style="cursor:pointer">${escTxt(D.meMore)}</summary><p style="margin:6px 0 0">
+      ${c === 'EU' ? '' : `${escTxt(tpl(D.meRank, { r: rank, n: list.length, p }))} · ${escTxt(tpl(D.meEu, { v: pp(bev('EU', 1, ANCHOR)) }))}<br>`}
+      ${escTxt(T20[c] ? tpl(D.me20yes, { m: monShort(T20[c]) }) : now >= 20 ? D.me20touch : tpl(D.me20no, { g: pb(20 - now).replace(/^[+−±]/, '') }))}</p></details>
+    <button type="button" class="btn btn-primary" style="margin-top:12px" onclick="showSlide([...slides].findIndex(s=>s.dataset.slide==='map'))">${escTxt(D.meGo)}</button>`;
 }
 function dynIntroCards() {
   const D = dT(), c = el('d1Cards');
@@ -2151,13 +2187,44 @@ function dynFlows() {
   const years = [...new Set(USED.idx.filter(r => /_(EXPORT|RECEIVED)$/.test(r.region) && r.region !== 'DK_EXPORT').map(r => +r.year))].sort();
   if (!DYN.s7Year) DYN.s7Year = years[years.length - 1];
   const yl = years[years.length - 1], ix = (g, y) => +(USED.idx.find(r => r.region === g && +r.year === y) || {}).index_2017_100;
-  const pl = USED.hicp.PL || [], pl0 = pl.find(r => r[0] === '2024-01'), plL = pl[pl.length - 1];
-  const step = [D.st1d && tpl(D.st1d, { dk: T50.DK ? monShort(T50.DK) : '–', de: pp((T5S.DE || []).slice(-1)[0]?.[1]) }),
-    tpl(D.st2d, { n: isFinite(ix('WEST_EXPORT', yl)) ? Math.round(ix('WEST_EXPORT', yl) - 100) : '–', y: yl, y0: years[0] }),
-    pl0 && plL ? tpl(D.st3d, { v: (plL[1] < pl0[1] ? '−' : '+') + pp(Math.abs((plL[1] / pl0[1] - 1) * 100)), p: monShort(plL[0]) }) : '', D.st4d];
-  box.innerHTML = `<div class="d7-steps">${D.st.map((t, i) => `<button type="button" class="d7-step${DYN.s7Step === i + 1 ? ' on' : ''}" onclick="DYN.s7Step=${i + 1};dynFlows()"><small>${escTxt(D.step)} ${i + 1}${i < 3 ? ' →' : ''}</small><b>${escTxt(t)}</b><span>${escTxt(step[i] || '')}</span></button>`).join('')}</div>
+  // Jan 3. 12. 2026 (dávka 2, náhledy 4 + 5): tři kroky Dnes – Možný zlom – Důsledek pro moji zemi
+  const step = [tpl(D.st2d, { n: isFinite(ix('WEST_EXPORT', yl)) ? Math.round(ix('WEST_EXPORT', yl) - 100) : '–', y: yl, y0: years[0] }), D.st2s, D.st3s];
+  box.innerHTML = `<p class="d7-lead">${escTxt(D.s7Lead)}</p><div class="d7-steps">${D.st.map((t, i) => `<button type="button" class="d7-step${DYN.s7Step === i + 1 ? ' on' : ''}" onclick="DYN.s7Step=${i + 1};dynFlows()"><small>${escTxt(D.step)} ${i + 1}${i < 2 ? ' →' : ''}</small><b>${escTxt(t)}</b><span>${escTxt(step[i] || '')}</span></button>`).join('')}</div>
     <div id="d7Main" class="d7-main"></div>`;
-  DYN.s7Step <= 2 ? dynFlowsMap(years) : dynFlowsPrice();
+  [dynFlowsNow, () => dynFlowsMap(years), dynFlowsMine][Math.min(2, DYN.s7Step - 1)](years);
+}
+const d7Obs = t => `<div class="card-title">${escTxt(t)}<span class="tag tag-o">${escTxt(dT().obs)}</span></div>`;
+const d7Hyp = (t, b) => `<div class="d7-hyp"><span class="tag tag-m" style="margin:0">${escTxt(t)}</span><p style="margin:6px 0 0">${b}</p></div>`;
+// krok 1: dvě pozorování se samostatnými osami (vývoz Comext, ceny HICP), pod nimi hypotéza
+function dynFlowsNow(years) {
+  const D = dT(), main = el('d7Main'), reg = [['WEST_EXPORT', '#60a5fa', D.west], ['EAST_RECEIVED', '#fbbf24', D.east], ['SOUTH_RECEIVED', '#f9a8d4', D.south]];
+  const ser = reg.map(([g, c, l]) => [USED.idx.filter(r => r.region === g).map(r => [+r.year, +r.index_2017_100]), c, l]).filter(r => r[0].length);
+  const all = ser.flatMap(r => r[0].map(q => q[1])), lo = Math.floor(Math.min(80, ...all) / 20) * 20, hi = Math.ceil(Math.max(...all) / 20) * 20;
+  const W = 520, H = 250, L = 34, R = 92, T = 10, B = 24, y0 = years[0], y1 = years[years.length - 1];
+  const X = y => L + (y - y0) / (y1 - y0 || 1) * (W - L - R), Y = v => T + (H - T - B) * (1 - (v - lo) / (hi - lo || 1));
+  let g = '';
+  for (let v = lo; v <= hi; v += 20) g += `<line x1="${L}" x2="${W - R}" y1="${Y(v)}" y2="${Y(v)}" stroke="${v === 100 ? '#475569' : '#1e293b'}"/><text x="${L - 5}" y="${Y(v) + 4}" fill="#64748b" font-size="10" text-anchor="end">${v}</text>`;
+  years.filter((y, i) => i % 2 === 0).forEach(y => { g += `<text x="${X(y)}" y="${H - 6}" fill="#64748b" font-size="10" text-anchor="middle">${y}</text>`; });
+  const ends = ser.map(([p, c, l]) => { g += `<polyline points="${p.map(([y, v]) => `${X(y).toFixed(1)},${Y(v).toFixed(1)}`).join(' ')}" fill="none" stroke="${c}" stroke-width="2.4"/>`; return [Y(p[p.length - 1][1]), c, `${l} ${Math.round(p[p.length - 1][1])}`]; });
+  ends.sort((a, b) => a[0] - b[0]).forEach((e, i, a) => { if (i && e[0] - a[i - 1][0] < 13) e[0] = a[i - 1][0] + 13; g += `<text x="${W - R + 4}" y="${e[0] + 4}" fill="${e[1]}" font-size="11" font-weight="700">${escTxt(e[2])}</text>`; });
+  main.innerHTML = `<div><div class="card" style="border-top:3px solid #10b981">${d7Obs(tpl(D.flowT, { y0 }))}<svg class="dyn-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="${escTxt(tpl(D.flowT, { y0 }))}">${g}</svg>
+      <p class="dyn-muted">${escTxt(D.flowDef)}</p></div><div id="d7Uv" style="margin-top:12px"></div></div><div id="d7Price"></div>
+    <div style="grid-column:1/-1">${d7Hyp(D.hyp, `<b>${escTxt(D.s7Unk)}</b> ${escTxt(D.s7If)}`)}</div>`;
+  dynFlowsPrice();
+}
+// krok 3: země vybraná na slajdu 1 (ceny HICP od ledna 2024 vedle Polska a Německa, bilance), dvě možné fáze, odkaz na slajd 10
+function dynFlowsMine() {
+  const D = dT(), main = el('d7Main'), c = meC(), H = USED.hicp;
+  const chg = k => { const a = H[k] || [], a0 = a.find(r => r[0] === '2024-01'), aL = a[a.length - 1]; return a0 && aL ? [(aL[1] / a0[1] - 1) * 100, aL[0]] : null; };
+  const show = [...new Set([c, 'PL', 'DE'])].filter(k => chg(k)), last = chg('PL') || chg(show[0] || '');
+  const bal = USED.bal.filter(r => r.country_code === c).sort((a, b) => b.year - a.year)[0];
+  main.innerHTML = `<div><div class="card" style="border-top:3px solid #10b981">${d7Obs(D.s7Since)}
+      ${chg(c) ? '' : `<p class="dyn-muted">${escTxt(c === 'EU' ? D.s7NoEu : tpl(D.s7NoP, { c: mkName(c) }))}</p>`}
+      <div class="d7-tiles">${show.map(k => { const [v] = chg(k); return `<div><div class="dyn-big" style="color:${k === c ? 'var(--cyan)' : k === 'PL' ? '#fb923c' : '#60a5fa'}">${v < 0 ? '−' : '+'}${pp(Math.abs(v))}</div><div class="dyn-muted">${escTxt(cName(k))}</div></div>`; }).join('')}</div>
+      <p class="dyn-muted">${last ? escTxt(tpl(D.s7PNote, { p: monShort(last[1]) })) : ''}</p></div>
+      ${bal ? `<div class="card" style="margin-top:12px">${d7Obs(tpl(D.balT, { y: bal.year }))}<div class="dyn-big" style="color:${+bal.balance_index < 0 ? '#60a5fa' : '#fb923c'}">${+bal.balance_index > 0 ? '+' : ''}${bal.balance_index}</div><div class="dyn-muted">${escTxt(mkName(c))} · ${escTxt(+bal.balance_index < 0 ? D.empty : D.filling)}</div></div>` : ''}</div>
+    <div style="display:grid;gap:12px;align-content:start">${d7Hyp(D.ph1T, `<b>${escTxt(D.ph1)}</b> ${escTxt(D.ph1d)}`)}${d7Hyp(D.ph2T, `<b>${escTxt(D.ph2)}</b> ${escTxt(D.ph2d)}`)}
+      <button type="button" class="btn btn-primary" onclick="showSlide([...slides].findIndex(s=>s.dataset.slide==='used'))">${escTxt(D.toS10)}</button></div>`;
 }
 function dynFlowsMap(years, live) {
   const D = dT(), y = DYN.s7Year, main = el('d7Main');
@@ -2195,7 +2262,8 @@ function dynFlowsMap(years, live) {
       <div><div class="dyn-big" style="color:#f9a8d4" data-r="SOUTH_RECEIVED">${ix('SOUTH_RECEIVED')}</div><div class="dyn-muted">${escTxt(D.south)}</div></div></div></div></div>`;
 }
 function dynFlowsPrice() {
-  const D = dT(), main = el('d7Main'), H = USED.hicp;
+  const D = dT(), main = el('d7Price'), H = USED.hicp;
+  if (!main) return;
   const hasP = (H.PL || []).length > 0;
   const show = ['PL', 'DE', 'DK', 'CZ', 'RO'].filter(c => H[c]), cols = { PL: '#fb923c', DE: '#60a5fa', DK: '#22d3ee', CZ: '#fcd34d', RO: '#fb7185' };
   let g = '', ch = null, plL = null;
@@ -2203,8 +2271,6 @@ function dynFlowsPrice() {
   const all = show.flatMap(c => H[c].map(r => r[1])), lo = Math.floor(Math.min(...all) / 10) * 10, hi = Math.ceil(Math.max(...all) / 10) * 10;
   const t0 = mNum(H.PL[0][0]), t1 = mNum(H.PL[H.PL.length - 1][0]) + 1;
   const W = 620, Hh = 330, L = 36, R = 74, T = 14, B = 26, X = t => L + (t - t0) / (t1 - t0) * (W - L - R), Y = v => T + (Hh - T - B) * (1 - (v - lo) / (hi - lo));
-  const peak = H.PL.filter(r => r[0] >= '2022-01').reduce((a, r) => (r[1] > a[1] ? r : a), ['', -1]);
-  g = `<rect x="${X(mNum(peak[0]))}" y="${T}" width="${X(t1) - X(mNum(peak[0]))}" height="${Hh - T - B}" fill="rgba(251,191,36,.10)" stroke="#fbbf24" stroke-dasharray="3,3"/><text x="${(X(mNum(peak[0])) + X(t1)) / 2}" y="${T + 14}" fill="#fbbf24" font-size="11" font-weight="700" text-anchor="middle">${escTxt(D.windowOpen)}</text>`;
   for (let v = lo; v <= hi; v += 20) g += `<line x1="${L}" x2="${W - R}" y1="${Y(v)}" y2="${Y(v)}" stroke="#1e293b"/><text x="${L - 5}" y="${Y(v) + 4}" fill="#64748b" font-size="10" text-anchor="end">${v}</text>`;
   for (let y = Math.ceil(t0); y < t1; y += 2) g += `<text x="${X(y)}" y="${Hh - 8}" fill="#64748b" font-size="10" text-anchor="middle">${y}</text>`;
   const ends = [];
@@ -2218,12 +2284,10 @@ function dynFlowsPrice() {
   const uSvg = uv.length ? `<svg class="dyn-svg" viewBox="0 0 ${uW} ${uH}" role="img" aria-label="${escTxt(D.uvT)}"><polyline points="${uv.map(([y, v]) => `${ux(y)},${uy(v)}`).join(' ')}" fill="none" stroke="#fde68a" stroke-width="2.4"/>
     <text x="${ux(uvL[0]) + 6}" y="${uy(uvL[1]) + 4}" fill="#fde68a" font-size="17" font-weight="700">${numFmt('compact').format(uvL[1])} €</text>
     ${uv.filter((r, i) => i % 2 === 0).map(([y]) => `<text x="${ux(y)}" y="${uH - 6}" fill="#64748b" font-size="14" text-anchor="middle">${y}</text>`).join('')}</svg>` : '';
-  main.innerHTML = `<div class="card" style="border-top:3px solid var(--amber)"><div class="card-title">${escTxt(D.hicpT)}</div>
-      ${hasP ? `<svg class="dyn-svg" viewBox="0 0 620 330" role="img" aria-label="${escTxt(D.hicpT)}">${g}</svg><p class="dyn-muted">${escTxt(D.hicpNote)}</p>` : `<p class="dyn-muted">${escTxt(D.noData)}</p>`}</div>
-    <div><div class="card" style="border-top:3px solid var(--amber)"><div class="card-title">${escTxt(D.plT)}</div>
-      <div class="dyn-big c-amber">${ch == null ? '–' : (ch < 0 ? '−' : '+') + pp(Math.abs(ch))}</div><div class="dyn-muted">${plL ? escTxt(tpl(D.plSub, { p: monShort(plL[0]) })) : ''}</div></div>
-      <div class="card" style="margin-top:12px"><div class="card-title">${escTxt(D.uvT)}</div>${uSvg || `<p class="dyn-muted">${escTxt(D.noData)}</p>`}<div class="dyn-muted">${escTxt(D.uvNote)}</div></div>
-      <div class="card" style="margin-top:12px;border-top:3px solid #a78bfa${DYN.s7Step === 4 ? ';box-shadow:inset 0 0 0 1px #a78bfa' : ''}"><div class="card-title" style="color:#c4b5fd">${escTxt(D.st4T)}</div><p>${escTxt(D.st4Text)}</p></div></div>`;
+  main.innerHTML = `<div class="card" style="border-top:3px solid #10b981">${d7Obs(D.hicpT)}
+      ${hasP ? `<svg class="dyn-svg" viewBox="0 0 620 330" role="img" aria-label="${escTxt(D.hicpT)}">${g}</svg><p class="dyn-muted">${escTxt(D.hicpNote)}${ch == null ? '' : ' ' + escTxt(tpl(D.plSub2, { v: (ch < 0 ? '−' : '+') + pp(Math.abs(ch)), p: monShort(plL[0]) }))}</p>` : `<p class="dyn-muted">${escTxt(D.noData)}</p>`}</div>
+`;
+  fill('d7Uv', uSvg ? `<div class="card">${d7Obs(D.uvT)}${uSvg}<div class="dyn-muted">${escTxt(D.uvNote)}</div></div>` : '');
 }
 
 // ---------- SLAJD 9: bubliny v pohybu, tři karty scénářů, čára počtu, karta státu ----------
