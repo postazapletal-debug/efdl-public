@@ -5,9 +5,10 @@
   "historical_anchor": "2026-Q3",
   "files": {
     "foc_market_series.csv": "8729233765a9558d520f1895d9f73129aba5820360b2d0d9c4ae84c10f8fc691",
-    "efdl_explorer_facts.csv": "28034e6f4d8eff1355f23bc63a0736ed334a7b65caf8d169fe8ba33c7ace4434",
+    "efdl_explorer_facts.csv": "e9861bf91081b82af246ff09ddb65eee3ef25445cfd49fb2ab31e5f977c46af2",
     "foc_mhev_share_by_market.csv": "6af69ce88cb08384e1068033f5cdb35355851c3195b9c4191b443e7710a8ad0a",
     "foc_fleet_projection.csv": "e5126f2c6c847777cbbc29c79be26c48cb20d63259e4b55ce19a6ff8fc0cfeda",
+    "foc_fuel.csv": "295a90810d897b9e9649c47426eca9d1669cc16d99d2ad7f10140a88e0f19f3e",
     "foc_market_bev_t5.csv": "7e010402a0a5a69f3db309d88669e03d51f28b7d2522149336298710647bb751",
     "foc_market_bev_ytd.csv": "129e927a8dc82cf84614f5f5885f1ff5a47d6c89df38dc5b8d4ac1a235ae482e",
     "foc_powertrain_split_ytd.csv": "5d2031b265606cdb2cee4274c3f5dc13da0826985277ad815ca601a456b36283",
@@ -34,13 +35,14 @@
     "foc_used_trade_flows.csv": "34bbd1140e5f21a7a57404a4d1ee3df99ebd268995bf6dff723958f0e94b901d",
     "foc_used_unit_value.csv": "5bf5975bbe2d647819640012c67ef59ce55deaa09147c91fd20aaf3a89005d6a",
     "foc_used_price_index.csv": "1449aa42772352415c969fd265abcecab9431b21ae0686a6239e127483817950",
-    "foc_texts.json": "5cbffb0c80ec2b97f37d3154ab04892e91083bd9037c3e593f5c9374ab2e4b23"
+    "foc_texts.json": "7801bcf58cf3790b757e291cfcb850569b2137311f7aefe448031b91d38ae4f8"
   },
   "rows": {
     "foc_market_series.csv": 45702,
-    "efdl_explorer_facts.csv": 41464,
+    "efdl_explorer_facts.csv": 41471,
     "foc_mhev_share_by_market.csv": 32,
     "foc_fleet_projection.csv": 15168,
+    "foc_fuel.csv": 3888,
     "foc_market_bev_t5.csv": 2430,
     "foc_market_bev_ytd.csv": 218,
     "foc_powertrain_split_ytd.csv": 319,
@@ -80,6 +82,7 @@
     "foc_market_bev_t5.csv",
     "foc_market_bev_ytd.csv",
     "foc_fleet_projection.csv",
+    "foc_fuel.csv",
     "foc_policy_events.csv",
     "foc_used_trade_index.csv",
     "foc_used_trade_balance.csv",
