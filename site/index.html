@@ -10,13 +10,16 @@
 <script>
   // každá jazyková verze je kanonická sama pro sebe (Search Console 1. 12. 2026: ?lang=… vyřazeno jako alternativa); ?v11 → hlavní stránka
   (() => { const q = new URLSearchParams(location.search), l = q.get('lang');
-    if (!q.has('v11') && ['cs', 'en', 'de', 'pl'].includes(l)) document.getElementById('canonical').href = 'https://futureofcars.eu/?lang=' + l; })();
+    if (!q.has('v11') && ['cs', 'en', 'de', 'pl', 'fr', 'es', 'it'].includes(l)) document.getElementById('canonical').href = 'https://futureofcars.eu/?lang=' + l; })();
 </script>
 <link rel="alternate" hreflang="x-default" href="https://futureofcars.eu/">
 <link rel="alternate" hreflang="en" href="https://futureofcars.eu/?lang=en">
 <link rel="alternate" hreflang="cs" href="https://futureofcars.eu/?lang=cs">
 <link rel="alternate" hreflang="de" href="https://futureofcars.eu/?lang=de">
 <link rel="alternate" hreflang="pl" href="https://futureofcars.eu/?lang=pl">
+<link rel="alternate" hreflang="fr" href="https://futureofcars.eu/?lang=fr">
+<link rel="alternate" hreflang="es" href="https://futureofcars.eu/?lang=es">
+<link rel="alternate" hreflang="it" href="https://futureofcars.eu/?lang=it">
 <meta name="author" content="Jan Zapletal">
 <link rel="author" href="mailto:zapletal.jan@centrum.cz">
 <link rel="icon" href="/favicon.ico" sizes="any">
@@ -65,8 +68,9 @@
       "keywords": ["electric cars Europe", "EV market share Europe", "BEV share 2030", "battery electric vehicles", "new car registrations Europe", "ACEA registrations", "mild hybrid MHEV", "plug-in hybrid", "EV adoption S-curve", "EV tipping point 20%", "EV subsidies Europe", "used car exports Eastern Europe", "car fleet forecast 2050", "ICE phase-out 2035",
         "elektromobily Evropa", "podíl elektromobilů", "registrace nových aut", "prodeje elektroaut 2030", "dotace na elektromobily", "dovoz ojetých aut", "vozový park 2050",
         "Elektroautos Europa", "Elektroauto Anteil", "Neuzulassungen Europa", "E-Auto Förderung", "Gebrauchtwagenexport Osteuropa", "Fahrzeugbestand 2050", "Verbrenner-Aus 2035",
-        "samochody elektryczne Europa", "udział samochodów elektrycznych", "rejestracje nowych samochodów", "dopłaty do samochodów elektrycznych", "import używanych samochodów", "flota samochodów 2050"],
-      "inLanguage": ["en", "cs", "de", "pl"],
+        "samochody elektryczne Europa", "udział samochodów elektrycznych", "rejestracje nowych samochodów", "dopłaty do samochodów elektrycznych", "import używanych samochodów", "flota samochodów 2050",
+        "voitures électriques Europe", "part des voitures électriques", "immatriculations voitures neuves", "coches eléctricos Europa", "cuota de coches eléctricos", "matriculaciones de coches nuevos", "auto elettriche Europa", "quota auto elettriche", "immatricolazioni auto nuove"],
+      "inLanguage": ["en", "cs", "de", "pl", "fr", "es", "it"],
       "version": "2.1",
       "datePublished": "2026-11-21",
       "dateModified": "2026-12-03",
@@ -89,7 +93,8 @@
       "keywords": ["electric cars Europe", "EV market share Europe", "BEV share 2030", "battery electric vehicles", "new car registrations Europe", "ACEA registrations", "mild hybrid MHEV", "plug-in hybrid", "EV adoption S-curve", "EV tipping point 20%", "EV subsidies Europe", "used car exports Eastern Europe", "car fleet forecast 2050", "ICE phase-out 2035",
         "elektromobily Evropa", "podíl elektromobilů", "registrace nových aut", "prodeje elektroaut 2030", "dotace na elektromobily", "dovoz ojetých aut", "vozový park 2050",
         "Elektroautos Europa", "Elektroauto Anteil", "Neuzulassungen Europa", "E-Auto Förderung", "Gebrauchtwagenexport Osteuropa", "Fahrzeugbestand 2050", "Verbrenner-Aus 2035",
-        "samochody elektryczne Europa", "udział samochodów elektrycznych", "rejestracje nowych samochodów", "dopłaty do samochodów elektrycznych", "import używanych samochodów", "flota samochodów 2050"],
+        "samochody elektryczne Europa", "udział samochodów elektrycznych", "rejestracje nowych samochodów", "dopłaty do samochodów elektrycznych", "import używanych samochodów", "flota samochodów 2050",
+        "voitures électriques Europe", "part des voitures électriques", "immatriculations voitures neuves", "coches eléctricos Europa", "cuota de coches eléctricos", "matriculaciones de coches nuevos", "auto elettriche Europa", "quota auto elettriche", "immatricolazioni auto nuove"],
       "spatialCoverage": "Europe (EU27, EFTA, United Kingdom)",
       "temporalCoverage": "2020/2050",
       "isAccessibleForFree": true,
@@ -361,8 +366,11 @@
   }
   .lang-btn:hover { color: var(--text); }
   .lang-btn.active { background: var(--cyan); color: #06101d; }
+  .lang-sel { display: none; background: var(--panel, #0b1626); color: var(--text); border: 1px solid var(--border, #1e2d44); border-radius: 6px; font-size: 0.78rem; font-weight: 700; padding: 4px 2px; }
   @media (max-width: 780px) {
     .brand span:nth-child(2) { display: none; }
+    .lang-switch { display: none; }
+    .lang-sel { display: block; }
     .lang-btn { padding: 4px 5px; font-size: 0.74rem; }
   }
   .sr-summary {
@@ -581,7 +589,13 @@
       <button type="button" class="lang-btn active" data-lang="en" onclick="setLang('en')" title="English">EN</button>
       <button type="button" class="lang-btn" data-lang="de" onclick="setLang('de')" title="Deutsch">DE</button>
       <button type="button" class="lang-btn" data-lang="pl" onclick="setLang('pl')" title="Polski">PL</button>
+      <button type="button" class="lang-btn" data-lang="fr" onclick="setLang('fr')" title="Français">FR</button>
+      <button type="button" class="lang-btn" data-lang="es" onclick="setLang('es')" title="Español">ES</button>
+      <button type="button" class="lang-btn" data-lang="it" onclick="setLang('it')" title="Italiano">IT</button>
     </div>
+    <select class="lang-sel" id="langSel" aria-label="Language" onchange="setLang(this.value)">
+      <option value="cs">CZ</option><option value="en">EN</option><option value="de">DE</option><option value="pl">PL</option><option value="fr">FR</option><option value="es">ES</option><option value="it">IT</option>
+    </select>
     <button class="btn" id="tocToggle" aria-expanded="false" onclick="toggleTOC()">☰ Contents</button>
     <button class="btn btn-deep" id="topDeepBtn" onclick="openDeepDive()">+ Deep Dive</button>
     <button class="btn" id="prevBtn" onclick="prevSlide()">← Back</button>
@@ -616,6 +630,9 @@
   <section lang="cs"><h3>Elektromobily v Evropě 2020–2050</h3><p>Interaktivní datová prezentace Jana Zapletala: podíl elektromobilů (BEV) na registracích nových aut ve 31 evropských zemích ze skutečných dat ACEA, Eurostatu a národních registrů, oddělení mild-hybridů od skutečných hybridů, pravidlo 20 %, tři scénáře pro rok 2030, vliv dotací na prodeje elektroaut, dovoz ojetých spalovacích aut na východ, vozový park do roku 2050 a spotřeba paliva. Predikce autora z října 2026 zůstává vedle skutečnosti. <a href="https://futureofcars.eu/?lang=cs">Česká verze</a></p></section>
   <section lang="de"><h3>Elektroautos in Europa 2020–2050</h3><p>Interaktive Datenpräsentation von Jan Zapletal: BEV-Anteil an den Neuzulassungen in 31 europäischen Ländern aus ACEA-, Eurostat- und nationalen Zulassungsdaten, Mild-Hybride getrennt von echten Hybriden, die 20-%-Regel, drei Szenarien für 2030, Wirkung von E-Auto-Förderungen, Export gebrauchter Verbrenner nach Osteuropa, Fahrzeugbestand bis 2050 und Kraftstoffverbrauch. Die Prognose des Autors vom Oktober 2026 bleibt neben den echten Daten sichtbar. <a href="https://futureofcars.eu/?lang=de">Deutsche Version</a></p></section>
   <section lang="pl"><h3>Samochody elektryczne w Europie 2020–2050</h3><p>Interaktywna prezentacja danych Jana Zapletala: udział samochodów elektrycznych (BEV) w rejestracjach nowych aut w 31 krajach Europy na podstawie danych ACEA, Eurostatu i rejestrów krajowych, miękkie hybrydy oddzielone od prawdziwych hybryd, reguła 20%, trzy scenariusze na 2030 rok, wpływ dopłat do samochodów elektrycznych, import używanych aut spalinowych do Europy Wschodniej, flota do 2050 roku i zużycie paliwa. Prognoza autora z października 2026 pozostaje widoczna obok danych rzeczywistych. <a href="https://futureofcars.eu/?lang=pl">Wersja polska</a></p></section>
+  <section lang="fr"><h3>Voitures électriques en Europe 2020–2050</h3><p>Présentation interactive sur les voitures électriques en Europe de 2020 à 2050 : part des BEV dans 31 pays selon l’ACEA et les registres nationaux, hybrides légères, aides, flux de voitures d’occasion et perspectives pour 2030. <a href="https://futureofcars.eu/?lang=fr">Version française</a></p></section>
+  <section lang="es"><h3>Coches eléctricos en Europa 2020–2050</h3><p>Presentación interactiva sobre los coches eléctricos en Europa de 2020 a 2050: cuota de BEV en 31 países a partir de ACEA y registros nacionales, híbridos ligeros, ayudas, flujos de coches de segunda mano y perspectivas para 2030. <a href="https://futureofcars.eu/?lang=es">Versión en español</a></p></section>
+  <section lang="it"><h3>Auto elettriche in Europa 2020–2050</h3><p>Presentazione interattiva sulle auto elettriche in Europa dal 2020 al 2050: quota BEV in 31 paesi secondo ACEA e registri nazionali, ibride leggere, incentivi, flussi di auto usate e prospettive per il 2030. <a href="https://futureofcars.eu/?lang=it">Versione italiana</a></p></section>
 </article>
 
 
@@ -703,14 +720,16 @@ let mapLayer = 'sales', mapScen = 1, mapTimeIdx = TARGET;
 let selectedCountry = 'CZ', countryMet = 'logic';
 let playTimer = null;
 let drawerOpener = null;
+const LOC = { cs: 'cs-CZ', en: 'en-GB', de: 'de-DE', pl: 'pl-PL', fr: 'fr-FR', es: 'es-ES', it: 'it-IT' };
 
+const LANGS = ['cs', 'en', 'de', 'pl', 'fr', 'es', 'it'];
 function detectInitialLang() {
   const params = new URLSearchParams(location.search);
   const qLang = (params.get('lang') || '').toLowerCase();
-  if (['cs', 'en', 'de', 'pl'].includes(qLang)) return qLang;
+  if (LANGS.includes(qLang)) return qLang;
   try {
     const saved = localStorage.getItem('foc_lang');
-    if (['cs', 'en', 'de', 'pl'].includes(saved)) return saved;
+    if (LANGS.includes(saved)) return saved;
   } catch (e) {}
   return 'en';
 }
@@ -719,8 +738,8 @@ function detectInitialLang() {
 const NF = {}, NF_OPT = { pct: { minimumFractionDigits: 1, maximumFractionDigits: 1 }, int: { maximumFractionDigits: 0 },
   compact: { notation: 'compact', maximumFractionDigits: 1 } };
 const numFmt = (kind, lang = currentLang) => NF[kind + lang] ??=
-  new Intl.NumberFormat({ cs: 'cs-CZ', de: 'de-DE', pl: 'pl-PL' }[lang] || 'en-GB', NF_OPT[kind]);
-const pctSign = (num, lang = currentLang) => num + (lang === 'en' || lang === 'pl' ? '%' : ' %');
+  new Intl.NumberFormat(LOC[lang] || 'en-GB', NF_OPT[kind]);
+const pctSign = (num, lang = currentLang) => num + (['en', 'pl', 'it'].includes(lang) ? '%' : ' %');
 const fmt = v => pctSign(numFmt('pct').format(v));
 function cName(code) {
   return (COUNTRY_I18N[code] && COUNTRY_I18N[code].name[currentLang]) || EV_DB.countries[code].name;
@@ -730,7 +749,7 @@ function cNote(code) {
 }
 
 function setLang(lang, persist = true) {
-  if (!['cs', 'en', 'de', 'pl'].includes(lang)) return;
+  if (!LANGS.includes(lang)) return;
   if (playTimer) stopPlayMap();
   currentLang = lang;
   document.documentElement.lang = lang;
@@ -744,6 +763,7 @@ function setLang(lang, persist = true) {
     } catch (e) {}
   }
 
+  if (el('langSel')) el('langSel').value = lang;
   document.querySelectorAll('.lang-btn').forEach(b => {
     const active = b.dataset.lang === lang;
     b.classList.toggle('active', active);
@@ -755,7 +775,7 @@ function setLang(lang, persist = true) {
   const meta = (sel, v) => { const m = document.querySelector(sel); if (m && v) m.setAttribute('content', v); };
   meta('meta[name="description"]', t.metaDesc); meta('meta[property="og:title"]', t.pageTitle); meta('meta[property="og:description"]', t.metaDesc);
   meta('meta[name="twitter:title"]', t.pageTitle); meta('meta[name="twitter:description"]', t.metaDesc);
-  meta('meta[property="og:locale"]', { cs: 'cs_CZ', en: 'en_US', de: 'de_DE', pl: 'pl_PL' }[lang]);
+  meta('meta[property="og:locale"]', { cs: 'cs_CZ', en: 'en_US', de: 'de_DE', pl: 'pl_PL', fr: 'fr_FR', es: 'es_ES', it: 'it_IT' }[lang]);
   el('brandTitle').textContent = t.brandTitle;
   el('brandSub').innerHTML = t.brandSub;
   el('tocToggle').textContent = t.tocBtn;
@@ -1210,8 +1230,8 @@ let s11TimeIdx = -1, s11PlayTimer = null;   // kap. 11: podíl BEV ve vozovém p
 let EFDL_TXT = {};    // z foc_texts.json (klíč efdl)
 // Jediný text v kódu: hláška pro případ, že se nenačtou ani texty.
 const TEXTS_VERSION = 2;   // v2.1 potřebuje texty verze 2 (dynamické slajdy)
-const EFDL_FB_VER = { cs: 'Tato verze stránky potřebuje novější texty (foc_texts.json verze 2), zdroj dat má zatím starší.', en: 'This page version needs newer texts (foc_texts.json version 2); the data source still has an older one.', de: 'Diese Seitenversion benötigt neuere Texte (foc_texts.json Version 2); die Datenquelle hat noch eine ältere.', pl: 'Ta wersja strony wymaga nowszych tekstów (foc_texts.json wersja 2), źródło danych ma jeszcze starszą.' };
-const EFDL_FB = { cs: 'Data se nepodařilo načíst. Zkuste stránku obnovit.', en: 'Data could not be loaded. Please reload the page.', de: 'Daten konnten nicht geladen werden. Bitte Seite neu laden.', pl: 'Nie udało się wczytać danych. Odśwież stronę.' };
+const EFDL_FB_VER = { cs: 'Tato verze stránky potřebuje novější texty (foc_texts.json verze 2), zdroj dat má zatím starší.', en: 'This page version needs newer texts (foc_texts.json version 2); the data source still has an older one.', de: 'Diese Seitenversion benötigt neuere Texte (foc_texts.json Version 2); die Datenquelle hat noch eine ältere.', pl: 'Ta wersja strony wymaga nowszych tekstów (foc_texts.json wersja 2), źródło danych ma jeszcze starszą.', fr: 'Cette version de la page nécessite des textes plus récents (foc_texts.json version 2) ; la source de données a encore une version plus ancienne.', es: 'Esta versión de la página necesita textos más recientes (foc_texts.json versión 2); la fuente de datos aún tiene una versión anterior.', it: 'Questa versione della pagina richiede testi più recenti (foc_texts.json versione 2); la fonte dati ne ha ancora una precedente.' };
+const EFDL_FB = { cs: 'Data se nepodařilo načíst. Zkuste stránku obnovit.', en: 'Data could not be loaded. Please reload the page.', de: 'Daten konnten nicht geladen werden. Bitte Seite neu laden.', pl: 'Nie udało się wczytać danych. Odśwież stronę.', fr: 'Impossible de charger les données. Veuillez recharger la page.', es: 'No se pudieron cargar los datos. Recarga la página.', it: 'Impossibile caricare i dati. Ricarica la pagina.' };
 
 // Středníkové CSV s BOM, CRLF a uvozovanými poli ("" = uvozovka) – audit ChatGPT r3 (P1: řádek FI se středníkem v textu)
 function efdlCsv(text) {
@@ -1560,7 +1580,7 @@ function band20(field, lang) {
   if (!rows.length) return '';
   if (field === 'period') {
     const [y, m] = last.split('-').map(Number);
-    return new Intl.DateTimeFormat({ cs: 'cs-CZ', en: 'en-GB', de: 'de-DE', pl: 'pl-PL' }[lang] || 'en-GB', { month: 'long', year: 'numeric' }).format(new Date(y, m - 1, 15));
+    return new Intl.DateTimeFormat(LOC[lang] || 'en-GB', { month: 'long', year: 'numeric' }).format(new Date(y, m - 1, 15));
   }
   const item = ([c, [, v]]) => `${((COUNTRY_I18N[c] || {}).name || {})[lang] || c} (${mhevPct(v, lang)})`;
   const v = r => r[1][1];
@@ -1579,7 +1599,7 @@ function mhevPeriod(p, lang) {
   const m = /^(\d{4})-(\d{2})$/.exec(p || '');
   if (!m) return '';
   const i = Number(m[2]) - 1, y = m[1];
-  const names = { en: 'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec', de: 'Jan. Feb. März Apr. Mai Juni Juli Aug. Sep. Okt. Nov. Dez.' }[lang];
+  const names = { en: 'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec', de: 'Jan. Feb. März Apr. Mai Juni Juli Aug. Sep. Okt. Nov. Dez.', fr: 'janv. févr. mars avr. mai juin juil. août sept. oct. nov. déc.', es: 'ene. feb. mar. abr. may. jun. jul. ago. sept. oct. nov. dic.', it: 'gen. feb. mar. apr. mag. giu. lug. ago. set. ott. nov. dic.' }[lang];
   const list = (names || 'I II III IV V VI VII VIII IX X XI XII').split(' ');
   return (i ? list[0] + '–' : '') + list[i] + ' ' + y;
 }
@@ -1724,7 +1744,6 @@ let T5S = {};
 // Pravidlo 20 % (Jan, slajd 4): z 20 % na 80 % za 5 / 6,9 / 10 let (rychlý / základní / pomalý); parametry pravidla, ne data
 const RULE20 = { fast: 5, base: 6.9, slow: 10 };
 const MID = [35, 50];   // prázdný střed: 35 % a 50 % včetně do středu
-const LOC = { cs: 'cs-CZ', en: 'en-GB', de: 'de-DE', pl: 'pl-PL' };
 const dT = () => (UI_STRINGS[currentLang] || {}).dyn || {};
 const tpl = (s, o) => String(s ?? '').replace(/\{(\w+)\}/g, (m, k) => (o[k] ?? m));
 const pp = v => (Number.isFinite(v) ? fmt(v) : '–');
@@ -1851,7 +1870,7 @@ function dynIntro() {
 }
 // slajd 1, „Jak si vede moje země?“ (Jan 3. 12. 2026, náhledy 1 + 2): země z ?trh, jinak podle jazyka; výběr platí i pro slajdy 2, 3, 4, 7, 8 a 9
 const lc = t => (currentLang === 'de' ? t : String(t).toLowerCase());
-const meC = () => DYN.s1Me || { cs: 'CZ', de: 'DE', pl: 'PL' }[currentLang] || 'EU';
+const meC = () => DYN.s1Me || { cs: 'CZ', de: 'DE', pl: 'PL', fr: 'FR', es: 'ES', it: 'IT' }[currentLang] || 'EU';
 function dynShare(c) {
   DYN.s1Me = c; DYN.s14L = null;
   if (c !== 'EU') { Object.assign(DYN, { s2: c, s3: c, s4: c, s4L: null, s9Sel: c }); selectedCountry = c; }
