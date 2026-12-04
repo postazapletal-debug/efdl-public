@@ -433,7 +433,15 @@
     "ph2d": "Obě fáze se mohou překrývat a žádná nemá pevný rok.",
     "toS10": "Dovoz ojetých elektromobilů (slajd 10) →",
     "plSub2": "Polsko od ledna 2024 do {p}: {v}.",
-    "s7NoEu": "Celoevropský index cen ojetin nemáme. Vyberte zemi na slajdu 1, zatím ukazujeme Polsko a Německo."
+    "s7NoEu": "Celoevropský index cen ojetin nemáme. Vyberte zemi na slajdu 1, zatím ukazujeme Polsko a Německo.",
+    "axT0": "Od překročení 20 %",
+    "axCal": "Kalendářní roky",
+    "s4TCal": "Podíl BEV mezi novými auty v čase, za dneškem predikce",
+    "s4Add": "+ přidat zemi",
+    "s4Near": "{c} a okolí",
+    "s4Tap": "Ťukněte do grafu: ukážou se hodnoty všech vybraných zemí v tom období.",
+    "s4Vs": "vs. {c}",
+    "s4Est": "{list}: 20 % zatím trvale nepřekročily, jejich T = 0 je odhad z predikce."
    },
    "metaDesc": "Interaktivní datová prezentace o elektromobilech v Evropě 2020–2050: podíl BEV v 31 zemích z registrací ACEA a národních registrů, mild-hybridy, dotace, ojeté spalováky a výhled do roku 2030.",
    "cp": {
@@ -854,7 +862,15 @@
     "ph2d": "The two phases can overlap and neither has a fixed year.",
     "toS10": "Used EV imports (slide 10) →",
     "plSub2": "Poland, January 2024 to {p}: {v}.",
-    "s7NoEu": "There is no Europe-wide used car price index. Choose a country on slide 1; Poland and Germany are shown for now."
+    "s7NoEu": "There is no Europe-wide used car price index. Choose a country on slide 1; Poland and Germany are shown for now.",
+    "axT0": "Since crossing 20%",
+    "axCal": "Calendar years",
+    "s4TCal": "BEV share of new cars over time, forecast after today",
+    "s4Add": "+ add a country",
+    "s4Near": "{c} and nearby",
+    "s4Tap": "Tap the chart to see the values of all selected countries in that period.",
+    "s4Vs": "vs {c}",
+    "s4Est": "{list}: not yet sustainably above 20%; their T = 0 is a forecast estimate."
    },
    "metaDesc": "Interactive data presentation on electric cars in Europe 2020–2050: BEV share in 31 countries from ACEA and national registries, mild hybrids, subsidies, used-car flows and the 2030 outlook.",
    "cp": {
@@ -1275,7 +1291,15 @@
     "ph2d": "Beide Phasen können sich überlappen, keine hat ein festes Jahr.",
     "toS10": "Import gebrauchter E-Autos (Folie 10) →",
     "plSub2": "Polen, Januar 2024 bis {p}: {v}.",
-    "s7NoEu": "Einen europaweiten Gebrauchtwagen-Preisindex gibt es nicht. Wählen Sie auf Folie 1 ein Land; vorerst zeigen wir Polen und Deutschland."
+    "s7NoEu": "Einen europaweiten Gebrauchtwagen-Preisindex gibt es nicht. Wählen Sie auf Folie 1 ein Land; vorerst zeigen wir Polen und Deutschland.",
+    "axT0": "Seit Überschreiten von 20 %",
+    "axCal": "Kalenderjahre",
+    "s4TCal": "BEV-Anteil an Neuwagen im Zeitverlauf, nach heute Prognose",
+    "s4Add": "+ Land hinzufügen",
+    "s4Near": "{c} und Umgebung",
+    "s4Tap": "Tippen Sie in die Grafik, um die Werte aller gewählten Länder für diesen Zeitpunkt zu sehen.",
+    "s4Vs": "ggü. {c}",
+    "s4Est": "{list}: noch nicht dauerhaft über 20 %, ihr T = 0 ist eine Schätzung aus der Prognose."
    },
    "metaDesc": "Interaktive Datenpräsentation zu Elektroautos in Europa 2020–2050: BEV-Anteil in 31 Ländern aus ACEA- und nationalen Zulassungsdaten, Mild-Hybride, Förderungen, Gebrauchtwagenströme und Ausblick 2030.",
    "cp": {
@@ -1700,7 +1724,15 @@
     "ph2d": "Obie fazy mogą się nakładać i żadna nie ma ustalonego roku.",
     "toS10": "Import używanych elektryków (slajd 10) →",
     "plSub2": "Polska, od stycznia 2024 do {p}: {v}.",
-    "s7NoEu": "Nie ma ogólnoeuropejskiego indeksu cen używanych aut. Wybierz kraj na slajdzie 1, na razie pokazujemy Polskę i Niemcy."
+    "s7NoEu": "Nie ma ogólnoeuropejskiego indeksu cen używanych aut. Wybierz kraj na slajdzie 1, na razie pokazujemy Polskę i Niemcy.",
+    "axT0": "Od przekroczenia 20%",
+    "axCal": "Lata kalendarzowe",
+    "s4TCal": "Udział BEV wśród nowych aut w czasie, po dziś prognoza",
+    "s4Add": "+ dodaj kraj",
+    "s4Near": "{c} i okolice",
+    "s4Tap": "Dotknij wykresu, aby zobaczyć wartości wszystkich wybranych krajów w tym okresie.",
+    "s4Vs": "vs {c}",
+    "s4Est": "{list}: jeszcze trwale nie przekroczyły 20%, ich T = 0 to szacunek z prognozy."
    },
    "metaDesc": "Interaktywna prezentacja danych o samochodach elektrycznych w Europie 2020–2050: udział BEV w 31 krajach z rejestracji ACEA i rejestrów krajowych, miękkie hybrydy, dopłaty, przepływy aut używanych i prognoza na 2030.",
    "cp": {

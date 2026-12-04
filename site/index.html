@@ -462,6 +462,7 @@
   .dyn-svg { width: 100%; height: auto; display: block; overflow: visible; }
   .dyn-svg text { font-family: inherit; }
   .dyn-hit { cursor: pointer; }
+  .s4-vals { display: grid; grid-template-columns: auto 1fr auto auto; gap: 4px 12px; margin-top: 8px; font-size: 0.9rem; align-items: center; }
   .dyn-big { font-size: 2.1rem; font-weight: 800; line-height: 1.1; margin: 4px 0; font-variant-numeric: tabular-nums; }
   /* slajd 1: ukazatel sázky */
   .d1-track { position: relative; height: 14px; border-radius: 7px; background: var(--bg-card-alt); margin: 46px 6px 52px; }
@@ -1840,7 +1841,7 @@ const lc = t => (currentLang === 'de' ? t : String(t).toLowerCase());
 const meC = () => DYN.s1Me || { cs: 'CZ', de: 'DE', pl: 'PL' }[currentLang] || 'EU';
 function dynShare(c) {
   DYN.s1Me = c;
-  if (c !== 'EU') { Object.assign(DYN, { s2: c, s3: c, s4: c, s9Sel: c }); selectedCountry = c; }
+  if (c !== 'EU') { Object.assign(DYN, { s2: c, s3: c, s4: c, s4L: null, s9Sel: c }); selectedCountry = c; }
 }
 function dynMe() {
   const D = dT(), box = el('d1Me'), c = meC();
@@ -2060,46 +2061,116 @@ function dynPowertrainSide() {
 }
 
 // ---------- SLAJD 4: pravidlo 20 %, křivky od T = 0 (Janův návrh v2) ----------
-function dynRule20() {
+// Slajd 4 (Jan 3. 12. 2026, dávka 3 4. 12. 2026): až 5 zemí, „moje země a okolí“, Janova animace z osy T = 0 do kalendáře
+const S4C = ['#22d3ee', '#fb923c', '#f472b6', '#60a5fa', '#4ade80'];
+const s4T0 = c => (T20[c] ? mNum(T20[c]) : (ANALOG_DATA.find(a => a.code === c)?.t0 ?? null));
+const pDec = p => (/Q/.test(p) ? +p.slice(0, 4) + (+p.slice(5) - 1) / 4 + 0.125 : +p + 0.5);
+function s4List() {
+  const ok = c => c !== 'EU' && EV_DB.countries[c] && T5S[c] && s4T0(c) != null;
+  if (!DYN.s4L) DYN.s4L = [DYN.s4, meC()].filter(ok).slice(0, 1);
+  return DYN.s4L = DYN.s4L.filter(ok).slice(0, 5);
+}
+function s4Pick(c, on) {
+  const L = s4List().filter(x => x !== c);
+  DYN.s4L = on && L.length < 5 ? [...L, c] : L;
+  dynRule20();
+}
+// okolí = nejbližší trhy podle polohy popisku v mapě (bez seznamu v kódu)
+function s4Near() {
+  const me = meC() === 'EU' ? (s4List()[0] || 'DE') : meC(), geo = EUROPE.geo || [], at = geo.find(g => g.code === me);
+  if (!at) return;
+  const d = g => Math.hypot(g.lx - at.lx, g.ly - at.ly);
+  DYN.s4L = [me, ...geo.filter(g => g.code !== me && T5S[g.code] && EV_DB.countries[g.code]).sort((x, y) => d(x) - d(y)).slice(0, 4).map(g => g.code)];
+  dynRule20();
+}
+function s4Mode(cal) {
+  if (DYN.s4Cal === cal) return;
+  DYN.s4Cal = cal; DYN.s4Cur = null;
+  if (RM()) { DYN.s4F = cal; return dynRule20(); }
+  const t0 = performance.now(), from = DYN.s4F ?? (cal ? 0 : 1), step = now => {
+    const k = Math.min(1, (now - t0) / 900), e = k < .5 ? 2 * k * k : 1 - (-2 * k + 2) ** 2 / 2;
+    DYN.s4F = from + (cal - from) * e; dynRule20(true);
+    if (k < 1) requestAnimationFrame(step); else dynRule20();
+  };
+  requestAnimationFrame(step);
+}
+function s4Svg(f) {
+  const D = dT(), W = 640, H = 330, L = 44, R = f > .5 ? 96 : 14, T = 16, B = 30, pw = W - L - R, ph = H - T - B, sc = DYN.s4Scen ?? 1;
+  const XT = v => L + (v + 10) / 20 * pw, XC = v => L + (v - 2018) / 13 * pw, Y = v => T + ph - v / 100 * ph;
+  const XX = (t, c) => (1 - f) * XT(t - s4T0(c)) + f * XC(t), clip = (t, c) => f > 0 || (t - s4T0(c) >= -10 && t - s4T0(c) <= 10);
+  const pstr = q => q.map(([a, b]) => `${a.toFixed(1)},${b.toFixed(1)}`).join(' ');
+  const logis = yrs => { const r = Math.log(16) / yrs; return y => 100 / (1 + Math.exp(-(Math.log(0.25) + r * y))); };
+  const curve = fn => { const q = []; for (let y = 0; y <= 10 + 1e-9; y += 0.25) q.push([XT(y), Y(fn(y))]); return q; };
+  const nowT = EU31M.length ? mNum(EU31M[EU31M.length - 1].p) : pDec(EV_DB.periods[ANCHOR]), sel = s4List();
+  let g = '';
+  [0, 20, 40, 60, 80, 100].forEach(v => { const e = v === 80 && f < .5; g += `<line x1="${L}" x2="${W - R}" y1="${Y(v)}" y2="${Y(v)}" stroke="${e ? '#10b981' : '#1e293b'}" stroke-dasharray="${e ? '5,4' : ''}"/><text x="${L - 6}" y="${Y(v) + 4}" fill="#94a3b8" font-size="11" text-anchor="end">${pctSign(v)}</text>`; });
+  if (f < .5) {
+    [-10, -5, 0, 5, 10].forEach(y => { g += `<line x1="${XT(y)}" x2="${XT(y)}" y1="${T}" y2="${T + ph}" stroke="${y ? '#1e293b' : '#38bdf8'}" stroke-dasharray="${y ? '' : '4,3'}" opacity="${1 - 2 * f}"/><text x="${XT(y)}" y="${H - 9}" fill="${y ? '#94a3b8' : '#38bdf8'}" font-size="11" font-weight="${y ? 400 : 700}" text-anchor="middle" opacity="${1 - 2 * f}">${y ? tpl(D.yrs, { n: (y > 0 ? '+' : '') + y }) : escTxt(D.t0)}</text>`; });
+    const fast = curve(logis(RULE20.fast)), slow = curve(logis(RULE20.slow)), base = curve(logis(RULE20.base)), o = 1 - 2 * f;
+    g += `<g opacity="${o}"><polygon points="${pstr(fast)} ${pstr(slow.slice().reverse())}" fill="rgba(6,182,212,.12)"/><polyline points="${pstr(fast)}" fill="none" stroke="#0891b2" stroke-dasharray="2,3"/><polyline points="${pstr(slow)}" fill="none" stroke="#0891b2" stroke-dasharray="2,3"/>
+      <polyline points="${pstr(base)}" fill="none" stroke="#06b6d4" stroke-width="2.4" stroke-dasharray="7,5"/>
+      <text x="${XT(2.2)}" y="${Y(logis(RULE20.fast)(2.2)) - 8}" fill="#67e8f9" font-size="10.5" text-anchor="end">${escTxt(tpl(D.fastL, { n: RULE20.fast }))}</text>
+      <text x="${XT(6.4)}" y="${Y(logis(RULE20.slow)(6.4)) + 16}" fill="#67e8f9" font-size="10.5">${escTxt(tpl(D.slowL, { n: RULE20.slow }))}</text></g>`;
+  } else {
+    [2018, 2020, 2022, 2024, 2026, 2028, 2030].forEach(y => { g += `<text x="${XC(y)}" y="${H - 9}" fill="#94a3b8" font-size="11" text-anchor="middle">${y}</text>`; });
+    g += `<line x1="${XC(nowT)}" x2="${XC(nowT)}" y1="${T}" y2="${T + ph}" stroke="#fbbf24" stroke-dasharray="4,3" opacity="${2 * f - 1}"/><text x="${XC(nowT) + 4}" y="${T + 10}" fill="#fbbf24" font-size="11" font-weight="700" opacity="${2 * f - 1}">${escTxt(D.today)}</text>`;
+  }
+  const line = c => pstr((T5S[c] || []).filter(([t]) => clip(t, c)).map(([t, v]) => [XX(t, c), Y(v)]));
+  for (const c of Object.keys(T5S)) {
+    if (c === 'EU' || sel.includes(c) || !EV_DB.countries[c] || s4T0(c) == null) continue;
+    const small = (WEIGHT[c] || {}).size === 'under_100k', p = line(c);
+    g += `<polyline points="${p}" fill="none" stroke="#94a3b8" stroke-width="${small ? 0.6 : 1.2}" opacity="${(small ? 0.35 : 0.5) * (1 - .7 * f)}"/>${f ? '' : `<polyline class="dyn-hit" points="${p}" fill="none" stroke="transparent" stroke-width="12" onclick="s4Pick('${c}',true)"><title>${escTxt(cName(c))}</title></polyline>`}`;
+  }
+  const labs = [];
+  [['EU', '#e2e8f0'], ...sel.map((c, i) => [c, S4C[i]])].forEach(([c, col]) => {
+    const pts = (T5S[c] || []).filter(([t]) => clip(t, c)); if (!pts.length || (c === 'EU' && f < 1 && s4T0('EU') == null)) return;
+    g += `<polyline points="${line(c)}" fill="none" stroke="${col}" stroke-width="${c === 'EU' ? 2 : 3}" stroke-linejoin="round"/>`;
+    let [lt, lv] = pts[pts.length - 1], lx = XX(lt, c);
+    if (f === 1) {   // predikce od posledního skutečného čtvrtletí, přerušovaně
+      const fp = EV_DB.periods.map((q, i) => [pDec(q), i]).filter(([d, i]) => i >= ANCHOR && d <= 2031).map(([d, i]) => [d, bev(c, i === ANCHOR ? 1 : sc, i)]);
+      g += `<polyline points="${pstr(fp.map(([d, v]) => [XC(d), Y(v)]))}" fill="none" stroke="${col}" stroke-width="${c === 'EU' ? 1.6 : 2.2}" stroke-dasharray="6,4"/>`;
+      [lt, lv] = fp[fp.length - 1]; lx = XC(lt);
+    }
+    labs.push([Y(lv), col, `${mkName(c === 'EU' ? 'EU' : c).replace(/ \(.*\)$/, '')} ${pp(lv)}`, lx]);
+  });
+  labs.sort((a, b) => a[0] - b[0]).forEach((e, i, a) => { if (i && e[0] - a[i - 1][0] < 13) e[0] = a[i - 1][0] + 13;
+    g += `<text x="${Math.min(e[3] + 6, W - (f > .5 ? 92 : 100))}" y="${e[0] + 4}" fill="${e[1]}" font-size="12" font-weight="700" paint-order="stroke" stroke="#0b111e" stroke-width="3">${escTxt(e[2])}</text>`; });
+  if (f === 1 && DYN.s4Cur) g += `<line x1="${XC(DYN.s4Cur)}" x2="${XC(DYN.s4Cur)}" y1="${T}" y2="${T + ph}" stroke="#fff" stroke-width="1.2"/>`;
+  const tap = f === 1 ? ` onclick="const r=this.getBoundingClientRect(),x=(event.clientX-r.left)/r.width*${W};DYN.s4Cur=Math.max(2020,Math.min(2030.9,2018+(x-${L})/${pw}*13));dynRule20()" style="cursor:crosshair"` : '';
+  return `<svg class="dyn-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="${escTxt(D.s4T)}"${tap}>${g}</svg>`;
+}
+// hodnoty všech vybraných zemí v jednom období (kalendář): skutečnost z průměru 5 měsíců, za dneškem predikce
+function s4Vals() {
+  const D = dT(), t = DYN.s4Cur, sel = s4List(), sc = DYN.s4Scen ?? 1;
+  if (!t || !sel.length) return `<p class="dyn-muted" style="margin:6px 0 0">${escTxt(D.s4Tap)}</p>`;
+  const iA = ANCHOR, fut = t > pDec(EV_DB.periods[iA]) + 0.125;
+  const qi = EV_DB.periods.reduce((b, q, i) => (Math.abs(pDec(q) - t) < Math.abs(pDec(EV_DB.periods[b]) - t) ? i : b), iA);
+  const val = c => (fut ? bev(c, sc, qi) : ((T5S[c] || []).reduce((b, r) => (Math.abs(r[0] - t) < Math.abs(b[0] - t) ? r : b), [1e9, null]))[1]);
+  const ref = val(sel[0]), per = fut ? showPeriod(qi) : monShort(`${Math.floor(t)}-${String(Math.min(12, Math.floor((t % 1) * 12) + 1)).padStart(2, '0')}`);
+  return `<div class="s4-vals"><span class="dyn-muted">${escTxt(per)}</span><span class="dyn-muted">${escTxt(fut ? `${D.v11Short} · ${lc(D.scen[sc])}` : D.real)}</span><span></span><span class="dyn-muted">${escTxt(tpl(D.s4Vs, { c: cName(sel[0]) }))}</span>
+    ${[...sel.map((c, i) => [c, S4C[i]]), ['EU', '#e2e8f0']].map(([c, col]) => { const v = val(c); return `<b style="color:${col}">●</b><span>${escTxt(mkName(c))}</span><b>${pp(v)}</b><span class="dyn-muted">${c === sel[0] || !Number.isFinite(v) ? '–' : pb(v - ref)}</span>`; }).join('')}</div>`;
+}
+function dynRule20(frame) {
   const D = dT(), box = el('d4Box');
   if (!box) return;
-  const W = 640, H = 330, L = 44, R = 14, T = 16, B = 30, pw = W - L - R, ph = H - T - B, x0 = -10, x1 = 10;
-  const X = v => L + (v - x0) / (x1 - x0) * pw, Y = v => T + ph - v / 100 * ph;
-  const logis = yrs => { const r = Math.log(16) / yrs; return y => 100 / (1 + Math.exp(-(Math.log(0.25) + r * y))); };
-  const curve = (f, a = 0, b = 10) => { const p = []; for (let y = a; y <= b + 1e-9; y += 0.25) p.push([X(y), Y(f(y))]); return p; };
-  const fast = curve(logis(RULE20.fast)), slow = curve(logis(RULE20.slow)), base = curve(logis(RULE20.base));
-  const pstr = p => p.map(([a, b]) => `${a.toFixed(1)},${b.toFixed(1)}`).join(' ');
-  let g = '';
-  [0, 20, 40, 60, 80, 100].forEach(v => { g += `<line x1="${L}" x2="${W - R}" y1="${Y(v)}" y2="${Y(v)}" stroke="${v === 80 ? '#10b981' : '#1e293b'}" stroke-dasharray="${v === 80 ? '5,4' : ''}"/><text x="${L - 6}" y="${Y(v) + 4}" fill="${v === 80 ? '#10b981' : '#94a3b8'}" font-size="11" text-anchor="end">${pctSign(v)}</text>`; });
-  [-10, -5, 0, 5, 10].forEach(y => { g += `<line x1="${X(y)}" x2="${X(y)}" y1="${T}" y2="${T + ph}" stroke="${y ? '#1e293b' : '#38bdf8'}" stroke-dasharray="${y ? '' : '4,3'}"/><text x="${X(y)}" y="${H - 9}" fill="${y ? '#94a3b8' : '#38bdf8'}" font-size="11" font-weight="${y ? 400 : 700}" text-anchor="middle">${y ? tpl(D.yrs, { n: (y > 0 ? '+' : '') + y }) : D.t0}</text>`; });
-  g += `<polygon points="${pstr(fast)} ${pstr(slow.slice().reverse())}" fill="rgba(6,182,212,.12)"/>`;
-  g += `<polyline points="${pstr(fast)}" fill="none" stroke="#0891b2" stroke-dasharray="2,3"/><polyline points="${pstr(slow)}" fill="none" stroke="#0891b2" stroke-dasharray="2,3"/>`;
-  g += `<polyline points="${pstr(base)}" fill="none" stroke="#06b6d4" stroke-width="2.4" stroke-dasharray="7,5"/>`;
-  g += `<text x="${X(2.2)}" y="${Y(logis(RULE20.fast)(2.2)) - 8}" fill="#67e8f9" font-size="10.5" text-anchor="end">${escTxt(tpl(D.fastL, { n: RULE20.fast }))}</text>`;
-  g += `<text x="${X(6.4)}" y="${Y(logis(RULE20.slow)(6.4)) + 16}" fill="#67e8f9" font-size="10.5">${escTxt(tpl(D.slowL, { n: RULE20.slow }))}</text>`;
-  const t0 = c => T20[c] ? mNum(T20[c]) : (ANALOG_DATA.find(a => a.code === c)?.t0 ?? null);
-  const list = Object.keys(T5S).filter(c => (c === 'EU' || EV_DB.countries[c]) && t0(c) != null);
-  const pts = c => (T5S[c] || []).map(([t, v]) => [t - t0(c), v]).filter(([y]) => y >= x0 && y <= x1);
-  const sel = DYN.s4 && list.includes(DYN.s4) ? DYN.s4 : 'EU';
-  const lines = list.filter(c => c !== 'EU' && c !== sel).map(c => {
-    const small = (WEIGHT[c] || {}).size === 'under_100k', p = pstr(pts(c).map(([y, v]) => [X(y), Y(v)]));
-    return `<polyline points="${p}" fill="none" stroke="#94a3b8" stroke-width="${small ? 0.6 : 1.2}" opacity="${small ? 0.35 : 0.5}"/><polyline class="dyn-hit" points="${p}" fill="none" stroke="transparent" stroke-width="12" onclick="DYN.s4='${c}';dynRule20()"><title>${escTxt(cName(c))}</title></polyline>`;
-  }).join('');
-  const hl = (c, col, w) => { const p = pts(c); if (!p.length) return ''; const [ly, lv] = p[p.length - 1];
-    return `<polyline points="${pstr(p.map(([y, v]) => [X(y), Y(v)]))}" fill="none" stroke="${col}" stroke-width="${w}" stroke-linejoin="round"/><circle cx="${X(ly)}" cy="${Y(lv)}" r="4" fill="${col}"/>
-      <text x="${Math.min(X(ly) + 6, W - 90)}" y="${Y(lv) - 7}" fill="${col}" font-size="12" font-weight="700" paint-order="stroke" stroke="#0b111e" stroke-width="3">${escTxt(mkName(c))} ${pp(lv)}</text>`; };
-  g += lines + (sel !== 'EU' ? hl('EU', '#e2e8f0', 2) : '') + hl(sel, sel === 'EU' ? '#f8fafc' : '#38bdf8', 3);
-  const t0lab = c => (T20[c] ? monShort(T20[c]) : tpl(D.t0v11, { y: Math.floor(t0(c)) }));
-  box.innerHTML = `<div class="dyn-row" style="margin-bottom:6px"><div class="card-title" style="margin:0">${escTxt(D.s4T)}</div>
-      <span style="font-size:.84rem;font-weight:700;color:var(--cyan)">${escTxt(mkName(sel))} · T=0: ${escTxt(t0lab(sel))}</span></div>
-    <svg class="dyn-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="${escTxt(D.s4T)}">${g}</svg>
-    <div class="dyn-row" style="margin-top:8px"><label class="dyn-muted">${escTxt(D.market)}: <select class="dyn-sel" onchange="DYN.s4=this.value;dynRule20()">${opts(['EU', ...list.filter(c => c !== 'EU').sort((a, b) => cName(a).localeCompare(cName(b), currentLang))], sel)}</select></label></div>
+  const f = DYN.s4F ?? 0, sel = s4List();
+  if (frame && box.querySelector('svg')) { box.querySelector('svg').outerHTML = s4Svg(f); return; }
+  const list = Object.keys(T5S).filter(c => c !== 'EU' && EV_DB.countries[c] && s4T0(c) != null).sort((a, b) => cName(a).localeCompare(cName(b), currentLang));
+  const est = sel.filter(c => !T20[c]).map(cName), me = meC() === 'EU' ? (sel[0] || 'DE') : meC();
+  box.innerHTML = `<div class="dyn-row" style="margin-bottom:6px"><div class="card-title" style="margin:0">${escTxt(DYN.s4Cal ? D.s4TCal : D.s4T)}</div>
+      <div>${[D.axT0, D.axCal].map((t, i) => `<button type="button" class="dyn-btn${(DYN.s4Cal || 0) === i ? ' on' : ''}" aria-pressed="${(DYN.s4Cal || 0) === i}" onclick="s4Mode(${i})">${escTxt(t)}</button>`).join('')}</div></div>
+    <div class="dyn-row" style="justify-content:flex-start;gap:6px;margin-bottom:6px">${sel.map((c, i) => `<button type="button" class="dyn-btn on" style="border-color:${S4C[i]}" onclick="s4Pick('${c}',false)" aria-label="${escTxt(cName(c))} ✕"><b style="color:${S4C[i]}">●</b> ${escTxt(cName(c))} ✕</button>`).join('')}
+      ${sel.length < 5 ? `<select class="dyn-sel" aria-label="${escTxt(D.s4Add)}" onchange="s4Pick(this.value,true)"><option value="">${escTxt(D.s4Add)}</option>${list.filter(c => !sel.includes(c)).map(c => `<option value="${c}">${escTxt(cName(c))}</option>`).join('')}</select>` : ''}
+      <button type="button" class="dyn-btn" onclick="s4Near()">${escTxt(tpl(D.s4Near, { c: cName(me) }))}</button></div>
+    ${s4Svg(f)}
+    ${f === 1 ? `<div class="dyn-row" style="justify-content:flex-start;margin-top:6px">${D.scen.map((t, i) => `<button type="button" class="dyn-btn${(DYN.s4Scen ?? 1) === i ? ' on' : ''}" onclick="DYN.s4Scen=${i};dynRule20()">${escTxt(t)}</button>`).join('')}</div>${s4Vals()}` : `
     <div class="dyn-muted" style="display:flex;gap:14px;flex-wrap:wrap;margin-top:8px">
-      <span><i style="display:inline-block;width:14px;height:3px;background:#f8fafc;vertical-align:middle"></i> ${escTxt(D.europe)}</span>
+      <span><i style="display:inline-block;width:14px;height:3px;background:#e2e8f0;vertical-align:middle"></i> ${escTxt(D.europe)}</span>
       <span><i style="display:inline-block;width:14px;border-top:2px dashed #06b6d4;vertical-align:middle"></i> ${escTxt(tpl(D.baseL, { n: numFmt('pct').format(RULE20.base) }))}</span>
       <span><i style="display:inline-block;width:14px;height:8px;background:rgba(6,182,212,.3);vertical-align:middle"></i> ${escTxt(tpl(D.bandL, { a: RULE20.fast, b: RULE20.slow }))}</span>
       <span><i style="display:inline-block;width:14px;height:1.5px;background:#94a3b8;vertical-align:middle"></i> ${escTxt(D.big)}</span>
-      <span><i style="display:inline-block;width:14px;height:1px;background:#94a3b8;opacity:.6;vertical-align:middle"></i> ${escTxt(D.small)}</span></div>${D.t0Note ? `<p class="dyn-muted" style="margin:6px 0 0;font-size:.78rem">${escTxt(D.t0Note)}</p>` : ''}`;
+      <span><i style="display:inline-block;width:14px;height:1px;background:#94a3b8;opacity:.6;vertical-align:middle"></i> ${escTxt(D.small)}</span></div>
+    ${est.length ? `<p class="dyn-muted" style="margin:6px 0 0">${escTxt(tpl(D.s4Est, { list: est.join(', ') }))}</p>` : ''}${D.t0Note ? `<p class="dyn-muted" style="margin:6px 0 0;font-size:.78rem">${escTxt(D.t0Note)}</p>` : ''}`}`;
 }
 
 // ---------- SLAJD 6: tři trhy, tři zásahy ----------
