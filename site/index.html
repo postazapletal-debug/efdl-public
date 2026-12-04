@@ -674,9 +674,10 @@ const SLIDE_RENDER = {
   flows: () => dynFlows(),
   map: () => { buildMapSVG(); updateMapColors(); selectCountry(selectedCountry); },
   middle: () => dynMiddle(),
-  energy: () => renderWaterfall(),
   used: () => efdlRenderUsed(),
   fleet: () => efdlRenderFleet(),
+  energy: () => (el('waterfallSvg') ? renderWaterfall() : dynEnergy()),   // ?v11 = zapečetěný vodopád
+  politics: () => dynPolitics(),
   fiscal: () => dynFiscal(),
   conclusion: () => dynConclusion()
 };
@@ -1665,15 +1666,17 @@ async function bootV2() {
     if (!EFDL.v11) {
       // povinné soubory selžou celé, volitelné (částečný export) vrátí prázdný seznam; vše souběžně (audit r7, bod 10)
       const opt = name => efdlFetch(name).then(efdlCsv, e => (console.warn('[EFDL]', name, e), []));
-      const [seriesTxt, thrTxt, t5, ytd, used, proj, fleet, mhev, split, eur31, weights, policy, uIdx, uBal, uFlows, uHicp, uUv, fuel] = await Promise.all([
+      const [seriesTxt, thrTxt, t5, ytd, used, proj, fleet, mhev, split, eur31, weights, policy, uIdx, uBal, uFlows, uHicp, uUv, fuel, elec] = await Promise.all([
         efdlFetch('foc_public_series.csv'), efdlFetch('foc_thresholds.csv'),
         ...['market_bev_t5', 'market_bev_ytd', 'used_import_shares', 'fleet_projection', 'fleet_shares',
           'mhev_share_by_market', 'powertrain_split_ytd', 'eur31_monthly_public', 'market_weights', 'policy_events',
-          'used_trade_index', 'used_trade_balance', 'used_trade_flows', 'used_price_index', 'used_unit_value', 'fuel'].map(n => opt(`foc_${n}.csv`))]);
+          'used_trade_index', 'used_trade_balance', 'used_trade_flows', 'used_price_index', 'used_unit_value', 'fuel', 'elec'].map(n => opt(`foc_${n}.csv`))]);
       const series = efdlCsv(seriesTxt), thr = efdlCsv(thrTxt);
       efdlOverlay(series, thr, t5, ytd);
       YTD_ROWS = ytd;
       for (const r of fuel) ((FUEL[r.country_code] ??= { ref: r.rate_ref })[r.scenario] ??= {})[+r.year] = { p: +r.petrol_ml, d: +r.diesel_ml, r: +r.revenue_idx, ps: +r.petrol_revenue_pct, m: r.kind === 'MODEL' };
+      for (const r of elec) { const c = r.country_code === 'EU27' ? 'EU' : r.country_code; (ELEC[c] ??= {})[+r.year] = { fc: +r.fc_gwh, road: +r.road_gwh, pop: +r.population }; ELEC.kwh = +r.bev_kwh; }
+      if (ELEC.EU) ELEC.y0 = eLast('EU', 'fc');
       dynIngest(series, thr, eur31, weights, policy, uIdx, uBal, uFlows, uHicp, uUv);
       EFDL.ok = true;
       EFDL_USED = efdlUsedLatest(used);
@@ -1758,7 +1761,8 @@ function dynIngest(series, thr, eur31, weights, policy, uIdx, uBal, uFlows, uHic
 const DEEP_TOKENS = { events: () => dynEventsTable(), dwell: () => dynDwellTable(), ms: () => dynDeep3(), gap: () => dynGap3(), zero: () => dynZero(),
   dkno: () => dynDkNo(), map9: () => dynMap9(), mid30: () => dynMid30(), cz30: () => pp(bev('CZ', 1, TARGET)), czNow: () => `${showPeriod(ANCHOR)}: ${pp(bev('CZ', 1, ANCHOR))}`,
   pl30: () => pp(bev('PL', 1, TARGET)), nl30: () => pp(bev('NL', 1, TARGET)), fuel14: () => dynFuel14(), bev14: () => dynBev14(),
-  ms15: () => dynMs15(), near15: () => dynNear15() };
+  ms15: () => dynMs15(), near15: () => dynNear15(),
+  peak12: () => dynPeak12(), map12: () => dynMap12(), council13: () => dynCouncil13() };
 function dynDeep(html) {
   return String(html || '').replace(/\{\{dyn\.(\w+)\}\}/g, (m, k) => { try { return DEEP_TOKENS[k] ? DEEP_TOKENS[k]() : ''; } catch (e) { console.warn('[dyn]', k, e); return ''; } });
 }
@@ -2624,6 +2628,154 @@ function dynNear15() {
   const fl = c => efdlNum((EFDL_PROJ[`${c}|BASE|${EV_DB.periods[ANCHOR].replace('Q', '-Q')}|BEV`] || {}).share_pct);
   return `<div class="table-wrap"><table><thead><tr><th>${escTxt(D.market)}</th><th>${escTxt(tpl(D.c15New, { p: showPeriod(ANCHOR) }))}</th><th>${escTxt(D.c15FleetH)}</th><th>${escTxt(showPeriod(TARGET))}</th><th>${escTxt(D.c15Tax35)}</th></tr></thead><tbody>${list.map(c => { const F = fSer(c, 'BASE');
     return `<tr><td>${escTxt(cName(c))}</td><td>${pp(bev(c, 1, ANCHOR))}</td><td>${pp(fl(c))}</td><td>${pp(bev(c, 1, TARGET))}</td><td>${F ? sgn(F[2035].r - 100) : '–'}</td></tr>`; }).join('')}</tbody></table></div>`;
+}
+
+// ---------- SLAJD 12: elektřina (Jan 4. 12. 2026: vybraná země + Norsko jako kotva, karta litry vs. kWh, 4 + 5 do detailu) ----------
+// foc_elec.csv: Eurostat nrg_cb_e (GWh) a demo_pjan (obyvatelé); bev_kwh = spotřeba jednoho BEV za rok (parametr exportu)
+const ELEC = {}, NON_EU = ['NO', 'IS', 'CH', 'UK'];
+const eLast = (c, k) => Math.max(...Object.keys(ELEC[c] || {}).filter(y => ELEC[c][y][k] > 0).map(Number));
+const eProj = (c, s, y, pt = 'BEV') => efdlNum((EFDL_PROJ[`${c}|${s}|${y <= 2035 ? y + '-Q4' : y}|${pt}`] || {}).units);
+const e12Set = () => Object.keys(ELEC).filter(c => EV_DB.countries[c] && c !== 'EU' && ELEC[c][ELEC.y0]?.fc > 0 && eProj(c, 'BASE', 2050) != null);
+// GWh pro BEV a % spotřeby elektřiny roku y0; Evropa = součet zemí, které mají obojí
+function eGwh(c, s, y) { const L = c === 'EU' ? e12Set() : [c], v = L.map(k => eProj(k, s, y)); return v.includes(null) ? null : v.reduce((a, b) => a + b, 0) * ELEC.kwh / 1e6; }
+const eFc = c => (c === 'EU' ? e12Set() : [c]).reduce((a, k) => a + (ELEC[k]?.[ELEC.y0]?.fc || 0), 0);
+const ePct = (c, s, y) => { const g = eGwh(c, s, y), f = eFc(c); return g == null || !f ? null : 100 * g / f; };
+const twh = g => numFmt('pct').format(g / 1000);
+const e12Name = c => (c === 'EU' ? tpl(dT().f14Eu, { n: e12Set().length }) : cName(c));
+function e12Svg(c, W) {
+  const D = dT(), H = 230, L = 34, R = 10, T = 14, B = 22, pw = W - L - R, ph = H - T - B, sc = FSC[DYN.s12Scen ?? 1], Y0 = 2020;
+  const ys = Array.from({ length: 31 }, (_, i) => Y0 + i), S = k => ys.map(y => [y, ePct(c, k, y)]).filter(p => p[1] != null);
+  const no = ELEC.NO && ELEC.NO[eLast('NO', 'road')], anc = no ? 100 * no.road / no.fc : null;
+  const hi = Math.max(5, Math.ceil(Math.max(...S('FAST').map(p => p[1]), anc || 0) / 5) * 5), X = y => L + (y - Y0) / 30 * pw, Yv = v => T + ph - v / hi * ph;
+  const pts = A => A.map(([y, v]) => `${X(y).toFixed(1)},${Yv(v).toFixed(1)}`).join(' ');
+  let g = '';
+  for (let v = 0; v <= hi; v += hi > 20 ? 10 : 5) g += `<line x1="${L}" x2="${W - R}" y1="${Yv(v)}" y2="${Yv(v)}" stroke="#1e293b"/><text x="${L - 5}" y="${Yv(v) + 4}" fill="#94a3b8" font-size="11" text-anchor="end">${v}</text>`;
+  [2020, 2030, 2040, 2050].forEach(y => { g += `<text x="${X(y)}" y="${H - 5}" fill="#94a3b8" font-size="11" text-anchor="middle">${y}</text>`; });
+  g += `<polygon points="${pts(S('SLOW'))} ${pts(S('FAST').reverse())}" fill="${S4C[0]}" opacity=".16"/><polyline points="${pts(S(sc))}" fill="none" stroke="${S4C[0]}" stroke-width="2.6"/>`;
+  if (anc != null) g += `<line x1="${L}" x2="${W - R}" y1="${Yv(anc)}" y2="${Yv(anc)}" stroke="#34d399" stroke-dasharray="5,4"/><text x="${L + 4}" y="${Yv(anc) - 5}" fill="#6ee7b7" font-size="11" paint-order="stroke" stroke="#0b111e" stroke-width="3">${escTxt(tpl(D.e12Anc, { y: eLast('NO', 'road'), v: pp(anc) }))}</text>`;
+  const y = DYN.s12Y, v = ePct(c, sc, y);
+  if (v != null) g += `<line x1="${X(y)}" x2="${X(y)}" y1="${T}" y2="${T + ph}" stroke="#fff" opacity=".5"/><circle cx="${X(y)}" cy="${Yv(v)}" r="5" fill="${S4C[0]}" stroke="#0b111e" stroke-width="2"/>`;
+  return `<svg class="dyn-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="${escTxt(D.e12Aria)}">${g}</svg>`;
+}
+function e12Anchor(c) {
+  const D = dT(), y = eLast('NO', 'road'), fl = k => efdlNum((EFDL_PROJ[`${k}|BASE|${y}-Q4|BEV`] || {}).share_pct), rd = k => (ELEC[k]?.[y]?.fc ? 100 * ELEC[k][y].road / ELEC[k][y].fc : null);
+  const ok = Object.keys(ELEC).filter(k => EV_DB.countries[k] && k !== 'EU' && fl(k) != null && rd(k) != null).sort((a, b) => fl(b) - fl(a));
+  const rows = [...ok.slice(0, 6), ...(ok.includes(c) && !ok.slice(0, 6).includes(c) ? [c] : [])], mx = fl(rows[0]);
+  const eu = ELEC.EU && ELEC.EU[y] ? 100 * ELEC.EU[y].road / ELEC.EU[y].fc : null;
+  const bar = (v, col) => `<div style="height:9px;margin:2px 0;border-radius:4px;background:${col};width:${Math.max(0.8, v / mx * 100).toFixed(1)}%"></div>`;
+  return `<div class="card-title">${escTxt(D.e12NoT)}</div><div class="dyn-muted">${escTxt(tpl(D.e12NoSub, { y }))}</div>
+    ${rows.map(k => `<div style="display:grid;grid-template-columns:7.5em 1fr 4.6em;gap:6px;align-items:center;margin-top:7px"><b style="color:${k === c ? '#fdba74' : 'var(--text)'}">${escTxt(cName(k))}</b><div>${bar(fl(k), S4C[0])}${bar(rd(k), '#34d399')}</div><small class="dyn-muted" style="text-align:right">${pp(fl(k))}<br>${pp(rd(k))}</small></div>`).join('')}
+    <div class="dyn-muted" style="margin-top:8px"><b style="color:${S4C[0]}">■</b> ${escTxt(D.e12Fleet)} · <b style="color:#34d399">■</b> ${escTxt(D.e12Road)}</div>
+    <p class="dyn-muted" style="margin:6px 0 0">${escTxt(tpl(D.e12NoNote, { v: pp(eu) }))}</p>`;
+}
+function e12Mini(A, last, col, W, lab) {
+  const H = 120, L = 30, T = 18, B = 18, pw = W - L - 6, ph = H - T - B, hi = Math.max(...A.map(p => p[1])) * 1.1 || 1, X = y => L + (y - 2015) / 35 * pw, Yv = v => T + ph - v / hi * ph;
+  const pts = f => A.filter(f).map(([y, v]) => `${X(y).toFixed(1)},${Yv(v).toFixed(1)}`).join(' ');
+  return `<svg class="dyn-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="${escTxt(lab)}"><text x="${L}" y="11" fill="${col}" font-size="11" font-weight="700">${escTxt(lab)}</text>
+    <text x="${L - 4}" y="${Yv(hi / 1.1) + 4}" fill="#94a3b8" font-size="10" text-anchor="end">${numFmt('int').format(hi / 1.1)}</text><line x1="${L}" x2="${W - 6}" y1="${T + ph}" y2="${T + ph}" stroke="#334155"/>
+    ${[2015, 2030, 2050].map(y => `<text x="${X(y)}" y="${H - 4}" fill="#94a3b8" font-size="10" text-anchor="middle">${y}</text>`).join('')}
+    <polyline points="${pts(p => p[0] <= last)}" fill="none" stroke="${col}" stroke-width="2.4"/><polyline points="${pts(p => p[0] >= last)}" fill="none" stroke="${col}" stroke-width="2.4" stroke-dasharray="6,4"/></svg>`;
+}
+function e12Litres(c, W) {
+  const D = dT(), F = fSer(c, 'BASE'), l = F && fLast(c);
+  if (!F) return `<p class="dyn-muted">${escTxt(tpl(D.f14Miss, { c: cName(c) }))}</p>`;
+  const A = fYears(F).map(y => [y, (F[y].p + F[y].d) / 1000]), K = Array.from({ length: 31 }, (_, i) => [2020 + i, eGwh(c, 'BASE', 2020 + i)]).filter(p => p[1] != null).map(([y, g]) => [y, g / 1000]);
+  const w = W > 520 ? W / 2 - 6 : W;
+  return `<div class="card-title">${escTxt(tpl(D.e12LT, { c: fName(c).replace(/ \(.*\)$/, '') }))}</div>
+    <div style="display:flex;flex-wrap:wrap;gap:12px"><div style="flex:1 1 300px">${e12Mini(A, l, '#fb923c', w, D.e12L)}</div><div style="flex:1 1 300px">${e12Mini(K, ELEC.y0, S4C[0], w, D.e12K)}</div></div>
+    <p class="dyn-muted" style="margin:6px 0 0">${escTxt(tpl(D.e12LNote, { y: fPeak(c, 'BASE', 'p'), d: sgn(100 * (A.find(p => p[0] === 2035)[1] / A.find(p => p[0] === l)[1] - 1)), t: twh(eGwh(c, 'BASE', 2035)) }))}</p>`;
+}
+function dynEnergy() {
+  const D = dT(), box = el('d12Box');
+  if (!box) return;
+  if (!ELEC.kwh || !EFDL.ok) { box.innerHTML = `<p class="dyn-muted">${escTxt(D.noData)}</p>`; return; }
+  const me = meC(), ok = me === 'EU' || e12Set().includes(me), c = ok ? me : 'EU', sc = DYN.s12Scen ?? 1, y0 = ELEC.y0;
+  DYN.s12Y ??= 2035;
+  const y = DYN.s12Y, v = ePct(c, FSC[sc], y), g = eGwh(c, FSC[sc], y), list = e12Set().sort((a, b) => cName(a).localeCompare(cName(b), currentLang));
+  const W = window.innerWidth > 980 ? 600 : Math.max(340, Math.min(600, window.innerWidth - 40));
+  box.innerHTML = `<div class="grid-2 f14-grid">
+    <div class="card"><div class="dyn-row"><div class="card-title" style="margin:0">${escTxt(tpl(D.e12T, { c: e12Name(c) }))}</div>
+      <select class="dyn-sel" aria-label="${escTxt(D.pick)}" onchange="dynShare(this.value);renderSlides()">${opts(['EU', ...list], c)}</select></div>
+      ${ok ? '' : `<p class="dyn-muted" style="margin:4px 0 0">${escTxt(tpl(D.e12Miss, { c: cName(me) }))}</p>`}
+      <div class="dyn-row" style="justify-content:flex-start;gap:14px;margin-top:6px"><div><small class="dyn-muted">${y} · ${escTxt(D.meModel)} · ${escTxt(lc(D.scen[sc]))}</small><div class="dyn-big">${pp(v)}</div></div>
+        <div class="dyn-muted" style="flex:1;min-width:180px">${escTxt(tpl(D.e12Sub, { t: g == null ? '–' : twh(g), y0, f: twh(eFc(c)) }))}</div></div>
+      ${e12Svg(c, W)}
+      <div class="dyn-row" style="margin-top:6px"><div>${D.scen.map((t, i) => `<button type="button" class="dyn-btn${sc === i ? ' on' : ''}" onclick="DYN.s12Scen=${i};dynEnergy()">${escTxt(t)}</button>`).join('')}</div>
+        <div>${[y0, 2030, 2035, 2050].map(t => `<button type="button" class="dyn-btn${y === t ? ' on' : ''}" onclick="DYN.s12Y=${t};dynEnergy()">${t}</button>`).join('')}</div></div>
+      <p class="dyn-muted" style="margin:8px 0 0">${escTxt(tpl(D.e12Param, { k: numFmt('int').format(ELEC.kwh) }))}</p></div>
+    <div class="card">${e12Anchor(c)}</div></div>
+    <div class="card" style="margin-top:12px">${e12Litres(c, window.innerWidth > 980 ? 1100 : W)}</div>`;
+}
+// detail slajdu 12: ilustrace špičky (stejná energie, jiná hodina nabíjení) a mapa 2035
+function dynPeak12() {
+  const D = dT(), W = 600, H = 200, X = h => 30 + h / 24 * (W - 40), g = (h, m, s) => Math.exp(-(((h - m + 36) % 24 - 12) ** 2) / (2 * s * s));
+  const curve = (m, s) => { const v = Array.from({ length: 97 }, (_, i) => g(i / 4, m, s)), k = 800 / (v.reduce((a, b) => a + b, 0) / 4); return v.map((x, i) => [i / 4, x * k]); };
+  const A = curve(19, 1.6), B = curve(2.5, 3.2), hi = Math.max(...A.map(p => p[1])) * 1.1, Yv = v => H - 22 - v / hi * (H - 40);
+  const line = (P, col) => `<polyline points="${P.map(([h, v]) => `${X(h).toFixed(1)},${Yv(v).toFixed(1)}`).join(' ')}" fill="none" stroke="${col}" stroke-width="2.4"/>`;
+  return `<svg class="dyn-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="${escTxt(D.e12PeakT)}">${[0, 6, 12, 18, 24].map(h => `<text x="${X(h)}" y="${H - 5}" fill="#94a3b8" font-size="16" text-anchor="middle">${h}:00</text>`).join('')}
+    ${line(A, '#fb7185')}${line(B, '#34d399')}<text x="${X(19)}" y="${Yv(hi / 1.1) - 6}" fill="#fda4af" font-size="16" text-anchor="middle">${escTxt(D.e12PeakA)}</text><text x="${X(3)}" y="${Yv(Math.max(...B.map(p => p[1]))) - 6}" fill="#6ee7b7" font-size="16" text-anchor="middle">${escTxt(D.e12PeakB)}</text></svg>`;
+}
+function dynMap12() {
+  const D = dT(), geo = EUROPE.geo || [], ok = e12Set(), col = v => `rgba(34,211,238,${(0.15 + 0.85 * Math.min(1, v / 25)).toFixed(2)})`;
+  return `<svg class="dyn-svg" viewBox="0 0 650 560" role="img" aria-label="${escTxt(D.e12MapT)}" style="max-height:420px">${(EUROPE.bg || []).map(d => `<path d="${d}" class="geo-background"/>`).join('')}
+    ${geo.map(g => { const v = ok.includes(g.code) ? ePct(g.code, 'BASE', 2035) : null; return `<path d="${g.d}" fill="${v == null ? '#1c2a40' : col(v)}" stroke="#0c1626"><title>${escTxt(cName(g.code))}${v == null ? '' : ' ' + pp(v)}</title></path>`; }).join('')}</svg>
+    <div class="table-wrap"><table><thead><tr><th>${escTxt(D.market)}</th><th>2030</th><th>2035</th><th>2050</th></tr></thead><tbody>${ok.sort((a, b) => ePct(b, 'BASE', 2035) - ePct(a, 'BASE', 2035)).map(c =>
+      `<tr><td>${escTxt(cName(c))}</td>${[2030, 2035, 2050].map(y => `<td>${pp(ePct(c, 'BASE', y))}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+}
+
+// ---------- SLAJD 13: rozdělená Evropa (Jan 4. 12. 2026: 14 států a polovina Evropanů + pat v Radě EU, karta 2035, vaše země, mapa jako animace) ----------
+// Rada EU (čl. 16 SEU): kvalifikovaná většina 55 % států a 65 % obyvatel; blokační menšina aspoň 4 státy s více než 35 % obyvatel
+const QMV = { states: 55, pop: 65, block: 35, min: 4 };
+function p13Camps(s) {
+  const eu = markets().filter(c => !NON_EU.includes(c)), py = eLast('EU', 'pop'), pop = c => ELEC[c]?.[py]?.pop || 0, tot = eu.reduce((a, c) => a + pop(c), 0);
+  return [0, 1, 2].map(z => { const L = eu.filter(c => zone(bev(c, s, TARGET)) === z), n = L.length, p = tot ? 100 * L.reduce((a, c) => a + pop(c), 0) / tot : 0;
+    return { L, n, p, all: markets().filter(c => zone(bev(c, s, TARGET)) === z), qmv: 100 * n / eu.length >= QMV.states && p >= QMV.pop, block: n >= QMV.min && p > QMV.block }; });
+}
+const p13Fleet = L => { let b = 0, t = 0; for (const c of L) { const x = eProj(c, 'BASE', 2035), y = eProj(c, 'BASE', 2035, 'TOTAL'); if (x != null && y) { b += x; t += y; } } return t ? 100 - 100 * b / t : null; };
+function p13Paint(i) { (el('d13Map') || { querySelectorAll: () => [] }).querySelectorAll('path[data-c]').forEach(p => { p.style.fill = ZCOL[zone(bev(p.dataset.c, DYN.s13Scen ?? 1, i))]; }); DYN.s13I = i; document.querySelectorAll('.p13-t').forEach(b => b.classList.toggle('on', +b.dataset.i === i)); }
+function dynPolitics() {
+  const D = dT(), box = el('d13Box');
+  if (!box) return;
+  if (!ELEC.kwh || !EFDL.ok) { box.innerHTML = `<p class="dyn-muted">${escTxt(D.noData)}</p>`; return; }
+  const s = DYN.s13Scen ?? 1, K = p13Camps(s), [lo, mid, hi] = K, c = meC(), geo = EUROPE.geo || [], first = DYN.s13I == null;
+  const pat = !lo.qmv && !hi.qmv && lo.block && hi.block, i0 = first && !RM() ? ANCHOR : TARGET;
+  const fl = [p13Fleet(lo.all), p13Fleet(hi.all)], X = v => `${v.toFixed(2)}%`;
+  const meZ = c === 'EU' ? null : zone(bev(c, s, TARGET)), meF = c === 'EU' ? null : p13Fleet([c]);
+  const fb = (lab, v, col) => `<div style="margin-top:12px"><div class="dyn-row"><b>${escTxt(lab)}</b><span class="dyn-big" style="color:${col};margin:0">${pp(v)}</span></div>
+    <div style="height:14px;border-radius:5px;background:#0f6e8a;overflow:hidden"><div style="height:100%;width:${X(v ?? 0)};background:${col}"></div></div></div>`;
+  box.innerHTML = `<div class="grid-2 f14-grid">
+    <div class="card"><div class="dyn-big" style="color:#fb7185;font-size:1.9rem">${escTxt(tpl(D.p13Big, { n: lo.n, v: pp(lo.p) }))}</div>
+      <div class="dyn-muted">${escTxt(tpl(D.p13Sub, { p: showPeriod(TARGET), sc: lc(D.scen[s]) }))}</div>
+      <div class="dyn-row" style="margin:8px 0 0"><div>${[ANCHOR, TARGET].map(i => `<button type="button" class="dyn-btn p13-t${i === i0 ? ' on' : ''}" data-i="${i}" onclick="p13Paint(${i})">${escTxt(i === ANCHOR ? tpl(D.p13Now, { p: showPeriod(i) }) : showPeriod(i))}</button>`).join('')}</div>
+        <div>${D.scen.map((t, i) => `<button type="button" class="dyn-btn${s === i ? ' on' : ''}" onclick="DYN.s13Scen=${i};DYN.s13I=${TARGET};dynPolitics()">${escTxt(t)}</button>`).join('')}</div></div>
+      <svg class="dyn-svg" id="d13Map" viewBox="0 0 650 560" role="img" aria-label="${escTxt(D.p13Aria)}" style="max-height:400px">${(EUROPE.bg || []).map(d => `<path d="${d}" class="geo-background"/>`).join('')}
+        ${geo.map(g => { const ok = EV_DB.countries[g.code]; return `<path d="${g.d}"${ok ? ` data-c="${g.code}" class="dyn-hit" onclick="dynShare('${g.code}');renderSlides()"` : ''} style="fill:${ok ? ZCOL[zone(bev(g.code, s, i0))] : '#1c2a40'};transition:fill .9s" stroke="${g.code === c ? '#fff' : '#0c1626'}" stroke-width="${g.code === c ? 3 : 1}"><title>${escTxt(cName(g.code))}</title></path>`; }).join('')}</svg>
+      <div class="dyn-muted" style="display:flex;gap:12px;flex-wrap:wrap">${D.zone.map((z, i) => `<span><b style="color:${ZCOL[i]}">■</b> ${escTxt(z)}</span>`).join('')}</div>
+      ${(lab => lab(QMV.block, D.p13Block35, 'margin-top:14px'))((v, t, m) => `<div class="dyn-muted" style="position:relative;height:16px;font-size:.75rem;${m}"><span style="position:absolute;left:${v}%;transform:translateX(-50%);white-space:nowrap">${escTxt(tpl(t, { v }))}</span></div>`)}
+      <div style="position:relative;margin:2px 0;height:30px;border-radius:6px;overflow:hidden;display:flex;font-weight:700;font-size:.9rem">
+        <div style="width:${X(lo.p)};background:#fb7185;color:#0b111e;display:flex;align-items:center;justify-content:center">${pp(lo.p)}</div>${mid.p ? `<div style="width:${X(mid.p)};background:#fbbf24"></div>` : ''}<div style="flex:1;background:#34d399;color:#0b111e;display:flex;align-items:center;justify-content:center">${pp(hi.p)}</div>
+        ${[QMV.block, QMV.pop].map(v => `<i style="position:absolute;left:${v}%;top:0;bottom:0;border-left:2px dashed #fff"></i>`).join('')}</div>
+      <div class="dyn-muted" style="position:relative;height:18px;font-size:.75rem"><span style="position:absolute;left:${QMV.pop}%;transform:translateX(-50%);white-space:nowrap">${escTxt(tpl(D.p13Qmv65, { v: QMV.pop }))}</span></div>
+      <div class="dyn-muted">${escTxt(tpl(D.p13PopNote, { y: eLast('EU', 'pop') }))}</div>
+      <p style="margin:12px 0 0;font-size:1.15rem;font-weight:800;color:#fcd34d">${escTxt(pat ? D.p13Pat : lo.qmv || hi.qmv ? tpl(D.p13Major, { c: lc(D.zone[lo.qmv ? 0 : 2]) }) : D.p13Mixed)}</p>
+      <p class="dyn-muted" style="margin:4px 0 0">${escTxt(tpl(D.p13Rules, { a: lo.n, b: hi.n, pa: pp(lo.p), pb: pp(hi.p) }))}</p></div>
+    <div><div class="card"><div class="card-title">${escTxt(D.p13FleetT)}</div><div class="dyn-muted">${escTxt(D.p13FleetSub)}</div>
+      ${fb(tpl(D.p13Slow, { n: lo.all.length }), fl[0], '#fb7185')}${fb(tpl(D.p13Fast, { n: hi.all.length }), fl[1], '#34d399')}${meF == null ? '' : fb(cName(c), meF, '#fb923c')}
+      <div class="dyn-muted" style="margin-top:8px"><b style="color:#fb7185">■</b> ${escTxt(D.p13Ice)} · <b style="color:#0f6e8a">■</b> BEV</div>
+      <p class="dyn-muted" style="margin:6px 0 0">${escTxt(D.p13Rule)}</p></div>
+      <button type="button" class="card f15-row" style="margin-top:12px" onclick="showSlide(${slideIx('conclusion')})">
+        <span class="dyn-muted">${escTxt(c === 'EU' ? D.p13MeEu : tpl(D.p13Me, { c: cName(c), z: lc(D.zone[meZ]) }))}<span class="tag tag-m">${escTxt(D.meModel)}</span></span>
+        <span class="f15-main">${c === 'EU' ? `<span class="dyn-muted">${escTxt(D.p13Pick)}</span>` : `<b>${pp(bev(c, s, TARGET))}</b> <span class="dyn-muted">${escTxt(tpl(D.p13MeSub, { p: showPeriod(TARGET), f: pp(100 - meF) }))}</span>`}</span><span class="f15-go">${escTxt(tpl(D.c15Slide, { n: slideIx('conclusion') + 1 }))} ›</span></button>
+      <p class="dyn-muted" style="margin:8px 0 0">${escTxt(D.p13Disc)}</p></div></div>`;
+  if (first && i0 !== TARGET) setTimeout(() => p13Paint(TARGET), 900);
+  else DYN.s13I = TARGET;
+}
+// detail slajdu 13: aritmetika Rady EU pro všechny tři scénáře
+function dynCouncil13() {
+  const D = dT();
+  return D.scen.map((t, s) => { const K = p13Camps(s);
+    return `<h4>${escTxt(t)}</h4><div class="table-wrap"><table><thead><tr><th>${escTxt(D.p13Camp)}</th><th>${escTxt(D.p13States)}</th><th>${escTxt(D.p13PopH)}</th><th>${escTxt(D.p13QmvH)}</th><th>${escTxt(D.p13BlockH)}</th></tr></thead><tbody>${K.map((k, z) =>
+      `<tr><td><b style="color:${ZCOL[z]}">■</b> ${escTxt(D.zone[z])}<br><small class="dyn-muted">${escTxt(k.L.join(', ') || '–')}</small></td><td>${k.n}</td><td>${pp(k.p)}</td><td>${k.qmv ? '✓' : '✗'}</td><td>${k.block ? '✓' : '✗'}</td></tr>`).join('')}</tbody></table></div>`; }).join('');
 }
 
 bootV2();
