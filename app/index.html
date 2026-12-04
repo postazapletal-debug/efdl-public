@@ -89,6 +89,7 @@
   <nav class="efdl-nav" id="efdlAppNav" aria-label="Sekce aplikace EFDL" hidden>
     <button type="button" class="efdl-tab-btn active" data-view="overview" onclick="switchEfdlView('overview')">Přehled</button>
     <button type="button" class="efdl-tab-btn" data-view="explorer" onclick="switchEfdlView('explorer')">Průzkumník dat</button>
+    <button type="button" class="efdl-tab-btn" data-view="tables" onclick="switchEfdlView('tables')">Všechny tabulky</button>
     <button type="button" class="efdl-tab-btn" data-view="texts" onclick="switchEfdlView('texts')">Texty FOC</button>
     <button type="button" class="efdl-tab-btn" data-view="users" onclick="switchEfdlView('users')">Uživatelé</button>
     <button type="button" class="efdl-tab-btn" data-view="login" onclick="switchEfdlView('login')">Klíč a QR</button>
@@ -165,11 +166,24 @@
     <div class="muted" id="efdlTableNote"></div>
   </section>
 
+  <section class="card efdl-view" id="viewTables">
+    <h2>Všechny tabulky z exportu</h2>
+    <div class="efdl-filters">
+      <select id="efdlTableFileSelect" class="efdl-select" aria-label="Vybrat tabulku"><option value="">Načítám seznam…</option></select>
+      <select id="efdlTableCountrySelect" class="efdl-select" aria-label="Země" hidden></select>
+      <input id="efdlTableSearchInput" type="search" placeholder="Hledat ve všech sloupcích…" aria-label="Hledat ve všech sloupcích">
+      <button type="button" class="efdl-btn" id="efdlTableDownloadBtn" disabled>Stáhnout CSV</button>
+    </div>
+    <div id="efdlTablesStatus" class="muted" role="status">Vyberte tabulku ze seznamu.</div>
+    <div id="efdlTablesBody"></div>
+    <div class="muted">Kusy jsou neveřejné (licence ACEA); stažený výběr nesdílejte.</div>
+  </section>
+
   <section class="card efdl-view" id="viewTexts">
     <h2>Editor textů FutureOfCars.eu (foc_texts.json)</h2>
     <div class="efdl-row-split efdl-texts-pick">
       <select class="efdl-select" id="focTextChapter" aria-label="Kapitola"><option value="">Vyberte kapitolu…</option></select>
-      <select class="efdl-select" id="focTextLang" aria-label="Jazyk"><option value="cs">cs</option><option value="en">en</option><option value="de">de</option><option value="pl">pl</option></select>
+      <select class="efdl-select" id="focTextLang" aria-label="Jazyk"><option value="cs">cs</option><option value="en">en</option><option value="de">de</option><option value="pl">pl</option><option value="fr">fr</option><option value="es">es</option><option value="it">it</option></select>
       <select class="efdl-select" id="focTextKey" aria-label="Odstavec / klíč"><option value="">Vyberte klíč textu…</option></select>
     </div>
     <div class="efdl-row-split">
@@ -213,7 +227,7 @@ const TEXTS_PATH = '05_web_ui/foc_texts/foc_texts.json';
 const SEALED_PATH = '04_exports/foc_static/foc_texts_v1_1_podzim2026.json';
 const EXPLORER_PATH = 'exports/latest/efdl_explorer_facts.csv';
 // Jazyky, které jde v editoru měnit. Odložený požadavek Jana (AI překlad): později jen ['cs'].
-const EDIT_LANGS = ['cs', 'en', 'de', 'pl'];
+const EDIT_LANGS = ['cs', 'en', 'de', 'pl', 'fr', 'es', 'it'];
 const TOKEN_KEY = 'efdl_token';
 const LAYERS = { NATIONAL: ['Národní registr', 'var(--cyan)', '#22d3ee'], ACEA: ['ACEA', 'var(--amber)', '#f59e0b'], EUROSTAT: ['Eurostat', 'var(--violet)', '#a78bfa'] };
 const PT_NAMES = { BEV: 'BEV', PHEV: 'PHEV', REX: 'REX', HEV_COMBINED: 'Hybridy celkem (HEV)', FHEV: 'Plné hybridy (FHEV)', MHEV: 'Mild hybridy (MHEV)', ICE_PETROL: 'Benzín', ICE_DIESEL: 'Diesel', ICE_GAS: 'Plyn (LPG/CNG)', OTHER: 'Ostatní', TOTAL: 'Celkem' };
@@ -336,7 +350,149 @@ function switchEfdlView(name) {
   document.querySelectorAll('.efdl-tab-btn').forEach(b => b.classList.toggle('active', b.dataset.view === name));
   document.querySelectorAll('.efdl-view').forEach(v => v.classList.toggle('active', v.id === 'view' + name[0].toUpperCase() + name.slice(1)));
   if (name !== 'login') stopQr();
-  ({ overview: loadOverview, explorer: loadExplorer, texts: loadTexts, users: loadUsers }[name] || (() => {}))();
+  ({ overview: loadOverview, explorer: loadExplorer, tables: loadTables, texts: loadTexts, users: loadUsers }[name] || (() => {}))();
+}
+
+// ---------- Všechny tabulky z exportu (Gemini 4. 12. 2026, napojil Claude) ----------
+const TABLE_GROUPS = ['Registrace nových aut', 'MHEV a hybridy', 'Predikce v1.1 (říjen 2026)', 'Vozový park', 'Paliva a daně', 'Elektřina a obyvatelstvo', 'Ojetiny', 'Politika', 'Ostatní'];
+const TABLE_META = {
+  efdl_explorer_facts: [0, 'Průzkumník řad napříč vrstvami a zdroji'],
+  foc_market_series: [0, 'Časové řady podílů a kusů po trzích'],
+  foc_public_series: [0, 'Veřejné časové řady podílů po trzích'],
+  foc_eur31_series: [0, 'Souhrnné řady za Evropu (31 trhů)'],
+  foc_eur31_monthly: [0, 'Měsíční podíl BEV za Evropu (včetně kusů)'],
+  foc_eur31_monthly_public: [0, 'Veřejný měsíční podíl BEV za Evropu'],
+  foc_market_bev_t5: [0, 'Klouzavý 5měsíční podíl BEV po trzích'],
+  foc_market_bev_ytd: [0, 'Podíl BEV od začátku roku po trzích'],
+  foc_market_weights: [0, 'Váhy trhů v Evropě a velikostní třídy'],
+  foc_thresholds: [0, 'Překročení prahů podílu BEV'],
+  foc_powertrain_split_ytd: [0, 'Členění ICE / HEV / BEV od začátku roku'],
+  efdl_mhev_share_by_market: [1, 'Podíl MHEV po trzích a obdobích'],
+  foc_mhev_share_by_market: [1, 'Odhad podílu MHEV v hybridech po trzích'],
+  foc_dhev_flags: [1, 'Příznaky rozsahu hybridů v ACEA (D-HEV)'],
+  foc_baseline_v1_1: [2, 'Výhled 2020–2050 po trzích a scénářích'],
+  foc_baseline_v1_1_analog: [2, 'Křivky od překročení 20 %'],
+  foc_baseline_v1_1_markets: [2, 'Souhrnné ukazatele trhů v predikci'],
+  foc_baseline_level_2026q3: [2, 'Predikce proti skutečnosti 3Q 2026'],
+  foc_waterfall_v1_1: [2, 'Kroky vodopádu spotřeby paliv'],
+  foc_fleet_projection: [3, 'Projekce vozového parku do 2050 (scénáře)'],
+  foc_fleet_shares: [3, 'Podíly pohonů ve vozovém parku po letech'],
+  foc_fuel: [4, 'Objemy paliv, index výnosů ze spotřební daně, predikce'],
+  foc_elec: [5, 'Spotřeba elektřiny, silniční doprava a obyvatelé'],
+  foc_used_import_shares: [6, 'Dovoz ojetin podle pohonu'],
+  foc_used_price_index: [6, 'Cenový index ojetých aut (HICP)'],
+  foc_used_trade_balance: [6, 'Bilance obchodu s ojetinami'],
+  foc_used_trade_flows: [6, 'Hlavní toky ojetin (relativní index)'],
+  foc_used_trade_index: [6, 'Indexy vývozu a dovozu ojetin podle regionů'],
+  foc_used_unit_value: [6, 'Průměrná hodnota ojetiny na kus u tras'],
+  foc_policy_events: [7, 'Ověřené dotační a daňové události'],
+  foc_map_europe: [8, 'Geometrie mapy (JSON)']
+};
+const TABLE_SKIP = new Set(['export_manifest.json', 'foc_texts.json', 'foc_texts_v1_1_podzim2026.json']);
+const TB = { files: null, name: '', sortCol: '', sortDir: 1 };
+const nfDec = new Intl.NumberFormat('cs-CZ', { maximumFractionDigits: 4 });
+
+function csvAuto(text) {
+  const lines = String(text || '').replace(/^﻿/, '').split(/\r?\n/).filter(l => l.trim() !== '');
+  if (!lines.length) return { delimiter: ';', headers: [], rows: [] };
+  const delimiter = lines[0].includes(';') ? ';' : ',';
+  const split = line => {
+    const out = []; let cur = '', q = false;
+    for (let i = 0; i < line.length; i++) {
+      const ch = line[i];
+      if (q) { if (ch === '"' && line[i + 1] === '"') { cur += '"'; i++; } else if (ch === '"') q = false; else cur += ch; }
+      else if (ch === '"') q = true; else if (ch === delimiter) { out.push(cur); cur = ''; } else cur += ch;
+    }
+    out.push(cur); return out;
+  };
+  const headers = split(lines.shift());
+  return { delimiter, headers, rows: lines.map(l => { const v = split(l), o = {}; headers.forEach((h, i) => o[h] = v[i] ?? ''); return o; }) };
+}
+function tableMeta(name) {
+  const stem = name.replace(/\.(csv|json)$/i, ''), m = TABLE_META[stem];
+  if (m) return { group: TABLE_GROUPS[m[0]], desc: m[1] };
+  if (stem.startsWith('foc_used_')) return { group: 'Ojetiny', desc: 'Trh s ojetinami' };
+  return { group: 'Ostatní', desc: 'Nový soubor z exportu' };
+}
+function tableCell(v, h) {
+  const s = String(v ?? '').trim();
+  if (s === '') return '—';
+  if (!/year|period|_id|_code|years_from/i.test(h) && /^-?\d+(\.\d+)?$/.test(s) && !/^-?0\d/.test(s)) return s.includes('.') ? nfDec.format(+s) : nf0.format(+s);
+  return esc(s);
+}
+const countryCol = h => h.includes('country_code') ? 'country_code' : h.includes('from_code') ? 'from_code' : '';
+function tableRows() {
+  const t = DATA.tables[TB.name], cc = countryCol(t.headers), c = el('efdlTableCountrySelect').value, q = el('efdlTableSearchInput').value.trim().toLowerCase();
+  let list = t.rows.filter(r => (!c || !cc || r[cc] === c) && (!q || t.headers.some(h => String(r[h]).toLowerCase().includes(q))));
+  if (TB.sortCol) {
+    const k = TB.sortCol, d = TB.sortDir, num = v => v !== '' && Number.isFinite(+v);
+    list = list.slice().sort((a, b) => num(a[k]) && num(b[k]) ? (a[k] - b[k]) * d : String(a[k]).localeCompare(String(b[k]), 'cs') * d);
+  }
+  return list;
+}
+function downloadTable() {
+  const t = DATA.tables[TB.name]; if (!t || !t.headers) return;
+  const sep = t.delimiter, f = v => { const s = String(v ?? ''); return /["\n\r;,]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s; };
+  const csv = [t.headers.map(f).join(sep), ...tableRows().map(r => t.headers.map(h => f(r[h])).join(sep))].join('\r\n');
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob(['﻿', csv], { type: 'text/csv;charset=utf-8' }));
+  a.download = TB.name.replace(/\.csv$/i, '') + '_vyber.csv'; a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+}
+function renderTable() {
+  const t = DATA.tables[TB.name]; if (!t) return;
+  const status = el('efdlTablesStatus'), body = el('efdlTablesBody'), cSel = el('efdlTableCountrySelect'), dl = el('efdlTableDownloadBtn');
+  if (t.json != null) {
+    cSel.hidden = true; dl.disabled = true;
+    let n = '—'; try { const p = JSON.parse(t.json); n = nf0.format(Array.isArray(p) ? p.length : Object.keys(p || {}).length); } catch (e) {}
+    status.textContent = `${TB.name} · počet prvků: ${n}`;
+    body.innerHTML = `<pre class="efdl-table-wrap" style="white-space:pre-wrap;word-break:break-word;padding:8px;">${esc(t.json.slice(0, 2000))}</pre>`;
+    return;
+  }
+  const rows = tableRows(), shown = rows.slice(0, 500);
+  dl.disabled = !rows.length;
+  status.textContent = rows.length > 500 ? `Zobrazeno 500 z ${nf0.format(rows.length)} řádků, zužte filtr.` : `${nf0.format(rows.length)} z ${nf0.format(t.rows.length)} řádků.`;
+  const th = t.headers.map(h => `<th data-sort-col="${esc(h)}" style="cursor:pointer;user-select:none;">${esc(h)}${TB.sortCol === h ? (TB.sortDir === 1 ? ' ▲' : ' ▼') : ''}</th>`).join('');
+  body.innerHTML = `<div class="efdl-table-wrap"><table><thead><tr>${th}</tr></thead><tbody>${shown.map(r => `<tr>${t.headers.map(h => `<td>${tableCell(r[h], h)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+  body.querySelectorAll('th[data-sort-col]').forEach(x => x.onclick = () => {
+    const k = x.dataset.sortCol; TB.sortDir = TB.sortCol === k ? -TB.sortDir : 1; TB.sortCol = k; renderTable();
+  });
+}
+async function openTable(name) {
+  TB.name = name; TB.sortCol = ''; TB.sortDir = 1;
+  el('efdlTableSearchInput').value = '';
+  if (!name) { el('efdlTablesBody').innerHTML = ''; return; }
+  DATA.tables ??= {};
+  if (!DATA.tables[name]) {
+    el('efdlTablesStatus').textContent = `Načítám ${name}…`;
+    try {
+      const raw = await contents('exports/latest/' + name, true);
+      DATA.tables[name] = /\.json$/i.test(name) ? { json: String(raw) } : csvAuto(raw);
+    } catch (e) { el('efdlTablesStatus').textContent = apiHint(e, 'číst repozitář (Contents: Read)'); return; }
+  }
+  if (TB.name !== name) return;
+  const t = DATA.tables[name], cc = t.headers ? countryCol(t.headers) : '';
+  el('efdlTableCountrySelect').hidden = !cc;
+  fillSelect('efdlTableCountrySelect', cc ? [...new Set(t.rows.map(r => r[cc]).filter(Boolean))].sort() : [], null, '', 'Všechny země');
+  renderTable();
+}
+async function loadTables() {
+  if (TB.files) return;
+  el('efdlTablesStatus').textContent = 'Načítám seznam souborů z exportu…';
+  try {
+    const list = await gh(`/repos/${REPO}/contents/exports/latest?ref=main`);
+    TB.files = (Array.isArray(list) ? list : []).filter(f => f.type === 'file' && /\.(csv|json)$/i.test(f.name) && !TABLE_SKIP.has(f.name));
+  } catch (e) { el('efdlTablesStatus').textContent = apiHint(e, 'číst repozitář (Contents: Read)'); return; }
+  const groups = {};
+  TB.files.forEach(f => { const m = tableMeta(f.name); (groups[m.group] ??= []).push({ ...f, desc: m.desc }); });
+  el('efdlTableFileSelect').innerHTML = '<option value="">Vyberte tabulku…</option>' + TABLE_GROUPS.filter(g => groups[g]).map(g =>
+    `<optgroup label="${esc(g)}">${groups[g].sort((a, b) => a.name.localeCompare(b.name)).map(f =>
+      `<option value="${esc(f.name)}">${esc(f.desc)} · ${esc(f.name)} (${nf0.format(Math.max(1, Math.round(f.size / 1024)))} kB)</option>`).join('')}</optgroup>`).join('');
+  el('efdlTableFileSelect').onchange = e => openTable(e.target.value);
+  el('efdlTableCountrySelect').onchange = renderTable;
+  el('efdlTableSearchInput').oninput = () => { clearTimeout(TB.t); TB.t = setTimeout(renderTable, 200); };
+  el('efdlTableDownloadBtn').onclick = downloadTable;
+  el('efdlTablesStatus').textContent = `${nf0.format(TB.files.length)} tabulek v exportu. Vyberte tabulku ze seznamu.`;
 }
 
 // ---------- Přehled a Aktualizovat ----------
