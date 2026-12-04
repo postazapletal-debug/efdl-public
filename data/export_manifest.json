@@ -5,7 +5,7 @@
   "historical_anchor": "2026-Q3",
   "files": {
     "foc_market_series.csv": "8729233765a9558d520f1895d9f73129aba5820360b2d0d9c4ae84c10f8fc691",
-    "efdl_explorer_facts.csv": "e9861bf91081b82af246ff09ddb65eee3ef25445cfd49fb2ab31e5f977c46af2",
+    "efdl_explorer_facts.csv": "43d918f4e1b3423e38be0951fe763fef39988067848026455c18c37ff4e6bba8",
     "foc_mhev_share_by_market.csv": "6af69ce88cb08384e1068033f5cdb35355851c3195b9c4191b443e7710a8ad0a",
     "foc_fleet_projection.csv": "e5126f2c6c847777cbbc29c79be26c48cb20d63259e4b55ce19a6ff8fc0cfeda",
     "foc_fuel.csv": "295a90810d897b9e9649c47426eca9d1669cc16d99d2ad7f10140a88e0f19f3e",
@@ -31,12 +31,12 @@
     "foc_texts_v1_1_podzim2026.json": "856eb02d79162e1730aa0525b9923d89f638c761d7e28fb8211bd92d5f719d01",
     "foc_waterfall_v1_1.csv": "ad3739bbb5df9827b98eac3701ad621e04631d9037ab5c59c67b8afcb4b9b2e5",
     "foc_policy_events.csv": "e6c9457df995ab801e59f4547fb5cbc49e529ba31d9db031b32c3dfcdbaa2b41",
-    "foc_used_trade_index.csv": "975e2b7bc4ac806b763c2ad7547298e1f07753b7d6a61f2db8389eae77117853",
-    "foc_used_trade_balance.csv": "5b0fed25b93a6952648422401661fa92357dcbebfa963339b72cc469b38e806f",
-    "foc_used_trade_flows.csv": "34bbd1140e5f21a7a57404a4d1ee3df99ebd268995bf6dff723958f0e94b901d",
-    "foc_used_unit_value.csv": "5bf5975bbe2d647819640012c67ef59ce55deaa09147c91fd20aaf3a89005d6a",
-    "foc_used_price_index.csv": "1449aa42772352415c969fd265abcecab9431b21ae0686a6239e127483817950",
-    "foc_texts.json": "ef9ad66cca40e832b661afa86460e76f859d5ddfc20ffc50adf830fcecce709d"
+    "foc_used_trade_index.csv": "ce4d6b2835b903a8eb5dedf3dd4557c6ae1e5e09439816c699166e4741801dc1",
+    "foc_used_trade_balance.csv": "2690ec678170938546159440ce4798c7035b4502847473314a8eb808085b8dde",
+    "foc_used_trade_flows.csv": "24c795c7f2e670d4ab8f719614a4ef0bd1b6dab94b054a97f316715c0dfb487b",
+    "foc_used_unit_value.csv": "78b7e82d402fe116c7226bb9ba6e0a82fd87b4bbd975a996f09c4ddde4b57887",
+    "foc_used_price_index.csv": "5d0ef36214039b00f501fa0d0827287a4752c794be1ce734e691416324ec4927",
+    "foc_texts.json": "a9096538e46fc3fd0162a528fdc529798edc4fa95f86954343ef0e823181543b"
   },
   "rows": {
     "foc_market_series.csv": 45702,
