@@ -418,12 +418,15 @@
   .efdl-fleet-tag--est { color: var(--amber); border-color: var(--amber); background: rgba(245, 158, 11, 0.12); }
   /* Slajd 8 (Jan 5. 12. 2026): tři dlaždice jen s čísly, poznámky (predikce, odhad modelu…) v pruhu pod nimi */
   #cVal26 .efdl-v11, #cValPark .efdl-fleet-tag { display: none; }
-  .c-notes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: -2px 0 10px; }
+  /* Jan 5. 12.: statická dlaždice „BEV I–IX 2026“ pryč (je na slajdu 1 a na mapě), zůstávají dvě dynamické */
+  .grid-3.c-dyn2 > :first-child { display: none; }
+  .c-notes { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin: -2px 0 10px; }
+  @media (min-width: 981px) { .grid-3.c-dyn2 { grid-template-columns: repeat(2, 1fr); } }
   .c-notes > div { background: var(--bg); border-radius: 8px; padding: 5px 8px; min-height: 28px; display: flex; align-items: center; justify-content: center; gap: 6px; flex-wrap: wrap; font-size: 0.74rem; color: var(--text-muted); text-align: center; }
   .c-notes > div:empty { visibility: hidden; }
   .c-notes .efdl-v11 { display: inline; font-size: 1em; }
   .c-notes .c-note-lab { display: none; }
-  @media (max-width: 900px) {
+  @media (max-width: 980px) {
     .c-notes { grid-template-columns: 1fr; gap: 0; background: var(--bg); border-radius: 8px; padding: 4px 0; }
     .c-notes > div { justify-content: flex-start; text-align: left; min-height: 0; padding: 3px 10px; }
     .c-notes > div:empty { display: none; }
@@ -1461,7 +1464,8 @@ function s8Notes() {
   let box = el('cNotes');
   if (!box) { box = document.createElement('div'); box.id = 'cNotes'; box.className = 'c-notes'; box.setAttribute('aria-live', 'polite'); grid.after(box); }
   const labs = [...grid.children].map(t => (t.firstElementChild?.textContent || '').trim());
-  const notes = [null, park.querySelector('.efdl-fleet-tag'), null];   // Jan 5. 12.: „= predikce“ pryč, původ čísla parku uprostřed pod dlaždicemi
+  grid.classList.toggle('c-dyn2', !EFDL.v11);   // zapečetěná ?v11 zůstává beze změny
+  const notes = [null, park.querySelector('.efdl-fleet-tag')];   // Jan 5. 12.: původ čísla parku pod dlaždicí parku
   box.innerHTML = notes.map((n, i) => n ? `<div><span class="c-note-lab">${escTxt(labs[2])}:</span>${n.outerHTML.replace(/>\s*·\s*/, '>')}</div>` : '<div></div>').join('');
 }
 // Slajd 8, třetí dlaždice místo „Park / Palivo“ (Jan 13:04): BEV na silnicích pro polohu jezdce
