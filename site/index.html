@@ -416,6 +416,19 @@
   .efdl-fleet-tag { font-size: 0.68rem; font-weight: 700; padding: 1px 5px; border-radius: 4px; border: 1px solid var(--border); white-space: nowrap; }
   .efdl-fleet-tag--obs { color: var(--emerald); border-color: var(--emerald); background: rgba(16, 185, 129, 0.12); }
   .efdl-fleet-tag--est { color: var(--amber); border-color: var(--amber); background: rgba(245, 158, 11, 0.12); }
+  /* Slajd 8 (Jan 5. 12. 2026): tři dlaždice jen s čísly, poznámky (predikce, odhad modelu…) v pruhu pod nimi */
+  #cVal26 .efdl-v11, #cValPark .efdl-fleet-tag { display: none; }
+  .c-notes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: -2px 0 10px; }
+  .c-notes > div { background: var(--bg); border-radius: 8px; padding: 5px 8px; min-height: 28px; display: flex; align-items: center; justify-content: center; gap: 6px; flex-wrap: wrap; font-size: 0.74rem; color: var(--text-muted); text-align: center; }
+  .c-notes > div:empty { visibility: hidden; }
+  .c-notes .efdl-v11 { display: inline; font-size: 1em; }
+  .c-notes .c-note-lab { display: none; }
+  @media (max-width: 900px) {
+    .c-notes { grid-template-columns: 1fr; gap: 0; background: var(--bg); border-radius: 8px; padding: 4px 0; }
+    .c-notes > div { justify-content: flex-start; text-align: left; min-height: 0; padding: 3px 10px; }
+    .c-notes > div:empty { display: none; }
+    .c-notes .c-note-lab { display: inline; }
+  }
   .efdl-fleet-sub { font-size: 0.72rem; font-weight: 500; color: var(--text-muted); margin-top: 2px; line-height: 1.25; }
   .efdl-s11-bar { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; background: var(--bg); border: 1px solid var(--border); border-radius: 8px; padding: 9px 12px; margin-bottom: 10px; }
   .efdl-s11-bar input[type=range] { flex: 1 1 160px; min-width: 0; }
@@ -1077,6 +1090,7 @@ function selectCountry(code) {
     val30.textContent = fmt(c.scenarios[mapScen][countryMet].bev[mapTimeIdx]);
   } else if (val30) val30.textContent = fmt(c.scenarios[mapScen].logic.bev[TARGET]);
   efdlFleetTile(code, c);
+  s8Notes();
 
   const usedTxt = c.used_k === 0 ? t.usedBal
     : (c.used_k < 0 ? t.usedExp.replace('{n}', Math.abs(c.used_k)) : t.usedImp.replace('{n}', c.used_k));
@@ -1438,6 +1452,17 @@ function efdlKindTag(kind) {
   const t = EFDL_TXT[currentLang] || EFDL_TXT.en;
   const obs = kind === 'EUROSTAT', txt = obs ? t.fpObs : kind === 'INTERPOLATED' ? t.fpInt : t.fpEst;
   return `<span class="efdl-fleet-tag ${obs || kind === 'INTERPOLATED' ? 'efdl-fleet-tag--obs' : 'efdl-fleet-tag--est'}">${escTxt(txt)}</span>`;
+}
+// Slajd 8: poznámky z dlaždic (predikce, odhad modelu…) do pruhu pod nimi, dlaždice zůstanou jen s čísly
+function s8Notes() {
+  const v26 = el('cVal26'), park = el('cValPark');
+  if (!v26 || !park) return;
+  const grid = v26.closest('.grid-3');
+  let box = el('cNotes');
+  if (!box) { box = document.createElement('div'); box.id = 'cNotes'; box.className = 'c-notes'; box.setAttribute('aria-live', 'polite'); grid.after(box); }
+  const labs = [...grid.children].map(t => (t.firstElementChild?.textContent || '').trim());
+  const notes = [null, park.querySelector('.efdl-fleet-tag'), null];   // Jan 5. 12.: „= predikce“ pryč, původ čísla parku uprostřed pod dlaždicemi
+  box.innerHTML = notes.map((n, i) => n ? `<div><span class="c-note-lab">${escTxt(labs[2])}:</span>${n.outerHTML.replace(/>\s*·\s*/, '>')}</div>` : '<div></div>').join('');
 }
 // Slajd 8, třetí dlaždice místo „Park / Palivo“ (Jan 13:04): BEV na silnicích pro polohu jezdce
 function efdlFleetTile(code, c) {
