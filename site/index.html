@@ -680,6 +680,7 @@ let SLIDES_HTML = {}, ALL_DEEP_DIVES = {}, UI_STRINGS = {}, COUNTRY_I18N = {};
 
 const TARGET = EV_DB.periods.indexOf('2030Q4');
 const ANCHOR = EV_DB.periods.indexOf('2026Q3');
+const T35 = EV_DB.periods.indexOf('2035Q4');   // slajd 13: třetí volba období (Jan 6. 12. 2026)
 const el = id => document.getElementById(id);
 
 const calendar = EV_DB.periods.map(p => {
@@ -2136,14 +2137,6 @@ function s4Pick(c, on) {
   DYN.s4L = on && L.length < 5 ? [...L, c] : L;
   dynRule20();
 }
-// okolí = nejbližší trhy podle polohy popisku v mapě (bez seznamu v kódu)
-function s4Near() {
-  const me = meC() === 'EU' ? (s4List()[0] || 'DE') : meC(), geo = EUROPE.geo || [], at = geo.find(g => g.code === me);
-  if (!at) return;
-  const d = g => Math.hypot(g.lx - at.lx, g.ly - at.ly);
-  DYN.s4L = [me, ...geo.filter(g => g.code !== me && T5S[g.code] && EV_DB.countries[g.code]).sort((x, y) => d(x) - d(y)).slice(0, 4).map(g => g.code)];
-  dynRule20();
-}
 function s4Mode(cal) {
   if (DYN.s4Cal === cal) return;
   DYN.s4Cal = cal; DYN.s4Cur = null;
@@ -2217,12 +2210,11 @@ function dynRule20(frame) {
   const f = DYN.s4F ?? 0, sel = s4List();
   if (frame && box.querySelector('svg')) { box.querySelector('svg').outerHTML = s4Svg(f); return; }
   const list = Object.keys(T5S).filter(c => c !== 'EU' && EV_DB.countries[c] && s4T0(c) != null).sort((a, b) => cName(a).localeCompare(cName(b), currentLang));
-  const est = sel.filter(c => !T20[c]).map(cName), me = meC() === 'EU' ? (sel[0] || 'DE') : meC();
+  const est = sel.filter(c => !T20[c]).map(cName);
   box.innerHTML = `<div class="dyn-row" style="margin-bottom:6px"><div class="card-title" style="margin:0">${escTxt(DYN.s4Cal ? D.s4TCal : D.s4T)}</div>
       <div>${[D.axT0, D.axCal].map((t, i) => `<button type="button" class="dyn-btn${(DYN.s4Cal || 0) === i ? ' on' : ''}" aria-pressed="${(DYN.s4Cal || 0) === i}" onclick="s4Mode(${i})">${escTxt(t)}</button>`).join('')}</div></div>
     <div class="dyn-row" style="justify-content:flex-start;gap:6px;margin-bottom:6px">${sel.map((c, i) => `<button type="button" class="dyn-btn on" style="border-color:${S4C[i]}" onclick="s4Pick('${c}',false)" aria-label="${escTxt(cName(c))} ✕"><b style="color:${S4C[i]}">●</b> ${escTxt(cName(c))} ✕</button>`).join('')}
-      ${sel.length < 5 ? `<select class="dyn-sel" aria-label="${escTxt(D.s4Add)}" onchange="s4Pick(this.value,true)"><option value="">${escTxt(D.s4Add)}</option>${list.filter(c => !sel.includes(c)).map(c => `<option value="${c}">${escTxt(cName(c))}</option>`).join('')}</select>` : ''}
-      <button type="button" class="dyn-btn" onclick="s4Near()">${escTxt(tpl(D.s4Near, { c: cName(me) }))}</button></div>
+      ${sel.length < 5 ? `<select class="dyn-sel" aria-label="${escTxt(D.s4Add)}" onchange="s4Pick(this.value,true)"><option value="">${escTxt(D.s4Add)}</option>${list.filter(c => !sel.includes(c)).map(c => `<option value="${c}">${escTxt(cName(c))}</option>`).join('')}</select>` : ''}</div>
     ${s4Svg(f)}
     ${f === 1 ? `<div class="dyn-row" style="justify-content:flex-start;margin-top:6px">${D.scen.map((t, i) => `<button type="button" class="dyn-btn${(DYN.s4Scen ?? 1) === i ? ' on' : ''}" onclick="DYN.s4Scen=${i};dynRule20()">${escTxt(t)}</button>`).join('')}</div>${s4Vals()}` : `
     <div class="dyn-muted" style="display:flex;gap:14px;flex-wrap:wrap;margin-top:8px">
@@ -2774,49 +2766,74 @@ function dynMap12() {
 // ---------- SLAJD 13: rozdělená Evropa (Jan 4. 12. 2026: 14 států a polovina Evropanů + pat v Radě EU, karta 2035, vaše země, mapa jako animace) ----------
 // Rada EU (čl. 16 SEU): kvalifikovaná většina 55 % států a 65 % obyvatel; blokační menšina aspoň 4 státy s více než 35 % obyvatel
 const QMV = { states: 55, pop: 65, block: 35, min: 4 };
-function p13Camps(s) {
+function p13Camps(s, ti = TARGET) {
   const eu = markets().filter(c => !NON_EU.includes(c)), py = eLast('EU', 'pop'), pop = c => ELEC[c]?.[py]?.pop || 0, tot = eu.reduce((a, c) => a + pop(c), 0);
-  return [0, 1, 2].map(z => { const L = eu.filter(c => zone(bev(c, s, TARGET)) === z), n = L.length, p = tot ? 100 * L.reduce((a, c) => a + pop(c), 0) / tot : 0;
-    return { L, n, p, all: markets().filter(c => zone(bev(c, s, TARGET)) === z), qmv: 100 * n / eu.length >= QMV.states && p >= QMV.pop, block: n >= QMV.min && p > QMV.block }; });
+  return [0, 1, 2].map(z => { const L = eu.filter(c => zone(bev(c, s, ti)) === z), n = L.length, p = tot ? 100 * L.reduce((a, c) => a + pop(c), 0) / tot : 0;
+    return { L, n, p, all: markets().filter(c => zone(bev(c, s, ti)) === z), qmv: 100 * n / eu.length >= QMV.states && p >= QMV.pop, block: n >= QMV.min && p > QMV.block }; });
 }
-const p13Fleet = L => { let b = 0, t = 0; for (const c of L) { const x = eProj(c, 'BASE', 2035), y = eProj(c, 'BASE', 2035, 'TOTAL'); if (x != null && y) { b += x; t += y; } } return t ? 100 - 100 * b / t : null; };
-function p13Paint(i) { (el('d13Map') || { querySelectorAll: () => [] }).querySelectorAll('path[data-c]').forEach(p => { p.style.fill = ZCOL[zone(bev(p.dataset.c, DYN.s13Scen ?? 1, i))]; }); DYN.s13I = i; document.querySelectorAll('.p13-t').forEach(b => b.classList.toggle('on', +b.dataset.i === i)); }
+const p13Fleet = (L, yr = 2035) => { let b = 0, t = 0; for (const c of L) { const x = eProj(c, 'BASE', yr), y = eProj(c, 'BASE', yr, 'TOTAL'); if (x != null && y) { b += x; t += y; } } return t ? 100 - 100 * b / t : null; };
+function p13Paint(i) { (el('d13Map') || { querySelectorAll: () => [] }).querySelectorAll('path[data-c]').forEach(p => { p.style.fill = ZCOL[zone(bev(p.dataset.c, DYN.s13Scen ?? 1, i))]; }); DYN.s13I = i; document.querySelectorAll('.p13-t').forEach(b => b.classList.toggle('on', +b.dataset.i === i)); const r = el('d13Range'); if (r && +r.value !== i) r.value = i; p13Stats(i); p13Right(i); }
+// nadpis a pruh většin v Radě EU pro zvolené období (Jan 6. 12.: mění se s mapou)
+function p13Stats(i) {
+  const D = dT(), s = DYN.s13Scen ?? 1, [lo, mid, hi] = p13Camps(s, i), X = v => `${v.toFixed(2)}%`, h = el('d13Head'), b = el('d13Bar');
+  if (!h || !b || !el('d13Txt')) return;
+  const pat = !lo.qmv && !hi.qmv && lo.block && hi.block;
+  const z = lo.n ? lo : hi, sub = !lo.n ? D.p13SubHi : i === ANCHOR ? D.p13SubNow : D.p13Sub;
+  h.innerHTML = `<div class="dyn-big" style="color:${lo.n ? '#fb7185' : '#34d399'};font-size:1.9rem">${escTxt(tpl(D.p13Big, { n: z.n, v: pp(z.p) }))}</div>
+      <div class="dyn-muted">${escTxt(tpl(sub, { p: showPeriod(i), sc: lc(D.scen[s]) }))}</div>`;
+  b.innerHTML = `${(lab => lab(QMV.block, D.p13Block35, 'margin-top:14px'))((v, t, m) => `<div class="dyn-muted" style="position:relative;height:16px;font-size:.75rem;${m}"><span style="position:absolute;left:${v}%;transform:translateX(-50%);white-space:nowrap">${escTxt(tpl(t, { v }))}</span></div>`)}
+      <div style="position:relative;margin:2px 0;height:30px;border-radius:6px;overflow:hidden;display:flex;font-weight:700;font-size:.9rem">
+        <div style="width:${X(lo.p)};background:#fb7185;color:#0b111e;display:flex;align-items:center;justify-content:center;transition:width .9s">${lo.p ? pp(lo.p) : ''}</div>${mid.p ? `<div style="width:${X(mid.p)};background:#fbbf24;transition:width .9s"></div>` : ''}<div style="flex:1;background:#34d399;color:#0b111e;display:flex;align-items:center;justify-content:center">${pp(hi.p)}</div>
+        ${[QMV.block, QMV.pop].map(v => `<i style="position:absolute;left:${v}%;top:0;bottom:0;border-left:2px dashed #fff"></i>`).join('')}</div>
+      <div class="dyn-muted" style="position:relative;height:18px;font-size:.75rem"><span style="position:absolute;left:${QMV.pop}%;transform:translateX(-50%);white-space:nowrap">${escTxt(tpl(D.p13Qmv65, { v: QMV.pop }))}</span></div>
+`;
+  el('d13Txt').innerHTML = `<div class="dyn-muted">${escTxt(tpl(D.p13PopNote, { y: eLast('EU', 'pop') }))}</div>
+      <p style="margin:12px 0 0;font-size:1.15rem;font-weight:800;color:#fcd34d">${escTxt(pat ? D.p13Pat : lo.qmv || hi.qmv ? tpl(D.p13Major, { c: lc(D.zone[lo.qmv ? 0 : 2]) }) : D.p13Mixed)}</p>
+      <p class="dyn-muted" style="margin:4px 0 0">${escTxt(tpl(D.p13Rules, { a: lo.n, b: hi.n, pa: pp(lo.p), pb: pp(hi.p) }))}</p>`;
+}
 function dynPolitics() {
   const D = dT(), box = el('d13Box');
   if (!box) return;
   if (!ELEC.kwh || !EFDL.ok) { box.innerHTML = `<p class="dyn-muted">${escTxt(D.noData)}</p>`; return; }
-  const s = DYN.s13Scen ?? 1, K = p13Camps(s), [lo, mid, hi] = K, c = meC(), geo = EUROPE.geo || [], first = DYN.s13I == null;
-  const pat = !lo.qmv && !hi.qmv && lo.block && hi.block, i0 = first && !RM() ? ANCHOR : TARGET;
-  const fl = [p13Fleet(lo.all), p13Fleet(hi.all)], X = v => `${v.toFixed(2)}%`;
-  const meZ = c === 'EU' ? null : zone(bev(c, s, TARGET)), meF = c === 'EU' ? null : p13Fleet([c]);
-  const fb = (lab, v, col) => `<div style="margin-top:12px"><div class="dyn-row"><b>${escTxt(lab)}</b><span class="dyn-big" style="color:${col};margin:0">${pp(v)}</span></div>
-    <div style="height:14px;border-radius:5px;background:#0f6e8a;overflow:hidden"><div style="height:100%;width:${X(v ?? 0)};background:${col}"></div></div></div>`;
+  const s = DYN.s13Scen ?? 1, c = meC(), geo = EUROPE.geo || [], first = DYN.s13I == null;
+  const i0 = first ? (RM() ? TARGET : ANCHOR) : DYN.s13I;
   box.innerHTML = `<div class="grid-2 f14-grid">
-    <div class="card"><div class="dyn-big" style="color:#fb7185;font-size:1.9rem">${escTxt(tpl(D.p13Big, { n: lo.n, v: pp(lo.p) }))}</div>
-      <div class="dyn-muted">${escTxt(tpl(D.p13Sub, { p: showPeriod(TARGET), sc: lc(D.scen[s]) }))}</div>
-      <div class="dyn-row" style="margin:8px 0 0"><div>${[ANCHOR, TARGET].map(i => `<button type="button" class="dyn-btn p13-t${i === i0 ? ' on' : ''}" data-i="${i}" onclick="p13Paint(${i})">${escTxt(i === ANCHOR ? tpl(D.p13Now, { p: showPeriod(i) }) : showPeriod(i))}</button>`).join('')}</div>
-        <div>${D.scen.map((t, i) => `<button type="button" class="dyn-btn${s === i ? ' on' : ''}" onclick="DYN.s13Scen=${i};DYN.s13I=${TARGET};dynPolitics()">${escTxt(t)}</button>`).join('')}</div></div>
+    <div class="card"><div id="d13Head"></div>
+      <div class="dyn-row" style="margin:8px 0 0"><div>${[ANCHOR, TARGET, T35].filter(i => i >= 0).map(i => `<button type="button" class="dyn-btn p13-t${i === i0 ? ' on' : ''}" data-i="${i}" onclick="p13Paint(${i})">${escTxt(i === ANCHOR ? tpl(D.p13Now, { p: showPeriod(i) }) : showPeriod(i))}</button>`).join('')}</div>
+        <div>${D.scen.map((t, i) => `<button type="button" class="dyn-btn${s === i ? ' on' : ''}" onclick="DYN.s13Scen=${i};dynPolitics()">${escTxt(t)}</button>`).join('')}</div></div>
       <svg class="dyn-svg" id="d13Map" viewBox="0 0 650 560" role="img" aria-label="${escTxt(D.p13Aria)}" style="max-height:400px">${(EUROPE.bg || []).map(d => `<path d="${d}" class="geo-background"/>`).join('')}
         ${geo.map(g => { const ok = EV_DB.countries[g.code]; return `<path d="${g.d}"${ok ? ` data-c="${g.code}" class="dyn-hit" onclick="dynShare('${g.code}');renderSlides()"` : ''} style="fill:${ok ? ZCOL[zone(bev(g.code, s, i0))] : '#1c2a40'};transition:fill .9s" stroke="${g.code === c ? '#fff' : '#0c1626'}" stroke-width="${g.code === c ? 3 : 1}"><title>${escTxt(cName(g.code))}</title></path>`; }).join('')}</svg>
       <div class="dyn-muted" style="display:flex;gap:12px;flex-wrap:wrap">${D.zone.map((z, i) => `<span><b style="color:${ZCOL[i]}">■</b> ${escTxt(z)}</span>`).join('')}</div>
-      ${(lab => lab(QMV.block, D.p13Block35, 'margin-top:14px'))((v, t, m) => `<div class="dyn-muted" style="position:relative;height:16px;font-size:.75rem;${m}"><span style="position:absolute;left:${v}%;transform:translateX(-50%);white-space:nowrap">${escTxt(tpl(t, { v }))}</span></div>`)}
-      <div style="position:relative;margin:2px 0;height:30px;border-radius:6px;overflow:hidden;display:flex;font-weight:700;font-size:.9rem">
-        <div style="width:${X(lo.p)};background:#fb7185;color:#0b111e;display:flex;align-items:center;justify-content:center">${pp(lo.p)}</div>${mid.p ? `<div style="width:${X(mid.p)};background:#fbbf24"></div>` : ''}<div style="flex:1;background:#34d399;color:#0b111e;display:flex;align-items:center;justify-content:center">${pp(hi.p)}</div>
-        ${[QMV.block, QMV.pop].map(v => `<i style="position:absolute;left:${v}%;top:0;bottom:0;border-left:2px dashed #fff"></i>`).join('')}</div>
-      <div class="dyn-muted" style="position:relative;height:18px;font-size:.75rem"><span style="position:absolute;left:${QMV.pop}%;transform:translateX(-50%);white-space:nowrap">${escTxt(tpl(D.p13Qmv65, { v: QMV.pop }))}</span></div>
-      <div class="dyn-muted">${escTxt(tpl(D.p13PopNote, { y: eLast('EU', 'pop') }))}</div>
-      <p style="margin:12px 0 0;font-size:1.15rem;font-weight:800;color:#fcd34d">${escTxt(pat ? D.p13Pat : lo.qmv || hi.qmv ? tpl(D.p13Major, { c: lc(D.zone[lo.qmv ? 0 : 2]) }) : D.p13Mixed)}</p>
-      <p class="dyn-muted" style="margin:4px 0 0">${escTxt(tpl(D.p13Rules, { a: lo.n, b: hi.n, pa: pp(lo.p), pb: pp(hi.p) }))}</p></div>
-    <div><div class="card"><div class="card-title">${escTxt(D.p13FleetT)}</div><div class="dyn-muted">${escTxt(D.p13FleetSub)}</div>
-      ${fb(tpl(D.p13Slow, { n: lo.all.length }), fl[0], '#fb7185')}${fb(tpl(D.p13Fast, { n: hi.all.length }), fl[1], '#34d399')}${meF == null ? '' : fb(cName(c), meF, '#fb923c')}
-      <div class="dyn-muted" style="margin-top:8px"><b style="color:#fb7185">■</b> ${escTxt(D.p13Ice)} · <b style="color:#0f6e8a">■</b> BEV</div>
-      <p class="dyn-muted" style="margin:6px 0 0">${escTxt(D.p13Rule)}</p></div>
+      <div id="d13Bar"></div>
+      <div class="time-bar" style="margin-top:6px"><span class="efdl-s11-period" id="d13Per">${escTxt(showPeriod(i0))}</span><input type="range" class="dyn-range" id="d13Range" min="${ANCHOR}" max="${T35 >= 0 ? T35 : TARGET}" value="${i0}" aria-label="${escTxt(D.slider)}" oninput="p13Paint(+this.value)"></div>
+      <div id="d13Txt"></div></div>
+    <div id="d13Right"></div></div>`;
+  p13Stats(i0); p13Right(i0);
+  if (first && i0 !== TARGET) setTimeout(() => p13Paint(TARGET), 900);
+  else DYN.s13I = i0;
+}
+// pravá strana slajdu 13: park na konci roku zvoleného období; tábory zůstávají podle 4Q 2030 (definice rozdělené Evropy)
+function p13Right(i) {
+  const D = dT(), box = el('d13Right'); if (!box) return;
+  const s = DYN.s13Scen ?? 1, [lo, , hi] = p13Camps(s), c = meC(), yr = +EV_DB.periods[i].slice(0, 4), per = el('d13Per');
+  if (per) per.textContent = showPeriod(i);
+  const fl = [p13Fleet(lo.all, yr), p13Fleet(hi.all, yr)], meZ = c === 'EU' ? null : zone(bev(c, s, i)), meF = c === 'EU' ? null : p13Fleet([c], yr);
+  box.innerHTML = `${p13FleetCard(D, lo, hi, fl, c, meF, yr)}
       <button type="button" class="card f15-row" style="margin-top:12px" onclick="showSlide(${slideIx('conclusion')})">
         <span class="dyn-muted">${escTxt(c === 'EU' ? D.p13MeEu : tpl(D.p13Me, { c: cName(c), z: lc(D.zone[meZ]) }))}<span class="tag tag-m">${escTxt(D.meModel)}</span></span>
-        <span class="f15-main">${c === 'EU' ? `<span class="dyn-muted">${escTxt(D.p13Pick)}</span>` : `<b>${pp(bev(c, s, TARGET))}</b> <span class="dyn-muted">${escTxt(tpl(D.p13MeSub, { p: showPeriod(TARGET), f: pp(100 - meF) }))}</span>`}</span><span class="f15-go">${escTxt(tpl(D.c15Slide, { n: slideIx('conclusion') + 1 }))} ›</span></button>
-      <p class="dyn-muted" style="margin:8px 0 0">${escTxt(D.p13Disc)}</p></div></div>`;
-  if (first && i0 !== TARGET) setTimeout(() => p13Paint(TARGET), 900);
-  else DYN.s13I = TARGET;
+        <span class="f15-main">${c === 'EU' ? `<span class="dyn-muted">${escTxt(D.p13Pick)}</span>` : `<b>${pp(bev(c, s, i))}</b> <span class="dyn-muted">${escTxt(tpl(D.p13MeSub, { p: showPeriod(i), f: meF == null ? '–' : pp(100 - meF), y: yr }))}</span>`}</span><span class="f15-go">${escTxt(tpl(D.c15Slide, { n: slideIx('conclusion') + 1 }))} ›</span></button>
+      <p class="dyn-muted" style="margin:8px 0 0">${escTxt(D.p13Disc)}</p>`;
+}
+// slajd 13, karta parku 2035 (Jan 6. 12., návrh 1: výrazný text, tenké pruhy, stát oddělený čárkovanou čarou; park v roce zvoleného období)
+function p13FleetCard(D, lo, hi, fl, c, meF, yr = 2035) {
+  const X = v => `${(v ?? 0).toFixed(2)}%`;
+  const leg = `<div class="dyn-muted" style="font-size:.78rem"><b style="color:#fb7185">■</b> ${escTxt(D.p13Ice)} · <b style="color:#0f6e8a">■</b> BEV</div>`;
+  const sep = () => '<div style="border-top:2px dashed #475569;margin:12px 0 2px"></div>';
+  const rows = [[tpl(D.p13Slow, { n: lo.all.length }), fl[0], '#fb7185'], [tpl(D.p13Fast, { n: hi.all.length }), fl[1], '#34d399']].concat(meF == null ? [] : [[cName(c), meF, '#fb923c', 1]]);
+  const bar = (v, col, h) => `<div style="height:${h}px;border-radius:4px;background:#0f6e8a;overflow:hidden;flex:1"><div style="height:100%;width:${X(v)};background:${col}"></div></div>`;
+  const body = rows.map(([lab, v, col, me]) => `${me ? sep() : ''}<div style="margin-top:${me ? 6 : 10}px"><div class="dyn-row" style="margin:0"><span style="font-size:.88rem;font-weight:600">${escTxt(lab)}</span><b style="color:${col};font-size:1.25rem">${pp(v)}</b></div>${bar(v, col, 8)}</div>`).join('');
+  const head = `<div class="card-title">${escTxt(D.p13FleetT)}</div><p style="margin:4px 0 4px;font-size:1.12rem;font-weight:700;color:var(--text);line-height:1.35">${escTxt(tpl(D.p13FleetSub, { y: yr }))}</p>`;
+  return `<div class="card">${head}${body}<div style="margin-top:10px">${leg}</div><p class="dyn-muted" style="margin:8px 0 0;font-size:.8rem">${escTxt(D.p13Rule)}</p></div>`;
 }
 // detail slajdu 13: aritmetika Rady EU pro všechny tři scénáře
 function dynCouncil13() {
