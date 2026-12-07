@@ -5,7 +5,7 @@
   "historical_anchor": "2026-Q3",
   "files": {
     "foc_market_series.csv": "8729233765a9558d520f1895d9f73129aba5820360b2d0d9c4ae84c10f8fc691",
-    "efdl_explorer_facts.csv": "43d918f4e1b3423e38be0951fe763fef39988067848026455c18c37ff4e6bba8",
+    "efdl_explorer_facts.csv": "5eaa4e7816a9b091d2b592c1bc2357bee585fe6d8ffe5d7f56289f6661080c40",
     "foc_mhev_share_by_market.csv": "6af69ce88cb08384e1068033f5cdb35355851c3195b9c4191b443e7710a8ad0a",
     "foc_fleet_projection.csv": "e5126f2c6c847777cbbc29c79be26c48cb20d63259e4b55ce19a6ff8fc0cfeda",
     "foc_fuel.csv": "295a90810d897b9e9649c47426eca9d1669cc16d99d2ad7f10140a88e0f19f3e",
@@ -13,7 +13,7 @@
     "foc_market_bev_t5.csv": "7e010402a0a5a69f3db309d88669e03d51f28b7d2522149336298710647bb751",
     "foc_market_bev_ytd.csv": "129e927a8dc82cf84614f5f5885f1ff5a47d6c89df38dc5b8d4ac1a235ae482e",
     "foc_powertrain_split_ytd.csv": "5d2031b265606cdb2cee4274c3f5dc13da0826985277ad815ca601a456b36283",
-    "efdl_mhev_share_by_market.csv": "2ca06fdc25467ce376a1561e7b8294620fde80c253981f03230f950961c5193e",
+    "efdl_mhev_share_by_market.csv": "731620774c8c9989289ada93523107db25ecb13d11303be957731d151a23a355",
     "foc_eur31_series.csv": "5ed1d0463b5737c708078f755206a85e826e40379149d51a7a4e9d13ee9695df",
     "foc_public_series.csv": "2cb43587c922fc647276c8f2f6b406529bcc8bba9eb2d2dd0a19ff457623ea34",
     "foc_dhev_flags.csv": "ed971c7231473de664c881824521bdb4bb0b762d25faaafe15da858a9c88cca9",
@@ -36,7 +36,7 @@
     "foc_used_trade_flows.csv": "24c795c7f2e670d4ab8f719614a4ef0bd1b6dab94b054a97f316715c0dfb487b",
     "foc_used_unit_value.csv": "78b7e82d402fe116c7226bb9ba6e0a82fd87b4bbd975a996f09c4ddde4b57887",
     "foc_used_price_index.csv": "5d0ef36214039b00f501fa0d0827287a4752c794be1ce734e691416324ec4927",
-    "foc_texts.json": "a9096538e46fc3fd0162a528fdc529798edc4fa95f86954343ef0e823181543b"
+    "foc_texts.json": "6a42ee734060ea95fbe38c3dc39e4d5d6b1a4493b7539f27dced62ddbabcb531"
   },
   "rows": {
     "foc_market_series.csv": 45702,
