@@ -15,6 +15,7 @@ Updated automatically from the EuroFleet Data Lab database.
 
 - **Derived shares, the fleet model, the v1.1 forecast and the page texts** by Jan Zapletal are licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
 - **Source statistics** remain the property of their publishers (ACEA, Eurostat, national registries and statistical offices) and are subject to their terms of use. They are not relicensed here; only percentage shares derived from them are published, with the source named.
+- **Czech data (SDA, Svaz dovozců automobilů)** are used with the explicit consent of SDA (December 2026), with the source named.
 
 Please cite as: *Jan Zapletal, FutureOfCars.eu / EuroFleet Data Lab, based on ACEA, Eurostat and national registries.*
 
