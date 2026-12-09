@@ -3,10 +3,10 @@
   "foc_web": "2.1",
   "citation": "Source: ACEA, new passenger-car registrations; calculations and frozen baseline: EuroFleet Data Lab (EFDL).",
   "historical_anchor": "2026-Q3",
-  "db_updated_at": "2026-12-09T07:07:01Z",
+  "db_updated_at": "2026-12-09T08:15:43Z",
   "files": {
     "foc_market_series.csv": "8729233765a9558d520f1895d9f73129aba5820360b2d0d9c4ae84c10f8fc691",
-    "efdl_explorer_facts.csv": "1635bdc3cb6474005da80de72982d68403f00776eb79eddd9efd53b7d14fabe2",
+    "efdl_explorer_facts.csv": "191430be19a4ca726b72961b1e20506a5e37b56eb1a7bc9b1f13cfdc764b5af5",
     "foc_mhev_share_by_market.csv": "6af69ce88cb08384e1068033f5cdb35355851c3195b9c4191b443e7710a8ad0a",
     "foc_fleet_projection.csv": "c24aa2904e387fd7c8173077fe4f13616ae7a50b877adb50e41bb44b19d5932e",
     "foc_fuel.csv": "d1b123bccc297886c245bfcf5b56dafb66a8349ed5ba6bb80fa10a142faceaa7",
