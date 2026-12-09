@@ -29,5 +29,5 @@ RO;2026-09;46.7;46.5;46.8;official_rounded;APIA: MHEV 18,2 % a FHEV 20,8 % trhu 
 SE;2026-09;65.0;60.0;70.0;assumed;Výchozí odhad 65 % pro trhy bez údajů (rozhodnutí Jana 1. 12. 2026);1.2;0.0;mhev-2026-12-01-v1;2026-01;2026-09;
 SI;2026-09;65.0;60.0;70.0;assumed;Výchozí odhad 65 % pro trhy bez údajů (rozhodnutí Jana 1. 12. 2026);0.2;65.0;mhev-2026-12-01-v1;2026-01;2026-09;
 SK;2026-09;65.0;60.0;70.0;assumed;Výchozí odhad 65 % pro trhy bez údajů (rozhodnutí Jana 1. 12. 2026);0.6;65.0;mhev-2026-12-01-v1;2026-01;2026-09;
-UK;2026-10;62.3;62.3;62.3;derived;ACEA HEV − SMMT HEV (SMMT počítá mild do benzínu a nafty);16.4;62.3;mhev-2026-12-01-v1;2026-01;2026-10;
-EUR31;2026-09;62.9;61.6;64.2;aggregate;vážený průměr trhů (váha = hybridy bez nabíjení podle ACEA, u BE a SE dopočtené);100.0;;mhev-2026-12-01-v1;2026-01;2026-09;86.0
+UK;2026-09;65.0;60.0;70.0;assumed;Výchozí odhad 65 % pro trhy bez údajů (rozhodnutí Jana 1. 12. 2026);16.4;65.0;mhev-2026-12-01-v1;2026-01;2026-09;
+EUR31;2026-09;63.4;61.2;65.5;aggregate;vážený průměr trhů (váha = hybridy bez nabíjení podle ACEA, u BE a SE dopočtené);100.0;;mhev-2026-12-01-v1;2026-01;2026-09;69.6
