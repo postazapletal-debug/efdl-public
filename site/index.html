@@ -631,7 +631,7 @@
 <!-- Semantic Plain-Text Summary for Search Engines & AI Crawlers -->
 <article class="sr-summary" aria-label="Executive Summary for Search Engines and AI">
   <h2>Electric Cars in Europe 2020–2050: Interactive S-Curve, Fleet, Energy &amp; Fiscal Analysis (EU + EFTA + UK)</h2>
-  <p>Version 2.1, updated 3 December 2026, by <a href="mailto:zapletal.jan@centrum.cz">Jan Zapletal</a>. This interactive presentation analyzes new passenger car registrations, total vehicle fleet turnover, road fuel consumption, electricity demand, and excise tax revenues across 31 European markets (EU27, Norway, Iceland, Switzerland/Liechtenstein, and the United Kingdom) from 2020 to 2050. The history is read live from the open EuroFleet Data Lab files, updated automatically from <a href="https://www.acea.auto/nav/?content=passenger-car-registrations">ACEA</a>, <a href="https://ec.europa.eu/eurostat/databrowser/view/road_eqr_carpda/default/table">Eurostat</a> and national vehicle registries (for example <a href="https://www.kba.de/">KBA Germany</a>, <a href="https://portal.sda-cia.cz/">SDA Czechia</a>, <a href="https://opendata.rdw.nl/">RDW Netherlands</a>, <a href="https://www.gov.uk/government/statistical-data-sets/vehicle-licensing-statistics-data-tables">DfT United Kingdom</a>). The author's October 2026 forecast stays visible next to the real data, so the forecast can be checked against reality.</p>
+  <p>Version 2.1, by <a href="mailto:zapletal.jan@centrum.cz">Jan Zapletal</a>. This interactive presentation analyzes new passenger car registrations, total vehicle fleet turnover, road fuel consumption, electricity demand, and excise tax revenues across 31 European markets (EU27, Norway, Iceland, Switzerland/Liechtenstein, and the United Kingdom) from 2020 to 2050. The history is read live from the open EuroFleet Data Lab files, updated automatically from <a href="https://www.acea.auto/nav/?content=passenger-car-registrations">ACEA</a>, <a href="https://ec.europa.eu/eurostat/databrowser/view/road_eqr_carpda/default/table">Eurostat</a> and national vehicle registries (for example <a href="https://www.kba.de/">KBA Germany</a>, <a href="https://portal.sda-cia.cz/">SDA Czechia</a>, <a href="https://opendata.rdw.nl/">RDW Netherlands</a>, <a href="https://www.gov.uk/government/statistical-data-sets/vehicle-licensing-statistics-data-tables">DfT United Kingdom</a>). The author's October 2026 forecast stays visible next to the real data, so the forecast can be checked against reality.</p>
   <p>Open data (shares only): <a href="https://github.com/postazapletal-debug/efdl-public">EuroFleet Data Lab public files</a> · <a href="https://postazapletal-debug.github.io/efdl-public/data/foc_public_series.csv">powertrain shares by market</a> · <a href="https://postazapletal-debug.github.io/efdl-public/data/foc_fleet_projection.csv">fleet model to 2050</a> · <a href="https://postazapletal-debug.github.io/efdl-public/data/foc_baseline_v1_1.csv">forecast (October 2026)</a>. Original version 1.1 of the presentation: <a href="https://futureofcars.eu/?v11">futureofcars.eu/?v11</a>.</p>
   <h3>What the presentation shows</h3>
   <ul>
@@ -1713,6 +1713,10 @@ async function bootV2() {
     Object.assign(EUROPE, JSON.parse(map));
     efdlBuild(efdlCsv(base), efdlCsv(markets), efdlCsv(analog));
     try { EFDL.release = JSON.parse(man).release || ''; } catch (e) {}
+    // patička slajdu 15 (Jan 9. 12. 2026): datum poslední aktualizace databáze EFDL z manifestu, ne datum webu
+    let upd = null; try { upd = JSON.parse(man).db_updated_at; } catch (e) {}
+    for (const l of Object.keys(SLIDES_HTML)) SLIDES_HTML[l] = SLIDES_HTML[l].replace(/\{\{db\.updated\}\}/g,
+      upd ? new Intl.DateTimeFormat(LOC[l] || 'en-GB', { dateStyle: 'medium' }).format(new Date(upd)) : '–');
     if (!EFDL.v11) {
       // povinné soubory selžou celé, volitelné (částečný export) vrátí prázdný seznam; vše souběžně (audit r7, bod 10)
       const opt = name => efdlFetch(name).then(efdlCsv, e => (console.warn('[EFDL]', name, e), []));
@@ -2570,7 +2574,8 @@ function dynFiscal() {
   const y = DYN.s14Y, v = k => fSer(c0, k)[y].r - 100, py = fPeak(c0, FSC[sc]);
   const list = Object.keys(FUEL).filter(c => c !== 'EUR' && EV_DB.countries[c]).sort((a, b) => cName(a).localeCompare(cName(b), currentLang));
   const peaks = list.map(c => [c, fPeak(c, FSC[sc])]).sort((a, b) => a[1] - b[1] || cName(a[0]).localeCompare(cName(b[0]), currentLang));
-  const chip = ([c, p]) => `<button type="button" class="dyn-btn${c === c0 ? ' on' : ''}" style="padding:3px 9px" onclick="s14Pick('${c}',true)">${escTxt(c)} ${p}</button>`;
+  // vybrané země svítí v barvě své křivky, druhý výběr je odebere (Jan 9. 12.: na telefonu jinak není vidět, co je zvolené)
+  const chip = ([c, p]) => { const k = sel.indexOf(c); return `<button type="button" class="dyn-btn${k >= 0 ? ' on' : ''}" style="padding:3px 9px${k >= 0 ? `;border-color:${S4C[k]}` : ''}" aria-pressed="${k >= 0}" onclick="s14Pick('${c}',${k < 0})">${k >= 0 ? `<b style="color:${S4C[k]}">●</b> ` : ''}${escTxt(c)} ${p}</button>`; };
   const W = window.innerWidth > 980 ? 640 : Math.max(380, Math.min(640, window.innerWidth - 40));
   box.innerHTML = `<div class="grid-2 f14-grid">
     <div class="card"><div class="dyn-row"><div class="card-title" style="margin:0">${escTxt(tpl(D.f14T, { c: fName(c0) }))}</div>
