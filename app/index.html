@@ -714,11 +714,14 @@ function itemsFor(chapter, lang) {
       get: src => { const { parts, idx } = slideKeys(src); const nodes = textNodes(parseFragment(parts[idx] || '')); return nodes[k] ? nodes[k].innerHTML : null; },
       set: (src, html) => { const { parts, idx } = slideKeys(src); const t = parseFragment(parts[idx]); textNodes(t)[k].innerHTML = html; parts[idx] = t.innerHTML; src.slides[lang] = parts.join(''); }
     });
-    const dn = textNodes(parseFragment((TEXTS.data.deep[lang] || [])[i] || '')).length;
+    // výklad podle id slajdu (data-slide), starší formát jako pole podle pořadí (revize 9. 12. 2026)
+    const dk = src => { const d = (src.deep || {})[lang]; if (Array.isArray(d)) return i; const { parts, idx } = slideKeys(src); return (/data-slide="([^"]+)"/.exec(parts[idx] || '') || [])[1]; };
+    const dget = src => (((src.deep || {})[lang]) || {})[dk(src)] || '';
+    const dn = textNodes(parseFragment(dget(TEXTS.data))).length;
     for (let k = 0; k < dn; k++) items.push({
       group: 'Výklad',
-      get: src => { const nodes = textNodes(parseFragment(((src.deep || {})[lang] || [])[i] || '')); return nodes[k] ? nodes[k].innerHTML : null; },
-      set: (src, html) => { const t = parseFragment(src.deep[lang][i]); textNodes(t)[k].innerHTML = html; src.deep[lang][i] = t.innerHTML; }
+      get: src => { const nodes = textNodes(parseFragment(dget(src))); return nodes[k] ? nodes[k].innerHTML : null; },
+      set: (src, html) => { const key = dk(src), t = parseFragment(src.deep[lang][key]); textNodes(t)[k].innerHTML = html; src.deep[lang][key] = t.innerHTML; }
     });
   } else if (chapter === 'ui' || chapter === 'efdl') {
     for (const key of Object.keys(TEXTS.data[chapter][lang] || {})) items.push({

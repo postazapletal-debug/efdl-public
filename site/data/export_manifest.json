@@ -1,0 +1,473 @@
+{
+  "release": "v4.2",
+  "foc_web": "2.1",
+  "citation": "Source: ACEA, new passenger-car registrations; calculations and frozen baseline: EuroFleet Data Lab (EFDL).",
+  "historical_anchor": "2026-Q3",
+  "db_updated_at": "2026-12-09T10:06:40Z",
+  "files": {
+    "foc_market_series.csv": "8729233765a9558d520f1895d9f73129aba5820360b2d0d9c4ae84c10f8fc691",
+    "efdl_explorer_facts.csv": "f61271845c2de513c3b3d6b6a6747aa5717b63946f719f5aa5272bed2cbc60b1",
+    "foc_mhev_share_by_market.csv": "93e4bafffbe7ef15fee35be1d8f87e82345126986c97b2d6d9147827fa5d7495",
+    "foc_fleet_projection.csv": "631d47be7dfcdd814ff775652b7cd80212fd9451da963dcf15ab5c3217991eeb",
+    "foc_fuel.csv": "76edec1c87cddaed7765471868aea38221322bcc27794ea3e2dc3490fe620584",
+    "foc_elec.csv": "9759dc110d2b4b915f97a373af29cfd113798c6f94899c51eeb16fbf8830776d",
+    "foc_market_bev_t5.csv": "7e010402a0a5a69f3db309d88669e03d51f28b7d2522149336298710647bb751",
+    "foc_market_bev_ytd.csv": "129e927a8dc82cf84614f5f5885f1ff5a47d6c89df38dc5b8d4ac1a235ae482e",
+    "foc_powertrain_split_ytd.csv": "49b633a142d1886078b565c305a9ea3a5d0baec7cb8eed0452c046f755b92f6d",
+    "efdl_mhev_share_by_market.csv": "0de5fe3562c02bfd1c99e1645e515621d142559610721838debeab392f39e05b",
+    "foc_eur31_series.csv": "5ed1d0463b5737c708078f755206a85e826e40379149d51a7a4e9d13ee9695df",
+    "foc_public_series.csv": "2cb43587c922fc647276c8f2f6b406529bcc8bba9eb2d2dd0a19ff457623ea34",
+    "foc_dhev_flags.csv": "ed971c7231473de664c881824521bdb4bb0b762d25faaafe15da858a9c88cca9",
+    "foc_eur31_monthly.csv": "6c0126872868f0206459e09023f89349518be50998a850a2597e6fbb477e5818",
+    "foc_eur31_monthly_public.csv": "bcf90632a0bcbad215fca24340b039814c5781d1bc6779f25d5a317e4eaf828b",
+    "foc_thresholds.csv": "9bc49e9468e12d23b16bf1b798c62ecc6680f4117a7d4ee0194cc2c908293150",
+    "foc_baseline_level_2026q3.csv": "865dda9a3e37d2d1b79a86a2000d696221bbf41f56f320e6ce0462941aea32b4",
+    "foc_market_weights.csv": "bc6286ba20f8bdc3362d06cdaef62bbcd902d390234082ca048eaa979a59f6f9",
+    "foc_fleet_shares.csv": "9f308710bfd0145a020e5b80f0d2ebd1defa1f8d80263c04de885787cbb79739",
+    "foc_used_import_shares.csv": "47fa07f22168b88b0fccdcc6cb897221bdf03849b77606444399ebb9e16522a3",
+    "foc_baseline_v1_1.csv": "c838649afc2d90108fc390bc9aacd57db06ce4964bc11b3d1670ff1f21bb0df0",
+    "foc_baseline_v1_1_markets.csv": "b7506c3ada13377653921843ff8c037bac211d49b929df778fd5ab3673f086fe",
+    "foc_baseline_v1_1_analog.csv": "d8921e85fdf391fcdbec680f04446a62a0851aae952e3137d7190885c4470cd4",
+    "foc_map_europe.json": "176b2a4f263bd6b771e14dd51e88111ae549948ee63d84b73dcd5d91839ce542",
+    "foc_texts_v1_1_podzim2026.json": "856eb02d79162e1730aa0525b9923d89f638c761d7e28fb8211bd92d5f719d01",
+    "foc_waterfall_v1_1.csv": "ad3739bbb5df9827b98eac3701ad621e04631d9037ab5c59c67b8afcb4b9b2e5",
+    "foc_policy_events.csv": "e6c9457df995ab801e59f4547fb5cbc49e529ba31d9db031b32c3dfcdbaa2b41",
+    "foc_used_trade_index.csv": "ce4d6b2835b903a8eb5dedf3dd4557c6ae1e5e09439816c699166e4741801dc1",
+    "foc_used_trade_balance.csv": "2690ec678170938546159440ce4798c7035b4502847473314a8eb808085b8dde",
+    "foc_used_trade_flows.csv": "24c795c7f2e670d4ab8f719614a4ef0bd1b6dab94b054a97f316715c0dfb487b",
+    "foc_used_unit_value.csv": "78b7e82d402fe116c7226bb9ba6e0a82fd87b4bbd975a996f09c4ddde4b57887",
+    "foc_used_price_index.csv": "5d0ef36214039b00f501fa0d0827287a4752c794be1ce734e691416324ec4927",
+    "foc_texts.json": "f9854e952e2b8cb8e315ea3551113ebc2a77db0edcba047b03a34b5ef911c9ee"
+  },
+  "rows": {
+    "foc_market_series.csv": 45702,
+    "efdl_explorer_facts.csv": 41561,
+    "foc_mhev_share_by_market.csv": 32,
+    "foc_fleet_projection.csv": 15168,
+    "foc_fuel.csv": 3888,
+    "foc_elec.csv": 353,
+    "foc_market_bev_t5.csv": 2430,
+    "foc_market_bev_ytd.csv": 218,
+    "foc_powertrain_split_ytd.csv": 319,
+    "efdl_mhev_share_by_market.csv": 188,
+    "foc_eur31_series.csv": 813,
+    "foc_public_series.csv": 46515,
+    "foc_dhev_flags.csv": 2720,
+    "foc_eur31_monthly.csv": 58,
+    "foc_eur31_monthly_public.csv": 58,
+    "foc_thresholds.csv": 96,
+    "foc_baseline_level_2026q3.csv": 186,
+    "foc_market_weights.csv": 155,
+    "foc_fleet_shares.csv": 1030,
+    "foc_used_import_shares.csv": 336,
+    "foc_baseline_v1_1.csv": 672
+  },
+  "rows_public": 46515,
+  "public_files": [
+    "foc_public_series.csv",
+    "foc_eur31_monthly_public.csv",
+    "foc_dhev_flags.csv",
+    "foc_thresholds.csv",
+    "foc_baseline_level_2026q3.csv",
+    "foc_market_weights.csv",
+    "foc_fleet_shares.csv",
+    "foc_used_import_shares.csv",
+    "foc_baseline_v1_1.csv",
+    "foc_baseline_v1_1_markets.csv",
+    "foc_baseline_v1_1_analog.csv",
+    "foc_map_europe.json",
+    "foc_texts_v1_1_podzim2026.json",
+    "foc_waterfall_v1_1.csv",
+    "foc_texts.json",
+    "export_manifest.json",
+    "foc_mhev_share_by_market.csv",
+    "foc_powertrain_split_ytd.csv",
+    "foc_market_bev_t5.csv",
+    "foc_market_bev_ytd.csv",
+    "foc_fleet_projection.csv",
+    "foc_fuel.csv",
+    "foc_elec.csv",
+    "foc_policy_events.csv",
+    "foc_used_trade_index.csv",
+    "foc_used_trade_balance.csv",
+    "foc_used_trade_flows.csv",
+    "foc_used_unit_value.csv",
+    "foc_used_price_index.csv"
+  ],
+  "estimated_rows": [
+    {
+      "row_key": {
+        "country_code": "BG",
+        "period": "2026-07",
+        "data_status": "HISTORICAL_ANCHOR",
+        "scenario": null,
+        "classification": "ACEA",
+        "powertrain": "BEV"
+      },
+      "method": "YTD_08_MINUS_YTD_06_MINUS_M_08"
+    },
+    {
+      "row_key": {
+        "country_code": "BG",
+        "period": "2026-07",
+        "data_status": "HISTORICAL_ANCHOR",
+        "scenario": null,
+        "classification": "ACEA",
+        "powertrain": "HEV_COMBINED"
+      },
+      "method": "YTD_08_MINUS_YTD_06_MINUS_M_08"
+    },
+    {
+      "row_key": {
+        "country_code": "BG",
+        "period": "2026-07",
+        "data_status": "HISTORICAL_ANCHOR",
+        "scenario": null,
+        "classification": "ACEA",
+        "powertrain": "OTHER"
+      },
+      "method": "YTD_08_MINUS_YTD_06_MINUS_M_08"
+    },
+    {
+      "row_key": {
+        "country_code": "BG",
+        "period": "2026-07",
+        "data_status": "HISTORICAL_ANCHOR",
+        "scenario": null,
+        "classification": "ACEA",
+        "powertrain": "PHEV"
+      },
+      "method": "YTD_08_MINUS_YTD_06_MINUS_M_08"
+    },
+    {
+      "row_key": {
+        "country_code": "BG",
+        "period": "2026-07",
+        "data_status": "HISTORICAL_ANCHOR",
+        "scenario": null,
+        "classification": "ACEA",
+        "powertrain": "TOTAL"
+      },
+      "method": "YTD_08_MINUS_YTD_06_MINUS_M_08"
+    },
+    {
+      "row_key": {
+        "country_code": "BG",
+        "period": "2026-Q3",
+        "data_status": "HISTORICAL_ANCHOR",
+        "scenario": null,
+        "classification": "ACEA",
+        "powertrain": "BEV"
+      },
+      "method": "SUM_COMPLETE_MONTHS"
+    },
+    {
+      "row_key": {
+        "country_code": "BG",
+        "period": "2026-Q3",
+        "data_status": "HISTORICAL_ANCHOR",
+        "scenario": null,
+        "classification": "ACEA",
+        "powertrain": "HEV_COMBINED"
+      },
+      "method": "SUM_COMPLETE_MONTHS"
+    },
+    {
+      "row_key": {
+        "country_code": "BG",
+        "period": "2026-Q3",
+        "data_status": "HISTORICAL_ANCHOR",
+        "scenario": null,
+        "classification": "ACEA",
+        "powertrain": "OTHER"
+      },
+      "method": "SUM_COMPLETE_MONTHS"
+    },
+    {
+      "row_key": {
+        "country_code": "BG",
+        "period": "2026-Q3",
+        "data_status": "HISTORICAL_ANCHOR",
+        "scenario": null,
+        "classification": "ACEA",
+        "powertrain": "PHEV"
+      },
+      "method": "SUM_COMPLETE_MONTHS"
+    },
+    {
+      "row_key": {
+        "country_code": "BG",
+        "period": "2026-Q3",
+        "data_status": "HISTORICAL_ANCHOR",
+        "scenario": null,
+        "classification": "ACEA",
+        "powertrain": "TOTAL"
+      },
+      "method": "SUM_COMPLETE_MONTHS"
+    },
+    {
+      "row_key": {
+        "country_code": "LV",
+        "period": "2026-07",
+        "data_status": "HISTORICAL_ANCHOR",
+        "scenario": null,
+        "classification": "ACEA",
+        "powertrain": "BEV"
+      },
+      "method": "YTD_08_MINUS_YTD_06_MINUS_M_08"
+    },
+    {
+      "row_key": {
+        "country_code": "LV",
+        "period": "2026-07",
+        "data_status": "HISTORICAL_ANCHOR",
+        "scenario": null,
+        "classification": "ACEA",
+        "powertrain": "ICE_DIESEL"
+      },
+      "method": "YTD_08_MINUS_YTD_06_MINUS_M_08"
+    },
+    {
+      "row_key": {
+        "country_code": "LV",
+        "period": "2026-07",
+        "data_status": "HISTORICAL_ANCHOR",
+        "scenario": null,
+        "classification": "ACEA",
+        "powertrain": "ICE_PETROL"
+      },
+      "method": "YTD_08_MINUS_YTD_06_MINUS_M_08"
+    },
+    {
+      "row_key": {
+        "country_code": "LV",
+        "period": "2026-07",
+        "data_status": "HISTORICAL_ANCHOR",
+        "scenario": null,
+        "classification": "ACEA",
+        "powertrain": "OTHER"
+      },
+      "method": "YTD_08_MINUS_YTD_06_MINUS_M_08"
+    },
+    {
+      "row_key": {
+        "country_code": "LV",
+        "period": "2026-07",
+        "data_status": "HISTORICAL_ANCHOR",
+        "scenario": null,
+        "classification": "ACEA",
+        "powertrain": "PHEV"
+      },
+      "method": "YTD_08_MINUS_YTD_06_MINUS_M_08"
+    },
+    {
+      "row_key": {
+        "country_code": "LV",
+        "period": "2026-07",
+        "data_status": "HISTORICAL_ANCHOR",
+        "scenario": null,
+        "classification": "ACEA",
+        "powertrain": "TOTAL"
+      },
+      "method": "YTD_08_MINUS_YTD_06_MINUS_M_08"
+    },
+    {
+      "row_key": {
+        "country_code": "LV",
+        "period": "2026-Q3",
+        "data_status": "HISTORICAL_ANCHOR",
+        "scenario": null,
+        "classification": "ACEA",
+        "powertrain": "BEV"
+      },
+      "method": "SUM_COMPLETE_MONTHS"
+    },
+    {
+      "row_key": {
+        "country_code": "LV",
+        "period": "2026-Q3",
+        "data_status": "HISTORICAL_ANCHOR",
+        "scenario": null,
+        "classification": "ACEA",
+        "powertrain": "ICE_DIESEL"
+      },
+      "method": "SUM_COMPLETE_MONTHS"
+    },
+    {
+      "row_key": {
+        "country_code": "LV",
+        "period": "2026-Q3",
+        "data_status": "HISTORICAL_ANCHOR",
+        "scenario": null,
+        "classification": "ACEA",
+        "powertrain": "ICE_PETROL"
+      },
+      "method": "SUM_COMPLETE_MONTHS"
+    },
+    {
+      "row_key": {
+        "country_code": "LV",
+        "period": "2026-Q3",
+        "data_status": "HISTORICAL_ANCHOR",
+        "scenario": null,
+        "classification": "ACEA",
+        "powertrain": "OTHER"
+      },
+      "method": "SUM_COMPLETE_MONTHS"
+    },
+    {
+      "row_key": {
+        "country_code": "LV",
+        "period": "2026-Q3",
+        "data_status": "HISTORICAL_ANCHOR",
+        "scenario": null,
+        "classification": "ACEA",
+        "powertrain": "PHEV"
+      },
+      "method": "SUM_COMPLETE_MONTHS"
+    },
+    {
+      "row_key": {
+        "country_code": "LV",
+        "period": "2026-Q3",
+        "data_status": "HISTORICAL_ANCHOR",
+        "scenario": null,
+        "classification": "ACEA",
+        "powertrain": "TOTAL"
+      },
+      "method": "SUM_COMPLETE_MONTHS"
+    },
+    {
+      "row_key": {
+        "country_code": "RO",
+        "period": "2026-07",
+        "data_status": "HISTORICAL_ANCHOR",
+        "scenario": null,
+        "classification": "ACEA",
+        "powertrain": "BEV"
+      },
+      "method": "YTD_08_MINUS_YTD_06_MINUS_M_08"
+    },
+    {
+      "row_key": {
+        "country_code": "RO",
+        "period": "2026-07",
+        "data_status": "HISTORICAL_ANCHOR",
+        "scenario": null,
+        "classification": "ACEA",
+        "powertrain": "HEV_COMBINED"
+      },
+      "method": "YTD_08_MINUS_YTD_06_MINUS_M_08"
+    },
+    {
+      "row_key": {
+        "country_code": "RO",
+        "period": "2026-07",
+        "data_status": "HISTORICAL_ANCHOR",
+        "scenario": null,
+        "classification": "ACEA",
+        "powertrain": "ICE_DIESEL"
+      },
+      "method": "YTD_08_MINUS_YTD_06_MINUS_M_08"
+    },
+    {
+      "row_key": {
+        "country_code": "RO",
+        "period": "2026-07",
+        "data_status": "HISTORICAL_ANCHOR",
+        "scenario": null,
+        "classification": "ACEA",
+        "powertrain": "ICE_PETROL"
+      },
+      "method": "YTD_08_MINUS_YTD_06_MINUS_M_08"
+    },
+    {
+      "row_key": {
+        "country_code": "RO",
+        "period": "2026-07",
+        "data_status": "HISTORICAL_ANCHOR",
+        "scenario": null,
+        "classification": "ACEA",
+        "powertrain": "OTHER"
+      },
+      "method": "YTD_08_MINUS_YTD_06_MINUS_M_08"
+    },
+    {
+      "row_key": {
+        "country_code": "RO",
+        "period": "2026-07",
+        "data_status": "HISTORICAL_ANCHOR",
+        "scenario": null,
+        "classification": "ACEA",
+        "powertrain": "TOTAL"
+      },
+      "method": "YTD_08_MINUS_YTD_06_MINUS_M_08"
+    },
+    {
+      "row_key": {
+        "country_code": "RO",
+        "period": "2026-Q3",
+        "data_status": "HISTORICAL_ANCHOR",
+        "scenario": null,
+        "classification": "ACEA",
+        "powertrain": "BEV"
+      },
+      "method": "SUM_COMPLETE_MONTHS"
+    },
+    {
+      "row_key": {
+        "country_code": "RO",
+        "period": "2026-Q3",
+        "data_status": "HISTORICAL_ANCHOR",
+        "scenario": null,
+        "classification": "ACEA",
+        "powertrain": "HEV_COMBINED"
+      },
+      "method": "SUM_COMPLETE_MONTHS"
+    },
+    {
+      "row_key": {
+        "country_code": "RO",
+        "period": "2026-Q3",
+        "data_status": "HISTORICAL_ANCHOR",
+        "scenario": null,
+        "classification": "ACEA",
+        "powertrain": "ICE_DIESEL"
+      },
+      "method": "SUM_COMPLETE_MONTHS"
+    },
+    {
+      "row_key": {
+        "country_code": "RO",
+        "period": "2026-Q3",
+        "data_status": "HISTORICAL_ANCHOR",
+        "scenario": null,
+        "classification": "ACEA",
+        "powertrain": "ICE_PETROL"
+      },
+      "method": "SUM_COMPLETE_MONTHS"
+    },
+    {
+      "row_key": {
+        "country_code": "RO",
+        "period": "2026-Q3",
+        "data_status": "HISTORICAL_ANCHOR",
+        "scenario": null,
+        "classification": "ACEA",
+        "powertrain": "OTHER"
+      },
+      "method": "SUM_COMPLETE_MONTHS"
+    },
+    {
+      "row_key": {
+        "country_code": "RO",
+        "period": "2026-Q3",
+        "data_status": "HISTORICAL_ANCHOR",
+        "scenario": null,
+        "classification": "ACEA",
+        "powertrain": "TOTAL"
+      },
+      "method": "SUM_COMPLETE_MONTHS"
+    }
+  ]
+}

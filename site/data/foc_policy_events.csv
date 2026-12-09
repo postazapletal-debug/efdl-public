@@ -1,0 +1,11 @@
+﻿event_id;country_code;event_date;marker;event_kind;buyer_scope;source_url;verification_status;verified_on
+DE_UMWELTBONUS_2023_RATES;DE;2023-01-01;1;change;all;https://www.bundesanzeiger.de/pub/publication/JTwUaZXEaXb7u0J5Ccc/content/JTwUaZXEaXb7u0J5Ccc/BAnz%20AT%2009.12.2022%20B1.pdf;verified_official;2026-12-03
+DE_UMWELTBONUS_COMPANY_END_2023;DE;2023-09-01;2;end;company;https://www.bafa.de/SharedDocs/Downloads/DE/Energie/emob_merkblatt_2023.pdf;verified_official;2026-12-03
+DE_UMWELTBONUS_END_2023;DE;2023-12-18;3;end;private;https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2023/12/20231216-umweltbonus-endet-mit-ablauf-des-17-dezember-2023.html;verified_official;2026-12-03
+DE_EAUTO_FOERDERUNG_2026;DE;2026-01-01;4;start;private;https://www.bundesumweltministerium.de/pressemitteilung/e-auto-foerderung-kann-ab-jetzt-beantragt-werden;verified_official;2026-12-03
+NL_BIJTELLING_CAP_2023;NL;2023-01-01;1;change;company;https://www.belastingdienst.nl/wps/wcm/connect/nl/personeel-en-loon/content/reizen-werk-privegebruik-werknemer-wat-is-mijn-bijtelling;verified_official;2026-12-03
+NL_SEPP_END_2025;NL;2025-01-01;2;end;private;https://www.rvo.nl/subsidies-financiering/sepp;verified_official;2026-12-03
+NL_TAX_STEP_2026;NL;2026-01-01;3;change;all;https://www.rijksoverheid.nl/themas/belastingen-uitkeringen-en-toeslagen/belastingen-op-auto-en-motor/belastingvoordelen-klimaat;verified_official;2026-12-03
+SE_KLIMATBONUS_END_2022;SE;2022-11-08;1;end;private;https://www.regeringen.se/pressmeddelanden/2022/11/klimatbonusen-upphor-den-8-november/;verified_official;2026-12-03
+IT_ECOBONUS_2024;IT;2024-06-03;1;wave;all;https://ecobonus.mimit.gov.it/avvisi-notizie/notizie/ecobonus-dal-3-giugno-2024-ripartono-le-prenotazioni-veicoli-non-inquinanti;verified_official;2026-12-03
+IT_BONUS_PNRR_2025;IT;2025-10-22;2;wave;private;https://www.attuazione.gov.it/it/notizie/incentivi-auto-elettriche-pubblicato-in-gazzetta-ufficiale-il-decreto-attuativo/;verified_official;2026-12-03
