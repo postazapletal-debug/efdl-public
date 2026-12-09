@@ -6,6 +6,15 @@
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; connect-src https://api.github.com; img-src 'self' data:; media-src 'self' blob:; frame-src 'self' data:; base-uri 'none'; form-action 'none'">
 <title>EFDL aplikace</title>
+<!-- Claude 9. 12. 2026 (Jan): aplikace jde přidat na plochu telefonu jako ikona -->
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#0b1220">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="EFDL">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <!--
   EFDL aplikace v1 (Claude, 25. 11. 2026). Rozvržení obrazovek: Gemini (05_web_ui/efdl_ui_v1/gemini_snippets_v1.html).
   Zadání: 03_qa/reviews/zadani_efdl_aplikace_v1_2026-11-25.md (schválil Jan 25. 11. 2026).
@@ -18,6 +27,9 @@
     --cyan: #22d3ee; --amber: #f59e0b; --violet: #a78bfa; --ok: #34d399; --warn: #fbbf24; --bad: #f87171;
   }
   * { box-sizing: border-box; }
+  .efdl-alarm { background: #7f1d1d; border: 1px solid var(--bad); color: #fff; border-radius: 10px; padding: 10px 14px; margin: 0 0 12px; }
+  .efdl-alarm b { color: #fecaca; } .efdl-alarm ul { margin: 6px 0 0; padding-left: 18px; } .efdl-alarm li { margin: 3px 0; }
+  .efdl-alarm .msg { color: #fecaca; font-size: 12px; word-break: break-word; } .efdl-alarm a { color: #fff; }
   body { margin: 0; background: var(--bg); color: var(--text); font: 15px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
   h2 { margin: 0 0 4px; font-size: 1.15rem; }
   a { color: var(--cyan); }
@@ -85,6 +97,8 @@
     <div class="efdl-brand">EFDL<span>EuroFleet Data Lab</span></div>
     <div class="muted" id="efdlWho"></div>
   </div>
+
+  <div class="efdl-alarm" id="efdlAlarm" role="alert" hidden></div>
 
   <nav class="efdl-nav" id="efdlAppNav" aria-label="Sekce aplikace EFDL" hidden>
     <button type="button" class="efdl-tab-btn active" data-view="overview" onclick="switchEfdlView('overview')">Přehled</button>
@@ -289,10 +303,28 @@ async function login() {
   el('efdlShowQrBtn').disabled = false;
   el('efdlLoginStatus').textContent = `Přihlášen jako ${ME.login}.`;
   ['btnRunFast', 'btnRunFull', 'btnSaveFocText'].forEach(id => { el(id).disabled = !canWrite(); el(id).title = canWrite() ? '' : 'Vyžaduje právo zápisu do repozitáře efdl.'; });
+  loadAlarm();
+}
+// Claude 9. 12. 2026 (Jan): POPLACH = zdroj s chybou 2 a více běhů po sobě (state/source_health.json zapisuje každý běh).
+// Červený pruh nahoře hned po spuštění; vypíše všechny takové zdroje. Opravu podle uložených deníků zadá Jan Claudovi a ChatGPT.
+const ALARM_AFTER = 2;
+async function loadAlarm() {
+  const box = el('efdlAlarm');
+  try {
+    const h = JSON.parse(await contents('state/source_health.json', true));
+    const bad = Object.entries(h).filter(([, v]) => (v.consecutive_failures || 0) >= ALARM_AFTER)
+      .sort((a, b) => b[1].consecutive_failures - a[1].consecutive_failures);
+    box.hidden = !bad.length;
+    if (!bad.length) return;
+    const day = v => v ? new Date(v).toLocaleDateString('cs-CZ') : 'nikdy';
+    box.innerHTML = `<b>POPLACH: ${bad.length} ${bad.length === 1 ? 'zdroj selhává' : bad.length < 5 ? 'zdroje selhávají' : 'zdrojů selhává'} opakovaně</b>
+      · <a href="https://github.com/${REPO}/blob/main/logs/aktualizace/posledni.md" target="_blank" rel="noopener noreferrer">deník posledního běhu</a>
+      <ul>${bad.map(([c, v]) => `<li><b>${esc(c)}</b>: ${v.consecutive_failures}× po sobě, od ${esc(day(v.failing_since))}, naposledy v pořádku ${esc(day(v.last_ok_at))}<div class="msg">${esc((v.last_message || '').slice(0, 160))}</div></li>`).join('')}</ul>`;
+  } catch (e) { box.hidden = true; }
 }
 function logoutEfdlToken() {
   store.del(); TOKEN = ''; ME = null; REPO_INFO = null; DATA.facts = null; TEXTS.data = null;
-  stopQr(); el('efdlAppNav').hidden = true; el('efdlWho').textContent = ''; el('efdlShowQrBtn').disabled = true;
+  stopQr(); el('efdlAppNav').hidden = true; el('efdlAlarm').hidden = true; el('efdlWho').textContent = ''; el('efdlShowQrBtn').disabled = true;
   el('efdlLoginStatus').textContent = 'Odhlášeno. Klíč byl z tohoto prohlížeče smazán.';
   document.querySelectorAll('.efdl-view').forEach(v => v.classList.toggle('active', v.id === 'viewLogin'));
 }
@@ -528,7 +560,7 @@ function pollRun(id) {
     try {
       const r = await gh(`/repos/${REPO}/actions/runs/${id}`);
       showRun(r);
-      if (r.status === 'completed') { DATA.facts = null; loadOverview(); } else pollRun(id);
+      if (r.status === 'completed') { DATA.facts = null; loadOverview(); loadAlarm(); } else pollRun(id);
     } catch (e) { pollRun(id); }
   }, 10000);
 }
