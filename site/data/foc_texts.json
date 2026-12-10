@@ -641,7 +641,12 @@
     "b7Pp": "{v} b.",
     "b7Hq": "podle sídla",
     "b7Own": "podle vlastníka",
-    "b7DetOwn": "podle vlastníka {o}"
+    "b7DetOwn": "podle vlastníka {o}",
+    "b7Note": {
+     "MG": "Původně britská značka, od roku 2007 patří čínskému SAIC. O značce se rozhoduje v Číně a auta se tam vyrábějí, proto je čínská i podle sídla.",
+     "VOLVO": "Švédská značka řízená z Göteborgu, od roku 2010 ji vlastní čínské Geely (předtím Ford). Podle sídla evropská, podle vlastníka čínská.",
+     "SMART": "Společný podnik Mercedes-Benz a Geely, řízený z Číny, kde se auta i vyrábějí. Proto čínský v obou pohledech."
+    }
    },
    "metaDesc": "Interaktivní datová prezentace o elektromobilech v Evropě 2020–2050: podíl BEV v 31 zemích z registrací ACEA a národních registrů, mild-hybridy, dotace, ojeté spalováky a výhled do roku 2030.",
    "cp": {
@@ -1216,7 +1221,12 @@
     "b7Pp": "{v} pp",
     "b7Hq": "by headquarters",
     "b7Own": "by owner",
-    "b7DetOwn": "by owner {o}"
+    "b7DetOwn": "by owner {o}",
+    "b7Note": {
+     "MG": "Originally a British brand, owned by China’s SAIC since 2007. The brand is run from China and its cars are built there, so it counts as Chinese by headquarters too.",
+     "VOLVO": "A Swedish brand run from Gothenburg, owned by China’s Geely since 2010 (Ford before). European by headquarters, Chinese by owner.",
+     "SMART": "A Mercedes-Benz–Geely joint venture run from China, where the cars are also built. Hence Chinese in both views."
+    }
    },
    "metaDesc": "Interactive data presentation on electric cars in Europe 2020–2050: BEV share in 31 countries from ACEA and national registries, mild hybrids, subsidies, used-car flows and the 2030 outlook.",
    "cp": {
@@ -1791,7 +1801,12 @@
     "b7Pp": "{v} Pp.",
     "b7Hq": "nach Firmensitz",
     "b7Own": "nach Eigentümer",
-    "b7DetOwn": "nach Eigentümer {o}"
+    "b7DetOwn": "nach Eigentümer {o}",
+    "b7Note": {
+     "MG": "Ursprünglich eine britische Marke, seit 2007 im Besitz des chinesischen SAIC. Die Marke wird aus China geführt und dort gebaut, daher auch nach Firmensitz chinesisch.",
+     "VOLVO": "Schwedische Marke mit Führung in Göteborg, seit 2010 im Besitz des chinesischen Geely (zuvor Ford). Nach Firmensitz europäisch, nach Eigentümer chinesisch.",
+     "SMART": "Gemeinschaftsunternehmen von Mercedes-Benz und Geely, geführt aus China, wo die Autos auch gebaut werden. Daher in beiden Ansichten chinesisch."
+    }
    },
    "metaDesc": "Interaktive Datenpräsentation zu Elektroautos in Europa 2020–2050: BEV-Anteil in 31 Ländern aus ACEA- und nationalen Zulassungsdaten, Mild-Hybride, Förderungen, Gebrauchtwagenströme und Ausblick 2030.",
    "cp": {
@@ -2370,7 +2385,12 @@
     "b7Pp": "{v} pp",
     "b7Hq": "według siedziby",
     "b7Own": "według właściciela",
-    "b7DetOwn": "według właściciela {o}"
+    "b7DetOwn": "według właściciela {o}",
+    "b7Note": {
+     "MG": "Pierwotnie marka brytyjska, od 2007 r. należy do chińskiego SAIC. Decyzje zapadają w Chinach i tam powstają auta, dlatego także według siedziby jest chińska.",
+     "VOLVO": "Szwedzka marka zarządzana z Göteborga, od 2010 r. należy do chińskiego Geely (wcześniej Ford). Według siedziby europejska, według właściciela chińska.",
+     "SMART": "Wspólne przedsięwzięcie Mercedes-Benz i Geely zarządzane z Chin, gdzie też powstają auta. Dlatego chiński w obu widokach."
+    }
    },
    "metaDesc": "Interaktywna prezentacja danych o samochodach elektrycznych w Europie 2020–2050: udział BEV w 31 krajach z rejestracji ACEA i rejestrów krajowych, miękkie hybrydy, dopłaty, przepływy aut używanych i prognoza na 2030.",
    "cp": {
@@ -2945,7 +2965,12 @@
     "b7Pp": "{v} pt",
     "b7Hq": "par siège",
     "b7Own": "par propriétaire",
-    "b7DetOwn": "par propriétaire : {o}"
+    "b7DetOwn": "par propriétaire : {o}",
+    "b7Note": {
+     "MG": "Marque britannique à l’origine, propriété du chinois SAIC depuis 2007. Elle est dirigée depuis la Chine et ses voitures y sont produites, elle est donc chinoise aussi par siège.",
+     "VOLVO": "Marque suédoise dirigée depuis Göteborg, propriété du chinois Geely depuis 2010 (Ford auparavant). Européenne par siège, chinoise par propriétaire.",
+     "SMART": "Coentreprise Mercedes-Benz–Geely dirigée depuis la Chine, où les voitures sont aussi produites. Donc chinoise dans les deux vues."
+    }
    },
    "metaDesc": "Présentation interactive sur les voitures électriques en Europe de 2020 à 2050 : part des BEV dans 31 pays selon l’ACEA et les registres nationaux, hybrides légères, aides, flux de voitures d’occasion et perspectives pour 2030.",
    "cp": {
@@ -3520,7 +3545,12 @@
     "b7Pp": "{v} p. p.",
     "b7Hq": "por sede",
     "b7Own": "por propietario",
-    "b7DetOwn": "por propietario: {o}"
+    "b7DetOwn": "por propietario: {o}",
+    "b7Note": {
+     "MG": "Marca británica en origen, propiedad de la china SAIC desde 2007. Se dirige desde China y sus coches se fabrican allí, por eso es china también por sede.",
+     "VOLVO": "Marca sueca dirigida desde Gotemburgo, propiedad de la china Geely desde 2010 (antes Ford). Europea por sede, china por propietario.",
+     "SMART": "Empresa conjunta de Mercedes-Benz y Geely dirigida desde China, donde también se fabrican los coches. Por eso es china en ambas vistas."
+    }
    },
    "metaDesc": "Presentación interactiva sobre los coches eléctricos en Europa de 2020 a 2050: cuota de BEV en 31 países a partir de ACEA y registros nacionales, híbridos ligeros, ayudas, flujos de coches de segunda mano y perspectivas para 2030.",
    "cp": {
@@ -4095,7 +4125,12 @@
     "b7Pp": "{v} p.p.",
     "b7Hq": "per sede",
     "b7Own": "per proprietario",
-    "b7DetOwn": "per proprietario: {o}"
+    "b7DetOwn": "per proprietario: {o}",
+    "b7Note": {
+     "MG": "Marchio in origine britannico, dal 2007 di proprietà della cinese SAIC. È guidato dalla Cina e le auto sono prodotte lì, quindi è cinese anche per sede.",
+     "VOLVO": "Marchio svedese guidato da Göteborg, dal 2010 di proprietà della cinese Geely (prima Ford). Europeo per sede, cinese per proprietario.",
+     "SMART": "Joint venture Mercedes-Benz–Geely guidata dalla Cina, dove si producono anche le auto. Quindi cinese in entrambe le viste."
+    }
    },
    "metaDesc": "Presentazione interattiva sulle auto elettriche in Europa dal 2020 al 2050: quota BEV in 31 paesi secondo ACEA e registri nazionali, ibride leggere, incentivi, flussi di auto usate e prospettive per il 2030.",
    "cp": {
