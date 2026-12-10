@@ -659,7 +659,9 @@
     "b7PfR": "dojezd WLTP",
     "b7PfDc": "nabíjení DC až",
     "b7PfMk": "údaje pro trh",
-    "b7PfS": "Zdroje"
+    "b7PfS": "Zdroje",
+    "b7Hist": "Celá historie elektromobilů od roku 1800",
+    "b7HistU": "/cs/historie-elektromobilu/"
    },
    "metaDesc": "Interaktivní datová prezentace o elektromobilech v Evropě 2020–2050: podíl BEV v 31 zemích z registrací ACEA a národních registrů, mild-hybridy, dotace, ojeté spalováky a výhled do roku 2030.",
    "cp": {
@@ -1252,7 +1254,9 @@
     "b7PfR": "WLTP range",
     "b7PfDc": "DC charging up to",
     "b7PfMk": "data for market",
-    "b7PfS": "Sources"
+    "b7PfS": "Sources",
+    "b7Hist": "The full history of electric cars since 1800",
+    "b7HistU": "/en/ev-history/"
    },
    "metaDesc": "Interactive data presentation on electric cars in Europe 2020–2050: BEV share in 31 countries from ACEA and national registries, mild hybrids, subsidies, used-car flows and the 2030 outlook.",
    "cp": {
@@ -1845,7 +1849,9 @@
     "b7PfR": "Reichweite WLTP",
     "b7PfDc": "DC-Laden bis",
     "b7PfMk": "Daten für Markt",
-    "b7PfS": "Quellen"
+    "b7PfS": "Quellen",
+    "b7Hist": "Die ganze Geschichte des Elektroautos seit 1800",
+    "b7HistU": "/de/geschichte-elektroauto/"
    },
    "metaDesc": "Interaktive Datenpräsentation zu Elektroautos in Europa 2020–2050: BEV-Anteil in 31 Ländern aus ACEA- und nationalen Zulassungsdaten, Mild-Hybride, Förderungen, Gebrauchtwagenströme und Ausblick 2030.",
    "cp": {
@@ -2442,7 +2448,9 @@
     "b7PfR": "zasięg WLTP",
     "b7PfDc": "ładowanie DC do",
     "b7PfMk": "dane dla rynku",
-    "b7PfS": "Źródła"
+    "b7PfS": "Źródła",
+    "b7Hist": "Cała historia samochodów elektrycznych od 1800 roku",
+    "b7HistU": "/pl/historia-samochodow-elektrycznych/"
    },
    "metaDesc": "Interaktywna prezentacja danych o samochodach elektrycznych w Europie 2020–2050: udział BEV w 31 krajach z rejestracji ACEA i rejestrów krajowych, miękkie hybrydy, dopłaty, przepływy aut używanych i prognoza na 2030.",
    "cp": {
@@ -3035,7 +3043,9 @@
     "b7PfR": "autonomie WLTP",
     "b7PfDc": "recharge DC jusqu’à",
     "b7PfMk": "données pour le marché",
-    "b7PfS": "Sources"
+    "b7PfS": "Sources",
+    "b7Hist": "Toute l’histoire de la voiture électrique depuis 1800",
+    "b7HistU": "/fr/histoire-voiture-electrique/"
    },
    "metaDesc": "Présentation interactive sur les voitures électriques en Europe de 2020 à 2050 : part des BEV dans 31 pays selon l’ACEA et les registres nationaux, hybrides légères, aides, flux de voitures d’occasion et perspectives pour 2030.",
    "cp": {
@@ -3628,7 +3638,9 @@
     "b7PfR": "autonomía WLTP",
     "b7PfDc": "carga CC hasta",
     "b7PfMk": "datos para el mercado",
-    "b7PfS": "Fuentes"
+    "b7PfS": "Fuentes",
+    "b7Hist": "Toda la historia del coche eléctrico desde 1800",
+    "b7HistU": "/es/historia-coche-electrico/"
    },
    "metaDesc": "Presentación interactiva sobre los coches eléctricos en Europa de 2020 a 2050: cuota de BEV en 31 países a partir de ACEA y registros nacionales, híbridos ligeros, ayudas, flujos de coches de segunda mano y perspectivas para 2030.",
    "cp": {
@@ -4221,7 +4233,9 @@
     "b7PfR": "autonomia WLTP",
     "b7PfDc": "ricarica DC fino a",
     "b7PfMk": "dati per il mercato",
-    "b7PfS": "Fonti"
+    "b7PfS": "Fonti",
+    "b7Hist": "Tutta la storia dell’auto elettrica dal 1800",
+    "b7HistU": "/it/storia-auto-elettrica/"
    },
    "metaDesc": "Presentazione interattiva sulle auto elettriche in Europa dal 2020 al 2050: quota BEV in 31 paesi secondo ACEA e registri nazionali, ibride leggere, incentivi, flussi di auto usate e prospettive per il 2030.",
    "cp": {
