@@ -847,6 +847,56 @@
       "Ferrari oznamuje jméno a interiér prvního BEV Luce; technická architektura byla zveřejněna roku 2025."
      ]
     ]
+   },
+   "DETROIT ELECTRIC": {
+    "t": "Detroit Electric byla americká značka bateriových automobilů, jejichž výrobu zahájila Anderson Carriage Company v roce 1907. Historický výrobce sídlil v Detroitu a jeho výroba skončila v roce 1939. Elektromobily tvořily základ jeho nabídky již na počátku automobilové éry.",
+    "f": [
+     "Clara Ford používala svůj Detroit Electric Model 47 z roku 1914 ještě ve třicátých letech; vůz dnes uchovává muzeum The Henry Ford.",
+     "Na dochovaném voze z roku 1922 je doložena Edisonova nikl-železná alkalická baterie vyrobená již v říjnu 1913."
+    ],
+    "e": [
+     [
+      1907,
+      "Anderson Carriage Company zahájila výrobu automobilů Detroit Electric s dobíjecími olověnými bateriemi."
+     ],
+     [
+      1914,
+      "Model 47 Brougham Clary Ford používal stejnosměrný elektromotor a baterii s 54 články o napětí 108 V."
+     ],
+     [
+      1922,
+      "Dochovaný Model 90 Coupé z roku 1922 je doložen s Edisonovou nikl-železnou alkalickou baterií z října 1913."
+     ]
+    ]
+   },
+   "VINFAST": {
+    "t": "VinFast vznikl ve Vietnamu v roce 2017 jako automobilový projekt skupiny Vingroup. Patří do skupiny Vingroup a jeho provozní vedení sídlí v Hai Phongu, zatímco mateřská společnost je registrována v Singapuru. Výrobu spalovacích automobilů ukončil začátkem listopadu 2022 a nabízí bateriové elektromobily také na evropských trzích.",
+    "f": [
+     "První americké zákaznické dodávky VF 8 City Edition se uskutečnily 1. března 2023, tedy až po exportu automobilů z Vietnamu v listopadu 2022.",
+     "Automobily Lux představené v Paříži v roce 2018 byly spalovací; bateriový VF e34 začal VinFast předávat zákazníkům v prosinci 2021."
+    ],
+    "e": [
+     [
+      2021,
+      "VinFast předal 25. prosince první zákaznické vozy VF e34 ve Vietnamu."
+     ],
+     [
+      2022,
+      "Začátkem listopadu dokončil ukončení výroby spalovacích automobilů v rámci přechodu na výhradně elektrickou výrobu."
+     ],
+     [
+      2022,
+      "Dne 25. listopadu vypravil první exportní zásilku elektromobilů VF 8 do USA."
+     ],
+     [
+      2023,
+      "Dne 1. března zahájil předávání VF 8 City Edition americkým zákazníkům."
+     ],
+     [
+      2025,
+      "Dne 4. srpna otevřel montážní závod elektromobilů v indickém Thoothukudi."
+     ]
+    ]
    }
   },
   "en": {
@@ -1689,6 +1739,56 @@
      [
       2026,
       "Ferrari announces the Luce name and interior for its first BEV, following the 2025 architecture disclosure."
+     ]
+    ]
+   },
+   "DETROIT ELECTRIC": {
+    "t": "Detroit Electric was an American battery-electric car brand whose production began at the Anderson Carriage Company in 1907. The historical manufacturer was based in Detroit and ceased production in 1939. Electric cars formed the basis of its offering from the early automotive era.",
+    "f": [
+     "Clara Ford continued using her 1914 Detroit Electric Model 47 into the 1930s; the car is now preserved by The Henry Ford museum.",
+     "A surviving 1922 car has documented evidence of an Edison nickel-iron alkaline battery manufactured as early as October 1913."
+    ],
+    "e": [
+     [
+      1907,
+      "The Anderson Carriage Company began manufacturing Detroit Electric cars with rechargeable lead-acid batteries."
+     ],
+     [
+      1914,
+      "Clara Ford’s Model 47 Brougham used a DC electric motor and a 54-cell battery rated at 108 V."
+     ],
+     [
+      1922,
+      "The surviving 1922 Model 90 Coupe is documented with an Edison nickel-iron alkaline battery manufactured in October 1913."
+     ]
+    ]
+   },
+   "VINFAST": {
+    "t": "VinFast was established in Vietnam in 2017 as an automotive project of Vingroup. It belongs to Vingroup and has its principal executive offices in Hai Phong, while its parent company is registered in Singapore. It ceased manufacturing combustion-engine cars in early November 2022 and also offers battery-electric vehicles in European markets.",
+    "f": [
+     "The first US customer deliveries of the VF 8 City Edition took place on 1 March 2023, after the cars had been exported from Vietnam in November 2022.",
+     "The Lux cars presented in Paris in 2018 had combustion engines; VinFast began handing over the battery-electric VF e34 to customers in December 2021."
+    ],
+    "e": [
+     [
+      2021,
+      "VinFast handed over its first customer VF e34 cars in Vietnam on 25 December."
+     ],
+     [
+      2022,
+      "In early November, it completed the phase-out of combustion-engine car production as part of its transition to exclusively electric manufacturing."
+     ],
+     [
+      2022,
+      "On 25 November, it dispatched its first export shipment of VF 8 electric vehicles to the USA."
+     ],
+     [
+      2023,
+      "On 1 March, it began handing over VF 8 City Edition vehicles to US customers."
+     ],
+     [
+      2025,
+      "On 4 August, it inaugurated its electric vehicle assembly plant in Thoothukudi, India."
      ]
     ]
    }
@@ -2535,6 +2635,56 @@
       "Ferrari gibt Namen und Innenraum seines ersten BEV Luce bekannt, nachdem die Architektur 2025 vorgestellt worden war."
      ]
     ]
+   },
+   "DETROIT ELECTRIC": {
+    "t": "Detroit Electric war eine US-amerikanische Marke batterieelektrischer Automobile, deren Produktion 1907 bei der Anderson Carriage Company begann. Der historische Hersteller hatte seinen Sitz in Detroit und stellte die Produktion 1939 ein. Elektroautos bildeten seit den Anfängen des Automobilzeitalters die Grundlage seines Angebots.",
+    "f": [
+     "Clara Ford nutzte ihren Detroit Electric Model 47 aus dem Jahr 1914 noch bis in die 1930er Jahre; das Fahrzeug wird heute im Museum The Henry Ford aufbewahrt.",
+     "Für ein erhaltenes Fahrzeug aus dem Jahr 1922 ist eine alkalische Edison-Nickel-Eisen-Batterie dokumentiert, die bereits im Oktober 1913 hergestellt wurde."
+    ],
+    "e": [
+     [
+      1907,
+      "Die Anderson Carriage Company begann mit der Herstellung von Detroit Electric-Automobilen mit wiederaufladbaren Blei-Säure-Batterien."
+     ],
+     [
+      1914,
+      "Clara Fords Model 47 Brougham verfügte über einen Gleichstrom-Elektromotor und eine 54-zellige Batterie mit einer Nennspannung von 108 V."
+     ],
+     [
+      1922,
+      "Das erhaltene Model 90 Coupe von 1922 ist mit einer alkalischen Edison-Nickel-Eisen-Batterie aus dem Oktober 1913 dokumentiert."
+     ]
+    ]
+   },
+   "VINFAST": {
+    "t": "VinFast wurde 2017 in Vietnam als Automobilprojekt von Vingroup gegründet. Das Unternehmen gehört zu Vingroup und hat seine Hauptgeschäftsstelle in Hai Phong, während die Muttergesellschaft in Singapur registriert ist. Anfang November 2022 stellte es die Herstellung von Fahrzeugen mit Verbrennungsmotor ein und bietet batterieelektrische Fahrzeuge auch auf europäischen Märkten an.",
+    "f": [
+     "Die ersten Kundenauslieferungen der VF 8 City Edition in den USA fanden am 1. März 2023 statt, nachdem die Fahrzeuge im November 2022 aus Vietnam exportiert worden waren.",
+     "Die 2018 in Paris vorgestellten Lux-Modelle hatten Verbrennungsmotoren; die Auslieferung des batterieelektrischen VF e34 an Kunden begann VinFast im Dezember 2021."
+    ],
+    "e": [
+     [
+      2021,
+      "VinFast übergab am 25. Dezember in Vietnam die ersten Kundenfahrzeuge des Typs VF e34."
+     ],
+     [
+      2022,
+      "Anfang November schloss das Unternehmen im Rahmen der Umstellung auf eine ausschließlich elektrische Fertigung das Auslaufen der Produktion von Verbrennerfahrzeugen ab."
+     ],
+     [
+      2022,
+      "Am 25. November versandte es seine erste Exportlieferung von VF 8-Elektrofahrzeugen in die USA."
+     ],
+     [
+      2023,
+      "Am 1. März begann es mit der Übergabe von Fahrzeugen des Typs VF 8 City Edition an US-Kunden."
+     ],
+     [
+      2025,
+      "Am 4. August eröffnete es sein Montagewerk für Elektrofahrzeuge im indischen Thoothukudi."
+     ]
+    ]
    }
   },
   "pl": {
@@ -3377,6 +3527,56 @@
      [
       2026,
       "Ferrari ogłasza nazwę i wnętrze pierwszego BEV Luce, po prezentacji architektury w 2025 roku."
+     ]
+    ]
+   },
+   "DETROIT ELECTRIC": {
+    "t": "Detroit Electric była amerykańską marką samochodów elektrycznych zasilanych z akumulatorów, których produkcję rozpoczęła firma Anderson Carriage Company w 1907 roku. Historyczny producent miał siedzibę w Detroit i zakończył produkcję w 1939 roku. Samochody elektryczne stanowiły podstawę jego oferty od początków epoki motoryzacji.",
+    "f": [
+     "Clara Ford korzystała ze swojego Detroit Electric Model 47 z 1914 roku jeszcze w latach trzydziestych XX wieku; samochód jest obecnie przechowywany w muzeum The Henry Ford.",
+     "Zachowany egzemplarz z 1922 roku posiada udokumentowane potwierdzenie zastosowania alkalicznego akumulatora niklowo-żelazowego Edisona wyprodukowanego już w październiku 1913 roku."
+    ],
+    "e": [
+     [
+      1907,
+      "Firma Anderson Carriage Company rozpoczęła produkcję samochodów Detroit Electric z akumulatorami kwasowo-ołowiowymi wielokrotnego ładowania."
+     ],
+     [
+      1914,
+      "Model 47 Brougham należący do Clary Ford wykorzystywał silnik elektryczny prądu stałego oraz akumulator złożony z 54 ogniw o napięciu znamionowym 108 V."
+     ],
+     [
+      1922,
+      "Zachowany Model 90 Coupe z 1922 roku jest udokumentowany z alkalicznym akumulatorem niklowo-żelazowym Edisona wyprodukowanym w październiku 1913 roku."
+     ]
+    ]
+   },
+   "VINFAST": {
+    "t": "VinFast został utworzony w Wietnamie w 2017 roku jako projekt motoryzacyjny grupy Vingroup. Należy do Vingroup, a jego główne biura wykonawcze mieszczą się w Hai Phong, podczas gdy spółka dominująca jest zarejestrowana w Singapurze. Na początku listopada 2022 roku zakończył produkcję samochodów z silnikami spalinowymi i oferuje pojazdy elektryczne zasilane z akumulatorów także na rynkach europejskich.",
+    "f": [
+     "Pierwsze dostawy dla klientów w USA wersji VF 8 City Edition odbyły się 1 marca 2023 roku, po tym jak samochody zostały wyeksportowane z Wietnamu w listopadzie 2022 roku.",
+     "Samochody Lux zaprezentowane w Paryżu w 2018 roku miały silniki spalinowe; przekazywanie klientom bateryjnego modelu VF e34 VinFast rozpoczął w grudniu 2021 roku."
+    ],
+    "e": [
+     [
+      2021,
+      "25 grudnia VinFast przekazał klientom w Wietnamie pierwsze egzemplarze modelu VF e34."
+     ],
+     [
+      2022,
+      "Na początku listopada zakończył wygaszanie produkcji samochodów z silnikami spalinowymi w ramach przejścia na wyłącznie elektryczną produkcję."
+     ],
+     [
+      2022,
+      "25 listopada wysłał pierwszą partię eksportową pojazdów elektrycznych VF 8 do USA."
+     ],
+     [
+      2023,
+      "1 marca rozpoczął przekazywanie pojazdów VF 8 City Edition klientom w USA."
+     ],
+     [
+      2025,
+      "4 sierpnia otworzył zakład montażu pojazdów elektrycznych w Thoothukudi w Indiach."
      ]
     ]
    }
@@ -4223,6 +4423,56 @@
       "Ferrari dévoile le nom et l’habitacle de sa première BEV, la Luce, après la présentation de l’architecture en 2025."
      ]
     ]
+   },
+   "DETROIT ELECTRIC": {
+    "t": "Detroit Electric était une marque américaine d’automobiles électriques à batterie dont la production débuta au sein de l’Anderson Carriage Company en 1907. Le constructeur historique était basé à Détroit et cessa sa production en 1939. Les voitures électriques constituèrent la base de son offre dès les débuts de l’ère automobile.",
+    "f": [
+     "Clara Ford continua d’utiliser sa Detroit Electric Model 47 de 1914 jusque dans les années 1930 ; la voiture est aujourd’hui conservée au musée The Henry Ford.",
+     "Une voiture conservée de 1922 présente la preuve documentée d’une batterie alcaline nickel-fer Edison fabriquée dès octobre 1913."
+    ],
+    "e": [
+     [
+      1907,
+      "L’Anderson Carriage Company commença la fabrication des voitures Detroit Electric équipées de batteries plomb-acide rechargeables."
+     ],
+     [
+      1914,
+      "Le Model 47 Brougham de Clara Ford utilisait un moteur électrique à courant continu et une batterie de 54 éléments d’une tension nominale de 108 V."
+     ],
+     [
+      1922,
+      "Le Model 90 Coupe de 1922 conservé est documenté avec une batterie alcaline nickel-fer Edison fabriquée en octobre 1913."
+     ]
+    ]
+   },
+   "VINFAST": {
+    "t": "VinFast a été créé au Vietnam en 2017 en tant que projet automobile de Vingroup. Il appartient à Vingroup et dispose de ses principaux bureaux exécutifs à Hai Phong, tandis que sa société mère est enregistrée à Singapour. Il a cessé de produire des voitures à moteur thermique début novembre 2022 et propose également des véhicules électriques à batterie sur les marchés européens.",
+    "f": [
+     "Les premières livraisons aux clients américains de la VF 8 City Edition ont eu lieu le 1er mars 2023, après que les voitures eurent été exportées du Vietnam en novembre 2022.",
+     "Les voitures Lux présentées à Paris en 2018 étaient dotées de moteurs thermiques ; VinFast a commencé à remettre le modèle électrique à batterie VF e34 aux clients en décembre 2021."
+    ],
+    "e": [
+     [
+      2021,
+      "VinFast a remis ses premières voitures clients VF e34 au Vietnam le 25 décembre."
+     ],
+     [
+      2022,
+      "Début novembre, il a achevé l’arrêt progressif de la production de voitures à moteur thermique dans le cadre de sa transition vers une fabrication exclusivement électrique."
+     ],
+     [
+      2022,
+      "Le 25 novembre, il a expédié son premier lot d’exportation de véhicules électriques VF 8 vers les États-Unis."
+     ],
+     [
+      2023,
+      "Le 1er mars, il a commencé à remettre des véhicules VF 8 City Edition aux clients américains."
+     ],
+     [
+      2025,
+      "Le 4 août, il a inauguré son usine d’assemblage de véhicules électriques à Thoothukudi, en Inde."
+     ]
+    ]
    }
   },
   "es": {
@@ -5067,6 +5317,56 @@
       "Ferrari anuncia el nombre y el interior de su primer BEV, el Luce, tras presentar la arquitectura en 2025."
      ]
     ]
+   },
+   "DETROIT ELECTRIC": {
+    "t": "Detroit Electric fue una marca estadounidense de automóviles eléctricos de batería cuya producción comenzó en Anderson Carriage Company en 1907. El fabricante histórico tenía su sede en Detroit y cesó la producción en 1939. Los automóviles eléctricos constituyeron la base de su oferta desde los inicios de la era del automóvil.",
+    "f": [
+     "Clara Ford continuó utilizando su Detroit Electric Model 47 de 1914 hasta la década de 1930; el automóvil se conserva actualmente en el museo The Henry Ford.",
+     "Un automóvil conservado de 1922 cuenta con evidencia documentada de una batería alcalina de níquel-hierro Edison fabricada ya en octubre de 1913."
+    ],
+    "e": [
+     [
+      1907,
+      "Anderson Carriage Company comenzó a fabricar automóviles Detroit Electric con baterías recargables de plomo-ácido."
+     ],
+     [
+      1914,
+      "El Model 47 Brougham de Clara Ford utilizaba un motor eléctrico de corriente continua y una batería de 54 celdas con una tensión nominal de 108 V."
+     ],
+     [
+      1922,
+      "El Model 90 Coupe de 1922 conservado está documentado con una batería alcalina de níquel-hierro Edison fabricada en octubre de 1913."
+     ]
+    ]
+   },
+   "VINFAST": {
+    "t": "VinFast se creó en Vietnam en 2017 como un proyecto automovilístico de Vingroup. Pertenece a Vingroup y tiene sus oficinas ejecutivas principales en Hai Phong, mientras que su sociedad matriz está registrada en Singapur. Cesó la fabricación de automóviles con motor de combustión a principios de noviembre de 2022 y también ofrece vehículos eléctricos de batería en mercados europeos.",
+    "f": [
+     "Las primeras entregas a clientes en Estados Unidos del VF 8 City Edition tuvieron lugar el 1 de marzo de 2023, después de que los automóviles fueran exportados desde Vietnam en noviembre de 2022.",
+     "Los automóviles Lux presentados en París en 2018 tenían motores de combustión; VinFast comenzó a entregar a los clientes el modelo eléctrico de batería VF e34 en diciembre de 2021."
+    ],
+    "e": [
+     [
+      2021,
+      "VinFast entregó sus primeros automóviles VF e34 a clientes en Vietnam el 25 de diciembre."
+     ],
+     [
+      2022,
+      "A principios de noviembre completó la retirada progresiva de la producción de automóviles con motor de combustión como parte de su transición hacia una fabricación exclusivamente eléctrica."
+     ],
+     [
+      2022,
+      "El 25 de noviembre despachó su primer envío de exportación de vehículos eléctricos VF 8 a Estados Unidos."
+     ],
+     [
+      2023,
+      "El 1 de marzo comenzó a entregar vehículos VF 8 City Edition a clientes estadounidenses."
+     ],
+     [
+      2025,
+      "El 4 de agosto inauguró su planta de ensamblaje de vehículos eléctricos en Thoothukudi, India."
+     ]
+    ]
    }
   },
   "it": {
@@ -5909,6 +6209,56 @@
      [
       2026,
       "Ferrari annuncia il nome e gli interni del suo primo BEV, la Luce, dopo la presentazione dell’architettura nel 2025."
+     ]
+    ]
+   },
+   "DETROIT ELECTRIC": {
+    "t": "Detroit Electric fu un marchio statunitense di automobili elettriche a batteria la cui produzione iniziò presso la Anderson Carriage Company nel 1907. Il costruttore storico aveva sede a Detroit e cessò la produzione nel 1939. Le auto elettriche costituirono la base della sua offerta fin dagli albori dell’era automobilistica.",
+    "f": [
+     "Clara Ford continuò a utilizzare la sua Detroit Electric Model 47 del 1914 fino agli anni Trenta; la vettura è oggi conservata presso il museo The Henry Ford.",
+     "Un esemplare superstite del 1922 presenta prova documentata di una batteria alcalina nichel-ferro Edison fabbricata già nell’ottobre 1913."
+    ],
+    "e": [
+     [
+      1907,
+      "La Anderson Carriage Company avviò la produzione di automobili Detroit Electric con batterie ricaricabili al piombo-acido."
+     ],
+     [
+      1914,
+      "La Model 47 Brougham di Clara Ford utilizzava un motore elettrico a corrente continua e una batteria a 54 celle con tensione nominale di 108 V."
+     ],
+     [
+      1922,
+      "La Model 90 Coupe superstite del 1922 è documentata con una batteria alcalina nichel-ferro Edison fabbricata nell’ottobre 1913."
+     ]
+    ]
+   },
+   "VINFAST": {
+    "t": "VinFast è stata fondata in Vietnam nel 2017 come progetto automobilistico di Vingroup. Appartiene a Vingroup e ha i propri uffici esecutivi principali a Hai Phong, mentre la società capogruppo è registrata a Singapore. Ha cessato la produzione di automobili con motore a combustione all’inizio di novembre 2022 e offre veicoli elettrici a batteria anche sui mercati europei.",
+    "f": [
+     "Le prime consegne ai clienti statunitensi della VF 8 City Edition sono avvenute il 1° marzo 2023, dopo che le vetture erano state esportate dal Vietnam nel novembre 2022.",
+     "Le vetture Lux presentate a Parigi nel 2018 avevano motori a combustione; VinFast ha iniziato a consegnare ai clienti la VF e34 elettrica a batteria nel dicembre 2021."
+    ],
+    "e": [
+     [
+      2021,
+      "VinFast ha consegnato ai clienti in Vietnam le prime vetture VF e34 il 25 dicembre."
+     ],
+     [
+      2022,
+      "All’inizio di novembre ha completato la dismissione della produzione di auto con motore a combustione nell’ambito della transizione verso una produzione esclusivamente elettrica."
+     ],
+     [
+      2022,
+      "Il 25 novembre ha spedito il primo lotto di esportazione di veicoli elettrici VF 8 verso gli Stati Uniti."
+     ],
+     [
+      2023,
+      "Il 1° marzo ha iniziato a consegnare veicoli VF 8 City Edition ai clienti statunitensi."
+     ],
+     [
+      2025,
+      "Il 4 agosto ha inaugurato il proprio stabilimento di assemblaggio di veicoli elettrici a Thoothukudi, in India."
      ]
     ]
    }
@@ -6914,6 +7264,82 @@
      "https://ferrari.scene7.com/is/content/ferrari/Ferrari_Annual_Report_2025"
     ]
    }
+  ],
+  "DETROIT ELECTRIC": [
+   {
+    "n": "Model 47",
+    "v": "1914 Brougham, Clara Ford museum car",
+    "mk": "US",
+    "kw": null,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://www.thehenryford.org/collections/explore/artifact/209957"
+    ]
+   },
+   {
+    "n": "Model 90",
+    "v": "1922 four-seat Coupe, museum car",
+    "mk": "US",
+    "kw": null,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://www.thehenryford.org/collections/explore/artifact/237667"
+    ]
+   }
+  ],
+  "VINFAST": [
+   {
+    "n": "VF 6",
+    "v": "Eco FWD; French specification, model year not stated",
+    "mk": "FR",
+    "kw": 130,
+    "kwh": 59.6,
+    "kb": "u",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://static-cms-prod.vinfastauto.eu/cms-vinfast-eu/Specs/VF-6-Specs-FR.pdf",
+     "https://vinfastauto.eu/en/vehicles/vf-6"
+    ]
+   },
+   {
+    "n": "VF 8",
+    "v": "Eco AWD, 19-inch wheels; German specification, model year not stated",
+    "mk": "DE",
+    "kw": 260,
+    "kwh": 87.7,
+    "kb": "u",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://static-cms-prod.vinfastauto.eu/cms-vinfast-eu/Specs/VF-8-Specs-DE.pdf",
+     "https://vinfastauto.eu/en/vehicles/vf-8"
+    ]
+   },
+   {
+    "n": "VF 9",
+    "v": "Eco AWD, 20-inch wheels; German specification, model year not stated",
+    "mk": "DE",
+    "kw": 300,
+    "kwh": 123,
+    "kb": "u",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://static-cms-prod.vinfastauto.eu/cms-vinfast-eu/Specs/VF-9-Specs-DE.pdf"
+    ]
+   }
   ]
  },
  "src": {
@@ -7154,6 +7580,17 @@
    "https://ferrari.scene7.com/is/content/ferrari/Ferrari_Annual_Report_2025",
    "https://www.aeronautica.difesa.it/en/news/comunicato-stampa-n-54-2022/",
    "https://cdn.ferrari.com/cms/network/media/pdf/CS_Ferrari_F50_Legacy_Tour_2025_gbr.pdf"
+  ],
+  "DETROIT ELECTRIC": [
+   "https://wwwfiles.detroithistorical.org/sites/default/files/pdfs/newsletters/DHS-News_Fall11-Final.pdf",
+   "https://www.thehenryford.org/collections/explore/artifact/209957",
+   "https://www.thehenryford.org/collections/explore/artifact/237667",
+   "https://www.thehenryford.org/collections/explore/artifact/361853"
+  ],
+  "VINFAST": [
+   "https://www.sec.gov/Archives/edgar/data/1913510/000110465926052266/vfs-20251231x20f.htm",
+   "https://vinfastauto.eu/en/story",
+   "https://vinfastauto.eu/fr/offres-et-financement"
   ]
  },
  "ev_src": {
@@ -7573,6 +8010,34 @@
     "https://ferrari.scene7.com/is/content/ferrari/Ferrari_Annual_Report_2025",
     "https://www.ferrari.com/content/dam/ferrari-fcom/news/corporate/2025/10/pdf/CS_TechnologyandInnovationWorkshop_gbr.pdf"
    ]
+  ],
+  "DETROIT ELECTRIC": [
+   [
+    "https://wwwfiles.detroithistorical.org/sites/default/files/pdfs/newsletters/DHS-News_Fall11-Final.pdf"
+   ],
+   [
+    "https://www.thehenryford.org/collections/explore/artifact/209957"
+   ],
+   [
+    "https://www.thehenryford.org/collections/explore/artifact/237667"
+   ]
+  ],
+  "VINFAST": [
+   [
+    "https://vinfastauto.com/vn_vi/vinfast-ban-giao-lo-xe-o-to-dien-vf-e34-dau-tien-cho-khach-hang"
+   ],
+   [
+    "https://www.sec.gov/Archives/edgar/data/1913510/000110465926052266/vfs-20251231x20f.htm"
+   ],
+   [
+    "https://vinfastauto.us/index.php/newsroom/press-release/vinfast-exports-the-first-batch-of-electric-vehicles"
+   ],
+   [
+    "https://vinfastauto.us/newsroom/press-release/vinfast-officially-delivers-first-vf-8-city-edition-vehicles-to-us-customers"
+   ],
+   [
+    "https://vinfastauto.com/vn_en/vinfast-inaugurates-electric-vehicle-assembly-plant-in-tamil-nadu-india"
+   ]
   ]
  },
  "ev_chem": {
@@ -7766,6 +8231,11 @@
   "JAGUAR": [
    null,
    null
+  ],
+  "DETROIT ELECTRIC": [
+   "Pb",
+   null,
+   null
   ]
  },
  "page": {
@@ -7782,10 +8252,15 @@
    "desc": "{b} v Autopedii FutureOfCars.eu: historie značky, elektromobily v její historii, vybrané modely s bateriemi a podíl na evropském trhu elektromobilů.",
    "allH1": "Značky aut a jejich elektromobily",
    "allTitle": "Značky aut a elektromobily | Autopedie FutureOfCars.eu",
-   "allLead": "46 automobilových značek: historie, elektromobily v jejich historii, modely s bateriemi a podíl na evropském trhu.",
+   "allLead": "48 automobilových značek: historie, elektromobily v jejich historii, modely s bateriemi a podíl na evropském trhu.",
    "histH": "Úplná historie",
-   "histMeta": "{n} kapitol · asi {m} min čtení",
-   "histEn": "Úplná historie je zatím jen v angličtině."
+   "histMeta": "{n} {ch} · asi {m} min čtení",
+   "histEn": "Úplná historie je zatím jen v angličtině.",
+   "histCh": [
+    "kapitola",
+    "kapitoly",
+    "kapitol"
+   ]
   },
   "en": {
    "dir": "brands",
@@ -7800,10 +8275,15 @@
    "desc": "{b} in the FutureOfCars.eu Autopedia: brand history, electric cars in its history, selected models with batteries and share of the European EV market.",
    "allH1": "Car brands and their electric cars",
    "allTitle": "Car brands and electric cars | FutureOfCars.eu Autopedia",
-   "allLead": "46 car brands: history, electric cars in their history, models with batteries and share of the European market.",
+   "allLead": "48 car brands: history, electric cars in their history, models with batteries and share of the European market.",
    "histH": "Full history",
-   "histMeta": "{n} chapters · about {m} min read",
-   "histEn": ""
+   "histMeta": "{n} {ch} · about {m} min read",
+   "histEn": "",
+   "histCh": [
+    "chapter",
+    "chapters",
+    "chapters"
+   ]
   },
   "de": {
    "dir": "marken",
@@ -7818,10 +8298,15 @@
    "desc": "{b} in der Autopedia von FutureOfCars.eu: Markengeschichte, Elektroautos in ihrer Geschichte, ausgewählte Modelle mit Batterien und Anteil am europäischen E-Auto-Markt.",
    "allH1": "Automarken und ihre Elektroautos",
    "allTitle": "Automarken und Elektroautos | Autopedia FutureOfCars.eu",
-   "allLead": "46 Automarken: Geschichte, Elektroautos in ihrer Geschichte, Modelle mit Batterien und Anteil am europäischen Markt.",
+   "allLead": "48 Automarken: Geschichte, Elektroautos in ihrer Geschichte, Modelle mit Batterien und Anteil am europäischen Markt.",
    "histH": "Vollständige Geschichte",
-   "histMeta": "{n} Kapitel · etwa {m} Min. Lesezeit",
-   "histEn": "Die vollständige Geschichte gibt es vorerst nur auf Englisch."
+   "histMeta": "{n} {ch} · etwa {m} Min. Lesezeit",
+   "histEn": "Die vollständige Geschichte gibt es vorerst nur auf Englisch.",
+   "histCh": [
+    "Kapitel",
+    "Kapitel",
+    "Kapitel"
+   ]
   },
   "pl": {
    "dir": "marki",
@@ -7836,10 +8321,15 @@
    "desc": "{b} w Autopedii FutureOfCars.eu: historia marki, samochody elektryczne w jej historii, wybrane modele z bateriami i udział w europejskim rynku elektryków.",
    "allH1": "Marki samochodów i ich elektryki",
    "allTitle": "Marki samochodów i elektryki | Autopedia FutureOfCars.eu",
-   "allLead": "46 marek samochodów: historia, elektryki w ich historii, modele z bateriami i udział w rynku europejskim.",
+   "allLead": "48 marek samochodów: historia, elektryki w ich historii, modele z bateriami i udział w rynku europejskim.",
    "histH": "Pełna historia",
-   "histMeta": "{n} rozdziałów · ok. {m} min czytania",
-   "histEn": "Pełna historia jest na razie dostępna tylko po angielsku."
+   "histMeta": "{n} {ch} · ok. {m} min czytania",
+   "histEn": "Pełna historia jest na razie dostępna tylko po angielsku.",
+   "histCh": [
+    "rozdział",
+    "rozdziały",
+    "rozdziałów"
+   ]
   },
   "fr": {
    "dir": "marques",
@@ -7854,10 +8344,15 @@
    "desc": "{b} dans l’Autopédie de FutureOfCars.eu : histoire de la marque, voitures électriques dans son histoire, modèles choisis avec batteries et part du marché européen des VE.",
    "allH1": "Marques automobiles et leurs voitures électriques",
    "allTitle": "Marques automobiles et voitures électriques | Autopédie FutureOfCars.eu",
-   "allLead": "46 marques automobiles : histoire, voitures électriques dans leur histoire, modèles avec batteries et part du marché européen.",
+   "allLead": "48 marques automobiles : histoire, voitures électriques dans leur histoire, modèles avec batteries et part du marché européen.",
    "histH": "Histoire complète",
-   "histMeta": "{n} chapitres · environ {m} min de lecture",
-   "histEn": "L’histoire complète n’existe pour l’instant qu’en anglais."
+   "histMeta": "{n} {ch} · environ {m} min de lecture",
+   "histEn": "L’histoire complète n’existe pour l’instant qu’en anglais.",
+   "histCh": [
+    "chapitre",
+    "chapitres",
+    "chapitres"
+   ]
   },
   "es": {
    "dir": "marcas",
@@ -7872,10 +8367,15 @@
    "desc": "{b} en la Autopedia de FutureOfCars.eu: historia de la marca, eléctricos en su historia, modelos seleccionados con baterías y cuota del mercado europeo de eléctricos.",
    "allH1": "Marcas de coches y sus eléctricos",
    "allTitle": "Marcas de coches y eléctricos | Autopedia FutureOfCars.eu",
-   "allLead": "46 marcas de coches: historia, eléctricos en su historia, modelos con baterías y cuota del mercado europeo.",
+   "allLead": "48 marcas de coches: historia, eléctricos en su historia, modelos con baterías y cuota del mercado europeo.",
    "histH": "Historia completa",
-   "histMeta": "{n} capítulos · unos {m} min de lectura",
-   "histEn": "Por ahora la historia completa solo está en inglés."
+   "histMeta": "{n} {ch} · unos {m} min de lectura",
+   "histEn": "Por ahora la historia completa solo está en inglés.",
+   "histCh": [
+    "capítulo",
+    "capítulos",
+    "capítulos"
+   ]
   },
   "it": {
    "dir": "marchi",
@@ -7890,10 +8390,15 @@
    "desc": "{b} nell’Autopedia di FutureOfCars.eu: storia del marchio, auto elettriche nella sua storia, modelli scelti con batterie e quota del mercato europeo delle elettriche.",
    "allH1": "Marchi auto e le loro elettriche",
    "allTitle": "Marchi auto ed elettriche | Autopedia FutureOfCars.eu",
-   "allLead": "46 marchi auto: storia, elettriche nella loro storia, modelli con batterie e quota del mercato europeo.",
+   "allLead": "48 marchi auto: storia, elettriche nella loro storia, modelli con batterie e quota del mercato europeo.",
    "histH": "Storia completa",
-   "histMeta": "{n} capitoli · circa {m} min di lettura",
-   "histEn": "Per ora la storia completa è disponibile solo in inglese."
+   "histMeta": "{n} {ch} · circa {m} min di lettura",
+   "histEn": "Per ora la storia completa è disponibile solo in inglese.",
+   "histCh": [
+    "capitolo",
+    "capitoli",
+    "capitoli"
+   ]
   }
  }
 }
