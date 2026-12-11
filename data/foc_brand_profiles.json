@@ -1414,6 +1414,27 @@
       "Malosériová výroba modelu Henney Kilowatt skončila v roce 1961."
      ]
     ]
+   },
+   "RENAULT KOREA": {
+    "t": "Korejská automobilka navázala na Samsung Motors, jehož vznik oficiální chronologie Renaultu datuje do roku 1995, a od převzetí Renaultem v roce 2000 působila jako Renault Samsung Motors. Dnes je Renault Korea součástí Renault Group, má provozní sídlo v Pusanu a mezi její akcionáře patří také Geely. Její elektrická historie zahrnuje sériový sedan SM3 Z.E. vyráběný od roku 2013 i korejskou výrobu Renaultu Twizy.",
+    "f": [
+     "SM3 Z.E. byl korejským příbuzným Renaultu Fluence Z.E., nikoli spalovacím SM3 pouze s jiným obchodním označením.",
+     "Firemní muzeum Renaultu zaznamenává výrobu Twizy v Pusanu od roku 2019; jde o elektrickou čtyřkolku s tandemovými sedadly."
+    ],
+    "e": [
+     [
+      2013,
+      "V Pusanu začala výroba bateriového sedanu SM3 Z.E. pod značkou Renault Samsung Motors."
+     ],
+     [
+      2017,
+      "Modernizovaný SM3 Z.E. dostal výrobcem uváděnou baterii 36 kWh a dojezd 213 km podle korejského homologačního cyklu."
+     ],
+     [
+      2019,
+      "V Pusanu začala výroba elektrické čtyřkolky Renault Twizy."
+     ]
+    ]
    }
   },
   "en": {
@@ -2823,6 +2844,27 @@
      [
       1961,
       "Small-volume production of the Henney Kilowatt ended in 1961."
+     ]
+    ]
+   },
+   "RENAULT KOREA": {
+    "t": "The Korean automaker continued Samsung Motors, whose establishment Renault’s official chronology dates to 1995, and operated as Renault Samsung Motors after Renault’s acquisition in 2000. Today Renault Korea is part of Renault Group, has its operating headquarters in Busan and also counts Geely among its shareholders. Its electric history includes the series-produced SM3 Z.E. sedan manufactured from 2013 and Korean production of Renault Twizy.",
+    "f": [
+     "SM3 Z.E. was the Korean relative of Renault Fluence Z.E., rather than a combustion-engine SM3 with only a different commercial designation.",
+     "Renault’s corporate museum records Twizy production in Busan from 2019; it is an electric quadricycle with tandem seating."
+    ],
+    "e": [
+     [
+      2013,
+      "Production of the battery-electric SM3 Z.E. sedan began in Busan under the Renault Samsung Motors brand."
+     ],
+     [
+      2017,
+      "The updated SM3 Z.E. received a manufacturer-stated 36 kWh battery and a 213 km range under the Korean type-approval cycle."
+     ],
+     [
+      2019,
+      "Production of the Renault Twizy electric quadricycle began in Busan."
      ]
     ]
    }
@@ -4236,6 +4278,27 @@
       "Die Kleinserienfertigung des Henney Kilowatt endete 1961."
      ]
     ]
+   },
+   "RENAULT KOREA": {
+    "t": "Der koreanische Automobilhersteller knüpfte an Samsung Motors an, dessen Gründung die offizielle Chronologie von Renault auf das Jahr 1995 datiert, und firmierte nach der Übernahme durch Renault im Jahr 2000 als Renault Samsung Motors. Heute gehört Renault Korea zur Renault Group, hat seinen operativen Hauptsitz in Busan und zählt auch Geely zu seinen Anteilseignern. Zu seiner elektrischen Geschichte gehören die ab 2013 in Serie gefertigte Limousine SM3 Z.E. sowie die koreanische Produktion des Renault Twizy.",
+    "f": [
+     "Der SM3 Z.E. war der koreanische Verwandte des Renault Fluence Z.E. und kein Verbrenner-SM3 mit bloß einer anderen Handelsbezeichnung.",
+     "Das Unternehmensmuseum von Renault verzeichnet die Fertigung des Twizy in Busan ab 2019; dabei handelt es sich um ein elektrisches Vierradfahrzeug mit Tandemsitzen."
+    ],
+    "e": [
+     [
+      2013,
+      "In Busan begann die Produktion der batterieelektrischen Limousine SM3 Z.E. unter der Marke Renault Samsung Motors."
+     ],
+     [
+      2017,
+      "Der überarbeitete SM3 Z.E. erhielt eine vom Hersteller angegebene 36-kWh-Batterie und eine Reichweite von 213 km nach dem koreanischen Typgenehmigungszyklus."
+     ],
+     [
+      2019,
+      "In Busan begann die Produktion des elektrischen Vierradfahrzeugs Renault Twizy."
+     ]
+    ]
    }
   },
   "pl": {
@@ -5645,6 +5708,27 @@
      [
       1961,
       "Małoseryjna produkcja modelu Henney Kilowatt zakończyła się w 1961 roku."
+     ]
+    ]
+   },
+   "RENAULT KOREA": {
+    "t": "Koreański producent samochodów nawiązał do Samsung Motors, którego powstanie oficjalna chronologia Renault datuje na 1995 rok, a po przejęciu przez Renault w 2000 roku działał jako Renault Samsung Motors. Dziś Renault Korea jest częścią Renault Group, ma siedzibę operacyjną w Pusan i zalicza także Geely do grona swoich akcjonariuszy. Jego historia elektryczna obejmuje seryjny sedan SM3 Z.E. produkowany od 2013 roku oraz koreańską produkcję Renault Twizy.",
+    "f": [
+     "SM3 Z.E. był koreańskim odpowiednikiem Renault Fluence Z.E., a nie spalinowym SM3 jedynie z inną nazwą handlową.",
+     "Muzeum korporacyjne Renault odnotowuje produkcję modelu Twizy w Pusan od 2019 roku; jest to elektryczny czterokołowiec z siedzeniami w układzie tandem."
+    ],
+    "e": [
+     [
+      2013,
+      "W Pusan rozpoczęła się produkcja bateryjnego sedana SM3 Z.E. pod marką Renault Samsung Motors."
+     ],
+     [
+      2017,
+      "Zmodernizowany SM3 Z.E. otrzymał deklarowany przez producenta akumulator o pojemności 36 kWh oraz zasięg 213 km według koreańskiego cyklu homologacyjnego."
+     ],
+     [
+      2019,
+      "W Pusan rozpoczęła się produkcja elektrycznego czterokołowca Renault Twizy."
      ]
     ]
    }
@@ -7058,6 +7142,27 @@
       "La production en faible volume de la Henney Kilowatt a pris fin en 1961."
      ]
     ]
+   },
+   "RENAULT KOREA": {
+    "t": "Le constructeur automobile coréen a poursuivi l’activité de Samsung Motors, dont la chronologie officielle de Renault date la création de 1995, et a opéré sous le nom de Renault Samsung Motors après son acquisition par Renault en 2000. Aujourd’hui, Renault Korea fait partie de Renault Group, a son siège opérationnel à Busan et compte également Geely parmi ses actionnaires. Son histoire électrique comprend la berline de série SM3 Z.E. produite à partir de 2013 ainsi que la fabrication coréenne du Renault Twizy.",
+    "f": [
+     "La SM3 Z.E. était la cousine coréenne de la Renault Fluence Z.E., plutôt qu’une SM3 thermique dotée d’une simple appellation commerciale différente.",
+     "Le musée d’entreprise de Renault consigne la production du Twizy à Busan à partir de 2019 ; il s’agit d’un quadricycle électrique à places en tandem."
+    ],
+    "e": [
+     [
+      2013,
+      "La production de la berline électrique à batterie SM3 Z.E. a débuté à Busan sous la marque Renault Samsung Motors."
+     ],
+     [
+      2017,
+      "La SM3 Z.E. modernisée a reçu une batterie de 36 kWh annoncée par le constructeur et une autonomie de 213 km selon le cycle d’homologation coréen."
+     ],
+     [
+      2019,
+      "La production du quadricycle électrique Renault Twizy a débuté à Busan."
+     ]
+    ]
    }
   },
   "es": {
@@ -8469,6 +8574,27 @@
       "La producción de volumen reducido del Henney Kilowatt finalizó en 1961."
      ]
     ]
+   },
+   "RENAULT KOREA": {
+    "t": "El fabricante de automóviles coreano dio continuidad a Samsung Motors, cuya fundación fecha la cronología oficial de Renault en 1995, y operó como Renault Samsung Motors tras la adquisición por parte de Renault en 2000. Hoy Renault Korea forma parte de Renault Group, tiene su sede operativa en Busan y cuenta también con Geely entre sus accionistas. Su historia eléctrica incluye el sedán de producción en serie SM3 Z.E. fabricado desde 2013 y la producción coreana del Renault Twizy.",
+    "f": [
+     "El SM3 Z.E. era el pariente coreano del Renault Fluence Z.E., más que un SM3 con motor de combustión con solo una denominación comercial diferente.",
+     "El museo corporativo de Renault registra la producción del Twizy en Busan desde 2019; se trata de un cuadriciclo eléctrico con asientos en tándem."
+    ],
+    "e": [
+     [
+      2013,
+      "Comenzó en Busan la producción del sedán eléctrico de batería SM3 Z.E. bajo la marca Renault Samsung Motors."
+     ],
+     [
+      2017,
+      "El SM3 Z.E. actualizado recibió una batería de 36 kWh declarada por el fabricante y una autonomía de 213 km según el ciclo de homologación coreano."
+     ],
+     [
+      2019,
+      "Comenzó en Busan la producción del cuadriciclo eléctrico Renault Twizy."
+     ]
+    ]
    }
   },
   "it": {
@@ -9878,6 +10004,27 @@
      [
       1961,
       "La produzione in piccoli numeri della Henney Kilowatt terminò nel 1961."
+     ]
+    ]
+   },
+   "RENAULT KOREA": {
+    "t": "La casa automobilistica coreana proseguì l’attività di Samsung Motors, la cui fondazione la cronologia ufficiale di Renault data al 1995, e operò come Renault Samsung Motors dopo l’acquisizione da parte di Renault nel 2000. Oggi Renault Korea fa parte di Renault Group, ha la propria sede operativa a Busan e annovera anche Geely tra i suoi azionisti. La sua storia elettrica comprende la berlina di serie SM3 Z.E. prodotta dal 2013 e la produzione coreana della Renault Twizy.",
+    "f": [
+     "La SM3 Z.E. era la parente coreana della Renault Fluence Z.E., anziché una SM3 con motore a combustione dotata soltanto di una diversa denominazione commerciale.",
+     "Il museo aziendale di Renault registra la produzione della Twizy a Busan dal 2019; si tratta di un quadriciclo elettrico con sedili in tandem."
+    ],
+    "e": [
+     [
+      2013,
+      "A Busan iniziò la produzione della berlina elettrica a batteria SM3 Z.E. con il marchio Renault Samsung Motors."
+     ],
+     [
+      2017,
+      "La SM3 Z.E. aggiornata ricevette una batteria da 36 kWh dichiarata dal costruttore e un’autonomia di 213 km secondo il ciclo di omologazione coreano."
+     ],
+     [
+      2019,
+      "A Busan iniziò la produzione del quadriciclo elettrico Renault Twizy."
      ]
     ]
    }
@@ -11495,6 +11642,22 @@
      "https://www.lanemotormuseum.org/collection/cars/item/renault-dauphine-henney-1959"
     ]
    }
+  ],
+  "RENAULT KOREA": [
+   {
+    "n": "SM3 Z.E.",
+    "v": "November 2017 update; Korean specification",
+    "mk": "KR",
+    "kw": null,
+    "kwh": 36,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://media.renault.com/renault-samsung-motors-unveils-the-new-sm3-ze-increases-range-by-more-than-50?lang=eng"
+    ]
+   }
   ]
  },
  "src": {
@@ -11851,6 +12014,15 @@
   "HENNEY": [
    "https://www.thehenryford.org/collections/explore/artifact/367236",
    "https://www.lanemotormuseum.org/collection/cars/item/renault-dauphine-henney-1959"
+  ],
+  "RENAULT KOREA": [
+   "https://www.renaultgroup.com/en/group/locations/busan-plant-rkm/",
+   "https://www.renaultgroup.com/en/magazine/our-group-news/renault-in-korea-twenty-five-years-that-have-shaped-our-international-expansion/",
+   "https://media.renaultgroup.com/geely-automobile-holdings-to-acquire-3402-of-the-shares-of-renault-korea-motors/?lang=fra",
+   "https://media.renault.com/renault-samsung-motors-unveils-the-new-sm3-ze-increases-range-by-more-than-50?lang=eng",
+   "https://nl.media.renaultgroup.com/wp-content/uploads/2013/09/PD_Renault_Frankfurt_2013_volledig_persdossier.pdf",
+   "https://theoriginals.renault.com/nl/twizy",
+   "https://www.renaultgroup.com/en/2020-Universal-Registration-Document/29/"
   ]
  },
  "ev_src": {
@@ -12590,6 +12762,19 @@
    [
     "https://www.lanemotormuseum.org/collection/cars/item/renault-dauphine-henney-1959"
    ]
+  ],
+  "RENAULT KOREA": [
+   [
+    "https://www.renaultgroup.com/en/group/locations/busan-plant-rkm/",
+    "https://nl.media.renaultgroup.com/wp-content/uploads/2013/09/PD_Renault_Frankfurt_2013_volledig_persdossier.pdf"
+   ],
+   [
+    "https://media.renault.com/renault-samsung-motors-unveils-the-new-sm3-ze-increases-range-by-more-than-50?lang=eng"
+   ],
+   [
+    "https://theoriginals.renault.com/nl/twizy",
+    "https://www.renaultgroup.com/en/group/locations/busan-plant-rkm/"
+   ]
   ]
  },
  "ev_chem": {
@@ -12904,6 +13089,11 @@
   "HENNEY": [
    null,
    null
+  ],
+  "RENAULT KOREA": [
+   null,
+   null,
+   "Li-ion"
   ]
  },
  "page": {
@@ -12920,7 +13110,7 @@
    "desc": "{b} v Autopedii FutureOfCars.eu: historie značky, elektromobily v její historii, vybrané modely s bateriemi a podíl na evropském trhu elektromobilů.",
    "allH1": "Značky aut a jejich elektromobily",
    "allTitle": "Značky aut a elektromobily | Autopedie FutureOfCars.eu",
-   "allLead": "73 automobilových značek: historie, elektromobily v jejich historii, modely s bateriemi a podíl na evropském trhu.",
+   "allLead": "74 automobilových značek: historie, elektromobily v jejich historii, modely s bateriemi a podíl na evropském trhu.",
    "histH": "Úplná historie",
    "histMeta": "{n} {ch} · asi {m} min čtení",
    "histEn": "Úplná historie je zatím jen v angličtině.",
@@ -12948,7 +13138,7 @@
    "desc": "{b} in the FutureOfCars.eu Autopedia: brand history, electric cars in its history, selected models with batteries and share of the European EV market.",
    "allH1": "Car brands and their electric cars",
    "allTitle": "Car brands and electric cars | FutureOfCars.eu Autopedia",
-   "allLead": "73 car brands: history, electric cars in their history, models with batteries and share of the European market.",
+   "allLead": "74 car brands: history, electric cars in their history, models with batteries and share of the European market.",
    "histH": "Full history",
    "histMeta": "{n} {ch} · about {m} min read",
    "histEn": "",
@@ -12976,7 +13166,7 @@
    "desc": "{b} in der Autopedia von FutureOfCars.eu: Markengeschichte, Elektroautos in ihrer Geschichte, ausgewählte Modelle mit Batterien und Anteil am europäischen E-Auto-Markt.",
    "allH1": "Automarken und ihre Elektroautos",
    "allTitle": "Automarken und Elektroautos | Autopedia FutureOfCars.eu",
-   "allLead": "73 Automarken: Geschichte, Elektroautos in ihrer Geschichte, Modelle mit Batterien und Anteil am europäischen Markt.",
+   "allLead": "74 Automarken: Geschichte, Elektroautos in ihrer Geschichte, Modelle mit Batterien und Anteil am europäischen Markt.",
    "histH": "Vollständige Geschichte",
    "histMeta": "{n} {ch} · etwa {m} Min. Lesezeit",
    "histEn": "Die vollständige Geschichte gibt es vorerst nur auf Englisch.",
@@ -13004,7 +13194,7 @@
    "desc": "{b} w Autopedii FutureOfCars.eu: historia marki, samochody elektryczne w jej historii, wybrane modele z bateriami i udział w europejskim rynku elektryków.",
    "allH1": "Marki samochodów i ich elektryki",
    "allTitle": "Marki samochodów i elektryki | Autopedia FutureOfCars.eu",
-   "allLead": "73 marek samochodów: historia, elektryki w ich historii, modele z bateriami i udział w rynku europejskim.",
+   "allLead": "74 marek samochodów: historia, elektryki w ich historii, modele z bateriami i udział w rynku europejskim.",
    "histH": "Pełna historia",
    "histMeta": "{n} {ch} · ok. {m} min czytania",
    "histEn": "Pełna historia jest na razie dostępna tylko po angielsku.",
@@ -13032,7 +13222,7 @@
    "desc": "{b} dans l’Autopédie de FutureOfCars.eu : histoire de la marque, voitures électriques dans son histoire, modèles choisis avec batteries et part du marché européen des VE.",
    "allH1": "Marques automobiles et leurs voitures électriques",
    "allTitle": "Marques automobiles et voitures électriques | Autopédie FutureOfCars.eu",
-   "allLead": "73 marques automobiles : histoire, voitures électriques dans leur histoire, modèles avec batteries et part du marché européen.",
+   "allLead": "74 marques automobiles : histoire, voitures électriques dans leur histoire, modèles avec batteries et part du marché européen.",
    "histH": "Histoire complète",
    "histMeta": "{n} {ch} · environ {m} min de lecture",
    "histEn": "L’histoire complète n’existe pour l’instant qu’en anglais.",
@@ -13060,7 +13250,7 @@
    "desc": "{b} en la Autopedia de FutureOfCars.eu: historia de la marca, eléctricos en su historia, modelos seleccionados con baterías y cuota del mercado europeo de eléctricos.",
    "allH1": "Marcas de coches y sus eléctricos",
    "allTitle": "Marcas de coches y eléctricos | Autopedia FutureOfCars.eu",
-   "allLead": "73 marcas de coches: historia, eléctricos en su historia, modelos con baterías y cuota del mercado europeo.",
+   "allLead": "74 marcas de coches: historia, eléctricos en su historia, modelos con baterías y cuota del mercado europeo.",
    "histH": "Historia completa",
    "histMeta": "{n} {ch} · unos {m} min de lectura",
    "histEn": "Por ahora la historia completa solo está en inglés.",
@@ -13088,7 +13278,7 @@
    "desc": "{b} nell’Autopedia di FutureOfCars.eu: storia del marchio, auto elettriche nella sua storia, modelli scelti con batterie e quota del mercato europeo delle elettriche.",
    "allH1": "Marchi auto e le loro elettriche",
    "allTitle": "Marchi auto ed elettriche | Autopedia FutureOfCars.eu",
-   "allLead": "73 marchi auto: storia, elettriche nella loro storia, modelli con batterie e quota del mercato europeo.",
+   "allLead": "74 marchi auto: storia, elettriche nella loro storia, modelli con batterie e quota del mercato europeo.",
    "histH": "Storia completa",
    "histMeta": "{n} {ch} · circa {m} min di lettura",
    "histEn": "Per ora la storia completa è disponibile solo in inglese.",
@@ -13345,6 +13535,9 @@
   "HENNEY": {
    "c": "C",
    "y": "1959–1961"
+  },
+  "RENAULT KOREA": {
+   "c": "B"
   }
  }
 }
