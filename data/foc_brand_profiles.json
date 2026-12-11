@@ -897,6 +897,60 @@
       "Dne 4. srpna otevřel montážní závod elektromobilů v indickém Thoothukudi."
      ]
     ]
+   },
+   "TOGG": {
+    "t": "Togg vznikl v Turecku v červnu 2018 jako společný automobilový a technologický projekt. Vlastní jej Anadolu Group, BMC, Turkcell, Zorlu Holding a TOBB a jeho ústředí sídlí v Gebze. Bateriové automobily vyrábí v Gemliku a německý prodej modelů T10X a T10F zahájil v roce 2025.",
+    "f": [
+     "Název Gemlik označuje výrobní lokalitu i jeden z laků automobilů; další barvy rovněž odkazují na turecká místa.",
+     "Togg a Farasis vytvořily společný bateriový podnik Siro, zatímco Trugo provozuje nabíjecí část automobilového ekosystému."
+    ],
+    "e": [
+     [
+      2019,
+      "V prosinci Togg veřejně představil první prototypy svého automobilového projektu."
+     ],
+     [
+      2021,
+      "Togg a Farasis založily společnost Siro zaměřenou na bateriové technologie a energetická úložiště."
+     ],
+     [
+      2023,
+      "Po získání typového schválení začala v březnu a dubnu sériová výrobní etapa modelu T10X pro zákaznický trh."
+     ],
+     [
+      2024,
+      "V lednu byl na veletrhu CES představen design druhého modelu T10F."
+     ],
+     [
+      2025,
+      "V září Togg uvedl T10F na domácí trh a zahájil německý prodej modelů T10X a T10F."
+     ]
+    ]
+   },
+   "THINK": {
+    "t": "Norská značka Think vyšla z projektu PIVCO, který začal v roce 1991. Historická společnost Think Global sídlila ve Fornebu a její výrobní činnost přerušil bankrot v roce 2011. Malý Think City byl bateriový elektromobil nabízený v různých generacích s odlišnými akumulátory.",
+    "f": [
+     "Technická studie z roku 2009 popsala jednotku Mind box, která přes síť GSM odesílala údaje o baterii a umožňovala vzdálenou diagnostiku i aktualizace softwaru.",
+     "Značka používala nikl-kadmiové, sodíkové i lithium-iontové baterie; jedna chemie proto nevystihuje všechny generace Think City."
+    ],
+    "e": [
+     [
+      1999,
+      "Na trh vstoupil Think City, jehož první generace používala nikl-kadmiové baterie Saft."
+     ],
+     [
+      2002,
+      "Think zahájil spolupráci s MES-DEA na sodíkových bateriích, které následně používaly některé vozy City."
+     ],
+     [
+      2009,
+      "Technický ředitel Thinku doložil vývoj lithium-železo-fosfátové baterie ve spolupráci s A123 Systems."
+     ],
+     [
+      2010,
+      "Výroční zpráva dodavatele Ener1 za tento rok popsala lithium-iontový bateriový paket o kapacitě 23,7 kWh pro Think City."
+     ]
+    ]
    }
   },
   "en": {
@@ -1789,6 +1843,60 @@
      [
       2025,
       "On 4 August, it inaugurated its electric vehicle assembly plant in Thoothukudi, India."
+     ]
+    ]
+   },
+   "TOGG": {
+    "t": "Togg was established in Türkiye in June 2018 as a joint automotive and technology project. It is owned by Anadolu Group, BMC, Turkcell, Zorlu Holding and TOBB and has its headquarters in Gebze. It manufactures battery-electric cars in Gemlik and began German sales of the T10X and T10F in 2025.",
+    "f": [
+     "Gemlik designates both the manufacturing location and one of the cars’ paint colours; other colours also refer to places in Türkiye.",
+     "Togg and Farasis created the joint battery company Siro, while Trugo operates the charging part of the automotive ecosystem."
+    ],
+    "e": [
+     [
+      2019,
+      "In December, Togg publicly unveiled the first prototypes of its automotive project."
+     ],
+     [
+      2021,
+      "Togg and Farasis established Siro to focus on battery technologies and energy storage."
+     ],
+     [
+      2023,
+      "Following type approval, the T10X entered its series-production phase for the customer market in March and April."
+     ],
+     [
+      2024,
+      "The design of the second model, the T10F, was presented at CES in January."
+     ],
+     [
+      2025,
+      "In September, Togg introduced the T10F to its domestic market and began German sales of the T10X and T10F."
+     ]
+    ]
+   },
+   "THINK": {
+    "t": "The Norwegian brand Think originated in the PIVCO project, which began in 1991. The historical company Think Global was based in Fornebu, and bankruptcy interrupted its manufacturing activities in 2011. The small Think City was a battery-electric car offered in different generations with different batteries.",
+    "f": [
+     "A technical paper from 2009 described the Mind box unit, which transmitted battery data over the GSM network and enabled remote diagnostics and software updates.",
+     "The brand used nickel-cadmium, sodium and lithium-ion batteries; a single chemistry therefore does not describe every generation of Think City."
+    ],
+    "e": [
+     [
+      1999,
+      "The Think City entered the market, with its first generation using Saft nickel-cadmium batteries."
+     ],
+     [
+      2002,
+      "Think began cooperating with MES-DEA on sodium batteries, subsequently used in some City cars."
+     ],
+     [
+      2009,
+      "Think’s chief technical officer documented the development of a lithium iron phosphate battery in cooperation with A123 Systems."
+     ],
+     [
+      2010,
+      "Supplier Ener1’s annual report for this year described a 23.7 kWh lithium-ion battery pack for the Think City."
      ]
     ]
    }
@@ -2685,6 +2793,60 @@
       "Am 4. August eröffnete es sein Montagewerk für Elektrofahrzeuge im indischen Thoothukudi."
      ]
     ]
+   },
+   "TOGG": {
+    "t": "Togg wurde im Juni 2018 in der Türkei als gemeinsames Automobil- und Technologieprojekt gegründet. Das Unternehmen gehört Anadolu Group, BMC, Turkcell, Zorlu Holding und TOBB und hat seinen Hauptsitz in Gebze. Es stellt batterieelektrische Fahrzeuge in Gemlik her und nahm 2025 den deutschen Verkauf des T10X und T10F auf.",
+    "f": [
+     "Gemlik bezeichnet sowohl den Fertigungsstandort als auch eine der Lackfarben der Fahrzeuge; auch andere Farben verweisen auf Orte in der Türkei.",
+     "Togg und Farasis gründeten das gemeinsame Batterieunternehmen Siro, während Trugo den Ladebereich des automobilen Ökosystems betreibt."
+    ],
+    "e": [
+     [
+      2019,
+      "Im Dezember stellte Togg öffentlich die ersten Prototypen seines Automobilprojekts vor."
+     ],
+     [
+      2021,
+      "Togg und Farasis gründeten Siro mit Schwerpunkt auf Batterietechnologien und Energiespeicherung."
+     ],
+     [
+      2023,
+      "Nach der Typgenehmigung trat der T10X im März und April in seine Serienfertigungsphase für den Kundenmarkt ein."
+     ],
+     [
+      2024,
+      "Das Design des zweiten Modells, des T10F, wurde im Januar auf der CES vorgestellt."
+     ],
+     [
+      2025,
+      "Im September führte Togg den T10F auf seinem Heimatmarkt ein und startete den deutschen Verkauf des T10X und T10F."
+     ]
+    ]
+   },
+   "THINK": {
+    "t": "Die norwegische Marke Think ging aus dem Projekt PIVCO hervor, das 1991 begann. Das historische Unternehmen Think Global hatte seinen Sitz in Fornebu, und ein Konkurs unterbrach 2011 seine Fertigungstätigkeit. Der kleine Think City war ein batterieelektrisches Auto, das in verschiedenen Generationen mit unterschiedlichen Batterien angeboten wurde.",
+    "f": [
+     "Eine technische Studie aus dem Jahr 2009 beschrieb die Einheit Mind box, die Batteriedaten über das GSM-Netz übermittelte und Ferndiagnosen sowie Software-Updates ermöglichte.",
+     "Die Marke verwendete Nickel-Cadmium-, Natrium- und Lithium-Ionen-Batterien; eine einzelne Zellchemie beschreibt daher nicht jede Generation des Think City."
+    ],
+    "e": [
+     [
+      1999,
+      "Der Think City kam auf den Markt, wobei seine erste Generation Nickel-Cadmium-Batterien von Saft verwendete."
+     ],
+     [
+      2002,
+      "Think begann eine Zusammenarbeit mit MES-DEA bei Natriumbatterien, die anschließend in einigen City-Fahrzeugen eingesetzt wurden."
+     ],
+     [
+      2009,
+      "Der technische Direktor von Think dokumentierte die Entwicklung einer Lithium-Eisenphosphat-Batterie in Zusammenarbeit mit A123 Systems."
+     ],
+     [
+      2010,
+      "Der Geschäftsbericht des Zulieferers Ener1 für dieses Jahr beschrieb ein Lithium-Ionen-Batteriepaket mit 23,7 kWh für den Think City."
+     ]
+    ]
    }
   },
   "pl": {
@@ -3577,6 +3739,60 @@
      [
       2025,
       "4 sierpnia otworzył zakład montażu pojazdów elektrycznych w Thoothukudi w Indiach."
+     ]
+    ]
+   },
+   "TOGG": {
+    "t": "Togg został utworzony w Turcji w czerwcu 2018 roku jako wspólny projekt motoryzacyjny i technologiczny. Należy do Anadolu Group, BMC, Turkcell, Zorlu Holding i TOBB, a jego siedziba główna mieści się w Gebze. Produkuje samochody elektryczne zasilane z akumulatorów w Gemliku i rozpoczął sprzedaż modeli T10X oraz T10F w Niemczech w 2025 roku.",
+    "f": [
+     "Nazwa Gemlik oznacza zarówno lokalizację produkcji, jak i jeden z kolorów lakieru samochodów; inne kolory również nawiązują do miejsc w Turcji.",
+     "Togg i Farasis utworzyły wspólną spółkę akumulatorową Siro, natomiast Trugo obsługuje część ekosystemu motoryzacyjnego związaną z ładowaniem."
+    ],
+    "e": [
+     [
+      2019,
+      "W grudniu Togg publicznie zaprezentował pierwsze prototypy swojego projektu motoryzacyjnego."
+     ],
+     [
+      2021,
+      "Togg i Farasis założyły spółkę Siro skoncentrowaną na technologiach akumulatorowych i magazynowaniu energii."
+     ],
+     [
+      2023,
+      "Po uzyskaniu homologacji typu model T10X wszedł w marcu i kwietniu w fazę produkcji seryjnej na rynek konsumencki."
+     ],
+     [
+      2024,
+      "Stylistyka drugiego modelu, T10F, została zaprezentowana na targach CES w styczniu."
+     ],
+     [
+      2025,
+      "We wrześniu Togg wprowadził model T10F na rynek krajowy i rozpoczął sprzedaż modeli T10X oraz T10F w Niemczech."
+     ]
+    ]
+   },
+   "THINK": {
+    "t": "Norweska marka Think wywodzi się z projektu PIVCO, który rozpoczął się w 1991 roku. Historyczna spółka Think Global miała siedzibę w Fornebu, a bankructwo przerwało jej działalność produkcyjną w 2011 roku. Mały Think City był samochodem elektrycznym zasilanym z akumulatorów, oferowanym w różnych generacjach z różnymi akumulatorami.",
+    "f": [
+     "Opracowanie techniczne z 2009 roku opisało moduł Mind box, który przesyłał dane akumulatora przez sieć GSM i umożliwiał zdalną diagnostykę oraz aktualizacje oprogramowania.",
+     "Marka stosowała akumulatory niklowo-kadmowe, sodowe i litowo-jonowe; pojedyncza chemia nie opisuje zatem każdej generacji modelu Think City."
+    ],
+    "e": [
+     [
+      1999,
+      "Model Think City wszedł na rynek, a jego pierwsza generacja wykorzystywała akumulatory niklowo-kadmowe Saft."
+     ],
+     [
+      2002,
+      "Think rozpoczął współpracę z MES-DEA nad akumulatorami sodowymi, stosowanymi następnie w części samochodów City."
+     ],
+     [
+      2009,
+      "Dyrektor techniczny Thinka udokumentował prace nad akumulatorem litowo-żelazowo-fosforanowym we współpracy z A123 Systems."
+     ],
+     [
+      2010,
+      "Raport roczny dostawcy Ener1 za ten rok opisał pakiet akumulatorowy litowo-jonowy o pojemności 23,7 kWh dla modelu Think City."
      ]
     ]
    }
@@ -4473,6 +4689,60 @@
       "Le 4 août, il a inauguré son usine d’assemblage de véhicules électriques à Thoothukudi, en Inde."
      ]
     ]
+   },
+   "TOGG": {
+    "t": "Togg a été fondé en Turquie en juin 2018 en tant que projet automobile et technologique commun. Il est détenu par Anadolu Group, BMC, Turkcell, Zorlu Holding et TOBB et son siège social est situé à Gebze. Il fabrique des voitures électriques à batterie à Gemlik et a lancé les ventes allemandes des T10X et T10F en 2025.",
+    "f": [
+     "Gemlik désigne à la fois le site de fabrication et l’une des teintes de carrosserie des voitures ; d’autres couleurs font également référence à des lieux en Turquie.",
+     "Togg et Farasis ont créé l’entreprise commune de batteries Siro, tandis que Trugo exploite le volet recharge de l’écosystème automobile."
+    ],
+    "e": [
+     [
+      2019,
+      "En décembre, Togg a dévoilé publiquement les premiers prototypes de son projet automobile."
+     ],
+     [
+      2021,
+      "Togg et Farasis ont fondé Siro afin de se concentrer sur les technologies de batteries et le stockage d’énergie."
+     ],
+     [
+      2023,
+      "À la suite de l’homologation de type, le T10X est entré dans sa phase de production en série pour le marché des particuliers en mars et avril."
+     ],
+     [
+      2024,
+      "Le design du second modèle, la T10F, a été présenté au CES en janvier."
+     ],
+     [
+      2025,
+      "En septembre, Togg a introduit la T10F sur son marché domestique et a débuté la commercialisation allemande des T10X et T10F."
+     ]
+    ]
+   },
+   "THINK": {
+    "t": "La marque norvégienne Think est issue du projet PIVCO, qui débuta en 1991. La société historique Think Global était basée à Fornebu, et une faillite interrompit ses activités de fabrication en 2011. La petite Think City était une voiture électrique à batterie proposée en différentes générations avec différentes batteries.",
+    "f": [
+     "Une étude technique de 2009 décrivait l’unité Mind box, qui transmettait des données de batterie via le réseau GSM et permettait le diagnostic à distance ainsi que les mises à jour logicielles.",
+     "La marque a utilisé des batteries nickel-cadmium, au sodium et lithium-ion ; une seule chimie ne décrit donc pas chaque génération de Think City."
+    ],
+    "e": [
+     [
+      1999,
+      "La Think City fit son entrée sur le marché, sa première génération utilisant des batteries nickel-cadmium Saft."
+     ],
+     [
+      2002,
+      "Think entama une coopération avec MES-DEA sur les batteries au sodium, utilisées par la suite dans certaines voitures City."
+     ],
+     [
+      2009,
+      "Le directeur technique de Think documenta le développement d’une batterie lithium-fer-phosphate en coopération avec A123 Systems."
+     ],
+     [
+      2010,
+      "Le rapport annuel du fournisseur Ener1 pour cette année décrivait un pack batterie lithium-ion de 23,7 kWh pour la Think City."
+     ]
+    ]
    }
   },
   "es": {
@@ -5367,6 +5637,60 @@
       "El 4 de agosto inauguró su planta de ensamblaje de vehículos eléctricos en Thoothukudi, India."
      ]
     ]
+   },
+   "TOGG": {
+    "t": "Togg se fundó en Turquía en junio de 2018 como un proyecto conjunto automovilístico y tecnológico. Es propiedad de Anadolu Group, BMC, Turkcell, Zorlu Holding y TOBB y tiene su sede central en Gebze. Fabrica automóviles eléctricos de batería en Gemlik y comenzó las ventas en Alemania del T10X y el T10F en 2025.",
+    "f": [
+     "Gemlik designa tanto la ubicación de fabricación como uno de los colores de pintura de los automóviles; otros colores también hacen referencia a lugares de Turquía.",
+     "Togg y Farasis crearon la empresa conjunta de baterías Siro, mientras que Trugo opera la parte de recarga del ecosistema automovilístico."
+    ],
+    "e": [
+     [
+      2019,
+      "En diciembre, Togg presentó públicamente los primeros prototipos de su proyecto automovilístico."
+     ],
+     [
+      2021,
+      "Togg y Farasis fundaron Siro para centrarse en tecnologías de baterías y almacenamiento energético."
+     ],
+     [
+      2023,
+      "Tras la homologación de tipo, el T10X inició en marzo y abril su fase de producción en serie para el mercado de clientes."
+     ],
+     [
+      2024,
+      "El diseño del segundo modelo, el T10F, se presentó en el CES en enero."
+     ],
+     [
+      2025,
+      "En septiembre, Togg introdujo el T10F en su mercado nacional y comenzó las ventas en Alemania del T10X y el T10F."
+     ]
+    ]
+   },
+   "THINK": {
+    "t": "La marca noruega Think tuvo su origen en el proyecto PIVCO, que comenzó en 1991. La empresa histórica Think Global tenía su sede en Fornebu y la quiebra interrumpió sus actividades de fabricación en 2011. El pequeño Think City fue un automóvil eléctrico de batería ofrecido en diferentes generaciones con distintas baterías.",
+    "f": [
+     "Un estudio técnico de 2009 describió la unidad Mind box, que transmitía datos de la batería a través de la red GSM y permitía diagnósticos remotos y actualizaciones de software.",
+     "La marca utilizó baterías de níquel-cadmio, de sodio y de iones de litio; una sola química no describe, por tanto, todas las generaciones del Think City."
+    ],
+    "e": [
+     [
+      1999,
+      "El Think City salió al mercado, con su primera generación equipada con baterías de níquel-cadmio Saft."
+     ],
+     [
+      2002,
+      "Think inició su cooperación con MES-DEA en baterías de sodio, utilizadas posteriormente en algunos automóviles City."
+     ],
+     [
+      2009,
+      "El director técnico de Think documentó el desarrollo de una batería de fosfato de hierro y litio en cooperación con A123 Systems."
+     ],
+     [
+      2010,
+      "El informe anual del proveedor Ener1 correspondiente a ese año describió un paquete de baterías de iones de litio de 23,7 kWh para el Think City."
+     ]
+    ]
    }
   },
   "it": {
@@ -6259,6 +6583,60 @@
      [
       2025,
       "Il 4 agosto ha inaugurato il proprio stabilimento di assemblaggio di veicoli elettrici a Thoothukudi, in India."
+     ]
+    ]
+   },
+   "TOGG": {
+    "t": "Togg è stata fondata in Turchia nel giugno 2018 come progetto congiunto automobilistico e tecnologico. È partecipata da Anadolu Group, BMC, Turkcell, Zorlu Holding e TOBB e ha la propria sede centrale a Gebze. Produce auto elettriche a batteria a Gemlik e ha avviato le vendite in Germania dei modelli T10X e T10F nel 2025.",
+    "f": [
+     "Gemlik designa sia la sede produttiva sia una delle tinte di carrozzeria delle vetture; anche altri colori fanno riferimento a località della Turchia.",
+     "Togg e Farasis hanno creato la società congiunta per le batterie Siro, mentre Trugo gestisce la componente di ricarica dell’ecosistema automobilistico."
+    ],
+    "e": [
+     [
+      2019,
+      "A dicembre Togg ha presentato pubblicamente i primi prototipi del proprio progetto automobilistico."
+     ],
+     [
+      2021,
+      "Togg e Farasis hanno fondato Siro per concentrarsi sulle tecnologie delle batterie e sull’accumulo di energia."
+     ],
+     [
+      2023,
+      "In seguito all’omologazione, il modello T10X è entrato nella fase di produzione in serie per il mercato clienti tra marzo e aprile."
+     ],
+     [
+      2024,
+      "Il design del secondo modello, la T10F, è stato presentato al CES a gennaio."
+     ],
+     [
+      2025,
+      "A settembre Togg ha introdotto la T10F sul mercato nazionale e ha avviato le vendite in Germania di T10X e T10F."
+     ]
+    ]
+   },
+   "THINK": {
+    "t": "Il marchio norvegese Think ebbe origine dal progetto PIVCO, avviato nel 1991. La società storica Think Global aveva sede a Fornebu e il fallimento interruppe le sue attività produttive nel 2011. La piccola Think City era un’auto elettrica a batteria offerta in diverse generazioni con batterie differenti.",
+    "f": [
+     "Uno studio tecnico del 2009 descrisse l’unità Mind box, che trasmetteva i dati della batteria sulla rete GSM e consentiva diagnostica remota e aggiornamenti software.",
+     "Il marchio utilizzò batterie al nichel-cadmio, al sodio e agli ioni di litio; una singola chimica non descrive quindi ogni generazione di Think City."
+    ],
+    "e": [
+     [
+      1999,
+      "La Think City entrò sul mercato, con la prima generazione dotata di batterie al nichel-cadmio Saft."
+     ],
+     [
+      2002,
+      "Think avviò la cooperazione con MES-DEA sulle batterie al sodio, successivamente impiegate su alcune vetture City."
+     ],
+     [
+      2009,
+      "Il direttore tecnico di Think documentò lo sviluppo di una batteria al litio-ferro-fosfato in collaborazione con A123 Systems."
+     ],
+     [
+      2010,
+      "Il bilancio annuale del fornitore Ener1 per quell’anno descrisse un pacco batteria agli ioni di litio da 23,7 kWh per la Think City."
      ]
     ]
    }
@@ -7340,6 +7718,69 @@
      "https://static-cms-prod.vinfastauto.eu/cms-vinfast-eu/Specs/VF-9-Specs-DE.pdf"
     ]
    }
+  ],
+  "TOGG": [
+   {
+    "n": "T10X",
+    "v": "V2 RWD Long Range; European catalogue, October 2025 edition; model year not stated",
+    "mk": "DE",
+    "kw": 160,
+    "kwh": 88.5,
+    "kb": "g",
+    "tech": "BEV",
+    "r": 523,
+    "dc": 180,
+    "s": [
+     "https://trumore-cdn.togg.cloud/eu_catalog/T10X_eu_catalog_en.pdf"
+    ]
+   },
+   {
+    "n": "T10F",
+    "v": "V2 RWD Long Range, 18-inch wheels; German configurator, model year not stated",
+    "mk": "DE",
+    "kw": 160,
+    "kwh": 88.5,
+    "kb": "",
+    "tech": "BEV",
+    "r": 610,
+    "dc": null,
+    "s": [
+     "https://configurator.togg.eu/t10f",
+     "https://mediacenter.togg.com.tr/tr/t10f"
+    ]
+   }
+  ],
+  "THINK": [
+   {
+    "n": "Think City",
+    "v": "First generation, 1999–2001; Saft NiCd specification",
+    "mk": "NO",
+    "kw": null,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://www.citelec.org/EVS24/files/proceedings/EVS-24-5210425.pdf",
+     "https://www.tekniskmuseum.no/norsk-elbil-historie"
+    ]
+   },
+   {
+    "n": "Think City",
+    "v": "EnerDel lithium-ion pack; supplier report for 2010, model year not stated",
+    "mk": "NO",
+    "kw": null,
+    "kwh": 23.7,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://www.sec.gov/Archives/edgar/data/895642/000114420411014018/v214062_10k.htm",
+     "https://static.nhtsa.gov/nhtsa/downloads/MfrMail/ORG9563.pdf"
+    ]
+   }
   ]
  },
  "src": {
@@ -7591,6 +8032,17 @@
    "https://www.sec.gov/Archives/edgar/data/1913510/000110465926052266/vfs-20251231x20f.htm",
    "https://vinfastauto.eu/en/story",
    "https://vinfastauto.eu/fr/offres-et-financement"
+  ],
+  "TOGG": [
+   "https://www.togg.eu/faq",
+   "https://www.togg.com.tr/en/contact",
+   "https://www.togg.com.tr/en/about"
+  ],
+  "THINK": [
+   "https://www.toi.no/getfile.php/Publikasjoner/T%C3%98I%20rapporter/2013/1281-2013/1281-2013-elektronisk.pdf",
+   "https://www.tekniskmuseum.no/norsk-elbil-historie",
+   "https://www.sec.gov/Archives/edgar/data/895642/000114420412004253/v300429_ex99-1.htm",
+   "https://static.nhtsa.gov/nhtsa/downloads/MfrMail/ORG9563.pdf"
   ]
  },
  "ev_src": {
@@ -8038,6 +8490,41 @@
    [
     "https://vinfastauto.com/vn_en/vinfast-inaugurates-electric-vehicle-assembly-plant-in-tamil-nadu-india"
    ]
+  ],
+  "TOGG": [
+   [
+    "https://www.togg.com.tr/en/about"
+   ],
+   [
+    "https://www.siro.energy/",
+    "https://www.togg.com.tr/about"
+   ],
+   [
+    "https://www.togg.com.tr/en/about"
+   ],
+   [
+    "https://www.togg.com.tr/en/about"
+   ],
+   [
+    "https://www.togg.com.tr/en/about",
+    "https://www.togg.eu/faq",
+    "https://mediacenter.togg.com.tr/de/press-release/togg-euro-ncap-ten-5-y-ld-z-alan-t10x-ve-t10f-ile-avrupa-da-n4etnf"
+   ]
+  ],
+  "THINK": [
+   [
+    "https://www.toi.no/getfile.php/Publikasjoner/T%C3%98I%20rapporter/2013/1281-2013/1281-2013-elektronisk.pdf",
+    "https://www.citelec.org/EVS24/files/proceedings/EVS-24-5210425.pdf"
+   ],
+   [
+    "https://www.citelec.org/EVS24/files/proceedings/EVS-24-5210425.pdf"
+   ],
+   [
+    "https://www.citelec.org/EVS24/files/proceedings/EVS-24-5210425.pdf"
+   ],
+   [
+    "https://www.sec.gov/Archives/edgar/data/895642/000114420411014018/v214062_10k.htm"
+   ]
   ]
  },
  "ev_chem": {
@@ -8236,6 +8723,12 @@
    "Pb",
    null,
    null
+  ],
+  "THINK": [
+   "NiCd",
+   "Na",
+   "LFP",
+   "Li-ion"
   ]
  },
  "page": {
@@ -8252,7 +8745,7 @@
    "desc": "{b} v Autopedii FutureOfCars.eu: historie značky, elektromobily v její historii, vybrané modely s bateriemi a podíl na evropském trhu elektromobilů.",
    "allH1": "Značky aut a jejich elektromobily",
    "allTitle": "Značky aut a elektromobily | Autopedie FutureOfCars.eu",
-   "allLead": "48 automobilových značek: historie, elektromobily v jejich historii, modely s bateriemi a podíl na evropském trhu.",
+   "allLead": "50 automobilových značek: historie, elektromobily v jejich historii, modely s bateriemi a podíl na evropském trhu.",
    "histH": "Úplná historie",
    "histMeta": "{n} {ch} · asi {m} min čtení",
    "histEn": "Úplná historie je zatím jen v angličtině.",
@@ -8275,7 +8768,7 @@
    "desc": "{b} in the FutureOfCars.eu Autopedia: brand history, electric cars in its history, selected models with batteries and share of the European EV market.",
    "allH1": "Car brands and their electric cars",
    "allTitle": "Car brands and electric cars | FutureOfCars.eu Autopedia",
-   "allLead": "48 car brands: history, electric cars in their history, models with batteries and share of the European market.",
+   "allLead": "50 car brands: history, electric cars in their history, models with batteries and share of the European market.",
    "histH": "Full history",
    "histMeta": "{n} {ch} · about {m} min read",
    "histEn": "",
@@ -8298,7 +8791,7 @@
    "desc": "{b} in der Autopedia von FutureOfCars.eu: Markengeschichte, Elektroautos in ihrer Geschichte, ausgewählte Modelle mit Batterien und Anteil am europäischen E-Auto-Markt.",
    "allH1": "Automarken und ihre Elektroautos",
    "allTitle": "Automarken und Elektroautos | Autopedia FutureOfCars.eu",
-   "allLead": "48 Automarken: Geschichte, Elektroautos in ihrer Geschichte, Modelle mit Batterien und Anteil am europäischen Markt.",
+   "allLead": "50 Automarken: Geschichte, Elektroautos in ihrer Geschichte, Modelle mit Batterien und Anteil am europäischen Markt.",
    "histH": "Vollständige Geschichte",
    "histMeta": "{n} {ch} · etwa {m} Min. Lesezeit",
    "histEn": "Die vollständige Geschichte gibt es vorerst nur auf Englisch.",
@@ -8321,7 +8814,7 @@
    "desc": "{b} w Autopedii FutureOfCars.eu: historia marki, samochody elektryczne w jej historii, wybrane modele z bateriami i udział w europejskim rynku elektryków.",
    "allH1": "Marki samochodów i ich elektryki",
    "allTitle": "Marki samochodów i elektryki | Autopedia FutureOfCars.eu",
-   "allLead": "48 marek samochodów: historia, elektryki w ich historii, modele z bateriami i udział w rynku europejskim.",
+   "allLead": "50 marek samochodów: historia, elektryki w ich historii, modele z bateriami i udział w rynku europejskim.",
    "histH": "Pełna historia",
    "histMeta": "{n} {ch} · ok. {m} min czytania",
    "histEn": "Pełna historia jest na razie dostępna tylko po angielsku.",
@@ -8344,7 +8837,7 @@
    "desc": "{b} dans l’Autopédie de FutureOfCars.eu : histoire de la marque, voitures électriques dans son histoire, modèles choisis avec batteries et part du marché européen des VE.",
    "allH1": "Marques automobiles et leurs voitures électriques",
    "allTitle": "Marques automobiles et voitures électriques | Autopédie FutureOfCars.eu",
-   "allLead": "48 marques automobiles : histoire, voitures électriques dans leur histoire, modèles avec batteries et part du marché européen.",
+   "allLead": "50 marques automobiles : histoire, voitures électriques dans leur histoire, modèles avec batteries et part du marché européen.",
    "histH": "Histoire complète",
    "histMeta": "{n} {ch} · environ {m} min de lecture",
    "histEn": "L’histoire complète n’existe pour l’instant qu’en anglais.",
@@ -8367,7 +8860,7 @@
    "desc": "{b} en la Autopedia de FutureOfCars.eu: historia de la marca, eléctricos en su historia, modelos seleccionados con baterías y cuota del mercado europeo de eléctricos.",
    "allH1": "Marcas de coches y sus eléctricos",
    "allTitle": "Marcas de coches y eléctricos | Autopedia FutureOfCars.eu",
-   "allLead": "48 marcas de coches: historia, eléctricos en su historia, modelos con baterías y cuota del mercado europeo.",
+   "allLead": "50 marcas de coches: historia, eléctricos en su historia, modelos con baterías y cuota del mercado europeo.",
    "histH": "Historia completa",
    "histMeta": "{n} {ch} · unos {m} min de lectura",
    "histEn": "Por ahora la historia completa solo está en inglés.",
@@ -8390,7 +8883,7 @@
    "desc": "{b} nell’Autopedia di FutureOfCars.eu: storia del marchio, auto elettriche nella sua storia, modelli scelti con batterie e quota del mercato europeo delle elettriche.",
    "allH1": "Marchi auto e le loro elettriche",
    "allTitle": "Marchi auto ed elettriche | Autopedia FutureOfCars.eu",
-   "allLead": "48 marchi auto: storia, elettriche nella loro storia, modelli con batterie e quota del mercato europeo.",
+   "allLead": "50 marchi auto: storia, elettriche nella loro storia, modelli con batterie e quota del mercato europeo.",
    "histH": "Storia completa",
    "histMeta": "{n} {ch} · circa {m} min di lettura",
    "histEn": "Per ora la storia completa è disponibile solo in inglese.",
