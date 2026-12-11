@@ -814,6 +814,39 @@
       "Citigoᵉ iV — premiéra BEV."
      ]
     ]
+   },
+   "FERRARI": {
+    "t": "Ferrari navazuje na závodní tým Enza Ferrariho z roku 1929; první vůz vlastní značky vznikl roku 1947. Sídlí v Maranellu a patří samostatné veřejně obchodované Ferrari N.V., jejímiž významnými akcionáři jsou Exor a Trust Piero Ferrari. Elektrifikaci rozvíjí od KERS přes hybridy a PHEV až k čistě elektrické Luce.",
+    "f": [
+     "Černý vzpínající se kůň navazuje na emblém letce Francesca Baraccy; žluté pozadí odkazuje na Modenu.",
+     "U F50 tvořil dvanáctiválcový motor nosnou součást konstrukce navazující na karbonový monokok."
+    ],
+    "e": [
+     [
+      2009,
+      "Ferrari zavádí ve formuli 1 rekuperaci energie KERS; nejde o BEV ani plug-in hybrid."
+     ],
+     [
+      2010,
+      "Prototyp 599 HY-KERS představuje experimentální hybridní pohon na silničním základě."
+     ],
+     [
+      2013,
+      "LaFerrari přináší hybridní systém HY-KERS do silničního Ferrari; nenabíjí se externě."
+     ],
+     [
+      2019,
+      "SF90 Stradale je prvním sériovým PHEV Ferrari; výrobce uvádí baterii 7,9 kWh."
+     ],
+     [
+      2021,
+      "296 GTB zavádí zadní pohon s hybridním šestiválcem; 610 kW systémově a baterie 7,45 kWh."
+     ],
+     [
+      2026,
+      "Ferrari oznamuje jméno a interiér prvního BEV Luce; technická architektura byla zveřejněna roku 2025."
+     ]
+    ]
    }
   },
   "en": {
@@ -1623,6 +1656,39 @@
      [
       2019,
       "Citigoᵉ iV — BEV unveiling."
+     ]
+    ]
+   },
+   "FERRARI": {
+    "t": "Ferrari traces its roots to Enzo Ferrari’s racing team of 1929, with its first own-brand car appearing in 1947. Based in Maranello, it belongs to independent publicly traded Ferrari N.V., whose significant shareholders include Exor and Trust Piero Ferrari. Its electrification history extends from KERS through hybrids and PHEVs to the battery-electric Luce.",
+    "f": [
+     "The black prancing horse derives from aviator Francesco Baracca’s emblem; the yellow background refers to Modena.",
+     "The F50’s twelve-cylinder engine served as a stressed structural member attached to its carbon-fibre monocoque."
+    ],
+    "e": [
+     [
+      2009,
+      "Ferrari introduces KERS energy recovery in Formula 1; this is neither a BEV nor a plug-in hybrid."
+     ],
+     [
+      2010,
+      "The 599 HY-KERS prototype demonstrates an experimental hybrid powertrain on a road-car basis."
+     ],
+     [
+      2013,
+      "LaFerrari brings HY-KERS hybrid technology to a Ferrari road car without external charging."
+     ],
+     [
+      2019,
+      "The SF90 Stradale is Ferrari’s first series-production PHEV; published battery capacity is 7.9 kWh."
+     ],
+     [
+      2021,
+      "The 296 GTB introduces a rear-drive six-cylinder hybrid: 610 kW system output and a 7.45 kWh battery."
+     ],
+     [
+      2026,
+      "Ferrari announces the Luce name and interior for its first BEV, following the 2025 architecture disclosure."
      ]
     ]
    }
@@ -2436,6 +2502,39 @@
       "Citigoᵉ iV — BEV-Premiere."
      ]
     ]
+   },
+   "FERRARI": {
+    "t": "Ferrari geht auf Enzo Ferraris Rennteam von 1929 zurück; das erste Auto der eigenen Marke entstand 1947. Das Unternehmen mit Sitz in Maranello gehört zur unabhängigen, börsennotierten Ferrari N.V., deren bedeutende Aktionäre Exor und der Trust Piero Ferrari sind. Seine Elektrifizierung reicht von KERS über Hybride und Plug-in-Hybride bis zum batterieelektrischen Luce.",
+    "f": [
+     "Das schwarze springende Pferd stammt aus dem Emblem des Fliegers Francesco Baracca; der gelbe Hintergrund verweist auf Modena.",
+     "Der Zwölfzylinder des F50 war ein tragendes Bauteil, direkt am Kohlefaser-Monocoque befestigt."
+    ],
+    "e": [
+     [
+      2009,
+      "Ferrari führt in der Formel 1 die Energierückgewinnung KERS ein; das ist weder ein BEV noch ein Plug-in-Hybrid."
+     ],
+     [
+      2010,
+      "Der Prototyp 599 HY-KERS zeigt einen experimentellen Hybridantrieb auf Basis eines Straßenautos."
+     ],
+     [
+      2013,
+      "LaFerrari bringt die HY-KERS-Hybridtechnik in ein Ferrari-Straßenauto, ohne externe Ladung."
+     ],
+     [
+      2019,
+      "Der SF90 Stradale ist Ferraris erster Serien-Plug-in-Hybrid; angegebene Batteriekapazität 7,9 kWh."
+     ],
+     [
+      2021,
+      "Der 296 GTB führt einen hinterradgetriebenen Sechszylinder-Hybrid ein: 610 kW Systemleistung und 7,45-kWh-Batterie."
+     ],
+     [
+      2026,
+      "Ferrari gibt Namen und Innenraum seines ersten BEV Luce bekannt, nachdem die Architektur 2025 vorgestellt worden war."
+     ]
+    ]
    }
   },
   "pl": {
@@ -3245,6 +3344,39 @@
      [
       2019,
       "Citigoᵉ iV — premiera BEV."
+     ]
+    ]
+   },
+   "FERRARI": {
+    "t": "Ferrari wywodzi się z zespołu wyścigowego Enza Ferrariego z 1929 roku; pierwszy samochód własnej marki powstał w 1947 roku. Firma z siedzibą w Maranello należy do niezależnej, notowanej na giełdzie Ferrari N.V., której znaczącymi akcjonariuszami są Exor i Trust Piero Ferrari. Jej elektryfikacja prowadzi od KERS przez hybrydy i hybrydy plug-in do w pełni elektrycznego Luce.",
+    "f": [
+     "Czarny stający dęba koń pochodzi z emblematu lotnika Francesca Baracki; żółte tło nawiązuje do Modeny.",
+     "Dwunastocylindrowy silnik F50 był elementem nośnym przymocowanym do monokoku z włókna węglowego."
+    ],
+    "e": [
+     [
+      2009,
+      "Ferrari wprowadza w Formule 1 odzysk energii KERS; nie jest to ani BEV, ani hybryda plug-in."
+     ],
+     [
+      2010,
+      "Prototyp 599 HY-KERS prezentuje eksperymentalny napęd hybrydowy na bazie auta drogowego."
+     ],
+     [
+      2013,
+      "LaFerrari wprowadza technikę hybrydową HY-KERS do drogowego Ferrari, bez ładowania z zewnątrz."
+     ],
+     [
+      2019,
+      "SF90 Stradale to pierwsza seryjna hybryda plug-in Ferrari; podana pojemność baterii 7,9 kWh."
+     ],
+     [
+      2021,
+      "296 GTB wprowadza tylnonapędową sześciocylindrową hybrydę: 610 kW mocy systemowej i bateria 7,45 kWh."
+     ],
+     [
+      2026,
+      "Ferrari ogłasza nazwę i wnętrze pierwszego BEV Luce, po prezentacji architektury w 2025 roku."
      ]
     ]
    }
@@ -4058,6 +4190,39 @@
       "Citigoᵉ iV — présentation d’un BEV."
      ]
     ]
+   },
+   "FERRARI": {
+    "t": "Ferrari trouve ses origines dans l’écurie de course fondée par Enzo Ferrari en 1929 ; la première voiture de la marque date de 1947. Basée à Maranello, elle appartient à Ferrari N.V., société indépendante cotée en bourse, dont Exor et le Trust Piero Ferrari sont des actionnaires importants. Son électrification va du KERS aux hybrides et hybrides rechargeables, jusqu’à la Luce 100 % électrique.",
+    "f": [
+     "Le cheval cabré noir provient de l’emblème de l’aviateur Francesco Baracca ; le fond jaune évoque Modène.",
+     "Le moteur douze cylindres de la F50 était un élément porteur fixé directement à la monocoque en fibre de carbone."
+    ],
+    "e": [
+     [
+      2009,
+      "Ferrari introduit la récupération d’énergie KERS en Formule 1 ; ce n’est ni une BEV ni un hybride rechargeable."
+     ],
+     [
+      2010,
+      "Le prototype 599 HY-KERS présente une motorisation hybride expérimentale sur base de voiture de route."
+     ],
+     [
+      2013,
+      "La LaFerrari apporte la technologie hybride HY-KERS à une Ferrari de route, sans recharge externe."
+     ],
+     [
+      2019,
+      "La SF90 Stradale est le premier hybride rechargeable de série de Ferrari ; capacité de batterie annoncée 7,9 kWh."
+     ],
+     [
+      2021,
+      "La 296 GTB inaugure un hybride six cylindres à propulsion : 610 kW de puissance cumulée et batterie de 7,45 kWh."
+     ],
+     [
+      2026,
+      "Ferrari dévoile le nom et l’habitacle de sa première BEV, la Luce, après la présentation de l’architecture en 2025."
+     ]
+    ]
    }
   },
   "es": {
@@ -4869,6 +5034,39 @@
       "Citigoᵉ iV — presentación de un BEV."
      ]
     ]
+   },
+   "FERRARI": {
+    "t": "Ferrari tiene su origen en el equipo de carreras de Enzo Ferrari de 1929; el primer coche de la marca llegó en 1947. Con sede en Maranello, pertenece a Ferrari N.V., empresa independiente que cotiza en bolsa y cuyos accionistas relevantes son Exor y el Trust Piero Ferrari. Su electrificación va del KERS a los híbridos y los híbridos enchufables, hasta el Luce totalmente eléctrico.",
+    "f": [
+     "El caballo negro encabritado procede del emblema del aviador Francesco Baracca; el fondo amarillo alude a Módena.",
+     "El motor de doce cilindros del F50 era un elemento estructural unido directamente al monocasco de fibra de carbono."
+    ],
+    "e": [
+     [
+      2009,
+      "Ferrari introduce la recuperación de energía KERS en la Fórmula 1; no es un BEV ni un híbrido enchufable."
+     ],
+     [
+      2010,
+      "El prototipo 599 HY-KERS muestra un sistema híbrido experimental sobre la base de un coche de calle."
+     ],
+     [
+      2013,
+      "El LaFerrari lleva la tecnología híbrida HY-KERS a un Ferrari de calle, sin carga externa."
+     ],
+     [
+      2019,
+      "El SF90 Stradale es el primer híbrido enchufable de serie de Ferrari; capacidad de batería declarada de 7,9 kWh."
+     ],
+     [
+      2021,
+      "El 296 GTB estrena un híbrido de seis cilindros con propulsión trasera: 610 kW de potencia combinada y batería de 7,45 kWh."
+     ],
+     [
+      2026,
+      "Ferrari anuncia el nombre y el interior de su primer BEV, el Luce, tras presentar la arquitectura en 2025."
+     ]
+    ]
    }
   },
   "it": {
@@ -5678,6 +5876,39 @@
      [
       2019,
       "Citigoᵉ iV — presentazione di un BEV."
+     ]
+    ]
+   },
+   "FERRARI": {
+    "t": "Ferrari nasce dalla scuderia da corsa fondata da Enzo Ferrari nel 1929; la prima vettura del marchio risale al 1947. Con sede a Maranello, appartiene alla Ferrari N.V., società indipendente quotata in borsa, di cui Exor e il Trust Piero Ferrari sono azionisti rilevanti. La sua elettrificazione va dal KERS agli ibridi e agli ibridi plug-in, fino alla Luce completamente elettrica.",
+    "f": [
+     "Il cavallino rampante nero deriva dall’emblema dell’aviatore Francesco Baracca; lo sfondo giallo richiama Modena.",
+     "Il motore dodici cilindri della F50 era un elemento portante fissato direttamente alla scocca in fibra di carbonio."
+    ],
+    "e": [
+     [
+      2009,
+      "Ferrari introduce in Formula 1 il recupero di energia KERS; non si tratta né di un BEV né di un ibrido plug-in."
+     ],
+     [
+      2010,
+      "Il prototipo 599 HY-KERS presenta una trazione ibrida sperimentale su base stradale."
+     ],
+     [
+      2013,
+      "LaFerrari porta la tecnologia ibrida HY-KERS su una Ferrari stradale, senza ricarica esterna."
+     ],
+     [
+      2019,
+      "La SF90 Stradale è il primo ibrido plug-in di serie Ferrari; capacità della batteria dichiarata 7,9 kWh."
+     ],
+     [
+      2021,
+      "La 296 GTB introduce un ibrido sei cilindri a trazione posteriore: 610 kW di potenza complessiva e batteria da 7,45 kWh."
+     ],
+     [
+      2026,
+      "Ferrari annuncia il nome e gli interni del suo primo BEV, la Luce, dopo la presentazione dell’architettura nel 2025."
      ]
     ]
    }
@@ -6582,6 +6813,107 @@
      "https://www.skoda-media.de/model_motor/genpdf/27676"
     ]
    }
+  ],
+  "FERRARI": [
+   {
+    "n": "SF90 Stradale",
+    "v": "base version; 2019 technical data",
+    "mk": "IT",
+    "kw": null,
+    "kwh": 7.9,
+    "kb": "",
+    "tech": "PHEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://cdn.ferrari.com/cms/network/media/pdf/pr_ferrari_sf90_stradale_gbr.pdf"
+    ]
+   },
+   {
+    "n": "296 GTB",
+    "v": "base version; Qualify mode output",
+    "mk": "IT",
+    "kw": 610,
+    "kwh": 7.45,
+    "kb": "",
+    "tech": "PHEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://cdn.ferrari.com/cms/network/media/pdf/CS_296_GTB_final_gbr.pdf"
+    ]
+   },
+   {
+    "n": "296 GTS",
+    "v": "base version; Qualify mode output",
+    "mk": "IT",
+    "kw": 610,
+    "kwh": 7.45,
+    "kb": "",
+    "tech": "PHEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://cdn.ferrari.com/cms/network/media/pdf/CS_296_GTS_final_gbr.pdf"
+    ]
+   },
+   {
+    "n": "296 Speciale",
+    "v": "coupé; 2025 technical data",
+    "mk": "IT",
+    "kw": 648,
+    "kwh": 7.45,
+    "kb": "",
+    "tech": "PHEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://www.ferrari.com/content/dam/ferrari-fcom/old/pdf/CS_296_Speciale_gbr.pdf"
+    ]
+   },
+   {
+    "n": "296 Speciale A",
+    "v": "open version; 2025 technical data",
+    "mk": "IT",
+    "kw": 648,
+    "kwh": 7.45,
+    "kb": "",
+    "tech": "PHEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://www.ferrari.com/content/dam/ferrari-fcom/old/pdf/CS_296_Speciale_A_gbr.pdf"
+    ]
+   },
+   {
+    "n": "849 Testarossa",
+    "v": "coupé; 2025 technical data",
+    "mk": "IT",
+    "kw": null,
+    "kwh": 7.45,
+    "kb": "",
+    "tech": "PHEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://www.ferrari.com/content/dam/ferrari-fcom/news/corporate/2025/09/pdf/CS_849_Testarossa_gbr.pdf"
+    ]
+   },
+   {
+    "n": "Luce",
+    "v": "Elettrica architecture disclosed 10/2025; name confirmed 02/2026",
+    "mk": "IT",
+    "kw": null,
+    "kwh": 122,
+    "kb": "g",
+    "tech": "BEV",
+    "r": null,
+    "dc": 350,
+    "s": [
+     "https://www.ferrari.com/content/dam/ferrari-fcom/news/corporate/2025/10/pdf/CS_TechnologyandInnovationWorkshop_gbr.pdf",
+     "https://ferrari.scene7.com/is/content/ferrari/Ferrari_Annual_Report_2025"
+    ]
+   }
   ]
  },
  "src": {
@@ -6816,6 +7148,12 @@
    "https://www.skoda-auto.com/world/milestones",
    "https://www.skoda.co.uk/discover/history",
    "https://cdn.skoda-storyboard.com/2019/11/Press_Kit_SKODA_CITIGOe_iV_SKODA_SUPERB_iV.pdf"
+  ],
+  "FERRARI": [
+   "https://cdn.ferrari.com/cms/network/media/pdf/2015-Annual-Report.pdf",
+   "https://ferrari.scene7.com/is/content/ferrari/Ferrari_Annual_Report_2025",
+   "https://www.aeronautica.difesa.it/en/news/comunicato-stampa-n-54-2022/",
+   "https://cdn.ferrari.com/cms/network/media/pdf/CS_Ferrari_F50_Legacy_Tour_2025_gbr.pdf"
   ]
  },
  "ev_src": {
@@ -7214,6 +7552,27 @@
    [
     "https://www.skoda-auto.com/world/milestones"
    ]
+  ],
+  "FERRARI": [
+   [
+    "https://cdn.ferrari.com/cms/network/media/pdf/Ferrari%20NV%20Annual%20Report%202023%20%28AFM%20Filing%29.pdf"
+   ],
+   [
+    "https://www.ferrari.com/content/dam/ferrari-fcom/news/corporate/2025/10/pdf/CS_TechnologyandInnovationWorkshop_gbr.pdf"
+   ],
+   [
+    "https://cdn.ferrari.com/cms/network/media/pdf/16_f-1_prospectus.pdf"
+   ],
+   [
+    "https://cdn.ferrari.com/cms/network/media/pdf/pr_ferrari_sf90_stradale_gbr.pdf"
+   ],
+   [
+    "https://cdn.ferrari.com/cms/network/media/pdf/CS_296_GTB_final_gbr.pdf"
+   ],
+   [
+    "https://ferrari.scene7.com/is/content/ferrari/Ferrari_Annual_Report_2025",
+    "https://www.ferrari.com/content/dam/ferrari-fcom/news/corporate/2025/10/pdf/CS_TechnologyandInnovationWorkshop_gbr.pdf"
+   ]
   ]
  },
  "ev_chem": {
@@ -7423,7 +7782,10 @@
    "desc": "{b} v Autopedii FutureOfCars.eu: historie značky, elektromobily v její historii, vybrané modely s bateriemi a podíl na evropském trhu elektromobilů.",
    "allH1": "Značky aut a jejich elektromobily",
    "allTitle": "Značky aut a elektromobily | Autopedie FutureOfCars.eu",
-   "allLead": "45 automobilových značek: historie, elektromobily v jejich historii, modely s bateriemi a podíl na evropském trhu."
+   "allLead": "46 automobilových značek: historie, elektromobily v jejich historii, modely s bateriemi a podíl na evropském trhu.",
+   "histH": "Úplná historie",
+   "histMeta": "{n} kapitol · asi {m} min čtení",
+   "histEn": "Úplná historie je zatím jen v angličtině."
   },
   "en": {
    "dir": "brands",
@@ -7438,7 +7800,10 @@
    "desc": "{b} in the FutureOfCars.eu Autopedia: brand history, electric cars in its history, selected models with batteries and share of the European EV market.",
    "allH1": "Car brands and their electric cars",
    "allTitle": "Car brands and electric cars | FutureOfCars.eu Autopedia",
-   "allLead": "45 car brands: history, electric cars in their history, models with batteries and share of the European market."
+   "allLead": "46 car brands: history, electric cars in their history, models with batteries and share of the European market.",
+   "histH": "Full history",
+   "histMeta": "{n} chapters · about {m} min read",
+   "histEn": ""
   },
   "de": {
    "dir": "marken",
@@ -7453,7 +7818,10 @@
    "desc": "{b} in der Autopedia von FutureOfCars.eu: Markengeschichte, Elektroautos in ihrer Geschichte, ausgewählte Modelle mit Batterien und Anteil am europäischen E-Auto-Markt.",
    "allH1": "Automarken und ihre Elektroautos",
    "allTitle": "Automarken und Elektroautos | Autopedia FutureOfCars.eu",
-   "allLead": "45 Automarken: Geschichte, Elektroautos in ihrer Geschichte, Modelle mit Batterien und Anteil am europäischen Markt."
+   "allLead": "46 Automarken: Geschichte, Elektroautos in ihrer Geschichte, Modelle mit Batterien und Anteil am europäischen Markt.",
+   "histH": "Vollständige Geschichte",
+   "histMeta": "{n} Kapitel · etwa {m} Min. Lesezeit",
+   "histEn": "Die vollständige Geschichte gibt es vorerst nur auf Englisch."
   },
   "pl": {
    "dir": "marki",
@@ -7468,7 +7836,10 @@
    "desc": "{b} w Autopedii FutureOfCars.eu: historia marki, samochody elektryczne w jej historii, wybrane modele z bateriami i udział w europejskim rynku elektryków.",
    "allH1": "Marki samochodów i ich elektryki",
    "allTitle": "Marki samochodów i elektryki | Autopedia FutureOfCars.eu",
-   "allLead": "45 marek samochodów: historia, elektryki w ich historii, modele z bateriami i udział w rynku europejskim."
+   "allLead": "46 marek samochodów: historia, elektryki w ich historii, modele z bateriami i udział w rynku europejskim.",
+   "histH": "Pełna historia",
+   "histMeta": "{n} rozdziałów · ok. {m} min czytania",
+   "histEn": "Pełna historia jest na razie dostępna tylko po angielsku."
   },
   "fr": {
    "dir": "marques",
@@ -7483,7 +7854,10 @@
    "desc": "{b} dans l’Autopédie de FutureOfCars.eu : histoire de la marque, voitures électriques dans son histoire, modèles choisis avec batteries et part du marché européen des VE.",
    "allH1": "Marques automobiles et leurs voitures électriques",
    "allTitle": "Marques automobiles et voitures électriques | Autopédie FutureOfCars.eu",
-   "allLead": "45 marques automobiles : histoire, voitures électriques dans leur histoire, modèles avec batteries et part du marché européen."
+   "allLead": "46 marques automobiles : histoire, voitures électriques dans leur histoire, modèles avec batteries et part du marché européen.",
+   "histH": "Histoire complète",
+   "histMeta": "{n} chapitres · environ {m} min de lecture",
+   "histEn": "L’histoire complète n’existe pour l’instant qu’en anglais."
   },
   "es": {
    "dir": "marcas",
@@ -7498,7 +7872,10 @@
    "desc": "{b} en la Autopedia de FutureOfCars.eu: historia de la marca, eléctricos en su historia, modelos seleccionados con baterías y cuota del mercado europeo de eléctricos.",
    "allH1": "Marcas de coches y sus eléctricos",
    "allTitle": "Marcas de coches y eléctricos | Autopedia FutureOfCars.eu",
-   "allLead": "45 marcas de coches: historia, eléctricos en su historia, modelos con baterías y cuota del mercado europeo."
+   "allLead": "46 marcas de coches: historia, eléctricos en su historia, modelos con baterías y cuota del mercado europeo.",
+   "histH": "Historia completa",
+   "histMeta": "{n} capítulos · unos {m} min de lectura",
+   "histEn": "Por ahora la historia completa solo está en inglés."
   },
   "it": {
    "dir": "marchi",
@@ -7513,7 +7890,10 @@
    "desc": "{b} nell’Autopedia di FutureOfCars.eu: storia del marchio, auto elettriche nella sua storia, modelli scelti con batterie e quota del mercato europeo delle elettriche.",
    "allH1": "Marchi auto e le loro elettriche",
    "allTitle": "Marchi auto ed elettriche | Autopedia FutureOfCars.eu",
-   "allLead": "45 marchi auto: storia, elettriche nella loro storia, modelli con batterie e quota del mercato europeo."
+   "allLead": "46 marchi auto: storia, elettriche nella loro storia, modelli con batterie e quota del mercato europeo.",
+   "histH": "Storia completa",
+   "histMeta": "{n} capitoli · circa {m} min di lettura",
+   "histEn": "Per ora la storia completa è disponibile solo in inglese."
   }
  }
 }
