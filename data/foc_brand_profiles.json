@@ -1010,6 +1010,61 @@
       "Samostatná výroba vozů značky Baker skončila v důsledku sloučení s výrobcem elektromobilů Rauch & Lang."
      ]
     ]
+   },
+   "JENATZY": {
+    "t": "Značka Jenatzy byla spojena s belgickým konstruktérem a závodníkem Camillem Jenatzym a společností Compagnie Internationale des Transports Automobiles Électriques, která působila od roku 1898 v Bruselu a Paříži. Historický podnik neměl žádného dnešního automobilového nástupce a svou výrobní činnost ukončil na počátku dvacátého století. Proslul především rekordním bateriovým elektromobilem La Jamais Contente, který v roce 1899 jako první silniční automobil překonal rychlost 100 km/h.",
+    "f": [
+     "Karoserie rekordního elektromobilu La Jamais Contente z roku 1899 byla vyrobena z lakovaného hliníku ve tvaru doutníku a měřila 3,60 metru na délku, 1,58 metru na šířku a 1,35 metru na výšku.",
+     "Originál vozu La Jamais Contente darovaly v roce 1933 do sbírek francouzského Musée national de la voiture v Château de Compiègne společně akumulátorová společnost Fulmen a vdova po Camillu Jenatzym."
+    ],
+    "e": [
+     [
+      1898,
+      "Camille Jenatzy založil v Bruselu a Paříži společnost Compagnie Internationale des Transports Automobiles Électriques zaměřenou na elektrická silniční vozidla."
+     ],
+     [
+      1899,
+      "Camille Jenatzy překonal v dubnu 1899 na rovině v Achères u Paříže s bateriovým elektromobilem La Jamais Contente jako první rychlost 100 km/h."
+     ]
+    ]
+   },
+   "FLOCKEN": {
+    "t": "Značka Flocken byla spojena se strojírenským podnikem Maschinenfabrik A. Flocken v německém Coburgu, který založil a vedl konstruktér Andreas Flocken. Historický podnik nemá žádného dnešního automobilového nástupce a svou činnost v oblasti elektromobilů ukončil na počátku dvacátého století. V roce 1888 zde vznikl čtyřkolový elektrický kočár Flocken Elektrowagen, dokládaný muzejními sbírkami jako první německý čtyřkolový elektromobil.",
+    "f": [
+     "Potomci vynálezce Andrease Flockena předali městu Coburg dochovaný historický generátor, který Flocken sám zkonstruoval a vyrobil ve své dílně.",
+     "Protože se původní vůz z roku 1888 nedochoval, vznikla pro výstavu v Kunstsammlungen der Veste Coburg věrná rekonstrukce coburského elektromobilu podle historických podkladů a fotografie z doby kolem roku 1889."
+    ],
+    "e": [
+     [
+      1888,
+      "Coburský strojírenský podnikatel Andreas Flocken postavil v Coburgu čtyřkolový elektrický vůz Flocken Elektrowagen poháněný elektromotorem a akumulátory."
+     ]
+    ]
+   },
+   "SEBRING-VANGUARD": {
+    "t": "Sebring-Vanguard byla americká automobilka založená v roce 1973 v Sebringu na Floridě Robertem G. Beaumontem pro výrobu lehkých městských elektromobilů. Výrobce sídlil na letištním terminálu v Sebringu a zanikl v roce 1982 po ukončení výroby v nástupnické firmě Commuter Vehicles. V době ropné krize vyráběla sériové bateriové elektromobily CitiCar a Comuta-Car poháněné olověnými akumulátory.",
+    "f": [
+     "Podle amerického muzea The Henry Ford nepřekročil celkový prodej všech vozů řady CitiCar a Comuta-Car do ukončení výroby v roce 1982 hranici 5 000 kusů.",
+     "Po poklesu cen benzinu po energetické krizi zájem o specializované městské elektromobily opadl a dochovaný vůz 1980 Comuta-Car Electric Runabout uchovává muzeum The Henry Ford."
+    ],
+    "e": [
+     [
+      1973,
+      "Robert G. Beaumont založil v Sebringu na Floridě společnost Sebring-Vanguard, Inc. a zahájil výrobu lehkých elektromobilů Vanguard."
+     ],
+     [
+      1974,
+      "Společnost Sebring-Vanguard uvedla sériový dvoumístný městský elektromobil CitiCar s olověnými bateriemi."
+     ],
+     [
+      1979,
+      "Nástupnická společnost Commuter Vehicles, Inc. zahájila v Sebringu výrobu modernizovaného elektromobilu Comuta-Car."
+     ],
+     [
+      1982,
+      "Výroba elektromobilů Comuta-Car v Sebringu byla ukončena poté, co pokles cen pohonných hmot oslabil poptávku po městských elektromobilech."
+     ]
+    ]
    }
   },
   "en": {
@@ -2015,6 +2070,61 @@
      [
       1916,
       "Independent production of Baker-badged vehicles ended as a result of merging with fellow electric carmaker Rauch & Lang."
+     ]
+    ]
+   },
+   "JENATZY": {
+    "t": "The Jenatzy marque was associated with Belgian engineer and racing driver Camille Jenatzy and the Compagnie Internationale des Transports Automobiles Électriques, which operated from 1898 in Brussels and Paris. The historical enterprise has no modern automotive successor and ceased manufacturing activities in the early twentieth century. It became famous for the record-breaking battery-electric car La Jamais Contente, which in 1899 became the first road automobile to exceed 100 km/h.",
+    "f": [
+     "The body of the 1899 record-breaking electric car La Jamais Contente was built from painted aluminium in a cigar-like shape and measured 3.60 metres in length, 1.58 metres in width and 1.35 metres in height.",
+     "In 1933, the original La Jamais Contente was jointly donated to the French Musée national de la voiture at the Château de Compiègne by battery manufacturer Fulmen and Camille Jenatzy’s widow."
+    ],
+    "e": [
+     [
+      1898,
+      "Camille Jenatzy established the Compagnie Internationale des Transports Automobiles Électriques in Brussels and Paris to develop electric road vehicles."
+     ],
+     [
+      1899,
+      "In April 1899, driving the battery-electric La Jamais Contente on the plain of Achères near Paris, Camille Jenatzy became the first driver to exceed 100 km/h in a road vehicle."
+     ]
+    ]
+   },
+   "FLOCKEN": {
+    "t": "The Flocken marque was associated with the engineering works Maschinenfabrik A. Flocken in Coburg, Germany, founded and led by designer Andreas Flocken. The historical enterprise has no modern automotive successor and ended its electric vehicle activities in the early twentieth century. In 1888, it produced the four-wheeled electric carriage Flocken Elektrowagen, documented by museum collections as the first German four-wheeled electric car.",
+    "f": [
+     "Descendants of inventor Andreas Flocken handed over to the City of Coburg a surviving historic generator that Flocken himself designed and built in his workshop.",
+     "Because the original 1888 vehicle did not survive, a faithful reconstruction of the Coburg electric car was built for exhibition at the Kunstsammlungen der Veste Coburg based on historical records and a photograph from around 1889."
+    ],
+    "e": [
+     [
+      1888,
+      "Coburg mechanical engineer Andreas Flocken built the four-wheeled Flocken Elektrowagen in Coburg, powered by an electric motor and storage batteries."
+     ]
+    ]
+   },
+   "SEBRING-VANGUARD": {
+    "t": "Sebring-Vanguard was an American carmaker founded in 1973 in Sebring, Florida, by Robert G. Beaumont to manufacture lightweight urban electric vehicles. The manufacturer was based at the Sebring Air Terminal and ceased operations in 1982 following the end of production at successor firm Commuter Vehicles. During the energy crisis, it produced series-built battery-electric CitiCar and Comuta-Car models powered by lead-acid batteries.",
+    "f": [
+     "According to The Henry Ford museum, total sales across the entire CitiCar and Comuta-Car line never exceeded 5,000 vehicles before production ended in 1982.",
+     "Once fuel prices fell after the energy crisis, demand for specialized urban electric cars declined, and a surviving 1980 Comuta-Car Electric Runabout is preserved by The Henry Ford museum."
+    ],
+    "e": [
+     [
+      1973,
+      "Robert G. Beaumont established Sebring-Vanguard, Inc. in Sebring, Florida, and began manufacturing lightweight Vanguard electric vehicles."
+     ],
+     [
+      1974,
+      "Sebring-Vanguard introduced the series-built two-seat CitiCar urban battery-electric vehicle powered by lead-acid batteries."
+     ],
+     [
+      1979,
+      "Successor company Commuter Vehicles, Inc. began manufacturing the revised Comuta-Car electric runabout in Sebring."
+     ],
+     [
+      1982,
+      "Production of the Comuta-Car in Sebring ended after falling gasoline prices weakened demand for urban electric vehicles."
      ]
     ]
    }
@@ -3024,6 +3134,61 @@
       "Die eigenständige Produktion von Fahrzeugen der Marke Baker endete infolge des Zusammenschlusses mit dem Elektroautohersteller Rauch & Lang."
      ]
     ]
+   },
+   "JENATZY": {
+    "t": "Die Marke Jenatzy war mit dem belgischen Ingenieur und Rennfahrer Camille Jenatzy sowie der Compagnie Internationale des Transports Automobiles Électriques verbunden, die ab 1898 in Brüssel und Paris tätig war. Das historische Unternehmen hat keinen heutigen Automobilnachfolger und stellte seine Fertigungstätigkeit zu Beginn des zwanzigsten Jahrhunderts ein. Bekannt wurde es vor allem durch das Rekord-Elektroauto La Jamais Contente, das 1899 als erstes Straßenautomobil die Geschwindigkeit von 100 km/h überschritt.",
+    "f": [
+     "Die Karosserie des Rekord-Elektroautos La Jamais Contente von 1899 bestand aus lackiertem Aluminium in Zigarrenform und maß 3,60 Meter in der Länge, 1,58 Meter in der Breite und 1,35 Meter in der Höhe.",
+     "Im Jahr 1933 wurde das Originalfahrzeug La Jamais Contente gemeinsam vom Batteriehersteller Fulmen und der Witwe von Camille Jenatzy dem französischen Musée national de la voiture im Château de Compiègne geschenkt."
+    ],
+    "e": [
+     [
+      1898,
+      "Camille Jenatzy gründete in Brüssel und Paris die Compagnie Internationale des Transports Automobiles Électriques zur Entwicklung elektrischer Straßenfahrzeuge."
+     ],
+     [
+      1899,
+      "Im April 1899 überschritt Camille Jenatzy mit dem batterieelektrischen Wagen La Jamais Contente auf der Ebene von Achères bei Paris als Erster die Marke von 100 km/h."
+     ]
+    ]
+   },
+   "FLOCKEN": {
+    "t": "Die Marke Flocken war mit dem Maschinenbaubetrieb Maschinenfabrik A. Flocken im deutschen Coburg verbunden, den der Konstrukteur Andreas Flocken gründete und leitete. Das historische Unternehmen hat keinen heutigen Automobilnachfolger und beendete seine Aktivitäten im Bereich der Elektrofahrzeuge zu Beginn des zwanzigsten Jahrhunderts. Im Jahr 1888 entstand dort der vierrädrige elektrische Wagen Flocken Elektrowagen, der in Museumssammlungen als erstes deutsches vierrädriges Elektroauto dokumentiert ist.",
+    "f": [
+     "Nachfahren des Erfinders Andreas Flocken übergaben der Stadt Coburg einen erhaltenen historischen Generator, den Flocken einst selbst in seiner Werkstatt konstruiert und gebaut hatte.",
+     "Da das Originalfahrzeug von 1888 nicht erhalten blieb, entstand für die Ausstellung in den Kunstsammlungen der Veste Coburg ein originalgetreuer Nachbau des Coburger Elektrowagens auf Grundlage historischer Unterlagen und einer Fotografie um 1889."
+    ],
+    "e": [
+     [
+      1888,
+      "Der Coburger Maschinenbauer Andreas Flocken baute in Coburg den vierrädrigen Flocken Elektrowagen mit Elektromotor und Akkumulatoren."
+     ]
+    ]
+   },
+   "SEBRING-VANGUARD": {
+    "t": "Sebring-Vanguard war ein US-amerikanischer Automobilhersteller, der 1973 in Sebring, Florida, von Robert G. Beaumont zur Herstellung leichter städtischer Elektrofahrzeuge gegründet wurde. Der Hersteller hatte seinen Sitz am Sebring Air Terminal und stellte seine Tätigkeit 1982 nach dem Produktionsende bei der Nachfolgefirma Commuter Vehicles ein. Während der Ölkrise fertigte das Unternehmen die batterieelektrischen Serienmodelle CitiCar und Comuta-Car mit Blei-Säure-Batterien.",
+    "f": [
+     "Nach Angaben des Museums The Henry Ford überstieg der Gesamtabsatz der gesamten Baureihe CitiCar und Comuta-Car bis zum Produktionsende im Jahr 1982 nie 5 000 Fahrzeuge.",
+     "Nachdem die Benzinpreise nach der Energiekrise wieder sanken, ließ die Nachfrage nach spezialisierten städtischen Elektroautos nach; ein erhaltener 1980 Comuta-Car Electric Runabout wird im Museum The Henry Ford aufbewahrt."
+    ],
+    "e": [
+     [
+      1973,
+      "Robert G. Beaumont gründete in Sebring, Florida, die Sebring-Vanguard, Inc. und begann mit der Herstellung leichter Vanguard-Elektrofahrzeuge."
+     ],
+     [
+      1974,
+      "Sebring-Vanguard führte den zweisitzigen städtischen Serien-Elektrowagen CitiCar mit Blei-Säure-Batterien ein."
+     ],
+     [
+      1979,
+      "Die Nachfolgegesellschaft Commuter Vehicles, Inc. nahm in Sebring die Fertigung des überarbeiteten Elektroautos Comuta-Car auf."
+     ],
+     [
+      1982,
+      "Die Produktion des Comuta-Car in Sebring endete, nachdem sinkende Benzinpreise die Nachfrage nach städtischen Elektrofahrzeugen geschwächt hatten."
+     ]
+    ]
    }
   },
   "pl": {
@@ -4029,6 +4194,61 @@
      [
       1916,
       "Samodzielna produkcja pojazdów marki Baker zakończyła się w wyniku połączenia z producentem samochodów elektrycznych Rauch & Lang."
+     ]
+    ]
+   },
+   "JENATZY": {
+    "t": "Marka Jenatzy była związana z belgijskim konstruktorem i kierowcą wyścigowym Camille’em Jenatzym oraz spółką Compagnie Internationale des Transports Automobiles Électriques, działającą od 1898 roku w Brukseli i Paryżu. Historyczne przedsiębiorstwo nie ma współczesnego następcy motoryzacyjnego i zakończyło działalność produkcyjną na początku XX wieku. Zasłynęło przede wszystkim rekordowym samochodem elektrycznym La Jamais Contente, który w 1899 roku jako pierwszy samochód drogowy przekroczył prędkość 100 km/h.",
+    "f": [
+     "Nadwozie rekordowego samochodu elektrycznego La Jamais Contente z 1899 roku zostało wykonane z malowanego aluminium w kształcie cygara i mierzyło 3,60 metra długości, 1,58 metra szerokości oraz 1,35 metra wysokości.",
+     "W 1933 roku oryginalny egzemplarz La Jamais Contente został wspólnie przekazany do zbiorów francuskiego Musée national de la voiture w Château de Compiègne przez producenta akumulatorów Fulmen oraz wdowę po Camille’u Jenatzym."
+    ],
+    "e": [
+     [
+      1898,
+      "Camille Jenatzy założył w Brukseli i Paryżu spółkę Compagnie Internationale des Transports Automobiles Électriques zajmującą się elektrycznymi pojazdami drogowymi."
+     ],
+     [
+      1899,
+      "W kwietniu 1899 roku na równinie Achères pod Paryżem Camille Jenatzy jako pierwszy przekroczył prędkość 100 km/h pojazdem drogowym, prowadząc bateryjny samochód elektryczny La Jamais Contente."
+     ]
+    ]
+   },
+   "FLOCKEN": {
+    "t": "Marka Flocken była związana z zakładem budowy maszyn Maschinenfabrik A. Flocken w niemieckim Coburgu, założonym i prowadzonym przez konstruktora Andreasa Flockena. Historyczne przedsiębiorstwo nie ma współczesnego następcy motoryzacyjnego i zakończyło działalność w dziedzinie pojazdów elektrycznych na początku XX wieku. W 1888 roku powstał tam czterokołowy powóz elektryczny Flocken Elektrowagen, dokumentowany w zbiorach muzealnych jako pierwszy niemiecki czterokołowy samochód elektryczny.",
+    "f": [
+     "Potomkowie wynalazcy Andreasa Flockena przekazali miastu Coburg zachowany historyczny generator, który Flocken sam zaprojektował i zbudował w swoim warsztacie.",
+     "Ponieważ oryginalny pojazd z 1888 roku nie przetrwał, na potrzeby wystawy w Kunstsammlungen der Veste Coburg wykonano wierną rekonstrukcję elektrycznego samochodu z Coburga na podstawie archiwaliów oraz fotografii z około 1889 roku."
+    ],
+    "e": [
+     [
+      1888,
+      "Konstruktor maszyn z Coburga Andreas Flocken zbudował w Coburgu czterokołowy pojazd elektryczny Flocken Elektrowagen napędzany silnikiem elektrycznym i akumulatorami."
+     ]
+    ]
+   },
+   "SEBRING-VANGUARD": {
+    "t": "Sebring-Vanguard była amerykańską wytwórnią samochodów założoną w 1973 roku w Sebring na Florydzie przez Roberta G. Beaumonta w celu produkcji lekkich miejskich pojazdów elektrycznych. Producent miał siedzibę na terenie Sebring Air Terminal i zakończył działalność w 1982 roku po wstrzymaniu produkcji w spółce będącej jego następcą, Commuter Vehicles. W okresie kryzysu naftowego wytwarzał seryjne samochody elektryczne CitiCar i Comuta-Car zasilane akumulatorami kwasowo-ołowiowymi.",
+    "f": [
+     "Według amerykańskiego muzeum The Henry Ford łączna sprzedaż całej linii CitiCar i Comuta-Car do zakończenia produkcji w 1982 roku nie przekroczyła 5 000 egzemplarzy.",
+     "Gdy po kryzysie energetycznym ceny benzyny spadły, popyt na wyspecjalizowane miejskie samochody elektryczne osłabł, a zachowany egzemplarz 1980 Comuta-Car Electric Runabout znajduje się w zbiorach muzeum The Henry Ford."
+    ],
+    "e": [
+     [
+      1973,
+      "Robert G. Beaumont założył w Sebring na Florydzie spółkę Sebring-Vanguard, Inc. i rozpoczął produkcję lekkich pojazdów elektrycznych Vanguard."
+     ],
+     [
+      1974,
+      "Spółka Sebring-Vanguard wprowadziła seryjny dwumiejscowy miejski samochód elektryczny CitiCar z akumulatorami kwasowo-ołowiowymi."
+     ],
+     [
+      1979,
+      "Spółka będąca następcą, Commuter Vehicles, Inc., rozpoczęła w Sebring produkcję zmodernizowanego samochodu elektrycznego Comuta-Car."
+     ],
+     [
+      1982,
+      "Produkcja modelu Comuta-Car w Sebring zakończyła się po tym, jak spadek cen paliw osłabił popyt na miejskie pojazdy elektryczne."
      ]
     ]
    }
@@ -5038,6 +5258,61 @@
       "La production indépendante de véhicules sous la marque Baker prit fin à la suite de la fusion avec le constructeur électrique Rauch & Lang."
      ]
     ]
+   },
+   "JENATZY": {
+    "t": "La marque Jenatzy était associée à l’ingénieur et pilote belge Camille Jenatzy ainsi qu’à la Compagnie Internationale des Transports Automobiles Électriques, active à partir de 1898 à Bruxelles et Paris. L’entreprise historique n’a aucun successeur automobile actuel et cessa ses activités de fabrication au début du XXe siècle. Elle est restée célèbre pour la voiture électrique à batterie de record La Jamais Contente, qui devint en 1899 la première automobile routière à dépasser 100 km/h.",
+    "f": [
+     "La carrosserie de la voiture électrique de record La Jamais Contente de 1899 était réalisée en aluminium peint en forme de cigare et mesurait 3,60 mètres de longueur, 1,58 mètre de largeur et 1,35 mètre de hauteur.",
+     "En 1933, l’exemplaire original de La Jamais Contente fut conjointement donné au Musée national de la voiture au château de Compiègne par la société d’accumulateurs Fulmen et par la veuve de Camille Jenatzy."
+    ],
+    "e": [
+     [
+      1898,
+      "Camille Jenatzy fonda à Bruxelles et Paris la Compagnie Internationale des Transports Automobiles Électriques dédiée aux véhicules routiers électriques."
+     ],
+     [
+      1899,
+      "En avril 1899, au volant de la voiture électrique à batterie La Jamais Contente sur la plaine d’Achères près de Paris, Camille Jenatzy franchit le premier le cap des 100 km/h sur route."
+     ]
+    ]
+   },
+   "FLOCKEN": {
+    "t": "La marque Flocken était associée à l’entreprise de construction mécanique Maschinenfabrik A. Flocken à Cobourg, en Allemagne, fondée et dirigée par le concepteur Andreas Flocken. L’entreprise historique n’a aucun successeur automobile actuel et mit fin à ses activités dans le domaine des véhicules électriques au début du XXe siècle. En 1888, elle réalisa la voiture électrique à quatre roues Flocken Elektrowagen, documentée par les collections muséales comme la première automobile électrique allemande à quatre roues.",
+    "f": [
+     "Les descendants de l’inventeur Andreas Flocken ont remis à la ville de Cobourg un générateur historique conservé que Flocken avait lui-même conçu et fabriqué dans son atelier.",
+     "Le véhicule original de 1888 n’ayant pas subsisté, une reconstruction fidèle de la voiture électrique de Cobourg fut réalisée pour l’exposition des Kunstsammlungen der Veste Coburg à partir des archives historiques et d’une photographie prise vers 1889."
+    ],
+    "e": [
+     [
+      1888,
+      "L’ingénieur mécanicien de Cobourg Andreas Flocken construisit à Cobourg le véhicule électrique à quatre roues Flocken Elektrowagen propulsé par un moteur électrique et des accumulateurs."
+     ]
+    ]
+   },
+   "SEBRING-VANGUARD": {
+    "t": "Sebring-Vanguard était un constructeur automobile américain fondé en 1973 à Sebring, en Floride, par Robert G. Beaumont pour fabriquer des véhicules électriques urbains légers. Le fabricant était basé au Sebring Air Terminal et cessa ses activités en 1982 après l’arrêt de la production chez son successeur Commuter Vehicles. Durant la crise énergétique, il produisit en série les modèles électriques à batterie CitiCar et Comuta-Car équipés de batteries plomb-acide.",
+    "f": [
+     "Selon le musée américain The Henry Ford, les ventes totales de l’ensemble de la gamme CitiCar et Comuta-Car n’ont jamais dépassé 5 000 véhicules avant l’arrêt de la production en 1982.",
+     "Une fois les prix des carburants redescendus après la crise énergétique, la demande pour les voitures électriques urbaines spécialisées diminua, et un exemplaire conservé de 1980 Comuta-Car Electric Runabout fait partie des collections du musée The Henry Ford."
+    ],
+    "e": [
+     [
+      1973,
+      "Robert G. Beaumont créa Sebring-Vanguard, Inc. à Sebring, en Floride, et commença la fabrication de véhicules électriques légers Vanguard."
+     ],
+     [
+      1974,
+      "Sebring-Vanguard lança la citadine électrique de série à deux places CitiCar alimentée par des batteries plomb-acide."
+     ],
+     [
+      1979,
+      "La société successeure Commuter Vehicles, Inc. débuta à Sebring la fabrication de la voiture électrique révisée Comuta-Car."
+     ],
+     [
+      1982,
+      "La production de la Comuta-Car à Sebring prit fin après que la baisse des prix de l’essence eut affaibli la demande pour les véhicules électriques urbains."
+     ]
+    ]
    }
   },
   "es": {
@@ -6045,6 +6320,61 @@
       "La producción independiente de vehículos bajo la marca Baker finalizó como consecuencia de la fusión con el fabricante de automóviles eléctricos Rauch & Lang."
      ]
     ]
+   },
+   "JENATZY": {
+    "t": "La marca Jenatzy estuvo asociada al ingeniero y piloto belga Camille Jenatzy y a la Compagnie Internationale des Transports Automobiles Électriques, activa desde 1898 en Bruselas y París. La empresa histórica no tiene sucesor automovilístico actual y cesó sus actividades de fabricación a comienzos del siglo XX. Alcanzó notoriedad por el automóvil eléctrico de batería de récord La Jamais Contente, que en 1899 se convirtió en el primer vehículo de carretera en superar los 100 km/h.",
+    "f": [
+     "La carrocería del automóvil eléctrico de récord La Jamais Contente de 1899 estaba construida en aluminio pintado con forma de cigarro y medía 3,60 metros de largo, 1,58 metros de ancho y 1,35 metros de alto.",
+     "En 1933, el ejemplar original de La Jamais Contente fue donado conjuntamente al Musée national de la voiture en el Château de Compiègne por el fabricante de acumuladores Fulmen y por la viuda de Camille Jenatzy."
+    ],
+    "e": [
+     [
+      1898,
+      "Camille Jenatzy fundó en Bruselas y París la Compagnie Internationale des Transports Automobiles Électriques dedicada a los vehículos eléctricos de carretera."
+     ],
+     [
+      1899,
+      "En abril de 1899, al volante del automóvil eléctrico de batería La Jamais Contente en la llanura de Achères cerca de París, Camille Jenatzy superó por primera vez los 100 km/h en un vehículo de carretera."
+     ]
+    ]
+   },
+   "FLOCKEN": {
+    "t": "La marca Flocken estuvo asociada al taller de construcción mecánica Maschinenfabrik A. Flocken en Coburgo, Alemania, fundado y dirigido por el diseñador Andreas Flocken. La empresa histórica no tiene sucesor automovilístico actual y finalizó sus actividades relacionadas con vehículos eléctricos a comienzos del siglo XX. En 1888 construyó el carruaje eléctrico de cuatro ruedas Flocken Elektrowagen, documentado por las colecciones museísticas como el primer automóvil eléctrico alemán de cuatro ruedas.",
+    "f": [
+     "Los descendientes del inventor Andreas Flocken entregaron a la ciudad de Coburgo un generador histórico conservado que el propio Flocken diseñó y construyó en su taller.",
+     "Dado que el vehículo original de 1888 no se conservó, se construyó una fiel reconstrucción del automóvil eléctrico de Coburgo para su exposición en las Kunstsammlungen der Veste Coburg basándose en documentos históricos y en una fotografía tomada hacia 1889."
+    ],
+    "e": [
+     [
+      1888,
+      "El ingeniero mecánico de Coburgo Andreas Flocken construyó en Coburgo el vehículo eléctrico de cuatro ruedas Flocken Elektrowagen impulsado por un motor eléctrico y acumuladores."
+     ]
+    ]
+   },
+   "SEBRING-VANGUARD": {
+    "t": "Sebring-Vanguard fue un fabricante estadounidense de automóviles fundado en 1973 en Sebring, Florida, por Robert G. Beaumont para producir vehículos eléctricos urbanos ligeros. El fabricante tenía su sede en el Sebring Air Terminal y cesó sus operaciones en 1982 tras el fin de la producción en la empresa sucesora Commuter Vehicles. Durante la crisis energética fabricó en serie los modelos eléctricos de batería CitiCar y Comuta-Car impulsados por baterías de plomo-ácido.",
+    "f": [
+     "Según el museo estadounidense The Henry Ford, las ventas totales de toda la línea CitiCar y Comuta-Car nunca superaron los 5 000 vehículos antes de que finalizara la producción en 1982.",
+     "Cuando los precios del combustible bajaron tras la crisis energética, disminuyó la demanda de automóviles eléctricos urbanos especializados, y un ejemplar conservado de 1980 Comuta-Car Electric Runabout forma parte de las colecciones del museo The Henry Ford."
+    ],
+    "e": [
+     [
+      1973,
+      "Robert G. Beaumont fundó Sebring-Vanguard, Inc. en Sebring, Florida, y comenzó a fabricar vehículos eléctricos ligeros Vanguard."
+     ],
+     [
+      1974,
+      "Sebring-Vanguard presentó el automóvil eléctrico urbano de serie de dos plazas CitiCar impulsado por baterías de plomo-ácido."
+     ],
+     [
+      1979,
+      "La empresa sucesora Commuter Vehicles, Inc. comenzó a fabricar en Sebring el automóvil eléctrico revisado Comuta-Car."
+     ],
+     [
+      1982,
+      "La producción del Comuta-Car en Sebring finalizó después de que la caída de los precios de la gasolina debilitara la demanda de vehículos eléctricos urbanos."
+     ]
+    ]
    }
   },
   "it": {
@@ -7050,6 +7380,61 @@
      [
       1916,
       "La produzione indipendente di veicoli a marchio Baker terminò in seguito alla fusione con il costruttore di auto elettriche Rauch & Lang."
+     ]
+    ]
+   },
+   "JENATZY": {
+    "t": "Il marchio Jenatzy fu legato all’ingegnere e pilota belga Camille Jenatzy e alla Compagnie Internationale des Transports Automobiles Électriques, attiva dal 1898 a Bruxelles e Parigi. L’impresa storica non ha alcun successore automobilistico odierno e cessò le attività produttive all’inizio del XX secolo. Divenne celebre per l’auto elettrica a batteria da record La Jamais Contente, che nel 1899 fu la prima automobile stradale a superare i 100 km/h.",
+    "f": [
+     "La carrozzeria dell’auto elettrica da record La Jamais Contente del 1899 era realizzata in alluminio verniciato a forma di sigaro e misurava 3,60 metri di lunghezza, 1,58 metri di larghezza e 1,35 metri di altezza.",
+     "Nel 1933 l’esemplare originale di La Jamais Contente fu donato congiuntamente al Musée national de la voiture presso lo Château de Compiègne dal produttore di accumulatori Fulmen e dalla vedova di Camille Jenatzy."
+    ],
+    "e": [
+     [
+      1898,
+      "Camille Jenatzy fondò a Bruxelles e Parigi la Compagnie Internationale des Transports Automobiles Électriques dedicata ai veicoli stradali elettrici."
+     ],
+     [
+      1899,
+      "Nell’aprile 1899, alla guida dell’auto elettrica a batteria La Jamais Contente sulla piana di Achères vicino a Parigi, Camille Jenatzy superò per primo i 100 km/h su un veicolo stradale."
+     ]
+    ]
+   },
+   "FLOCKEN": {
+    "t": "Il marchio Flocken fu legato all’officina meccanica Maschinenfabrik A. Flocken di Coburgo, in Germania, fondata e diretta dal progettista Andreas Flocken. L’impresa storica non ha alcun successore automobilistico odierno e concluse le attività nel settore dei veicoli elettrici all’inizio del XX secolo. Nel 1888 realizzò la carrozza elettrica a quattro ruote Flocken Elektrowagen, documentata dalle raccolte museali come la prima automobile elettrica tedesca a quattro ruote.",
+    "f": [
+     "I discendenti dell’inventore Andreas Flocken hanno consegnato alla città di Coburgo un generatore storico superstite che lo stesso Flocken progettò e costruì nella propria officina.",
+     "Poiché il veicolo originale del 1888 non si è conservato, è stata realizzata una fedele ricostruzione dell’auto elettrica di Coburgo per la mostra presso le Kunstsammlungen der Veste Coburg sulla base dei documenti storici e di una fotografia scattata intorno al 1889."
+    ],
+    "e": [
+     [
+      1888,
+      "L’ingegnere meccanico di Coburgo Andreas Flocken costruì a Coburgo il veicolo elettrico a quattro ruote Flocken Elektrowagen azionato da un motore elettrico e da accumulatori."
+     ]
+    ]
+   },
+   "SEBRING-VANGUARD": {
+    "t": "Sebring-Vanguard fu una casa automobilistica statunitense fondata nel 1973 a Sebring, in Florida, da Robert G. Beaumont per produrre veicoli elettrici urbani leggeri. Il costruttore aveva sede presso il Sebring Air Terminal e cessò l’attività nel 1982 in seguito alla fine della produzione presso la società succeditrice Commuter Vehicles. Durante la crisi energetica produsse in serie i modelli elettrici a batteria CitiCar e Comuta-Car alimentati da batterie al piombo-acido.",
+    "f": [
+     "Secondo il museo statunitense The Henry Ford, le vendite complessive dell’intera gamma CitiCar e Comuta-Car non superarono mai i 5 000 veicoli prima della fine della produzione nel 1982.",
+     "Quando i prezzi del carburante scesero dopo la crisi energetica, diminuì la domanda di auto elettriche urbane specializzate e un esemplare superstite del 1980 Comuta-Car Electric Runabout è conservato presso il museo The Henry Ford."
+    ],
+    "e": [
+     [
+      1973,
+      "Robert G. Beaumont fondò Sebring-Vanguard, Inc. a Sebring, in Florida, e avviò la produzione di veicoli elettrici leggeri Vanguard."
+     ],
+     [
+      1974,
+      "Sebring-Vanguard introdusse l’auto elettrica urbana di serie a due posti CitiCar alimentata da batterie al piombo-acido."
+     ],
+     [
+      1979,
+      "La società succeditrice Commuter Vehicles, Inc. avviò a Sebring la produzione della vettura elettrica aggiornata Comuta-Car."
+     ],
+     [
+      1982,
+      "La produzione della Comuta-Car a Sebring terminò dopo che il calo dei prezzi della benzina indebolì la domanda di veicoli elettrici urbani."
      ]
     ]
    }
@@ -8256,6 +8641,84 @@
      "https://www.thehenryford.org/collections/explore/artifact/195103?AssetId=THF67884"
     ]
    }
+  ],
+  "JENATZY": [
+   {
+    "n": "La Jamais Contente (1899)",
+    "v": "Single-seat electric record car (1899)",
+    "mk": "FR",
+    "kw": null,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://chateaudecompiegne.fr/collection/objet/automobile-electrique-la-jamais-contente"
+    ]
+   }
+  ],
+  "FLOCKEN": [
+   {
+    "n": "Flocken Elektrowagen (1888)",
+    "v": "Four-wheeled electric carriage (1888)",
+    "mk": "DE",
+    "kw": null,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://veste.kunstsammlungen-coburg.de/flocken-2026/"
+    ]
+   }
+  ],
+  "SEBRING-VANGUARD": [
+   {
+    "n": "Vanguard Sport Coupe (1973)",
+    "v": "Early two-seat electric coupe (1973)",
+    "mk": "US",
+    "kw": null,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://www.nhtsa.gov/interpretations/nht73-27"
+    ]
+   },
+   {
+    "n": "CitiCar",
+    "v": "Two-seat urban electric runabout (1974–1977)",
+    "mk": "US",
+    "kw": null,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://www.thehenryford.org/collections/explore/sets/detail/electrics-and-hybrids-at-the-henry-ford?AssetId=THF103766",
+     "https://www.nhtsa.gov/vehicle/1975/SEBRING%20VANGUARD/CITICAR"
+    ]
+   },
+   {
+    "n": "Comuta-Car",
+    "v": "Two-seat electric runabout (1979–1982)",
+    "mk": "US",
+    "kw": null,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://www.thehenryford.org/collections/explore/artifact/366220",
+     "https://www.thehenryford.org/collections/explore/artifact/366216?AssetId=THF205065"
+    ]
+   }
   ]
  },
  "src": {
@@ -8529,6 +8992,18 @@
   "BAKER": [
    "https://www.thehenryford.org/collections/explore/artifact/255661",
    "https://www.thehenryford.org/collections/explore/articles/1912-baker-electric-victoria-transportation-for-five-first-ladies"
+  ],
+  "JENATZY": [
+   "https://chateaudecompiegne.fr/collection/objet/automobile-electrique-la-jamais-contente",
+   "https://www.autoworld.be/fr/le-musee/zones-thematiques"
+  ],
+  "FLOCKEN": [
+   "https://veste.kunstsammlungen-coburg.de/flocken-2026/",
+   "https://www.coburg.de/mein-coburg/artikel/oktober/flocken-elektrowagen.php"
+  ],
+  "SEBRING-VANGUARD": [
+   "https://www.thehenryford.org/collections/explore/sets/detail/electrics-and-hybrids-at-the-henry-ford?AssetId=THF103766",
+   "https://www.nhtsa.gov/interpretations/nht73-27"
   ]
  },
  "ev_src": {
@@ -9042,6 +9517,40 @@
    [
     "https://www.thehenryford.org/collections/explore/sets/detail/electric-cars-for-well-to-do-women?AssetId=THF91019"
    ]
+  ],
+  "JENATZY": [
+   [
+    "https://chateaudecompiegne.fr/collection/objet/automobile-electrique-la-jamais-contente",
+    "https://www.autoworld.be/fr/le-musee/zones-thematiques"
+   ],
+   [
+    "https://chateaudecompiegne.fr/collection/objet/automobile-electrique-la-jamais-contente",
+    "https://www.autoworld.be/upload/media/default/36f0/f2/9429624e989c0a5fb4ef2927631c5ccf6b491b12.pdf"
+   ]
+  ],
+  "FLOCKEN": [
+   [
+    "https://veste.kunstsammlungen-coburg.de/flocken-2026/",
+    "https://www.coburg.de/mein-coburg/artikel/oktober/flocken-elektrowagen.php"
+   ]
+  ],
+  "SEBRING-VANGUARD": [
+   [
+    "https://www.nhtsa.gov/interpretations/nht73-27",
+    "https://www.nhtsa.gov/interpretations/aiam1254"
+   ],
+   [
+    "https://www.thehenryford.org/collections/explore/sets/detail/electrics-and-hybrids-at-the-henry-ford?AssetId=THF103766",
+    "https://www.nhtsa.gov/vehicle/1975/SEBRING%20VANGUARD/CITICAR"
+   ],
+   [
+    "https://www.thehenryford.org/collections/explore/sets/detail/electrics-and-hybrids-at-the-henry-ford?AssetId=THF103766",
+    "https://www.thehenryford.org/collections/explore/artifact/366220"
+   ],
+   [
+    "https://www.thehenryford.org/collections/explore/sets/detail/electrics-and-hybrids-at-the-henry-ford?AssetId=THF103766",
+    "https://www.thehenryford.org/collections/explore/artifact/366216?AssetId=THF205065"
+   ]
   ]
  },
  "ev_chem": {
@@ -9260,6 +9769,19 @@
    null,
    null,
    null
+  ],
+  "JENATZY": [
+   null,
+   null
+  ],
+  "FLOCKEN": [
+   null
+  ],
+  "SEBRING-VANGUARD": [
+   "Pb",
+   "Pb",
+   "Pb",
+   null
   ]
  },
  "page": {
@@ -9276,7 +9798,7 @@
    "desc": "{b} v Autopedii FutureOfCars.eu: historie značky, elektromobily v její historii, vybrané modely s bateriemi a podíl na evropském trhu elektromobilů.",
    "allH1": "Značky aut a jejich elektromobily",
    "allTitle": "Značky aut a elektromobily | Autopedie FutureOfCars.eu",
-   "allLead": "53 automobilových značek: historie, elektromobily v jejich historii, modely s bateriemi a podíl na evropském trhu.",
+   "allLead": "56 automobilových značek: historie, elektromobily v jejich historii, modely s bateriemi a podíl na evropském trhu.",
    "histH": "Úplná historie",
    "histMeta": "{n} {ch} · asi {m} min čtení",
    "histEn": "Úplná historie je zatím jen v angličtině.",
@@ -9299,7 +9821,7 @@
    "desc": "{b} in the FutureOfCars.eu Autopedia: brand history, electric cars in its history, selected models with batteries and share of the European EV market.",
    "allH1": "Car brands and their electric cars",
    "allTitle": "Car brands and electric cars | FutureOfCars.eu Autopedia",
-   "allLead": "53 car brands: history, electric cars in their history, models with batteries and share of the European market.",
+   "allLead": "56 car brands: history, electric cars in their history, models with batteries and share of the European market.",
    "histH": "Full history",
    "histMeta": "{n} {ch} · about {m} min read",
    "histEn": "",
@@ -9322,7 +9844,7 @@
    "desc": "{b} in der Autopedia von FutureOfCars.eu: Markengeschichte, Elektroautos in ihrer Geschichte, ausgewählte Modelle mit Batterien und Anteil am europäischen E-Auto-Markt.",
    "allH1": "Automarken und ihre Elektroautos",
    "allTitle": "Automarken und Elektroautos | Autopedia FutureOfCars.eu",
-   "allLead": "53 Automarken: Geschichte, Elektroautos in ihrer Geschichte, Modelle mit Batterien und Anteil am europäischen Markt.",
+   "allLead": "56 Automarken: Geschichte, Elektroautos in ihrer Geschichte, Modelle mit Batterien und Anteil am europäischen Markt.",
    "histH": "Vollständige Geschichte",
    "histMeta": "{n} {ch} · etwa {m} Min. Lesezeit",
    "histEn": "Die vollständige Geschichte gibt es vorerst nur auf Englisch.",
@@ -9345,7 +9867,7 @@
    "desc": "{b} w Autopedii FutureOfCars.eu: historia marki, samochody elektryczne w jej historii, wybrane modele z bateriami i udział w europejskim rynku elektryków.",
    "allH1": "Marki samochodów i ich elektryki",
    "allTitle": "Marki samochodów i elektryki | Autopedia FutureOfCars.eu",
-   "allLead": "53 marek samochodów: historia, elektryki w ich historii, modele z bateriami i udział w rynku europejskim.",
+   "allLead": "56 marek samochodów: historia, elektryki w ich historii, modele z bateriami i udział w rynku europejskim.",
    "histH": "Pełna historia",
    "histMeta": "{n} {ch} · ok. {m} min czytania",
    "histEn": "Pełna historia jest na razie dostępna tylko po angielsku.",
@@ -9368,7 +9890,7 @@
    "desc": "{b} dans l’Autopédie de FutureOfCars.eu : histoire de la marque, voitures électriques dans son histoire, modèles choisis avec batteries et part du marché européen des VE.",
    "allH1": "Marques automobiles et leurs voitures électriques",
    "allTitle": "Marques automobiles et voitures électriques | Autopédie FutureOfCars.eu",
-   "allLead": "53 marques automobiles : histoire, voitures électriques dans leur histoire, modèles avec batteries et part du marché européen.",
+   "allLead": "56 marques automobiles : histoire, voitures électriques dans leur histoire, modèles avec batteries et part du marché européen.",
    "histH": "Histoire complète",
    "histMeta": "{n} {ch} · environ {m} min de lecture",
    "histEn": "L’histoire complète n’existe pour l’instant qu’en anglais.",
@@ -9391,7 +9913,7 @@
    "desc": "{b} en la Autopedia de FutureOfCars.eu: historia de la marca, eléctricos en su historia, modelos seleccionados con baterías y cuota del mercado europeo de eléctricos.",
    "allH1": "Marcas de coches y sus eléctricos",
    "allTitle": "Marcas de coches y eléctricos | Autopedia FutureOfCars.eu",
-   "allLead": "53 marcas de coches: historia, eléctricos en su historia, modelos con baterías y cuota del mercado europeo.",
+   "allLead": "56 marcas de coches: historia, eléctricos en su historia, modelos con baterías y cuota del mercado europeo.",
    "histH": "Historia completa",
    "histMeta": "{n} {ch} · unos {m} min de lectura",
    "histEn": "Por ahora la historia completa solo está en inglés.",
@@ -9414,7 +9936,7 @@
    "desc": "{b} nell’Autopedia di FutureOfCars.eu: storia del marchio, auto elettriche nella sua storia, modelli scelti con batterie e quota del mercato europeo delle elettriche.",
    "allH1": "Marchi auto e le loro elettriche",
    "allTitle": "Marchi auto ed elettriche | Autopedia FutureOfCars.eu",
-   "allLead": "53 marchi auto: storia, elettriche nella loro storia, modelli con batterie e quota del mercato europeo.",
+   "allLead": "56 marchi auto: storia, elettriche nella loro storia, modelli con batterie e quota del mercato europeo.",
    "histH": "Storia completa",
    "histMeta": "{n} {ch} · circa {m} min di lettura",
    "histEn": "Per ora la storia completa è disponibile solo in inglese.",
