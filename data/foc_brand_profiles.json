@@ -1065,6 +1065,40 @@
       "Výroba elektromobilů Comuta-Car v Sebringu byla ukončena poté, co pokles cen pohonných hmot oslabil poptávku po městských elektromobilech."
      ]
     ]
+   },
+   "KRIÉGER": {
+    "t": "Značka Kriéger byla spojena s francouzským konstruktérem Louisem Kriégrem a společností Compagnie Parisienne des Voitures Électriques (Procédés Kriéger), založenou v roce 1897 se sídlem v Paříži a továrnou v Courbevoie. Historický podnik nemá žádného dnešního automobilového nástupce a výrobu elektrických vozidel v rámci této organizace ukončil v roce 1909. Proslul elektrickými městskými kočáry a fiakry s pohonem předních kol, rekuperačním brzděním i benzinoelektrickými hybridy.",
+    "f": [
+     "Podle záznamů Science Museum Group umožňoval válcový kontrolér Kriéger sedm jízdních stupňů vpřed bez odporů a dále polohy setrvačného dojezdu, rekuperace, zpětného chodu a nouzového brzdění.",
+     "Louis Kriéger absolvoval v roce 1901 dálkovou jízdu na trase Paříž–Châtellerault o délce 307 kilometrů elektrickým vozidlem."
+    ],
+    "e": [
+     [
+      1897,
+      "V Paříži vznikla společnost Compagnie Parisienne des Voitures Électriques (Procédés Kriéger) s výrobou v Courbevoie zaměřená na elektrická silniční vozidla."
+     ],
+     [
+      1901,
+      "Louis Kriéger absolvoval dálkovou elektrickou jízdu mezi Paříží a Châtellerault v délce 307 kilometrů."
+     ]
+    ]
+   },
+   "RIKER": {
+    "t": "Značka Riker byla spojena s americkým konstruktérem Andrewem Lawrencem Rikerem a společnostmi Riker Electric Motor Company a Riker Electric Vehicle Company, působícími v Brooklynu a v Elizabethportu ve státě New Jersey na přelomu devatenáctého a dvacátého století. Historický podnik zaměřený na elektromobily nemá pod stejným názvem žádného dnešního nástupce a skončil kolem roku 1902, kdy Riker přešel k benzinovým automobilům u firmy Locomobile. Riker vyráběl bateriové silniční vozy, užitkové vozy i závodní elektromobil Riker Torpedo z roku 1901.",
+    "f": [
+     "Podle muzea The Henry Ford jel Andrew Riker se závodním elektromobilem Riker Torpedo z roku 1901 na Coney Islandu ve státě New York rychlostí 57,1 mil za hodinu.",
+     "Smithsonian Institution (National Museum of American History) uchovává elektrický vůz Riker demi-coach z doby kolem roku 1900 darovaný paní Herbert Wadsworthovou."
+    ],
+    "e": [
+     [
+      1899,
+      "Andrew L. Riker založil společnost Riker Electric Vehicle Company pro výrobu elektrických silničních vozidel."
+     ],
+     [
+      1901,
+      "Andrew Riker jel s bateriovým závodním vozem Riker Torpedo z roku 1901 na Coney Islandu v New Yorku rychlostí 57,1 mil za hodinu."
+     ]
+    ]
    }
   },
   "en": {
@@ -2125,6 +2159,40 @@
      [
       1982,
       "Production of the Comuta-Car in Sebring ended after falling gasoline prices weakened demand for urban electric vehicles."
+     ]
+    ]
+   },
+   "KRIÉGER": {
+    "t": "The Kriéger marque was associated with French engineer Louis Kriéger and the Compagnie Parisienne des Voitures Électriques (Procédés Kriéger), founded in 1897 with offices in Paris and a factory in Courbevoie. The historical enterprise has no modern automotive successor and ceased electric vehicle production under this organisation in 1909. It became known for electric town carriages and cabs with front-wheel electric drive, regenerative braking and petrol-electric hybrid vehicles.",
+    "f": [
+     "According to Science Museum Group records, Kriéger’s drum-type controller provided seven forward speeds without resistances alongside coasting, regenerative, reverse and emergency braking positions.",
+     "Louis Kriéger completed a 307-kilometre long-distance journey between Paris and Châtellerault in 1901 using an electric vehicle."
+    ],
+    "e": [
+     [
+      1897,
+      "The Compagnie Parisienne des Voitures Électriques (Procédés Kriéger) was established in Paris with manufacturing at Courbevoie to build electric road vehicles."
+     ],
+     [
+      1901,
+      "Louis Kriéger completed a 307-kilometre electric road run between Paris and Châtellerault."
+     ]
+    ]
+   },
+   "RIKER": {
+    "t": "The Riker marque was associated with American engineer Andrew Lawrence Riker and the Riker Electric Motor Company and Riker Electric Vehicle Company, operating from Brooklyn and Elizabethport, New Jersey, in the late nineteenth and early twentieth centuries. The historical electric vehicle business has no modern successor under the same name and ended around 1902 as Riker moved into gasoline-powered cars with Locomobile. Riker built battery-electric road vehicles, commercial trucks and the 1901 Riker Torpedo electric race car.",
+    "f": [
+     "According to The Henry Ford museum, Andrew Riker drove the 1901 Riker Torpedo electric race car at Coney Island, New York, at 57.1 mph.",
+     "The Smithsonian Institution’s National Museum of American History holds a ca. 1900 Riker electric demi-coach donated by Mrs. Herbert Wadsworth."
+    ],
+    "e": [
+     [
+      1899,
+      "Andrew L. Riker established the Riker Electric Vehicle Company to manufacture electric road vehicles."
+     ],
+     [
+      1901,
+      "Andrew Riker ran the battery-electric 1901 Riker Torpedo race car at Coney Island, New York, reaching 57.1 mph."
      ]
     ]
    }
@@ -3189,6 +3257,40 @@
       "Die Produktion des Comuta-Car in Sebring endete, nachdem sinkende Benzinpreise die Nachfrage nach städtischen Elektrofahrzeugen geschwächt hatten."
      ]
     ]
+   },
+   "KRIÉGER": {
+    "t": "Die Marke Kriéger war mit dem französischen Konstrukteur Louis Kriéger und der Compagnie Parisienne des Voitures Électriques (Procédés Kriéger) verbunden, die 1897 mit Sitz in Paris und Werk in Courbevoie gegründet wurde. Das historische Unternehmen hat keinen heutigen Automobilnachfolger und beendete die Elektrofahrzeugfertigung unter dieser Organisation 1909. Bekannt wurde es durch elektrische Stadtwagen und Droschken mit Vorderrad-Elektroantrieb, Rekuperationsbremse sowie benzin-elektrische Hybridfahrzeuge.",
+    "f": [
+     "Nach Angaben der Science Museum Group bot der Walzenfahrschalter von Kriéger sieben Vorwärtsstufen ohne Widerstände sowie Stellungen für Auslauf, Rekuperation, Rückwärtsfahrt und Notbremsung.",
+     "Louis Kriéger legte 1901 mit einem Elektrofahrzeug eine Langstreckenfahrt von 307 Kilometern zwischen Paris und Châtellerault zurück."
+    ],
+    "e": [
+     [
+      1897,
+      "In Paris wurde die Compagnie Parisienne des Voitures Électriques (Procédés Kriéger) mit Fertigung in Courbevoie zum Bau elektrischer Straßenfahrzeuge gegründet."
+     ],
+     [
+      1901,
+      "Louis Kriéger absolvierte eine elektrische Langstreckenfahrt über 307 Kilometer zwischen Paris und Châtellerault."
+     ]
+    ]
+   },
+   "RIKER": {
+    "t": "Die Marke Riker war mit dem US-amerikanischen Konstrukteur Andrew Lawrence Riker sowie der Riker Electric Motor Company und der Riker Electric Vehicle Company verbunden, die Ende des neunzehnten und Anfang des zwanzigsten Jahrhunderts in Brooklyn und Elizabethport, New Jersey, tätig waren. Das historische Elektrofahrzeuggeschäft hat keinen heutigen Nachfolger unter demselben Namen und endete um 1902, als Riker bei Locomobile zu benzinbetriebenen Fahrzeugen wechselte. Riker baute batterieelektrische Straßenfahrzeuge, Nutzfahrzeuge und den elektrischen Rennwagen Riker Torpedo von 1901.",
+    "f": [
+     "Nach Angaben des Museums The Henry Ford fuhr Andrew Riker den elektrischen Rennwagen Riker Torpedo von 1901 auf Coney Island, New York, mit 57,1 Meilen pro Stunde.",
+     "Das National Museum of American History der Smithsonian Institution bewahrt einen elektrischen Demi-Coach von Riker um 1900 auf, der von Mrs. Herbert Wadsworth gestiftet wurde."
+    ],
+    "e": [
+     [
+      1899,
+      "Andrew L. Riker gründete die Riker Electric Vehicle Company zur Herstellung elektrischer Straßenfahrzeuge."
+     ],
+     [
+      1901,
+      "Andrew Riker fuhr den batterieelektrischen Rennwagen Riker Torpedo von 1901 auf Coney Island, New York, und erreichte 57,1 Meilen pro Stunde."
+     ]
+    ]
    }
   },
   "pl": {
@@ -4249,6 +4351,40 @@
      [
       1982,
       "Produkcja modelu Comuta-Car w Sebring zakończyła się po tym, jak spadek cen paliw osłabił popyt na miejskie pojazdy elektryczne."
+     ]
+    ]
+   },
+   "KRIÉGER": {
+    "t": "Marka Kriéger była związana z francuskim konstruktorem Louisem Kriégrem oraz spółką Compagnie Parisienne des Voitures Électriques (Procédés Kriéger), założoną w 1897 roku z siedzibą w Paryżu i fabryką w Courbevoie. Historyczne przedsiębiorstwo nie ma współczesnego następcy motoryzacyjnego i zakończyło produkcję pojazdów elektrycznych w ramach tej organizacji w 1909 roku. Zasłynęło elektrycznymi powozami miejskimi i dorożkami z napędem elektrycznym na przednie koła, hamowaniem odzyskowym oraz hybrydami spalinowo-elektrycznymi.",
+    "f": [
+     "Według zapisów Science Museum Group bębnowy nastawnik Kriégra zapewniał siedem biegów do przodu bez oporników oraz położenia jazdy wybiegiem, hamowania odzyskowego, biegu wstecznego i hamowania awaryjnego.",
+     "Louis Kriéger odbył w 1901 roku długodystansowy przejazd na trasie Paryż–Châtellerault o długości 307 kilometrów pojazdem elektrycznym."
+    ],
+    "e": [
+     [
+      1897,
+      "W Paryżu powstała spółka Compagnie Parisienne des Voitures Électriques (Procédés Kriéger) z produkcją w Courbevoie, nastawiona na elektryczne pojazdy drogowe."
+     ],
+     [
+      1901,
+      "Louis Kriéger ukończył długodystansowy przejazd elektryczny między Paryżem a Châtellerault o długości 307 kilometrów."
+     ]
+    ]
+   },
+   "RIKER": {
+    "t": "Marka Riker była związana z amerykańskim konstruktorem Andrew Lawrencem Rikerem oraz spółkami Riker Electric Motor Company i Riker Electric Vehicle Company, działającymi w Brooklynie oraz w Elizabethport w stanie New Jersey na przełomie XIX i XX wieku. Historyczna działalność w zakresie pojazdów elektrycznych nie ma współczesnego następcy pod tą samą nazwą i zakończyła się około 1902 roku, gdy Riker przeszedł do samochodów benzynowych w firmie Locomobile. Riker budował bateryjne pojazdy drogowe, samochody użytkowe oraz wyścigowy samochód elektryczny Riker Torpedo z 1901 roku.",
+    "f": [
+     "Według muzeum The Henry Ford Andrew Riker prowadził wyścigowy samochód elektryczny Riker Torpedo z 1901 roku na Coney Island w Nowym Jorku z prędkością 57,1 mil na godzinę.",
+     "National Museum of American History w ramach Smithsonian Institution przechowuje pojazd elektryczny Riker demi-coach z około 1900 roku podarowany przez panią Herbert Wadsworth."
+    ],
+    "e": [
+     [
+      1899,
+      "Andrew L. Riker założył spółkę Riker Electric Vehicle Company w celu produkcji elektrycznych pojazdów drogowych."
+     ],
+     [
+      1901,
+      "Andrew Riker prowadził bateryjny samochód wyścigowy Riker Torpedo z 1901 roku na Coney Island w Nowym Jorku, osiągając 57,1 mil na godzinę."
      ]
     ]
    }
@@ -5313,6 +5449,40 @@
       "La production de la Comuta-Car à Sebring prit fin après que la baisse des prix de l’essence eut affaibli la demande pour les véhicules électriques urbains."
      ]
     ]
+   },
+   "KRIÉGER": {
+    "t": "La marque Kriéger était associée à l’ingénieur français Louis Kriéger et à la Compagnie Parisienne des Voitures Électriques (Procédés Kriéger), fondée en 1897 avec des bureaux à Paris et une usine à Courbevoie. L’entreprise historique n’a aucun successeur automobile actuel et cessa la fabrication de véhicules électriques sous cette organisation en 1909. Elle s’est fait connaître par ses voitures de ville et fiacres électriques à traction avant électrique, freinage régénératif et véhicules hybrides pétroléo-électriques.",
+    "f": [
+     "Selon les archives du Science Museum Group, le contrôleur à tambour de Kriéger offrait sept vitesses avant sans résistances ainsi que des positions de roue libre, de freinage régénératif, de marche arrière et de freinage d’urgence.",
+     "Louis Kriéger effectua en 1901 un parcours longue distance de 307 kilomètres entre Paris et Châtellerault à bord d’un véhicule électrique."
+    ],
+    "e": [
+     [
+      1897,
+      "La Compagnie Parisienne des Voitures Électriques (Procédés Kriéger) fut créée à Paris avec une fabrication à Courbevoie pour construire des véhicules routiers électriques."
+     ],
+     [
+      1901,
+      "Louis Kriéger accomplit un parcours routier électrique de 307 kilomètres entre Paris et Châtellerault."
+     ]
+    ]
+   },
+   "RIKER": {
+    "t": "La marque Riker était associée à l’ingénieur américain Andrew Lawrence Riker ainsi qu’aux sociétés Riker Electric Motor Company et Riker Electric Vehicle Company, actives à Brooklyn et à Elizabethport, dans le New Jersey, à la fin du XIXe et au début du XXe siècle. L’activité historique liée aux véhicules électriques n’a aucun successeur moderne sous le même nom et prit fin vers 1902 lorsque Riker passa aux automobiles à essence chez Locomobile. Riker construisit des véhicules routiers électriques à batterie, des utilitaires et la voiture de course électrique Riker Torpedo de 1901.",
+    "f": [
+     "Selon le musée The Henry Ford, Andrew Riker conduisit la voiture de course électrique Riker Torpedo de 1901 à Coney Island, New York, à 57,1 milles par heure.",
+     "Le National Museum of American History de la Smithsonian Institution conserve un demi-coach électrique Riker datant d’environ 1900 donné par Mme Herbert Wadsworth."
+    ],
+    "e": [
+     [
+      1899,
+      "Andrew L. Riker fonda la Riker Electric Vehicle Company afin de fabriquer des véhicules routiers électriques."
+     ],
+     [
+      1901,
+      "Andrew Riker fit rouler la voiture de course à batterie Riker Torpedo de 1901 à Coney Island, New York, atteignant 57,1 milles par heure."
+     ]
+    ]
    }
   },
   "es": {
@@ -6375,6 +6545,40 @@
       "La producción del Comuta-Car en Sebring finalizó después de que la caída de los precios de la gasolina debilitara la demanda de vehículos eléctricos urbanos."
      ]
     ]
+   },
+   "KRIÉGER": {
+    "t": "La marca Kriéger estuvo asociada al ingeniero francés Louis Kriéger y a la Compagnie Parisienne des Voitures Électriques (Procédés Kriéger), fundada en 1897 con oficinas en París y fábrica en Courbevoie. La empresa histórica no tiene sucesor automovilístico actual y cesó la fabricación de vehículos eléctricos bajo esta organización en 1909. Se dio a conocer por sus coches urbanos y taxis eléctricos con tracción delantera eléctrica, frenada regenerativa y vehículos híbridos de gasolina y electricidad.",
+    "f": [
+     "Según los registros del Science Museum Group, el controlador de tambor de Kriéger ofrecía siete marchas adelante sin resistencias junto con posiciones de marcha por inercia, frenada regenerativa, marcha atrás y frenada de emergencia.",
+     "Louis Kriéger completó en 1901 un recorrido de larga distancia de 307 kilómetros entre París y Châtellerault utilizando un vehículo eléctrico."
+    ],
+    "e": [
+     [
+      1897,
+      "Se constituyó en París la Compagnie Parisienne des Voitures Électriques (Procédés Kriéger) con fabricación en Courbevoie para construir vehículos eléctricos de carretera."
+     ],
+     [
+      1901,
+      "Louis Kriéger completó un recorrido eléctrico de larga distancia de 307 kilómetros entre París y Châtellerault."
+     ]
+    ]
+   },
+   "RIKER": {
+    "t": "La marca Riker estuvo asociada al ingeniero estadounidense Andrew Lawrence Riker y a las empresas Riker Electric Motor Company y Riker Electric Vehicle Company, activas en Brooklyn y Elizabethport, Nueva Jersey, a finales del siglo XIX y principios del XX. El negocio histórico de vehículos eléctricos no tiene sucesor moderno con el mismo nombre y concluyó hacia 1902 cuando Riker pasó a los automóviles de gasolina con Locomobile. Riker fabricó vehículos eléctricos de batería de carretera, camiones comerciales y el coche de carreras eléctrico Riker Torpedo de 1901.",
+    "f": [
+     "Según el museo The Henry Ford, Andrew Riker condujo el coche de carreras eléctrico Riker Torpedo de 1901 en Coney Island, Nueva York, a 57,1 millas por hora.",
+     "El National Museum of American History de la Smithsonian Institution conserva un demi-coach eléctrico Riker de alrededor de 1900 donado por la señora Herbert Wadsworth."
+    ],
+    "e": [
+     [
+      1899,
+      "Andrew L. Riker fundó la Riker Electric Vehicle Company para fabricar vehículos eléctricos de carretera."
+     ],
+     [
+      1901,
+      "Andrew Riker rodó con el coche de carreras de batería Riker Torpedo de 1901 en Coney Island, Nueva York, alcanzando 57,1 millas por hora."
+     ]
+    ]
    }
   },
   "it": {
@@ -7435,6 +7639,40 @@
      [
       1982,
       "La produzione della Comuta-Car a Sebring terminò dopo che il calo dei prezzi della benzina indebolì la domanda di veicoli elettrici urbani."
+     ]
+    ]
+   },
+   "KRIÉGER": {
+    "t": "Il marchio Kriéger fu legato all’ingegnere francese Louis Kriéger e alla Compagnie Parisienne des Voitures Électriques (Procédés Kriéger), fondata nel 1897 con uffici a Parigi e stabilimento a Courbevoie. L’impresa storica non ha alcun successore automobilistico odierno e cessò la produzione di veicoli elettrici nell’ambito di tale organizzazione nel 1909. Divenne nota per vetture urbane e vetture da piazza elettriche con trazione anteriore elettrica, frenatura rigenerativa e veicoli ibridi benzina-elettrici.",
+    "f": [
+     "Secondo i registri del Science Museum Group, il controller a tamburo di Kriéger forniva sette marce avanti senza resistenze insieme alle posizioni di marcia per inerzia, frenatura rigenerativa, retromarcia e frenata d’emergenza.",
+     "Louis Kriéger completò nel 1901 una percorrenza a lunga distanza di 307 chilometri tra Parigi e Châtellerault utilizzando un veicolo elettrico."
+    ],
+    "e": [
+     [
+      1897,
+      "A Parigi fu costituita la Compagnie Parisienne des Voitures Électriques (Procédés Kriéger) con produzione a Courbevoie per costruire veicoli stradali elettrici."
+     ],
+     [
+      1901,
+      "Louis Kriéger completò una percorrenza stradale elettrica di 307 chilometri tra Parigi e Châtellerault."
+     ]
+    ]
+   },
+   "RIKER": {
+    "t": "Il marchio Riker fu legato all’ingegnere statunitense Andrew Lawrence Riker e alle società Riker Electric Motor Company e Riker Electric Vehicle Company, attive a Brooklyn e a Elizabethport, nel New Jersey, tra la fine dell’Ottocento e l’inizio del Novecento. L’attività storica legata ai veicoli elettrici non ha alcun successore moderno con lo stesso nome e terminò intorno al 1902 quando Riker passò alle automobili a benzina con Locomobile. Riker costruì veicoli stradali elettrici a batteria, autocarri commerciali e l’auto da corsa elettrica Riker Torpedo del 1901.",
+    "f": [
+     "Secondo il museo The Henry Ford, Andrew Riker guidò l’auto da corsa elettrica Riker Torpedo del 1901 a Coney Island, New York, a 57,1 miglia orarie.",
+     "Il National Museum of American History della Smithsonian Institution conserva una demi-coach elettrica Riker del 1900 circa donata dalla signora Herbert Wadsworth."
+    ],
+    "e": [
+     [
+      1899,
+      "Andrew L. Riker fondò la Riker Electric Vehicle Company per produrre veicoli stradali elettrici."
+     ],
+     [
+      1901,
+      "Andrew Riker fece correre l’auto da corsa a batteria Riker Torpedo del 1901 a Coney Island, New York, raggiungendo 57,1 miglia orarie."
      ]
     ]
    }
@@ -8719,6 +8957,52 @@
      "https://www.thehenryford.org/collections/explore/artifact/366216?AssetId=THF205065"
     ]
    }
+  ],
+  "KRIÉGER": [
+   {
+    "n": "Kriéger Electric Carriage",
+    "v": "Front-wheel-drive electric road vehicle (1897–1909)",
+    "mk": "FR",
+    "kw": null,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://collection.sciencemuseumgroup.org.uk/people/cp129052/compagnie-parisienne-des-voitures-electriques-procedes-krieger"
+    ]
+   }
+  ],
+  "RIKER": [
+   {
+    "n": "Riker Electric Demi-Coach (ca. 1900)",
+    "v": "Enclosed electric carriage (ca. 1900)",
+    "mk": "US",
+    "kw": null,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://www.si.edu/object/riker-electric-automobile-ca-1900%3Anmah_840488"
+    ]
+   },
+   {
+    "n": "Riker Torpedo Race Car (1901)",
+    "v": "Electric speed-trial race car (1901)",
+    "mk": "US",
+    "kw": null,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://www.thehenryford.org/collections/explore/artifact/225977?AssetId=THF195852"
+    ]
+   }
   ]
  },
  "src": {
@@ -9004,6 +9288,13 @@
   "SEBRING-VANGUARD": [
    "https://www.thehenryford.org/collections/explore/sets/detail/electrics-and-hybrids-at-the-henry-ford?AssetId=THF103766",
    "https://www.nhtsa.gov/interpretations/nht73-27"
+  ],
+  "KRIÉGER": [
+   "https://collection.sciencemuseumgroup.org.uk/people/cp129052/compagnie-parisienne-des-voitures-electriques-procedes-krieger"
+  ],
+  "RIKER": [
+   "https://www.si.edu/object/riker-electric-automobile%3Anmah_843698",
+   "https://www.si.edu/object/riker-electric-automobile-ca-1900%3Anmah_840488"
   ]
  },
  "ev_src": {
@@ -9551,6 +9842,22 @@
     "https://www.thehenryford.org/collections/explore/sets/detail/electrics-and-hybrids-at-the-henry-ford?AssetId=THF103766",
     "https://www.thehenryford.org/collections/explore/artifact/366216?AssetId=THF205065"
    ]
+  ],
+  "KRIÉGER": [
+   [
+    "https://collection.sciencemuseumgroup.org.uk/people/cp129052/compagnie-parisienne-des-voitures-electriques-procedes-krieger"
+   ],
+   [
+    "https://collection.sciencemuseumgroup.org.uk/people/cp129052/compagnie-parisienne-des-voitures-electriques-procedes-krieger"
+   ]
+  ],
+  "RIKER": [
+   [
+    "https://www.si.edu/object/riker-electric-automobile-ca-1900%3Anmah_840488"
+   ],
+   [
+    "https://www.thehenryford.org/collections/explore/artifact/225977?AssetId=THF195852"
+   ]
   ]
  },
  "ev_chem": {
@@ -9782,6 +10089,14 @@
    "Pb",
    "Pb",
    null
+  ],
+  "KRIÉGER": [
+   null,
+   null
+  ],
+  "RIKER": [
+   null,
+   null
   ]
  },
  "page": {
@@ -9798,7 +10113,7 @@
    "desc": "{b} v Autopedii FutureOfCars.eu: historie značky, elektromobily v její historii, vybrané modely s bateriemi a podíl na evropském trhu elektromobilů.",
    "allH1": "Značky aut a jejich elektromobily",
    "allTitle": "Značky aut a elektromobily | Autopedie FutureOfCars.eu",
-   "allLead": "56 automobilových značek: historie, elektromobily v jejich historii, modely s bateriemi a podíl na evropském trhu.",
+   "allLead": "58 automobilových značek: historie, elektromobily v jejich historii, modely s bateriemi a podíl na evropském trhu.",
    "histH": "Úplná historie",
    "histMeta": "{n} {ch} · asi {m} min čtení",
    "histEn": "Úplná historie je zatím jen v angličtině.",
@@ -9821,7 +10136,7 @@
    "desc": "{b} in the FutureOfCars.eu Autopedia: brand history, electric cars in its history, selected models with batteries and share of the European EV market.",
    "allH1": "Car brands and their electric cars",
    "allTitle": "Car brands and electric cars | FutureOfCars.eu Autopedia",
-   "allLead": "56 car brands: history, electric cars in their history, models with batteries and share of the European market.",
+   "allLead": "58 car brands: history, electric cars in their history, models with batteries and share of the European market.",
    "histH": "Full history",
    "histMeta": "{n} {ch} · about {m} min read",
    "histEn": "",
@@ -9844,7 +10159,7 @@
    "desc": "{b} in der Autopedia von FutureOfCars.eu: Markengeschichte, Elektroautos in ihrer Geschichte, ausgewählte Modelle mit Batterien und Anteil am europäischen E-Auto-Markt.",
    "allH1": "Automarken und ihre Elektroautos",
    "allTitle": "Automarken und Elektroautos | Autopedia FutureOfCars.eu",
-   "allLead": "56 Automarken: Geschichte, Elektroautos in ihrer Geschichte, Modelle mit Batterien und Anteil am europäischen Markt.",
+   "allLead": "58 Automarken: Geschichte, Elektroautos in ihrer Geschichte, Modelle mit Batterien und Anteil am europäischen Markt.",
    "histH": "Vollständige Geschichte",
    "histMeta": "{n} {ch} · etwa {m} Min. Lesezeit",
    "histEn": "Die vollständige Geschichte gibt es vorerst nur auf Englisch.",
@@ -9867,7 +10182,7 @@
    "desc": "{b} w Autopedii FutureOfCars.eu: historia marki, samochody elektryczne w jej historii, wybrane modele z bateriami i udział w europejskim rynku elektryków.",
    "allH1": "Marki samochodów i ich elektryki",
    "allTitle": "Marki samochodów i elektryki | Autopedia FutureOfCars.eu",
-   "allLead": "56 marek samochodów: historia, elektryki w ich historii, modele z bateriami i udział w rynku europejskim.",
+   "allLead": "58 marek samochodów: historia, elektryki w ich historii, modele z bateriami i udział w rynku europejskim.",
    "histH": "Pełna historia",
    "histMeta": "{n} {ch} · ok. {m} min czytania",
    "histEn": "Pełna historia jest na razie dostępna tylko po angielsku.",
@@ -9890,7 +10205,7 @@
    "desc": "{b} dans l’Autopédie de FutureOfCars.eu : histoire de la marque, voitures électriques dans son histoire, modèles choisis avec batteries et part du marché européen des VE.",
    "allH1": "Marques automobiles et leurs voitures électriques",
    "allTitle": "Marques automobiles et voitures électriques | Autopédie FutureOfCars.eu",
-   "allLead": "56 marques automobiles : histoire, voitures électriques dans leur histoire, modèles avec batteries et part du marché européen.",
+   "allLead": "58 marques automobiles : histoire, voitures électriques dans leur histoire, modèles avec batteries et part du marché européen.",
    "histH": "Histoire complète",
    "histMeta": "{n} {ch} · environ {m} min de lecture",
    "histEn": "L’histoire complète n’existe pour l’instant qu’en anglais.",
@@ -9913,7 +10228,7 @@
    "desc": "{b} en la Autopedia de FutureOfCars.eu: historia de la marca, eléctricos en su historia, modelos seleccionados con baterías y cuota del mercado europeo de eléctricos.",
    "allH1": "Marcas de coches y sus eléctricos",
    "allTitle": "Marcas de coches y eléctricos | Autopedia FutureOfCars.eu",
-   "allLead": "56 marcas de coches: historia, eléctricos en su historia, modelos con baterías y cuota del mercado europeo.",
+   "allLead": "58 marcas de coches: historia, eléctricos en su historia, modelos con baterías y cuota del mercado europeo.",
    "histH": "Historia completa",
    "histMeta": "{n} {ch} · unos {m} min de lectura",
    "histEn": "Por ahora la historia completa solo está en inglés.",
@@ -9936,7 +10251,7 @@
    "desc": "{b} nell’Autopedia di FutureOfCars.eu: storia del marchio, auto elettriche nella sua storia, modelli scelti con batterie e quota del mercato europeo delle elettriche.",
    "allH1": "Marchi auto e le loro elettriche",
    "allTitle": "Marchi auto ed elettriche | Autopedia FutureOfCars.eu",
-   "allLead": "56 marchi auto: storia, elettriche nella loro storia, modelli con batterie e quota del mercato europeo.",
+   "allLead": "58 marchi auto: storia, elettriche nella loro storia, modelli con batterie e quota del mercato europeo.",
    "histH": "Storia completa",
    "histMeta": "{n} {ch} · circa {m} min di lettura",
    "histEn": "Per ora la storia completa è disponibile solo in inglese.",
