@@ -1154,6 +1154,93 @@
       "Společnost Fisker Inc. vstoupila do insolvenčního řízení a ukončila své podnikání v oblasti elektromobilů."
      ]
     ]
+   },
+   "GENERAL MOTORS": {
+    "t": "General Motors založil v roce 1908 William Crapo Durant ve Flintu v Michiganu. Dnešním provozovatelem koncernu je veřejně obchodovaná General Motors Company se sídlem v Detroitu, která převzala podnikání původní společnosti v roce 2009. Elektrická historie zahrnuje experimenty Electrovair, zákaznický EV1 a pozdější společné bateriové technologie pro koncernové značky.",
+    "f": [
+     "Electrovair II z roku 1966 používal stříbro-zinkovou baterii, zatímco první série zákaznického EV1 měla olověné články a pozdější provedení také NiMH.",
+     "EV1 využíval indukční nabíjení; výkon jeho dobové nabíječky není údajem pro dnešní DC rychlonabíjení."
+    ],
+    "e": [
+     [
+      1964,
+      "GM zahájilo experimentální program Electrovair se stříbro-zinkovými bateriemi."
+     ],
+     [
+      1990,
+      "GM představilo elektrický koncept Impact, předchůdce EV1."
+     ],
+     [
+      1996,
+      "GM začalo zákazníkům pronajímat bateriový EV1 s olověnými akumulátory."
+     ],
+     [
+      1999,
+      "Druhá generace EV1 zahrnovala provedení s nikl-metalhydridovými bateriemi."
+     ],
+     [
+      2020,
+      "GM představilo baterie Ultium a společnou flexibilní elektrickou architekturu."
+     ],
+     [
+      2025,
+      "GM a LG Energy Solution oznámily plán komerční výroby prizmatických lithium-iontových článků LMR pro rok 2028."
+     ]
+    ]
+   },
+   "NIO": {
+    "t": "NIO vzniklo v Číně v listopadu 2014 a mezi jeho zakladatele patří William Li. Značku provozuje veřejně obchodovaná společnost NIO Inc. s hlavním provozním sídlem v Šanghaji. Vyrábí bateriové elektromobily a vedle dobíjení rozvíjí systém výměnných baterií Power Swap.",
+    "f": [
+     "Baterie NIO označená v roce 2021 jako hybrid-cell kombinovala dva typy lithium-iontových článků; nešlo o hybridní pohon automobilu.",
+     "Nizozemský list ET5 Touring z roku 2024 upozorňuje, že výměnný dálkový paket může mít maximální DC nabíjení 125 nebo 180 kW."
+    ],
+    "e": [
+     [
+      2016,
+      "NextEV veřejně představilo značku NIO a elektrický supersport EP9."
+     ],
+     [
+      2018,
+      "Začaly zákaznické dodávky prvního sériového SUV NIO ES8."
+     ],
+     [
+      2020,
+      "NIO uvedlo službu Battery as a Service umožňující oddělené pořízení vozu a předplatné baterie."
+     ],
+     [
+      2021,
+      "NIO představilo baterii 75 kWh kombinující ternární lithium-iontové a LFP články."
+     ],
+     [
+      2022,
+      "NIO rozšířilo evropské působení po Norsku také do Německa, Nizozemska, Švédska a Dánska."
+     ]
+    ]
+   },
+   "ALPINE": {
+    "t": "Alpine založil v Dieppe v roce 1955 Jean Rédélé. Značka patří do Renault Group a společnost Société des Automobiles Alpine sídlí v Dieppe. Elektrifikaci silniční nabídky rozvinula přes prototyp A110 E-ternité k sériovým bateriovým modelům A290 a A390.",
+    "f": [
+     "Elektrický prototyp A110 E-ternité využil bateriové moduly příbuzné Renaultu Mégane E-Tech a jejich rozmístění přizpůsobil sportovnímu vozu.",
+     "A390 používá tři elektromotory: jeden vpředu a dva vzadu, které umožňují řídit rozdělení hnacího momentu mezi zadními koly."
+    ],
+    "e": [
+     [
+      2021,
+      "Alpine v rámci nové strategie oznámilo plán čistě elektrického budoucího produktového programu."
+     ],
+     [
+      2022,
+      "Alpine představilo bateriový experimentální vůz A110 E-ternité."
+     ],
+     [
+      2024,
+      "Na trh vstoupil A290 jako první sériový bateriový elektromobil značky."
+     ],
+     [
+      2025,
+      "Alpine představilo a na konci roku otevřelo objednávky druhého elektrického modelu A390."
+     ]
+    ]
    }
   },
   "en": {
@@ -2303,6 +2390,93 @@
      [
       2024,
       "Fisker Inc. entered bankruptcy proceedings and ceased its electric vehicle business."
+     ]
+    ]
+   },
+   "GENERAL MOTORS": {
+    "t": "William Crapo Durant established General Motors in Flint, Michigan, in 1908. The group is now operated by publicly traded General Motors Company, headquartered in Detroit, which acquired the original company’s business in 2009. Its electric history encompasses Electrovair experiments, the customer EV1 programme and subsequent shared battery technologies for group brands.",
+    "f": [
+     "The Electrovair II from 1966 used a silver-zinc battery, while the customer EV1’s first series had lead-acid cells and subsequent versions also used NiMH.",
+     "The EV1 used inductive charging; its contemporary charger output is not a present-day DC fast-charging specification."
+    ],
+    "e": [
+     [
+      1964,
+      "GM began the experimental Electrovair programme with silver-zinc batteries."
+     ],
+     [
+      1990,
+      "GM presented the electric Impact concept, predecessor to the EV1."
+     ],
+     [
+      1996,
+      "GM began leasing the battery-electric EV1 with lead-acid batteries to customers."
+     ],
+     [
+      1999,
+      "The second EV1 generation included a nickel-metal-hydride battery version."
+     ],
+     [
+      2020,
+      "GM presented Ultium batteries and a shared flexible electric architecture."
+     ],
+     [
+      2025,
+      "GM and LG Energy Solution announced plans for commercial production of prismatic LMR lithium-ion cells in 2028."
+     ]
+    ]
+   },
+   "NIO": {
+    "t": "NIO was established in China in November 2014, with William Li among its founders. The brand is operated by publicly listed NIO Inc. with its principal executive offices in Shanghai. It manufactures battery-electric vehicles and develops the Power Swap battery-exchange system alongside charging.",
+    "f": [
+     "The NIO battery described as hybrid-cell in 2021 combined two types of lithium-ion cells; this was not a hybrid vehicle powertrain.",
+     "The Dutch ET5 Touring sheet from 2024 notes that an exchangeable long-range pack may support maximum DC charging of 125 or 180 kW."
+    ],
+    "e": [
+     [
+      2016,
+      "NextEV publicly unveiled the NIO brand and the electric EP9 supercar."
+     ],
+     [
+      2018,
+      "Customer deliveries began for NIO’s first production SUV, the ES8."
+     ],
+     [
+      2020,
+      "NIO introduced Battery as a Service, allowing separate vehicle acquisition and battery subscription."
+     ],
+     [
+      2021,
+      "NIO presented a 75 kWh battery combining ternary lithium-ion and LFP cells."
+     ],
+     [
+      2022,
+      "Following Norway, NIO expanded its European presence to Germany, the Netherlands, Sweden and Denmark."
+     ]
+    ]
+   },
+   "ALPINE": {
+    "t": "Jean Rédélé founded Alpine in Dieppe in 1955. The brand belongs to Renault Group, and Société des Automobiles Alpine is based in Dieppe. It developed road-car electrification from the A110 E-ternité prototype towards the production battery-electric A290 and A390.",
+    "f": [
+     "The electric A110 E-ternité prototype used battery modules related to the Renault Mégane E-Tech and adapted their arrangement to a sports car.",
+     "The A390 uses three electric motors: one at the front and two at the rear, allowing control of drive-torque distribution between the rear wheels."
+    ],
+    "e": [
+     [
+      2021,
+      "As part of a new strategy, Alpine announced a plan for an exclusively electric future product programme."
+     ],
+     [
+      2022,
+      "Alpine presented the battery-electric experimental A110 E-ternité."
+     ],
+     [
+      2024,
+      "The A290 entered the market as the brand’s first production battery-electric vehicle."
+     ],
+     [
+      2025,
+      "Alpine presented its second electric model, the A390, and opened orders towards the end of the year."
      ]
     ]
    }
@@ -3456,6 +3630,93 @@
       "Fisker Inc. trat in ein Insolvenzverfahren ein und stellte sein Elektrofahrzeuggeschäft ein."
      ]
     ]
+   },
+   "GENERAL MOTORS": {
+    "t": "William Crapo Durant gründete General Motors 1908 in Flint, Michigan. Heute wird der Konzern von der börsennotierten General Motors Company mit Sitz in Detroit betrieben, die das Geschäft der ursprünglichen Gesellschaft 2009 übernahm. Die elektrische Geschichte umfasst die Electrovair-Versuche, das Kundenprogramm EV1 und spätere gemeinsame Batterietechnologien für Konzernmarken.",
+    "f": [
+     "Der Electrovair II von 1966 nutzte eine Silber-Zink-Batterie, während die erste Serie des Kunden-EV1 Blei-Säure-Zellen und spätere Ausführungen auch NiMH verwendeten.",
+     "Der EV1 nutzte induktives Laden; die Leistung seines damaligen Ladegeräts ist keine Angabe für heutiges DC-Schnellladen."
+    ],
+    "e": [
+     [
+      1964,
+      "GM begann das Versuchsprogramm Electrovair mit Silber-Zink-Batterien."
+     ],
+     [
+      1990,
+      "GM präsentierte das Elektrokonzept Impact, den Vorläufer des EV1."
+     ],
+     [
+      1996,
+      "GM begann, den batterieelektrischen EV1 mit Blei-Säure-Batterien an Kunden zu verleasen."
+     ],
+     [
+      1999,
+      "Die zweite Generation des EV1 umfasste eine Version mit Nickel-Metallhydrid-Batterie."
+     ],
+     [
+      2020,
+      "GM präsentierte Ultium-Batterien und eine gemeinsame flexible Elektroarchitektur."
+     ],
+     [
+      2025,
+      "GM und LG Energy Solution kündigten Pläne für die kommerzielle Produktion prismatischer LMR-Lithium-Ionen-Zellen ab 2028 an."
+     ]
+    ]
+   },
+   "NIO": {
+    "t": "NIO wurde im November 2014 in China gegründet, wobei William Li zu den Gründern gehört. Betrieben wird die Marke von der börsennotierten NIO Inc. mit Hauptgeschäftsstelle in Shanghai. Das Unternehmen fertigt batterieelektrische Fahrzeuge und entwickelt neben dem Laden das Batteriewechselsystem Power Swap.",
+    "f": [
+     "Die 2021 als hybrid-cell bezeichnete NIO-Batterie kombinierte zwei Arten von Lithium-Ionen-Zellen; es handelte sich nicht um einen Hybridantrieb des Fahrzeugs.",
+     "Das niederländische Datenblatt des ET5 Touring aus dem Jahr 2024 weist darauf hin, dass ein wechselbares Langstreckenpaket eine maximale DC-Ladeleistung von 125 oder 180 kW aufweisen kann."
+    ],
+    "e": [
+     [
+      2016,
+      "NextEV stellte öffentlich die Marke NIO und den elektrischen Supersportwagen EP9 vor."
+     ],
+     [
+      2018,
+      "Die Kundenauslieferungen des ersten Serien-SUV von NIO, des ES8, begannen."
+     ],
+     [
+      2020,
+      "NIO führte Battery as a Service ein und ermöglichte damit den getrennten Erwerb des Fahrzeugs und ein Batterie-Abonnement."
+     ],
+     [
+      2021,
+      "NIO präsentierte eine 75-kWh-Batterie, die ternäre Lithium-Ionen- und LFP-Zellen kombiniert."
+     ],
+     [
+      2022,
+      "Nach Norwegen weitete NIO seine europäische Präsenz auf Deutschland, die Niederlande, Schweden und Dänemark aus."
+     ]
+    ]
+   },
+   "ALPINE": {
+    "t": "Jean Rédélé gründete Alpine 1955 in Dieppe. Die Marke gehört zur Renault Group, und die Société des Automobiles Alpine hat ihren Sitz in Dieppe. Die Elektrifizierung des Straßenwagenprogramms entwickelte sie vom Prototyp A110 E-ternité bis zu den batterieelektrischen Serienmodellen A290 und A390.",
+    "f": [
+     "Der elektrische Prototyp A110 E-ternité nutzte mit dem Renault Mégane E-Tech verwandte Batteriemodule und passte deren Anordnung an einen Sportwagen an.",
+     "Der A390 verwendet drei Elektromotoren: einen vorn und zwei hinten, was die Steuerung der Antriebsmomentverteilung zwischen den Hinterrädern ermöglicht."
+    ],
+    "e": [
+     [
+      2021,
+      "Im Rahmen einer neuen Strategie kündigte Alpine einen Plan für ein rein elektrisches künftiges Produktprogramm an."
+     ],
+     [
+      2022,
+      "Alpine präsentierte das batterieelektrische Versuchsfahrzeug A110 E-ternité."
+     ],
+     [
+      2024,
+      "Der A290 kam als erstes batterieelektrisches Serienfahrzeug der Marke auf den Markt."
+     ],
+     [
+      2025,
+      "Alpine präsentierte sein zweites Elektromodell, den A390, und öffnete gegen Jahresende die Bestellungen."
+     ]
+    ]
    }
   },
   "pl": {
@@ -4605,6 +4866,93 @@
      [
       2024,
       "Spółka Fisker Inc. weszła w postępowanie upadłościowe i zakończyła działalność w obszarze pojazdów elektrycznych."
+     ]
+    ]
+   },
+   "GENERAL MOTORS": {
+    "t": "William Crapo Durant założył General Motors w Flint w stanie Michigan w 1908 roku. Obecnie koncern prowadzi notowana na giełdzie spółka General Motors Company z siedzibą w Detroit, która przejęła działalność pierwotnej spółki w 2009 roku. Elektryczna historia obejmuje eksperymenty Electrovair, program kliencki EV1 oraz późniejsze wspólne technologie akumulatorowe dla marek grupy.",
+    "f": [
+     "Electrovair II z 1966 roku wykorzystywał akumulator srebrowo-cynkowy, podczas gdy pierwsza seria klienckiego EV1 miała ogniwa kwasowo-ołowiowe, a kolejne wersje również NiMH.",
+     "Model EV1 korzystał z ładowania indukcyjnego; moc jego ówczesnej ładowarki nie odpowiada dzisiejszym parametrom szybkiego ładowania DC."
+    ],
+    "e": [
+     [
+      1964,
+      "GM rozpoczęło eksperymentalny program Electrovair z akumulatorami srebrowo-cynkowymi."
+     ],
+     [
+      1990,
+      "GM zaprezentowało elektryczny koncept Impact, poprzednika modelu EV1."
+     ],
+     [
+      1996,
+      "GM rozpoczęło leasing bateryjnego modelu EV1 z akumulatorami kwasowo-ołowiowymi klientom."
+     ],
+     [
+      1999,
+      "Druga generacja modelu EV1 obejmowała wersję z akumulatorem niklowo-wodorkowym."
+     ],
+     [
+      2020,
+      "GM zaprezentowało akumulatory Ultium oraz wspólną elastyczną architekturę elektryczną."
+     ],
+     [
+      2025,
+      "GM i LG Energy Solution ogłosiły plany komercyjnej produkcji pryzmatycznych ogniw litowo-jonowych LMR w 2028 roku."
+     ]
+    ]
+   },
+   "NIO": {
+    "t": "NIO powstało w Chinach w listopadzie 2014 roku, a wśród jego założycieli znajduje się William Li. Markę prowadzi notowana na giełdzie spółka NIO Inc. z głównymi biurami wykonawczymi w Szanghaju. Produkuje samochody elektryczne zasilane z akumulatorów i obok ładowania rozwija system wymiany baterii Power Swap.",
+    "f": [
+     "Akumulator NIO określony w 2021 roku jako hybrid-cell łączył dwa rodzaje ogniw litowo-jonowych; nie był to hybrydowy układ napędowy pojazdu.",
+     "Holenderska karta danych modelu ET5 Touring z 2024 roku zwraca uwagę, że wymienny pakiet dalekiego zasięgu może obsługiwać maksymalne ładowanie DC o mocy 125 lub 180 kW."
+    ],
+    "e": [
+     [
+      2016,
+      "NextEV publicznie zaprezentowało markę NIO oraz elektryczny supersamochód EP9."
+     ],
+     [
+      2018,
+      "Rozpoczęły się dostawy dla klientów pierwszego seryjnego SUV-a NIO, modelu ES8."
+     ],
+     [
+      2020,
+      "NIO wprowadziło usługę Battery as a Service, umożliwiającą oddzielny zakup pojazdu oraz subskrypcję akumulatora."
+     ],
+     [
+      2021,
+      "NIO zaprezentowało akumulator o pojemności 75 kWh łączący ogniwa trójskładnikowe litowo-jonowe oraz LFP."
+     ],
+     [
+      2022,
+      "Po Norwegii NIO rozszerzyło swoją obecność w Europie na Niemcy, Holandię, Szwecję i Danię."
+     ]
+    ]
+   },
+   "ALPINE": {
+    "t": "Jean Rédélé założył markę Alpine w Dieppe w 1955 roku. Marka należy do Renault Group, a spółka Société des Automobiles Alpine ma siedzibę w Dieppe. Elektryfikację gamy drogowej rozwinęła od prototypu A110 E-ternité po seryjne modele bateryjne A290 i A390.",
+    "f": [
+     "Elektryczny prototyp A110 E-ternité wykorzystał moduły akumulatorowe pokrewne modelowi Renault Mégane E-Tech i dostosował ich rozmieszczenie do samochodu sportowego.",
+     "Model A390 wykorzystuje trzy silniki elektryczne: jeden z przodu i dwa z tyłu, co umożliwia sterowanie rozdziałem momentu napędowego między tylnymi kołami."
+    ],
+    "e": [
+     [
+      2021,
+      "W ramach nowej strategii Alpine ogłosiło plan wyłącznie elektrycznego przyszłego programu produktowego."
+     ],
+     [
+      2022,
+      "Alpine zaprezentowało bateryjny samochód eksperymentalny A110 E-ternité."
+     ],
+     [
+      2024,
+      "Na rynek wszedł model A290 jako pierwszy seryjny samochód elektryczny zasilany z akumulatorów tej marki."
+     ],
+     [
+      2025,
+      "Alpine zaprezentowało swój drugi model elektryczny, A390, i pod koniec roku otworzyło na niego zamówienia."
      ]
     ]
    }
@@ -5758,6 +6106,93 @@
       "Fisker Inc. est entrée en procédure de faillite et a mis fin à son activité de véhicules électriques."
      ]
     ]
+   },
+   "GENERAL MOTORS": {
+    "t": "William Crapo Durant a fondé General Motors à Flint, dans le Michigan, en 1908. Le groupe est aujourd’hui exploité par la société cotée General Motors Company, basée à Detroit, qui a repris les activités de l’entreprise d’origine en 2009. Son histoire électrique englobe les expériences Electrovair, le programme client EV1 et les technologies de batteries partagées ultérieures pour les marques du groupe.",
+    "f": [
+     "L’Electrovair II de 1966 utilisait une batterie argent-zinc, tandis que la première série de l’EV1 client comportait des éléments plomb-acide et les versions suivantes également des batteries NiMH.",
+     "L’EV1 utilisait la recharge par induction ; la puissance de son chargeur d’époque ne constitue pas une donnée de recharge rapide en courant continu actuelle."
+    ],
+    "e": [
+     [
+      1964,
+      "GM a lancé le programme expérimental Electrovair avec des batteries argent-zinc."
+     ],
+     [
+      1990,
+      "GM a présenté le concept électrique Impact, prédécesseur de l’EV1."
+     ],
+     [
+      1996,
+      "GM a commencé à louer aux clients l’EV1 électrique à batterie équipé d’accumulateurs plomb-acide."
+     ],
+     [
+      1999,
+      "La deuxième génération de l’EV1 comprenait une version à batterie nickel-hydrure métallique."
+     ],
+     [
+      2020,
+      "GM a présenté les batteries Ultium et une architecture électrique flexible partagée."
+     ],
+     [
+      2025,
+      "GM et LG Energy Solution ont annoncé des projets de production commerciale de cellules lithium-ion prismatiques LMR en 2028."
+     ]
+    ]
+   },
+   "NIO": {
+    "t": "NIO a été fondée en Chine en novembre 2014, avec William Li parmi ses fondateurs. La marque est exploitée par la société cotée NIO Inc., dont les principaux bureaux exécutifs se trouvent à Shanghai. Elle fabrique des véhicules électriques à batterie et développe le système d’échange de batteries Power Swap parallèlement à la recharge.",
+    "f": [
+     "La batterie NIO décrite comme hybrid-cell en 2021 combinait deux types de cellules lithium-ion ; il ne s’agissait pas d’une motorisation hybride du véhicule.",
+     "La fiche néerlandaise de l’ET5 Touring de 2024 indique qu’un pack longue autonomie échangeable peut accepter une puissance maximale de recharge en courant continu de 125 ou 180 kW."
+    ],
+    "e": [
+     [
+      2016,
+      "NextEV a dévoilé publiquement la marque NIO et la supercar électrique EP9."
+     ],
+     [
+      2018,
+      "Les livraisons aux clients ont débuté pour le premier SUV de série de NIO, l’ES8."
+     ],
+     [
+      2020,
+      "NIO a lancé Battery as a Service, permettant l’acquisition séparée du véhicule et l’abonnement à la batterie."
+     ],
+     [
+      2021,
+      "NIO a présenté une batterie de 75 kWh associant des cellules lithium-ion ternaires et des cellules LFP."
+     ],
+     [
+      2022,
+      "Après la Norvège, NIO a étendu sa présence européenne à l’Allemagne, aux Pays-Bas, à la Suède et au Danemark."
+     ]
+    ]
+   },
+   "ALPINE": {
+    "t": "Jean Rédélé a fondé Alpine à Dieppe en 1955. La marque appartient à Renault Group, et la Société des Automobiles Alpine est basée à Dieppe. Elle a développé l’électrification de sa gamme routière depuis le prototype A110 E-ternité jusqu’aux modèles électriques à batterie de série A290 et A390.",
+    "f": [
+     "Le prototype électrique A110 E-ternité a utilisé des modules de batterie apparentés à ceux de la Renault Mégane E-Tech et adapté leur implantation à une voiture de sport.",
+     "L’A390 utilise trois moteurs électriques : un à l’avant et deux à l’arrière, permettant de contrôler la répartition du couple moteur entre les roues arrière."
+    ],
+    "e": [
+     [
+      2021,
+      "Dans le cadre d’une nouvelle stratégie, Alpine a annoncé le plan d’un futur programme produit exclusivement électrique."
+     ],
+     [
+      2022,
+      "Alpine a présenté le véhicule expérimental électrique à batterie A110 E-ternité."
+     ],
+     [
+      2024,
+      "L’A290 est entrée sur le marché en tant que premier véhicule électrique à batterie de série de la marque."
+     ],
+     [
+      2025,
+      "Alpine a présenté son second modèle électrique, l’A390, et ouvert les commandes en fin d’année."
+     ]
+    ]
    }
   },
   "es": {
@@ -6909,6 +7344,93 @@
       "Fisker Inc. entró en procedimiento de quiebra y cesó su negocio de vehículos eléctricos."
      ]
     ]
+   },
+   "GENERAL MOTORS": {
+    "t": "William Crapo Durant fundó General Motors en Flint, Michigan, en 1908. Hoy el grupo está operado por la empresa cotizada General Motors Company, con sede en Detroit, que adquirió el negocio de la sociedad original en 2009. Su historia eléctrica abarca los experimentos Electrovair, el programa de clientes EV1 y las posteriores tecnologías de baterías compartidas para las marcas del grupo.",
+    "f": [
+     "El Electrovair II de 1966 utilizaba una batería de plata-zinc, mientras que la primera serie del EV1 de clientes llevaba celdas de plomo-ácido y las versiones posteriores también NiMH.",
+     "El EV1 empleaba carga inductiva; la potencia de su cargador de época no es un dato de carga rápida actual en corriente continua."
+    ],
+    "e": [
+     [
+      1964,
+      "GM inició el programa experimental Electrovair con baterías de plata-zinc."
+     ],
+     [
+      1990,
+      "GM presentó el concepto eléctrico Impact, predecesor del EV1."
+     ],
+     [
+      1996,
+      "GM comenzó a arrendar a clientes el EV1 eléctrico de batería con acumuladores de plomo-ácido."
+     ],
+     [
+      1999,
+      "La segunda generación del EV1 incluyó una versión con batería de níquel-hidruro metálico."
+     ],
+     [
+      2020,
+      "GM presentó las baterías Ultium y una arquitectura eléctrica flexible compartida."
+     ],
+     [
+      2025,
+      "GM y LG Energy Solution anunciaron planes para la producción comercial de celdas prismáticas de iones de litio LMR en 2028."
+     ]
+    ]
+   },
+   "NIO": {
+    "t": "NIO se fundó en China en noviembre de 2014, con William Li entre sus fundadores. La marca está operada por la empresa cotizada NIO Inc., con oficinas ejecutivas principales en Shanghái. Fabrica vehículos eléctricos de batería y desarrolla el sistema de intercambio de baterías Power Swap junto con la carga.",
+    "f": [
+     "La batería de NIO descrita como hybrid-cell en 2021 combinaba dos tipos de celdas de iones de litio; no se trataba de un sistema propulsor híbrido del vehículo.",
+     "La ficha neerlandesa del ET5 Touring de 2024 señala que un paquete intercambiable de gran autonomía puede admitir una carga máxima en corriente continua de 125 o 180 kW."
+    ],
+    "e": [
+     [
+      2016,
+      "NextEV presentó públicamente la marca NIO y el superdeportivo eléctrico EP9."
+     ],
+     [
+      2018,
+      "Comenzaron las entregas a clientes del primer SUV de producción de NIO, el ES8."
+     ],
+     [
+      2020,
+      "NIO introdujo Battery as a Service, permitiendo la adquisición separada del vehículo y la suscripción de la batería."
+     ],
+     [
+      2021,
+      "NIO presentó una batería de 75 kWh que combina celdas ternarias de iones de litio y celdas LFP."
+     ],
+     [
+      2022,
+      "Tras Noruega, NIO amplió su presencia europea a Alemania, Países Bajos, Suecia y Dinamarca."
+     ]
+    ]
+   },
+   "ALPINE": {
+    "t": "Jean Rédélé fundó Alpine en Dieppe en 1955. La marca pertenece a Renault Group y Société des Automobiles Alpine tiene su sede en Dieppe. Desarrolló la electrificación de su gama de carretera desde el prototipo A110 E-ternité hasta los modelos eléctricos de batería de serie A290 y A390.",
+    "f": [
+     "El prototipo eléctrico A110 E-ternité utilizó módulos de batería emparentados con el Renault Mégane E-Tech y adaptó su disposición a un automóvil deportivo.",
+     "El A390 utiliza tres motores eléctricos: uno delante y dos detrás, lo que permite controlar el reparto del par motor entre las ruedas traseras."
+    ],
+    "e": [
+     [
+      2021,
+      "En el marco de una nueva estrategia, Alpine anunció un plan para un futuro programa de productos exclusivamente eléctrico."
+     ],
+     [
+      2022,
+      "Alpine presentó el vehículo experimental eléctrico de batería A110 E-ternité."
+     ],
+     [
+      2024,
+      "El A290 llegó al mercado como el primer vehículo eléctrico de batería de producción en serie de la marca."
+     ],
+     [
+      2025,
+      "Alpine presentó su segundo modelo eléctrico, el A390, y abrió los pedidos hacia finales de año."
+     ]
+    ]
    }
   },
   "it": {
@@ -8058,6 +8580,93 @@
      [
       2024,
       "Fisker Inc. è entrata in procedura fallimentare e ha cessato l’attività legata ai veicoli elettrici."
+     ]
+    ]
+   },
+   "GENERAL MOTORS": {
+    "t": "William Crapo Durant fondò General Motors a Flint, nel Michigan, nel 1908. Il gruppo è oggi gestito dalla società quotata General Motors Company, con sede a Detroit, che ha rilevato le attività della società originaria nel 2009. La sua storia elettrica comprende gli esperimenti Electrovair, il programma clienti EV1 e le successive tecnologie di batteria condivise per i marchi del gruppo.",
+    "f": [
+     "La Electrovair II del 1966 utilizzava una batteria argento-zinco, mentre la prima serie della EV1 per i clienti montava celle al piombo-acido e le versioni successive anche NiMH.",
+     "La EV1 utilizzava la ricarica induttiva; la potenza del suo caricabatterie d’epoca non rappresenta un dato odierno di ricarica rapida in corrente continua."
+    ],
+    "e": [
+     [
+      1964,
+      "GM ha avviato il programma sperimentale Electrovair con batterie argento-zinco."
+     ],
+     [
+      1990,
+      "GM ha presentato il concept elettrico Impact, predecessore della EV1."
+     ],
+     [
+      1996,
+      "GM ha iniziato a concedere in leasing ai clienti la EV1 elettrica a batteria con accumulatori al piombo-acido."
+     ],
+     [
+      1999,
+      "La seconda generazione della EV1 comprendeva una versione con batteria al nichel-metallo idruro."
+     ],
+     [
+      2020,
+      "GM ha presentato le batterie Ultium e un’architettura elettrica flessibile condivisa."
+     ],
+     [
+      2025,
+      "GM e LG Energy Solution hanno annunciato piani per la produzione commerciale di celle prismatiche agli ioni di litio LMR nel 2028."
+     ]
+    ]
+   },
+   "NIO": {
+    "t": "NIO è stata fondata in Cina nel novembre 2014, con William Li tra i suoi fondatori. Il marchio è gestito dalla società quotata NIO Inc., con uffici esecutivi principali a Shanghai. Produce veicoli elettrici a batteria e sviluppa il sistema di sostituzione delle batterie Power Swap accanto alla ricarica.",
+    "f": [
+     "La batteria NIO descritta come hybrid-cell nel 2021 combinava due tipi di celle agli ioni di litio; non si trattava di un motopropulsore ibrido del veicolo.",
+     "La scheda olandese della ET5 Touring del 2024 segnala che un pacco intercambiabile a lunga autonomia può supportare una ricarica massima in corrente continua di 125 o 180 kW."
+    ],
+    "e": [
+     [
+      2016,
+      "NextEV ha presentato pubblicamente il marchio NIO e la supercar elettrica EP9."
+     ],
+     [
+      2018,
+      "Sono iniziate le consegne ai clienti del primo SUV di serie di NIO, la ES8."
+     ],
+     [
+      2020,
+      "NIO ha introdotto Battery as a Service, consentendo l’acquisto separato del veicolo e l’abbonamento alla batteria."
+     ],
+     [
+      2021,
+      "NIO ha presentato una batteria da 75 kWh che combina celle ternarie agli ioni di litio e celle LFP."
+     ],
+     [
+      2022,
+      "Dopo la Norvegia, NIO ha esteso la propria presenza europea a Germania, Paesi Bassi, Svezia e Danimarca."
+     ]
+    ]
+   },
+   "ALPINE": {
+    "t": "Jean Rédélé fondò Alpine a Dieppe nel 1955. Il marchio appartiene a Renault Group e la Société des Automobiles Alpine ha sede a Dieppe. Ha sviluppato l’elettrificazione della gamma stradale dal prototipo A110 E-ternité fino ai modelli elettrici a batteria di serie A290 e A390.",
+    "f": [
+     "Il prototipo elettrico A110 E-ternité ha utilizzato moduli batteria imparentati con quelli della Renault Mégane E-Tech adattandone la disposizione a un’auto sportiva.",
+     "La A390 utilizza tre motori elettrici: uno anteriore e due posteriori, consentendo di controllare la ripartizione della coppia motrice tra le ruote posteriori."
+    ],
+    "e": [
+     [
+      2021,
+      "Nell’ambito di una nuova strategia, Alpine ha annunciato il piano per un futuro programma di prodotti esclusivamente elettrico."
+     ],
+     [
+      2022,
+      "Alpine ha presentato il veicolo sperimentale elettrico a batteria A110 E-ternité."
+     ],
+     [
+      2024,
+      "La A290 è entrata sul mercato come primo veicolo elettrico a batteria di serie del marchio."
+     ],
+     [
+      2025,
+      "Alpine ha presentato il suo secondo modello elettrico, la A390, aprendo gli ordini verso la fine dell’anno."
      ]
     ]
    }
@@ -9436,6 +10045,99 @@
      "https://www.sec.gov/Archives/edgar/data/1720990/000172099023000020/fsr-20221231.htm"
     ]
    }
+  ],
+  "GENERAL MOTORS": [
+   {
+    "n": "EV1",
+    "v": "MY 1997 SCE test car; Panasonic lead-acid battery upgrade January 2000",
+    "mk": "US",
+    "kw": 102,
+    "kwh": 18.7,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://avt.inl.gov/sites/default/files/pdf/fsev/2000panpbaev1report.pdf"
+    ]
+   },
+   {
+    "n": "EV1",
+    "v": "Generation II, MY 1999, NiMH battery",
+    "mk": "US",
+    "kw": 102,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://www.fueleconomy.gov/feg/epadata/99feg.pdf",
+     "https://avt.inl.gov/sites/default/files/pdf/fsev/ev1_eva.pdf",
+     "https://avt.inl.gov/sites/default/files/pdf/reports/fop.pdf"
+    ]
+   }
+  ],
+  "NIO": [
+   {
+    "n": "ET5",
+    "v": "AWD, 100 kWh pack; NL sheet 06/2023 v1.4, model year not stated",
+    "mk": "NL",
+    "kw": 360,
+    "kwh": 100,
+    "kb": "",
+    "tech": "BEV",
+    "r": 590,
+    "dc": 125,
+    "s": [
+     "https://www-cdn.eu.nio.com/officialsite/files/2023-06-20/Price%20list%20pdf-0620/Netherlands/NIO_ET5_NL_Prijslijst_202306.pdf"
+    ]
+   },
+   {
+    "n": "EL6",
+    "v": "AWD, 100 kWh pack; NL sheet 06/2023 v1.0, model year not stated",
+    "mk": "NL",
+    "kw": 360,
+    "kwh": 100,
+    "kb": "",
+    "tech": "BEV",
+    "r": 529,
+    "dc": 125,
+    "s": [
+     "https://www.nio.com/cdn-static/luban/nextjs/images/default-large-files/NIO_EL6_NL_Prijslijst_202306"
+    ]
+   }
+  ],
+  "ALPINE": [
+   {
+    "n": "A290",
+    "v": "GT; Swiss technical sheet dated 2026-09-17, model year not stated",
+    "mk": "CH",
+    "kw": 130,
+    "kwh": 52,
+    "kb": "u",
+    "tech": "BEV",
+    "r": 380,
+    "dc": 100,
+    "s": [
+     "https://cdn.group.renault.com/alp/dech/dech/price_list/20260917_9.0_ALPINE_A290_DEU.pdf.asset.pdf/1789641826897.pdf",
+     "https://media.alpinecars.com/alpine-presents-its-customisation-atelier-on-the-a290-with-exclusive-liveries/?lang=eng"
+    ]
+   },
+   {
+    "n": "A390",
+    "v": "GT AWD, standard wheels; Austrian technical sheet dated 2026-10-06, model year not stated",
+    "mk": "AT",
+    "kw": 295,
+    "kwh": 89,
+    "kb": "u",
+    "tech": "BEV",
+    "r": 551,
+    "dc": 150,
+    "s": [
+     "https://cdn.group.renault.com/alp/at/price_list/Preisliste_Alpine%20A390_10_2026.pdf.asset.pdf/1791266024792.pdf"
+    ]
+   }
   ]
  },
  "src": {
@@ -9737,6 +10439,26 @@
   ],
   "FISKER": [
    "https://www.sec.gov/Archives/edgar/data/1720990/000172099023000020/fsr-20221231.htm"
+  ],
+  "GENERAL MOTORS": [
+   "https://www.gm.com/heritage/durant",
+   "https://investor.gm.com/static-files/f89b53d6-4331-40b4-bba7-ee46dd9f387f",
+   "https://investor.gm.com/shareholders/stock-information/",
+   "https://www.si.edu/object/ev1-electric-car-1997:nmah_1293145",
+   "https://investor.gm.com/news-releases/news-release-details/gm-reveals-new-ultium-batteries-and-flexible-global-platform/"
+  ],
+  "NIO": [
+   "https://ir.nio.com/static-files/0b22de32-5bdd-4fa7-84c5-2203ef6d1327",
+   "https://www.sec.gov/Archives/edgar/data/1736541/000110465926089416/tm2621806d1_ex99-1.htm",
+   "https://www.nio.com/en_US/news/nio-launches-battery-service"
+  ],
+  "ALPINE": [
+   "https://www.media.alpinecars.com/history-of-the-alpine-brand/?lang=eng",
+   "https://be.media.renaultgroup.com/histoire-de-la-marque-alpine/?lang=bel",
+   "https://media.alpinecars.com/alpine-marks-the-end-of-a-year-celebrating-its-70th-anniversary-and-opens-a-new-era/?lang=eng",
+   "https://www.user-manual.alpinecars.com/sites/alpine/files/GUI_NW_ALP_CCS2_1680_2_0_LHD-RHD_PRNT-pl-PL.pdf",
+   "https://media.alpinecars.com/alpine-arrives-to-slovenia/?lang=eng",
+   "https://www.renaultgroup.com/groupe/implantations/usine-dieppe/"
   ]
  },
  "ev_src": {
@@ -10327,6 +11049,65 @@
    [
     "https://www.sec.gov/Archives/edgar/data/1720990/000172099023000020/fsr-20221231.htm"
    ]
+  ],
+  "GENERAL MOTORS": [
+   [
+    "https://poweredsolutions.gm.com/about-us",
+    "https://news.gm.com/home.detail.html/Pages/topic/us/en/2025/apr/0429-Retro-Rides-1966-GM-Electrovan-fuel-cell-vehicle.html"
+   ],
+   [
+    "https://sova.si.edu/record/nmah.ac.0912"
+   ],
+   [
+    "https://www.si.edu/object/ev1-electric-car-1997:nmah_1293145"
+   ],
+   [
+    "https://www.fueleconomy.gov/feg/epadata/99feg.pdf",
+    "https://avt.inl.gov/sites/default/files/pdf/reports/fop.pdf"
+   ],
+   [
+    "https://investor.gm.com/news-releases/news-release-details/gm-reveals-new-ultium-batteries-and-flexible-global-platform/"
+   ],
+   [
+    "https://investor.gm.com/news-releases/news-release-details/gm-and-lg-energy-solution-pioneer-lmr-battery-cell-technology"
+   ]
+  ],
+  "NIO": [
+   [
+    "https://www.nio.com/news/nextev-launches-nio-brand-and-worlds-fastest-electric-car"
+   ],
+   [
+    "https://ir.nio.com/news-events/news-releases/news-release-details/nio-inc-provides-december-2018-monthly-delivery/",
+    "https://ir.nio.com/static-files/0b22de32-5bdd-4fa7-84c5-2203ef6d1327"
+   ],
+   [
+    "https://www.nio.com/en_US/news/nio-launches-battery-service"
+   ],
+   [
+    "https://www.nio.com/news/nio-launches-standard-range-hybrid-cell-battery?noredirect=%5C"
+   ],
+   [
+    "https://ir.nio.com/static-files/0b22de32-5bdd-4fa7-84c5-2203ef6d1327",
+    "https://www.nio.com/news/nio-hold-nio-berlin-2022"
+   ]
+  ],
+  "ALPINE": [
+   [
+    "https://www.media.alpinecars.com/history-of-the-alpine-brand/?lang=eng",
+    "https://media.alpinecars.com/appointments-in-the-alpine-management-committee-1/?lang=eng"
+   ],
+   [
+    "https://media.alpinecars.com/a110-e-ternite-un-prototype-100-electrique-a-la-pointe-de-linnovation-alpine/?lang=eng"
+   ],
+   [
+    "https://media.alpinecars.com/triple-digit-growth-for-alpine-in-2025/?lang=eng",
+    "https://media.alpinecars.com/alpine-presents-its-customisation-atelier-on-the-a290-with-exclusive-liveries/?lang=eng",
+    "https://media.alpinecars.com/alpine-a290-the-hot-hatch-for-the-electric-age/?lang=eng"
+   ],
+   [
+    "https://media.alpinecars.com/alpine-a390-the-brands-new-sport-fastback-available-to-order-from-4-november-2025/?lang=eng",
+    "https://media.alpinecars.com/triple-digit-growth-for-alpine-in-2025/?lang=eng"
+   ]
   ]
  },
  "ev_chem": {
@@ -10579,6 +11360,27 @@
    "Li-ion",
    "NMC",
    null
+  ],
+  "GENERAL MOTORS": [
+   null,
+   null,
+   "Pb",
+   "NiMH",
+   null,
+   "Li-ion"
+  ],
+  "NIO": [
+   null,
+   null,
+   null,
+   "Li-ion",
+   null
+  ],
+  "ALPINE": [
+   null,
+   null,
+   null,
+   null
   ]
  },
  "page": {
@@ -10595,7 +11397,7 @@
    "desc": "{b} v Autopedii FutureOfCars.eu: historie značky, elektromobily v její historii, vybrané modely s bateriemi a podíl na evropském trhu elektromobilů.",
    "allH1": "Značky aut a jejich elektromobily",
    "allTitle": "Značky aut a elektromobily | Autopedie FutureOfCars.eu",
-   "allLead": "61 automobilových značek: historie, elektromobily v jejich historii, modely s bateriemi a podíl na evropském trhu.",
+   "allLead": "64 automobilových značek: historie, elektromobily v jejich historii, modely s bateriemi a podíl na evropském trhu.",
    "histH": "Úplná historie",
    "histMeta": "{n} {ch} · asi {m} min čtení",
    "histEn": "Úplná historie je zatím jen v angličtině.",
@@ -10618,7 +11420,7 @@
    "desc": "{b} in the FutureOfCars.eu Autopedia: brand history, electric cars in its history, selected models with batteries and share of the European EV market.",
    "allH1": "Car brands and their electric cars",
    "allTitle": "Car brands and electric cars | FutureOfCars.eu Autopedia",
-   "allLead": "61 car brands: history, electric cars in their history, models with batteries and share of the European market.",
+   "allLead": "64 car brands: history, electric cars in their history, models with batteries and share of the European market.",
    "histH": "Full history",
    "histMeta": "{n} {ch} · about {m} min read",
    "histEn": "",
@@ -10641,7 +11443,7 @@
    "desc": "{b} in der Autopedia von FutureOfCars.eu: Markengeschichte, Elektroautos in ihrer Geschichte, ausgewählte Modelle mit Batterien und Anteil am europäischen E-Auto-Markt.",
    "allH1": "Automarken und ihre Elektroautos",
    "allTitle": "Automarken und Elektroautos | Autopedia FutureOfCars.eu",
-   "allLead": "61 Automarken: Geschichte, Elektroautos in ihrer Geschichte, Modelle mit Batterien und Anteil am europäischen Markt.",
+   "allLead": "64 Automarken: Geschichte, Elektroautos in ihrer Geschichte, Modelle mit Batterien und Anteil am europäischen Markt.",
    "histH": "Vollständige Geschichte",
    "histMeta": "{n} {ch} · etwa {m} Min. Lesezeit",
    "histEn": "Die vollständige Geschichte gibt es vorerst nur auf Englisch.",
@@ -10664,7 +11466,7 @@
    "desc": "{b} w Autopedii FutureOfCars.eu: historia marki, samochody elektryczne w jej historii, wybrane modele z bateriami i udział w europejskim rynku elektryków.",
    "allH1": "Marki samochodów i ich elektryki",
    "allTitle": "Marki samochodów i elektryki | Autopedia FutureOfCars.eu",
-   "allLead": "61 marek samochodów: historia, elektryki w ich historii, modele z bateriami i udział w rynku europejskim.",
+   "allLead": "64 marek samochodów: historia, elektryki w ich historii, modele z bateriami i udział w rynku europejskim.",
    "histH": "Pełna historia",
    "histMeta": "{n} {ch} · ok. {m} min czytania",
    "histEn": "Pełna historia jest na razie dostępna tylko po angielsku.",
@@ -10687,7 +11489,7 @@
    "desc": "{b} dans l’Autopédie de FutureOfCars.eu : histoire de la marque, voitures électriques dans son histoire, modèles choisis avec batteries et part du marché européen des VE.",
    "allH1": "Marques automobiles et leurs voitures électriques",
    "allTitle": "Marques automobiles et voitures électriques | Autopédie FutureOfCars.eu",
-   "allLead": "61 marques automobiles : histoire, voitures électriques dans leur histoire, modèles avec batteries et part du marché européen.",
+   "allLead": "64 marques automobiles : histoire, voitures électriques dans leur histoire, modèles avec batteries et part du marché européen.",
    "histH": "Histoire complète",
    "histMeta": "{n} {ch} · environ {m} min de lecture",
    "histEn": "L’histoire complète n’existe pour l’instant qu’en anglais.",
@@ -10710,7 +11512,7 @@
    "desc": "{b} en la Autopedia de FutureOfCars.eu: historia de la marca, eléctricos en su historia, modelos seleccionados con baterías y cuota del mercado europeo de eléctricos.",
    "allH1": "Marcas de coches y sus eléctricos",
    "allTitle": "Marcas de coches y eléctricos | Autopedia FutureOfCars.eu",
-   "allLead": "61 marcas de coches: historia, eléctricos en su historia, modelos con baterías y cuota del mercado europeo.",
+   "allLead": "64 marcas de coches: historia, eléctricos en su historia, modelos con baterías y cuota del mercado europeo.",
    "histH": "Historia completa",
    "histMeta": "{n} {ch} · unos {m} min de lectura",
    "histEn": "Por ahora la historia completa solo está en inglés.",
@@ -10733,7 +11535,7 @@
    "desc": "{b} nell’Autopedia di FutureOfCars.eu: storia del marchio, auto elettriche nella sua storia, modelli scelti con batterie e quota del mercato europeo delle elettriche.",
    "allH1": "Marchi auto e le loro elettriche",
    "allTitle": "Marchi auto ed elettriche | Autopedia FutureOfCars.eu",
-   "allLead": "61 marchi auto: storia, elettriche nella loro storia, modelli con batterie e quota del mercato europeo.",
+   "allLead": "64 marchi auto: storia, elettriche nella loro storia, modelli con batterie e quota del mercato europeo.",
    "histH": "Storia completa",
    "histMeta": "{n} {ch} · circa {m} min di lettura",
    "histEn": "Per ora la storia completa è disponibile solo in inglese.",
