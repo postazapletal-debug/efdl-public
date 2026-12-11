@@ -662,7 +662,7 @@
     "b7PfS": "Zdroje",
     "b7Hist": "Celá historie elektromobilů od roku 1800",
     "b7HistU": "/cs/historie-elektromobilu/",
-    "tlK": "Autopedie",
+    "tlK": "Autopedie a shrnutí",
     "tlT": "Elektromobily od roku 1800",
     "tlS": "Od Voltova sloupu po dnešní baterie: pět dob elektromobility",
     "tlAsk": "Chcete vědět, jak jsme se sem dostali?",
@@ -676,7 +676,50 @@
     "tlBrT": "Automobilky",
     "tlBrS": "73 profilů: historie, elektromobily, technologie",
     "tlBrOne": "Celý profil automobilky",
-    "tlBrU": "/cs/znacky/"
+    "tlBrU": "/cs/znacky/",
+    "smT": "Shrnutí na jedné stránce",
+    "smS": "Pět nejdůležitějších zjištění z 15 slajdů",
+    "smE": [
+     "mild-hybridy",
+     "pravidlo 20 %",
+     "dotace",
+     "prodeje ≠ park",
+     "rozdělená Evropa"
+    ],
+    "smH": "Pět věcí, které z dat vyplývají",
+    "smLead": "Skutečná data do {p}, dál moje predikce z října 2026. Vyberte bod a přejdete na slajd s grafem.",
+    "smSl": "slajd",
+    "smSls": "slajdy",
+    "smAnd": "a",
+    "smN4": "1 z {k}",
+    "smI": [
+     [
+      "Většina „hybridů“ jsou spalovací auta",
+      "V tabulkách ACEA tvoří mild-hybridy se 48V startérem {mhev} z {hev} „hybridů“ (Evropa, {per}). Skutečné plné hybridy (FHEV) tvoří jen {fhev} trhu.",
+      "data · EFDL a JATO"
+     ],
+     [
+      "Za hranicí pětiny se růst v datech zrychluje",
+      "Ve většině trhů, které trvale překročily 20 % BEV, růst zrychlil a hybridy přestaly růst. Je to vypozorovaná pravidelnost, ne zákon (výjimka Nizozemsko).",
+      "pozorování · 31 trhů, ACEA"
+     ],
+     [
+      "Dotace mění tempo, ne směr",
+      "Když Německo v prosinci 2023 ze dne na den zrušilo dotaci, spadl podíl BEV z {a} na {b}. Na původní úroveň se vrátil za {n} měsíců.",
+      "data · ACEA"
+     ],
+     [
+      "Prodeje nejsou vozový park",
+      "Při {sale} BEV mezi novými auty v roce 2030 bude elektrických jen {fleet} všech aut na silnici. Ročně se obmění asi 4 % parku.",
+      "model · predikce, základní scénář"
+     ],
+     [
+      "Evropa se rozdělí na dva tábory",
+      "{n} států EU se {p} obyvatel zůstane ve {per} pod 35 % BEV mezi novými auty, zatímco {m} z 31 trhů bude nad 50 %. Pro stejná pravidla to znamená velmi rozdílné výchozí pozice.",
+      "model · predikce, základní scénář"
+     ]
+    ],
+    "smFoot": "Čísla se načítají z databáze EFDL při každé aktualizaci. Metodika: „Chcete vědět víc?“ u slajdu 1."
    },
    "metaDesc": "Interaktivní datová prezentace o elektromobilech v Evropě 2020–2050: podíl BEV v 31 zemích z registrací ACEA a národních registrů, mild-hybridy, dotace, ojeté spalováky a výhled do roku 2030.",
    "cp": {
@@ -1272,7 +1315,7 @@
     "b7PfS": "Sources",
     "b7Hist": "The full history of electric cars since 1800",
     "b7HistU": "/en/ev-history/",
-    "tlK": "Autopedia",
+    "tlK": "Autopedia and summary",
     "tlT": "Electric cars since 1800",
     "tlS": "From the voltaic pile to today’s batteries: five ages of electric mobility",
     "tlAsk": "Want to know how we got here?",
@@ -1286,7 +1329,50 @@
     "tlBrT": "Carmakers",
     "tlBrS": "73 profiles: history, electric cars, technology",
     "tlBrOne": "Full carmaker profile",
-    "tlBrU": "/en/brands/"
+    "tlBrU": "/en/brands/",
+    "smT": "Summary on one page",
+    "smS": "The five key findings from 15 slides",
+    "smE": [
+     "mild hybrids",
+     "20% rule",
+     "subsidies",
+     "sales ≠ fleet",
+     "divided Europe"
+    ],
+    "smH": "Five things the data show",
+    "smLead": "Real data up to {p}, then my prediction from October 2026. Select an item to go to the slide with the chart.",
+    "smSl": "slide",
+    "smSls": "slides",
+    "smAnd": "and",
+    "smN4": "1 in {k}",
+    "smI": [
+     [
+      "Most “hybrids” are combustion cars",
+      "In ACEA tables, mild hybrids with a 48V starter-generator make up {mhev} out of {hev} “hybrids” (Europe, {per}). Real full hybrids (FHEV) account for only {fhev} of the market.",
+      "data · EFDL and JATO"
+     ],
+     [
+      "Beyond one fifth, growth accelerates in the data",
+      "In most markets that permanently exceeded 20% BEV, growth accelerated and hybrids stopped growing. This is an observed regularity, not a law (exception: the Netherlands).",
+      "observation · 31 markets, ACEA"
+     ],
+     [
+      "Subsidies change the pace, not the direction",
+      "When Germany ended its subsidy overnight in December 2023, the BEV share fell from {a} to {b}. It took {n} months to return to its previous level.",
+      "data · ACEA"
+     ],
+     [
+      "Sales are not the fleet",
+      "With {sale} BEV among new cars in 2030, only {fleet} of all cars on the road will be electric. Only about 4% of the fleet is replaced each year.",
+      "model · prediction, base scenario"
+     ],
+     [
+      "Europe will split into two camps",
+      "{n} EU states with {p} of the EU population will remain below 35% BEV among new cars in {per}, while {m} of 31 markets will be above 50%. The same rules mean very different starting positions.",
+      "model · prediction, base scenario"
+     ]
+    ],
+    "smFoot": "Numbers are loaded from the EFDL database with every update. Methodology: “Want to know more?” on slide 1."
    },
    "metaDesc": "Interactive data presentation on electric cars in Europe 2020–2050: BEV share in 31 countries from ACEA and national registries, mild hybrids, subsidies, used-car flows and the 2030 outlook.",
    "cp": {
@@ -1882,7 +1968,7 @@
     "b7PfS": "Quellen",
     "b7Hist": "Die ganze Geschichte des Elektroautos seit 1800",
     "b7HistU": "/de/geschichte-elektroauto/",
-    "tlK": "Autopedia",
+    "tlK": "Autopedia und Zusammenfassung",
     "tlT": "Elektroautos seit 1800",
     "tlS": "Von der Voltaschen Säule bis zu heutigen Batterien: fünf Zeitalter der Elektromobilität",
     "tlAsk": "Wie sind wir hierher gekommen?",
@@ -1896,7 +1982,50 @@
     "tlBrT": "Autohersteller",
     "tlBrS": "73 Profile: Geschichte, Elektroautos, Technik",
     "tlBrOne": "Ganzes Herstellerprofil",
-    "tlBrU": "/de/marken/"
+    "tlBrU": "/de/marken/",
+    "smT": "Zusammenfassung auf einer Seite",
+    "smS": "Die fünf wichtigsten Erkenntnisse aus 15 Folien",
+    "smE": [
+     "Mild-Hybride",
+     "20-%-Regel",
+     "Förderung",
+     "Verkauf ≠ Bestand",
+     "geteiltes Europa"
+    ],
+    "smH": "Fünf Dinge, die die Daten zeigen",
+    "smLead": "Echte Daten bis {p}, danach meine Prognose vom Oktober 2026. Wählen Sie einen Punkt, um zur Folie mit dem Diagramm zu gelangen.",
+    "smSl": "Folie",
+    "smSls": "Folien",
+    "smAnd": "und",
+    "smN4": "1 von {k}",
+    "smI": [
+     [
+      "Die meisten „Hybride“ sind Verbrenner",
+      "In den ACEA-Tabellen machen Mild-Hybride mit 48-V-Startergenerator {mhev} von {hev} „Hybriden“ aus (Europa, {per}). Echte Vollhybride (FHEV) haben nur {fhev} Marktanteil.",
+      "Daten · EFDL und JATO"
+     ],
+     [
+      "Jenseits eines Fünftels beschleunigt sich das Wachstum in den Daten",
+      "In den meisten Märkten, die dauerhaft 20 % BEV überschritten haben, beschleunigte sich das Wachstum und Hybride wuchsen nicht mehr. Das ist eine beobachtete Regelmäßigkeit, kein Gesetz (Ausnahme: Niederlande).",
+      "Beobachtung · 31 Märkte, ACEA"
+     ],
+     [
+      "Förderung ändert das Tempo, nicht die Richtung",
+      "Als Deutschland im Dezember 2023 die Förderung über Nacht strich, fiel der BEV-Anteil von {a} auf {b}. Bis zum früheren Niveau dauerte es {n} Monate.",
+      "Daten · ACEA"
+     ],
+     [
+      "Verkäufe sind nicht der Bestand",
+      "Bei {sale} BEV unter den Neuwagen im Jahr 2030 werden nur {fleet} aller Autos auf der Straße elektrisch sein. Jährlich wird nur etwa 4 % des Bestands erneuert.",
+      "Modell · Prognose, Basisszenario"
+     ],
+     [
+      "Europa teilt sich in zwei Lager",
+      "{n} EU-Staaten mit {p} der EU-Bevölkerung bleiben {per} unter 35 % BEV bei Neuwagen, während {m} von 31 Märkten über 50 % liegen. Gleiche Regeln bedeuten sehr unterschiedliche Ausgangslagen.",
+      "Modell · Prognose, Basisszenario"
+     ]
+    ],
+    "smFoot": "Die Zahlen werden bei jeder Aktualisierung aus der EFDL-Datenbank geladen. Methodik: „Mehr erfahren?“ auf Folie 1."
    },
    "metaDesc": "Interaktive Datenpräsentation zu Elektroautos in Europa 2020–2050: BEV-Anteil in 31 Ländern aus ACEA- und nationalen Zulassungsdaten, Mild-Hybride, Förderungen, Gebrauchtwagenströme und Ausblick 2030.",
    "cp": {
@@ -2496,7 +2625,7 @@
     "b7PfS": "Źródła",
     "b7Hist": "Cała historia samochodów elektrycznych od 1800 roku",
     "b7HistU": "/pl/historia-samochodow-elektrycznych/",
-    "tlK": "Autopedia",
+    "tlK": "Autopedia i podsumowanie",
     "tlT": "Samochody elektryczne od 1800 roku",
     "tlS": "Od stosu Volty po dzisiejsze baterie: pięć epok elektromobilności",
     "tlAsk": "Chcesz wiedzieć, jak do tego doszło?",
@@ -2510,7 +2639,50 @@
     "tlBrT": "Producenci aut",
     "tlBrS": "73 profili: historia, elektryki, technologia",
     "tlBrOne": "Pełny profil producenta",
-    "tlBrU": "/pl/marki/"
+    "tlBrU": "/pl/marki/",
+    "smT": "Podsumowanie na jednej stronie",
+    "smS": "Pięć najważniejszych wniosków z 15 slajdów",
+    "smE": [
+     "miękkie hybrydy",
+     "reguła 20%",
+     "dopłaty",
+     "sprzedaż ≠ park",
+     "podzielona Europa"
+    ],
+    "smH": "Pięć rzeczy, które wynikają z danych",
+    "smLead": "Rzeczywiste dane do {p}, dalej moja prognoza z października 2026. Wybierz punkt, aby przejść do slajdu z wykresem.",
+    "smSl": "slajd",
+    "smSls": "slajdy",
+    "smAnd": "i",
+    "smN4": "1 na {k}",
+    "smI": [
+     [
+      "Większość „hybryd” to auta spalinowe",
+      "W tabelach ACEA miękkie hybrydy z rozrusznikiem-generatorem 48V stanowią {mhev} z {hev} „hybryd” (Europa, {per}). Prawdziwe pełne hybrydy (FHEV) to tylko {fhev} rynku.",
+      "dane · EFDL i JATO"
+     ],
+     [
+      "Powyżej jednej piątej wzrost w danych przyspiesza",
+      "W większości rynków, które trwale przekroczyły 20% BEV, wzrost przyspieszył, a hybrydy przestały rosnąć. To zaobserwowana prawidłowość, a nie prawo (wyjątek: Holandia).",
+      "obserwacja · 31 rynków, ACEA"
+     ],
+     [
+      "Dopłaty zmieniają tempo, nie kierunek",
+      "Gdy Niemcy w grudniu 2023 z dnia na dzień zniosły dopłaty, udział BEV spadł z {a} do {b}. Powrót do wcześniejszego poziomu zajął {n} miesięcy.",
+      "dane · ACEA"
+     ],
+     [
+      "Sprzedaż to nie park samochodowy",
+      "Przy {sale} BEV wśród nowych aut w 2030 roku elektrycznych będzie tylko {fleet} wszystkich aut na drogach. Co roku wymienia się tylko około 4% parku.",
+      "model · prognoza, scenariusz bazowy"
+     ],
+     [
+      "Europa podzieli się na dwa obozy",
+      "{n} państw UE z {p} ludności UE pozostanie w {per} poniżej 35% BEV wśród nowych aut, podczas gdy {m} z 31 rynków przekroczy 50%. Te same zasady oznaczają bardzo różne pozycje wyjściowe.",
+      "model · prognoza, scenariusz bazowy"
+     ]
+    ],
+    "smFoot": "Liczby są wczytywane z bazy EFDL przy każdej aktualizacji. Metodologia: „Chcesz wiedzieć więcej?” na slajdzie 1."
    },
    "metaDesc": "Interaktywna prezentacja danych o samochodach elektrycznych w Europie 2020–2050: udział BEV w 31 krajach z rejestracji ACEA i rejestrów krajowych, miękkie hybrydy, dopłaty, przepływy aut używanych i prognoza na 2030.",
    "cp": {
@@ -3106,7 +3278,7 @@
     "b7PfS": "Sources",
     "b7Hist": "Toute l’histoire de la voiture électrique depuis 1800",
     "b7HistU": "/fr/histoire-voiture-electrique/",
-    "tlK": "Autopédie",
+    "tlK": "Autopédie et résumé",
     "tlT": "La voiture électrique depuis 1800",
     "tlS": "De la pile de Volta aux batteries d’aujourd’hui : cinq âges de l’électromobilité",
     "tlAsk": "Comment en sommes-nous arrivés là ?",
@@ -3120,7 +3292,50 @@
     "tlBrT": "Constructeurs",
     "tlBrS": "73 profils : histoire, voitures électriques, technologie",
     "tlBrOne": "Profil complet du constructeur",
-    "tlBrU": "/fr/marques/"
+    "tlBrU": "/fr/marques/",
+    "smT": "Résumé en une page",
+    "smS": "Les cinq constats clés des 15 diapositives",
+    "smE": [
+     "hybrides légers",
+     "règle des 20 %",
+     "aides",
+     "ventes ≠ parc",
+     "Europe divisée"
+    ],
+    "smH": "Cinq choses que montrent les données",
+    "smLead": "Données réelles jusqu’au {p}, puis ma prévision d’octobre 2026. Sélectionnez un point pour accéder à la diapositive avec le graphique.",
+    "smSl": "diapositive",
+    "smSls": "diapositives",
+    "smAnd": "et",
+    "smN4": "1 sur {k}",
+    "smI": [
+     [
+      "La plupart des « hybrides » sont des voitures thermiques",
+      "Dans les tableaux de l’ACEA, les hybrides légers à alterno-démarreur 48 V représentent {mhev} sur {hev} d’« hybrides » (Europe, {per}). Les vrais hybrides complets (FHEV) ne font que {fhev} du marché.",
+      "données · EFDL et JATO"
+     ],
+     [
+      "Au-delà d’un cinquième, la croissance s’accélère dans les données",
+      "Dans la plupart des marchés qui ont durablement dépassé 20 % de BEV, la croissance s’est accélérée et les hybrides ont cessé de progresser. C’est une régularité observée, pas une loi (exception : les Pays-Bas).",
+      "observation · 31 marchés, ACEA"
+     ],
+     [
+      "Les aides changent le rythme, pas la direction",
+      "Quand l’Allemagne a supprimé son aide du jour au lendemain en décembre 2023, la part des BEV est passée de {a} à {b}. Il a fallu {n} mois pour retrouver le niveau antérieur.",
+      "données · ACEA"
+     ],
+     [
+      "Les ventes ne sont pas le parc",
+      "Avec {sale} de BEV parmi les voitures neuves en 2030, seules {fleet} des voitures en circulation seront électriques. Environ 4 % du parc seulement est renouvelé chaque année.",
+      "modèle · prévision, scénario de base"
+     ],
+     [
+      "L’Europe se divisera en deux camps",
+      "{n} États de l’UE avec {p} de la population de l’UE resteront au {per} sous 35 % de BEV parmi les voitures neuves, tandis que {m} des 31 marchés dépasseront 50 %. Les mêmes règles signifient des points de départ très différents.",
+      "modèle · prévision, scénario de base"
+     ]
+    ],
+    "smFoot": "Les chiffres sont chargés depuis la base EFDL à chaque mise à jour. Méthodologie : « En savoir plus ? » sur la diapositive 1."
    },
    "metaDesc": "Présentation interactive sur les voitures électriques en Europe de 2020 à 2050 : part des BEV dans 31 pays selon l’ACEA et les registres nationaux, hybrides légères, aides, flux de voitures d’occasion et perspectives pour 2030.",
    "cp": {
@@ -3716,7 +3931,7 @@
     "b7PfS": "Fuentes",
     "b7Hist": "Toda la historia del coche eléctrico desde 1800",
     "b7HistU": "/es/historia-coche-electrico/",
-    "tlK": "Autopedia",
+    "tlK": "Autopedia y resumen",
     "tlT": "El coche eléctrico desde 1800",
     "tlS": "De la pila de Volta a las baterías de hoy: cinco eras de la electromovilidad",
     "tlAsk": "¿Quieres saber cómo hemos llegado hasta aquí?",
@@ -3730,7 +3945,50 @@
     "tlBrT": "Fabricantes",
     "tlBrS": "73 perfiles: historia, eléctricos, tecnología",
     "tlBrOne": "Perfil completo del fabricante",
-    "tlBrU": "/es/marcas/"
+    "tlBrU": "/es/marcas/",
+    "smT": "Resumen en una página",
+    "smS": "Las cinco claves de las 15 diapositivas",
+    "smE": [
+     "híbridos suaves",
+     "regla del 20 %",
+     "ayudas",
+     "ventas ≠ parque",
+     "Europa dividida"
+    ],
+    "smH": "Cinco cosas que muestran los datos",
+    "smLead": "Datos reales hasta el {p}, después mi predicción de octubre de 2026. Seleccione un punto para ir a la diapositiva con el gráfico.",
+    "smSl": "diapositiva",
+    "smSls": "diapositivas",
+    "smAnd": "y",
+    "smN4": "1 de cada {k}",
+    "smI": [
+     [
+      "La mayoría de los «híbridos» son coches de combustión",
+      "En las tablas de ACEA, los híbridos suaves con motor-generador de 48 V suponen {mhev} de {hev} de «híbridos» (Europa, {per}). Los híbridos completos reales (FHEV) son solo el {fhev} del mercado.",
+      "datos · EFDL y JATO"
+     ],
+     [
+      "Más allá de una quinta parte, el crecimiento se acelera en los datos",
+      "En la mayoría de los mercados que superaron de forma duradera el 20 % de BEV, el crecimiento se aceleró y los híbridos dejaron de crecer. Es una regularidad observada, no una ley (excepción: Países Bajos).",
+      "observación · 31 mercados, ACEA"
+     ],
+     [
+      "Las ayudas cambian el ritmo, no la dirección",
+      "Cuando Alemania suprimió la ayuda de un día para otro en diciembre de 2023, la cuota de BEV cayó del {a} al {b}. Tardó {n} meses en volver al nivel anterior.",
+      "datos · ACEA"
+     ],
+     [
+      "Las ventas no son el parque",
+      "Con un {sale} de BEV entre los coches nuevos en 2030, solo el {fleet} de todos los coches en circulación será eléctrico. Cada año se renueva solo un 4 % del parque.",
+      "modelo · predicción, escenario base"
+     ],
+     [
+      "Europa se dividirá en dos bandos",
+      "{n} Estados de la UE con el {p} de la población de la UE seguirán en el {per} por debajo del 35 % de BEV entre los coches nuevos, mientras que {m} de 31 mercados superarán el 50 %. Las mismas reglas suponen puntos de partida muy distintos.",
+      "modelo · predicción, escenario base"
+     ]
+    ],
+    "smFoot": "Las cifras se cargan desde la base de datos EFDL en cada actualización. Metodología: «¿Quiere saber más?» en la diapositiva 1."
    },
    "metaDesc": "Presentación interactiva sobre los coches eléctricos en Europa de 2020 a 2050: cuota de BEV en 31 países a partir de ACEA y registros nacionales, híbridos ligeros, ayudas, flujos de coches de segunda mano y perspectivas para 2030.",
    "cp": {
@@ -4326,7 +4584,7 @@
     "b7PfS": "Fonti",
     "b7Hist": "Tutta la storia dell’auto elettrica dal 1800",
     "b7HistU": "/it/storia-auto-elettrica/",
-    "tlK": "Autopedia",
+    "tlK": "Autopedia e sintesi",
     "tlT": "L’auto elettrica dal 1800",
     "tlS": "Dalla pila di Volta alle batterie di oggi: cinque ere della mobilità elettrica",
     "tlAsk": "Vuoi sapere come siamo arrivati fin qui?",
@@ -4340,7 +4598,50 @@
     "tlBrT": "Case automobilistiche",
     "tlBrS": "73 profili: storia, auto elettriche, tecnologia",
     "tlBrOne": "Profilo completo della casa",
-    "tlBrU": "/it/marchi/"
+    "tlBrU": "/it/marchi/",
+    "smT": "Sintesi in una pagina",
+    "smS": "I cinque risultati chiave delle 15 slide",
+    "smE": [
+     "ibride leggere",
+     "regola del 20%",
+     "incentivi",
+     "vendite ≠ parco",
+     "Europa divisa"
+    ],
+    "smH": "Cinque cose che emergono dai dati",
+    "smLead": "Dati reali fino al {p}, poi la mia previsione di ottobre 2026. Seleziona un punto per andare alla slide con il grafico.",
+    "smSl": "slide",
+    "smSls": "slide",
+    "smAnd": "e",
+    "smN4": "1 su {k}",
+    "smI": [
+     [
+      "La maggior parte delle «ibride» sono auto a combustione",
+      "Nelle tabelle ACEA le ibride leggere con starter-generatore a 48 V sono {mhev} su {hev} di «ibride» (Europa, {per}). Le vere full hybrid (FHEV) sono solo il {fhev} del mercato.",
+      "dati · EFDL e JATO"
+     ],
+     [
+      "Oltre un quinto, la crescita nei dati accelera",
+      "Nella maggior parte dei mercati che hanno superato stabilmente il 20% di BEV la crescita ha accelerato e le ibride hanno smesso di crescere. È una regolarità osservata, non una legge (eccezione: Paesi Bassi).",
+      "osservazione · 31 mercati, ACEA"
+     ],
+     [
+      "Gli incentivi cambiano il ritmo, non la direzione",
+      "Quando nel dicembre 2023 la Germania ha abolito l’incentivo da un giorno all’altro, la quota di BEV è scesa dal {a} al {b}. Sono serviti {n} mesi per tornare al livello precedente.",
+      "dati · ACEA"
+     ],
+     [
+      "Le vendite non sono il parco",
+      "Con il {sale} di BEV tra le auto nuove nel 2030, solo il {fleet} delle auto in circolazione sarà elettrico. Ogni anno si rinnova solo circa il 4% del parco.",
+      "modello · previsione, scenario base"
+     ],
+     [
+      "L’Europa si dividerà in due campi",
+      "{n} Stati UE con il {p} della popolazione UE resteranno nel {per} sotto il 35% di BEV tra le auto nuove, mentre {m} dei 31 mercati supereranno il 50%. Le stesse regole significano posizioni di partenza molto diverse.",
+      "modello · previsione, scenario base"
+     ]
+    ],
+    "smFoot": "I numeri vengono caricati dal database EFDL a ogni aggiornamento. Metodologia: «Vuoi saperne di più?» nella slide 1."
    },
    "metaDesc": "Presentazione interattiva sulle auto elettriche in Europa dal 2020 al 2050: quota BEV in 31 paesi secondo ACEA e registri nazionali, ibride leggere, incentivi, flussi di auto usate e prospettive per il 2030.",
    "cp": {
