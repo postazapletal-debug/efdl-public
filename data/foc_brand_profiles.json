@@ -1296,6 +1296,73 @@
       "Provozní společnost Atlas Technologies B.V. byla na začátku roku 2023 prohlášena za úpadce, čímž skončil původní program výroby vozů."
      ]
     ]
+   },
+   "WOODS": {
+    "t": "Woods Motor Vehicle Company byla americká automobilka založená v roce 1899 v Chicagu ve státě Illinois pro výrobu elektrických a hybridních automobilů. Společnost působila samostatně v Chicagu a zanikla v roce 1918 bez dnešního aktivního automobilového nástupce. Vyráběla bateriové kočáry a osobní elektromobily a v roce 1916 uvedla hybridní kupé Woods Dual-Power.",
+    "f": [
+     "Hybridní kupé Woods Dual-Power z roku 1916 spojovalo čtyřválcový benzinový motor o objemu 69 krychlových palců (1,13 l) a výkonu 14 koňských sil (10,4 kW) se stejnosměrným elektromotorem a 24článkovou olověnou baterií o napětí 48 V.",
+     "Vůz Woods Dual-Power měl rozvor 110 palců (279 cm), celkovou délku 160 palců (406 cm), hmotnost 3 000 liber (1 361 kg) a nejvyšší rychlost 35 mil za hodinu (56 km/h)."
+    ],
+    "e": [
+     [
+      1899,
+      "V Chicagu vznikla společnost Woods Motor Vehicle Company jako jeden z raných amerických výrobců bateriových elektromobilů."
+     ],
+     [
+      1916,
+      "Značka Woods uvedla hybridní kupé Dual-Power kombinující benzinový motor, magnetickou spojku, elektromotor a 48V olověnou baterii."
+     ],
+     [
+      1918,
+      "Výroba modelu Dual-Power i činnost společnosti Woods Motor Vehicle Company skončily."
+     ]
+    ]
+   },
+   "RAUCH & LANG": {
+    "t": "Společnost Rauch & Lang Carriage Company vznikla v Clevelandu ve státě Ohio, kde Jacob Rauch a Charles Lang vyráběli koňské kočáry před zahájením výroby elektromobilů kolem roku 1905. Po fúzi se společností Baker Motor Vehicle Company v roce 1915 do podniku Baker, Rauch & Lang a pozdější výrobě v Chicopee Falls v Massachusetts ukončila značka výrobu automobilů kolem roku 1932 bez dnešního aktivního nástupce. Vyráběla uzavřené elektrické kočáry, broughamy i roadstery vybavené dvojím řízením a šnekovým pohonem nápravy.",
+    "f": [
+     "Smithsonian Institution (National Museum of American History) uchovává elektromobil Rauch & Lang z roku 1914 vyrobený v roce 1915 (rozměry 88 × 65 × 142 palců, tj. 224 × 165 × 361 cm), darovaný v roce 1929 a spojený s generálním chirurgem armády USA Williamem C. Gorgasem a jeho manželkou.",
+     "Prodejní katalog Rauch & Lang Carriage Company z roku 1917 uložený v muzeu The Henry Ford znázorňoval nabíjení v domácí garáži s dítětem držícím nabíjecí zástrčku, aby zdůraznil bezpečnost obsluhy."
+    ],
+    "e": [
+     [
+      1905,
+      "Společnost Rauch & Lang Carriage Company v Clevelandu ve státě Ohio zahájila výrobu bateriových osobních elektromobilů."
+     ],
+     [
+      1915,
+      "Společnost Rauch & Lang se sloučila s dalším clevelandským výrobcem elektromobilů Baker Motor Vehicle Company do společnosti Baker, Rauch & Lang."
+     ],
+     [
+      1932,
+      "Výroba automobilů pod značkou Rauch & Lang skončila po závěrečné malosériové výrobě osobních elektromobilů a elektrických taxíků."
+     ]
+    ]
+   },
+   "JEANTAUD": {
+    "t": "Značku Jeantaud založil francouzský karosář Charles Jeantaud v Paříži, kde v roce 1881 postavil první elektrický vůz a do roku 1906 vyráběl elektrické kočáry, taxíky i rekordní vozy. Historický podnik nemá žádného dnešního aktivního automobilového nástupce. Jeho bateriové závodní vozy řízené hrabětem Gastonem de Chasseloup-Laubatem vytvořily v letech 1898 a 1899 první uznané pozemní rychlostní rekordy automobilů v soupeření s Camillem Jenatzym.",
+    "f": [
+     "Dne 18. prosince 1898 vytvořil hrabě Gaston de Chasseloup-Laubat v elektromobilu Jeantaud v Achères u Paříže první světový rychlostní rekord automobilu hodnotou 63,13 km/h (39,2 mph) na trati jednoho kilometru.",
+     "Nejranější elektrické silniční vozidlo Charlese Jeantauda z roku 1881 vzniklo osazením stejnosměrného elektromotoru Gramme do klasického koňského kočáru."
+    ],
+    "e": [
+     [
+      1881,
+      "Francouzský karosář Charles Jeantaud postavil v Paříži své první elektrické silniční vozidlo osazením stejnosměrného motoru Gramme do koňského kočáru."
+     ],
+     [
+      1893,
+      "Charles Jeantaud obnovil stavbu účelově konstruovaných bateriových kočárů a městských taxíků v Paříži."
+     ],
+     [
+      1898,
+      "Dne 18. prosince vytvořil hrabě Gaston de Chasseloup-Laubat v elektromobilu Jeantaud v Achères první rychlostní rekord automobilu hodnotou 63,13 km/h (39,2 mph)."
+     ],
+     [
+      1899,
+      "Hrabě Gaston de Chasseloup-Laubat dále posunul rychlostní rekord v elektromobilech Jeantaud během soubojů s Camillem Jenatzym, než Jenatzyho La Jamais Contente v dubnu překonala 100 km/h."
+     ]
+    ]
    }
   },
   "en": {
@@ -2587,6 +2654,73 @@
      [
       2023,
       "Operating company Atlas Technologies was declared bankrupt in early 2023, ending the original car manufacturing programme."
+     ]
+    ]
+   },
+   "WOODS": {
+    "t": "Woods Motor Vehicle Company was an American electric and hybrid automobile manufacturer established in Chicago, Illinois, in 1899. The company operated independently in Chicago and ceased operations in 1918, leaving no modern active carmaker successor. It produced battery-electric carriages and passenger cars alongside the 1916 Woods Dual-Power hybrid coupe.",
+    "f": [
+     "The 1916 Woods Dual-Power hybrid coupe combined a 69-cubic-inch (1.13 l) four-cylinder gasoline engine rated at 14 horsepower (10.4 kW) with a direct-current electric motor and a 24-cell, 48-volt lead-acid battery.",
+     "The Woods Dual-Power had a wheelbase of 110 inches (279 cm), an overall length of 160 inches (406 cm), a weight of 3,000 pounds (1,361 kg) and a top speed of 35 miles per hour (56 km/h)."
+    ],
+    "e": [
+     [
+      1899,
+      "Woods Motor Vehicle Company was established in Chicago as one of America’s early battery-electric automobile manufacturers."
+     ],
+     [
+      1916,
+      "Woods introduced the Dual-Power hybrid coupe combining a gasoline engine, a magnetic clutch, an electric motor and a 48-volt lead-acid battery."
+     ],
+     [
+      1918,
+      "Production of the Dual-Power and operations of the Woods Motor Vehicle Company came to an end."
+     ]
+    ]
+   },
+   "RAUCH & LANG": {
+    "t": "The Rauch & Lang Carriage Company originated in Cleveland, Ohio, where Jacob Rauch and Charles Lang built horse-drawn carriages before entering electric automobile production around 1905. Following its 1915 merger with Baker Motor Vehicle Company into Baker, Rauch & Lang and later production in Chicopee Falls, Massachusetts, the marque ceased automobile manufacturing around 1932 with no modern active carmaker successor. It produced enclosed electric coaches, broughams and roadsters equipped with dual-control steering and worm-drive axles.",
+    "f": [
+     "The Smithsonian’s National Museum of American History preserves a 1914 Rauch & Lang electric automobile built in 1915 (overall dimensions 88 in × 65 in × 142 in, or 224 cm × 165 cm × 361 cm) donated in 1929 and associated with U.S. Army Surgeon General William C. Gorgas and his wife.",
+     "A 1917 Rauch & Lang Carriage Company sales catalog preserved at The Henry Ford illustrated home garage charging with a child holding the charging plug to emphasize operating safety."
+    ],
+    "e": [
+     [
+      1905,
+      "Rauch & Lang Carriage Company in Cleveland, Ohio, began manufacturing battery-electric passenger automobiles."
+     ],
+     [
+      1915,
+      "Rauch & Lang merged with fellow Cleveland electric carmaker Baker Motor Vehicle Company to form Baker, Rauch & Lang."
+     ],
+     [
+      1932,
+      "Automobile production under the Rauch & Lang marque ended after final low-volume electric car and taxicab manufacturing."
+     ]
+    ]
+   },
+   "JEANTAUD": {
+    "t": "The Jeantaud marque was founded by French carriage builder Charles Jeantaud in Paris, who began building electric vehicles in 1881 and produced electric carriages, cabs and record-breaking cars until 1906. The historical enterprise has no modern active carmaker successor. Its battery-electric racing cars driven by Count Gaston de Chasseloup-Laubat set the first recognised automotive land speed records in 1898 and 1899 in rivalry with Camille Jenatzy.",
+    "f": [
+     "On December 18, 1898, Count Gaston de Chasseloup-Laubat set the world’s first automotive land speed record of 63.13 km/h (39.2 mph) over a flying kilometre at Achères near Paris in a Jeantaud electric car.",
+     "Charles Jeantaud’s earliest 1881 electric road vehicle adapted a Gramme direct-current electric motor to a traditional horse-drawn carriage."
+    ],
+    "e": [
+     [
+      1881,
+      "French carriage maker Charles Jeantaud built his first electric road vehicle in Paris by fitting a Gramme direct-current motor to a horse buggy."
+     ],
+     [
+      1893,
+      "Charles Jeantaud resumed building purpose-designed battery-electric carriages and urban cabs in Paris."
+     ],
+     [
+      1898,
+      "On December 18, Count Gaston de Chasseloup-Laubat set the first automotive land speed record at 63.13 km/h (39.2 mph) in a Jeantaud electric car at Achères."
+     ],
+     [
+      1899,
+      "Count Gaston de Chasseloup-Laubat raised the land speed record in Jeantaud electric cars during speed duels with Camille Jenatzy before Jenatzy’s La Jamais Contente surpassed 100 km/h in April."
      ]
     ]
    }
@@ -3882,6 +4016,73 @@
       "Die Betriebsgesellschaft Atlas Technologies B.V. wurde Anfang 2023 für insolvent erklärt, womit das ursprüngliche Fahrzeugprogramm endete."
      ]
     ]
+   },
+   "WOODS": {
+    "t": "Die Woods Motor Vehicle Company war ein US-amerikanischer Hersteller von Elektro- und Hybridautomobilen, der 1899 in Chicago, Illinois, gegründet wurde. Das Unternehmen arbeitete eigenständig in Chicago und stellte seinen Betrieb 1918 ein, ohne einen heutigen aktiven Automobilnachfolger zu hinterlassen. Es fertigte batterieelektrische Kutschenwagen und Personenwagen sowie 1916 das Hybrid-Coupé Woods Dual-Power.",
+    "f": [
+     "Das Hybrid-Coupé Woods Dual-Power von 1916 kombinierte einen Vierzylinder-Benzinmotor mit 69 Kubikzoll (1,13 l) Hubraum und 14 PS (10,4 kW) mit einem Gleichstrom-Elektromotor und einer 24-zelligen 48-Volt-Blei-Säure-Batterie.",
+     "Der Woods Dual-Power hatte einen Radstand von 110 Zoll (279 cm), eine Gesamtlänge von 160 Zoll (406 cm), ein Gewicht von 3 000 Pfund (1 361 kg) und eine Höchstgeschwindigkeit von 35 Meilen pro Stunde (56 km/h)."
+    ],
+    "e": [
+     [
+      1899,
+      "In Chicago wurde die Woods Motor Vehicle Company als einer der frühen US-amerikanischen Hersteller batterieelektrischer Automobile gegründet."
+     ],
+     [
+      1916,
+      "Woods führte das Hybrid-Coupé Dual-Power ein, das einen Benzinmotor, eine Magnetkupplung, einen Elektromotor und eine 48-Volt-Blei-Säure-Batterie kombinierte."
+     ],
+     [
+      1918,
+      "Die Fertigung des Dual-Power und die Tätigkeit der Woods Motor Vehicle Company endeten."
+     ]
+    ]
+   },
+   "RAUCH & LANG": {
+    "t": "Die Rauch & Lang Carriage Company entstand in Cleveland, Ohio, wo Jacob Rauch und Charles Lang Pferdekutschen bauten, bevor sie um 1905 mit der Herstellung von Elektroautomobilen begannen. Nach dem Zusammenschluss mit der Baker Motor Vehicle Company im Jahr 1915 zu Baker, Rauch & Lang und späterer Fertigung in Chicopee Falls, Massachusetts, beendete die Marke die Automobilproduktion um 1932 ohne heutigen aktiven Nachfolger. Sie fertigte geschlossene elektrische Stadtwagen, Broughams und Roadster mit Doppelsteuerung und Schneckenachsantrieb.",
+    "f": [
+     "Das National Museum of American History der Smithsonian Institution bewahrt ein 1915 gebautes Elektroautomobil Rauch & Lang von 1914 (Gesamtmaße 88 × 65 × 142 Zoll bzw. 224 × 165 × 361 cm), das 1929 gestiftet wurde und mit dem Generalstabsarzt der US-Armee William C. Gorgas und seiner Frau verbunden ist.",
+     "Ein im Museum The Henry Ford erhaltener Verkaufskatalog der Rauch & Lang Carriage Company von 1917 zeigte das Laden in der heimischen Garage mit einem Kind, das den Ladestecker hält, um die Sicherheit der Handhabung hervorzuheben."
+    ],
+    "e": [
+     [
+      1905,
+      "Die Rauch & Lang Carriage Company in Cleveland, Ohio, begann mit der Herstellung batterieelektrischer Personenwagen."
+     ],
+     [
+      1915,
+      "Rauch & Lang schloss sich mit dem ebenfalls in Cleveland ansässigen Elektroautohersteller Baker Motor Vehicle Company zu Baker, Rauch & Lang zusammen."
+     ],
+     [
+      1932,
+      "Die Automobilproduktion unter der Marke Rauch & Lang endete nach abschließender Kleinserienfertigung von Elektro-Pkw und Elektrotaxis."
+     ]
+    ]
+   },
+   "JEANTAUD": {
+    "t": "Die Marke Jeantaud wurde vom französischen Kutschenbauer Charles Jeantaud in Paris gegründet, der 1881 mit dem Bau elektrischer Fahrzeuge begann und bis 1906 elektrische Kutschenwagen, Taxis und Rekordwagen fertigte. Das historische Unternehmen hat keinen heutigen aktiven Automobilnachfolger. Seine von Graf Gaston de Chasseloup-Laubat gefahrenen batterieelektrischen Rennwagen stellten 1898 und 1899 im Wettstreit mit Camille Jenatzy die ersten anerkannten Landgeschwindigkeitsrekorde für Automobile auf.",
+    "f": [
+     "Am 18. Dezember 1898 stellte Graf Gaston de Chasseloup-Laubat in einem Jeantaud-Elektroauto in Achères bei Paris über einen Kilometer den ersten anerkannten Automobil-Geschwindigkeitsrekord der Welt mit 63,13 km/h (39,2 mph) auf.",
+     "Charles Jeantauds erstes elektrisches Straßenfahrzeug von 1881 entstand durch den Einbau eines Gleichstrom-Elektromotors von Gramme in eine herkömmliche Pferdekutsche."
+    ],
+    "e": [
+     [
+      1881,
+      "Der französische Kutschenbauer Charles Jeantaud baute in Paris sein erstes elektrisches Straßenfahrzeug mit einem Gramme-Gleichstrommotor in einer Kutsche."
+     ],
+     [
+      1893,
+      "Charles Jeantaud nahm in Paris den Bau eigens konstruierter batterieelektrischer Kutschenwagen und Stadttaxis wieder auf."
+     ],
+     [
+      1898,
+      "Am 18. Dezember stellte Graf Gaston de Chasseloup-Laubat in einem Jeantaud-Elektroauto in Achères mit 63,13 km/h (39,2 mph) den ersten Automobil-Geschwindigkeitsrekord auf."
+     ],
+     [
+      1899,
+      "Graf Gaston de Chasseloup-Laubat steigerte den Geschwindigkeitsrekord in Jeantaud-Elektrowagen bei Duellen mit Camille Jenatzy, bevor Jenatzys La Jamais Contente im April 100 km/h übertraf."
+     ]
+    ]
    }
   },
   "pl": {
@@ -5173,6 +5374,73 @@
      [
       2023,
       "Spółka operacyjna Atlas Technologies B.V. została na początku 2023 roku ogłoszona upadłą, co zakończyło pierwotny program budowy samochodów."
+     ]
+    ]
+   },
+   "WOODS": {
+    "t": "Woods Motor Vehicle Company była amerykańską wytwórnią samochodów elektrycznych i hybrydowych założoną w Chicago w stanie Illinois w 1899 roku. Przedsiębiorstwo działało samodzielnie w Chicago i zakończyło działalność w 1918 roku, nie pozostawiając współczesnego aktywnego następcy motoryzacyjnego. Wytwarzało bateryjne powozy oraz samochody osobowe, a w 1916 roku wprowadziło hybrydowe coupé Woods Dual-Power.",
+    "f": [
+     "Hybrydowe coupé Woods Dual-Power z 1916 roku łączyło czterocylindrowy silnik benzynowy o pojemności 69 cali sześciennych (1,13 l) i mocy 14 KM (10,4 kW) z silnikiem elektrycznym prądu stałego oraz 24-ogniwowym akumulatorem kwasowo-ołowiowym o napięciu 48 V.",
+     "Woods Dual-Power miał rozstaw osi 110 cali (279 cm), długość całkowitą 160 cali (406 cm), masę 3 000 funtów (1 361 kg) oraz prędkość maksymalną 35 mil na godzinę (56 km/h)."
+    ],
+    "e": [
+     [
+      1899,
+      "W Chicago powstała spółka Woods Motor Vehicle Company jako jeden z wczesnych amerykańskich producentów bateryjnych samochodów elektrycznych."
+     ],
+     [
+      1916,
+      "Marka Woods wprowadziła hybrydowe coupé Dual-Power łączące silnik benzynowy, sprzęgło magnetyczne, silnik elektryczny oraz akumulator kwasowo-ołowiowy 48 V."
+     ],
+     [
+      1918,
+      "Produkcja modelu Dual-Power oraz działalność spółki Woods Motor Vehicle Company dobiegły końca."
+     ]
+    ]
+   },
+   "RAUCH & LANG": {
+    "t": "Spółka Rauch & Lang Carriage Company powstała w Cleveland w stanie Ohio, gdzie Jacob Rauch i Charles Lang budowali powozy konne przed rozpoczęciem produkcji samochodów elektrycznych około 1905 roku. Po fuzji z Baker Motor Vehicle Company w 1915 roku w spółkę Baker, Rauch & Lang oraz późniejszej produkcji w Chicopee Falls w stanie Massachusetts marka zakończyła wytwarzanie samochodów około 1932 roku, nie pozostawiając współczesnego aktywnego następcy. Produkowała zamknięte elektryczne karety, broughamy i roadstery wyposażone w podwójne sterowanie oraz przekładnię ślimakową.",
+    "f": [
+     "National Museum of American History w ramach Smithsonian Institution przechowuje samochód elektryczny Rauch & Lang z 1914 roku zbudowany w 1915 roku (wymiary całkowite 88 × 65 × 142 cale, czyli 224 × 165 × 361 cm), podarowany w 1929 roku i związany z naczelnym lekarzem armii USA Williamem C. Gorgasem i jego żoną.",
+     "Katalog sprzedaży Rauch & Lang Carriage Company z 1917 roku zachowany w muzeum The Henry Ford przedstawiał ładowanie w przydomowym garażu z dzieckiem trzymającym wtyczkę, aby podkreślić bezpieczeństwo obsługi."
+    ],
+    "e": [
+     [
+      1905,
+      "Spółka Rauch & Lang Carriage Company w Cleveland w stanie Ohio rozpoczęła produkcję bateryjnych osobowych samochodów elektrycznych."
+     ],
+     [
+      1915,
+      "Rauch & Lang połączyło się z innym producentem samochodów elektrycznych z Cleveland, spółką Baker Motor Vehicle Company, tworząc Baker, Rauch & Lang."
+     ],
+     [
+      1932,
+      "Produkcja samochodów pod marką Rauch & Lang zakończyła się po finałowej małoseryjnej produkcji osobowych aut elektrycznych i taksówek."
+     ]
+    ]
+   },
+   "JEANTAUD": {
+    "t": "Marka Jeantaud została założona przez francuskiego wytwórcę powozów Charles’a Jeantauda w Paryżu, który w 1881 roku zbudował pierwszy pojazd elektryczny i do 1906 roku wytwarzał elektryczne powozy, taksówki oraz pojazdy rekordowe. Historyczne przedsiębiorstwo nie ma współczesnego aktywnego następcy motoryzacyjnego. Jego bateryjne samochody wyścigowe prowadzone przez hrabiego Gastona de Chasseloup-Laubata ustanowiły w latach 1898 i 1899 pierwsze uznane lądowe rekordy prędkości samochodów w rywalizacji z Camille’em Jenatzym.",
+    "f": [
+     "18 grudnia 1898 roku hrabia Gaston de Chasseloup-Laubat ustanowił w samochodzie elektrycznym Jeantaud w Achères pod Paryżem pierwszy na świecie uznany rekord prędkości samochodu wynoszący 63,13 km/h (39,2 mph) na dystansie jednego kilometra.",
+     "Najwcześniejszy elektryczny pojazd drogowy Charles’a Jeantauda z 1881 roku powstał poprzez zamontowanie silnika elektrycznego prądu stałego Gramme do tradycyjnego powozu konnego."
+    ],
+    "e": [
+     [
+      1881,
+      "Francuski wytwórca powozów Charles Jeantaud zbudował w Paryżu swój pierwszy elektryczny pojazd drogowy, montując silnik prądu stałego Gramme do powozu konnego."
+     ],
+     [
+      1893,
+      "Charles Jeantaud wznowił w Paryżu budowę specjalnie projektowanych bateryjnych powozów i taksówek miejskich."
+     ],
+     [
+      1898,
+      "18 grudnia hrabia Gaston de Chasseloup-Laubat ustanowił w samochodzie elektrycznym Jeantaud w Achères pierwszy rekord prędkości samochodu wynoszący 63,13 km/h (39,2 mph)."
+     ],
+     [
+      1899,
+      "Hrabia Gaston de Chasseloup-Laubat poprawiał rekord prędkości w samochodach elektrycznych Jeantaud podczas pojedynków z Camille’em Jenatzym, zanim La Jamais Contente Jenatzy’ego przekroczyła w kwietniu 100 km/h."
      ]
     ]
    }
@@ -6468,6 +6736,73 @@
       "La société d’exploitation Atlas Technologies B.V. a été déclarée en faillite début 2023, mettant fin au programme initial de fabrication automobile."
      ]
     ]
+   },
+   "WOODS": {
+    "t": "La Woods Motor Vehicle Company était un constructeur automobile américain de véhicules électriques et hybrides fondé à Chicago, dans l’Illinois, en 1899. L’entreprise opérait de manière indépendante à Chicago et a cessé ses activités en 1918, sans laisser de successeur automobile actif actuel. Elle a produit des voitures de ville et automobiles particulières électriques à batterie ainsi que le coupé hybride Woods Dual-Power de 1916.",
+    "f": [
+     "Le coupé hybride Woods Dual-Power de 1916 associait un moteur à essence quatre cylindres de 69 pouces cubes (1,13 l) développant 14 chevaux (10,4 kW) à un moteur électrique à courant continu et à une batterie plomb-acide de 24 éléments sous 48 volts.",
+     "La Woods Dual-Power présentait un empattement de 110 pouces (279 cm), une longueur hors tout de 160 pouces (406 cm), un poids de 3 000 livres (1 361 kg) et une vitesse maximale de 35 milles par heure (56 km/h)."
+    ],
+    "e": [
+     [
+      1899,
+      "La Woods Motor Vehicle Company a été créée à Chicago comme l’un des premiers constructeurs américains d’automobiles électriques à batterie."
+     ],
+     [
+      1916,
+      "Woods a lancé le coupé hybride Dual-Power combinant un moteur à essence, un embrayage magnétique, un moteur électrique et une batterie plomb-acide de 48 volts."
+     ],
+     [
+      1918,
+      "La production de la Dual-Power et les activités de la Woods Motor Vehicle Company ont pris fin."
+     ]
+    ]
+   },
+   "RAUCH & LANG": {
+    "t": "La Rauch & Lang Carriage Company est née à Cleveland, dans l’Ohio, où Jacob Rauch et Charles Lang construisaient des voitures hippomobiles avant d’entrer dans la production d’automobiles électriques vers 1905. À la suite de sa fusion en 1915 avec la Baker Motor Vehicle Company pour former Baker, Rauch & Lang et d’une production ultérieure à Chicopee Falls, dans le Massachusetts, la marque a cessé la fabrication automobile vers 1932 sans successeur actif actuel. Elle a produit des coupés, voitures de ville et roadsters électriques dotés d’une double commande et d’essieux à vis sans fin.",
+    "f": [
+     "Le National Museum of American History de la Smithsonian Institution conserve une automobile électrique Rauch & Lang de 1914 construite en 1915 (dimensions hors tout 88 × 65 × 142 pouces, soit 224 × 165 × 361 cm), donnée en 1929 et associée au médecin général de l’armée américaine William C. Gorgas et à son épouse.",
+     "Un catalogue de vente de la Rauch & Lang Carriage Company de 1917 conservé au musée The Henry Ford illustrait la recharge dans un garage domestique avec un enfant tenant la prise afin de souligner la sécurité d’utilisation."
+    ],
+    "e": [
+     [
+      1905,
+      "La Rauch & Lang Carriage Company à Cleveland, dans l’Ohio, a commencé à fabriquer des automobiles particulières électriques à batterie."
+     ],
+     [
+      1915,
+      "Rauch & Lang a fusionné avec un autre constructeur clevelandais de voitures électriques, la Baker Motor Vehicle Company, pour former Baker, Rauch & Lang."
+     ],
+     [
+      1932,
+      "La production automobile sous la marque Rauch & Lang a pris fin après une dernière fabrication en petite série de voitures et taxis électriques."
+     ]
+    ]
+   },
+   "JEANTAUD": {
+    "t": "La marque Jeantaud a été fondée par le carrossier français Charles Jeantaud à Paris, qui a commencé à construire des véhicules électriques en 1881 et produit des voitures de ville, fiacres et voitures de record électriques jusqu’en 1906. L’entreprise historique n’a aucun successeur automobile actif actuel. Ses voitures de course électriques à batterie pilotées par le comte Gaston de Chasseloup-Laubat ont établi les premiers records mondiaux reconnus de vitesse terrestre automobile en 1898 et 1899 face à Camille Jenatzy.",
+    "f": [
+     "Le 18 décembre 1898, le comte Gaston de Chasseloup-Laubat a établi au volant d’une voiture électrique Jeantaud à Achères, près de Paris, le premier record mondial de vitesse terrestre automobile à 63,13 km/h (39,2 mph) sur un kilomètre.",
+     "Le tout premier véhicule routier électrique de Charles Jeantaud en 1881 adaptait un moteur électrique à courant continu Gramme sur une voiture hippomobile traditionnelle."
+    ],
+    "e": [
+     [
+      1881,
+      "Le carrossier français Charles Jeantaud a construit à Paris son premier véhicule routier électrique en montant un moteur à courant continu Gramme sur une voiture hippomobile."
+     ],
+     [
+      1893,
+      "Charles Jeantaud a repris à Paris la construction de voitures de ville et fiacres électriques à batterie spécialement conçus."
+     ],
+     [
+      1898,
+      "Le 18 décembre, le comte Gaston de Chasseloup-Laubat a établi le premier record de vitesse automobile à 63,13 km/h (39,2 mph) sur une voiture électrique Jeantaud à Achères."
+     ],
+     [
+      1899,
+      "Le comte Gaston de Chasseloup-Laubat a amélioré le record de vitesse à bord de voitures électriques Jeantaud lors de duels avec Camille Jenatzy avant que La Jamais Contente ne dépasse 100 km/h en avril."
+     ]
+    ]
    }
   },
   "es": {
@@ -7761,6 +8096,73 @@
       "La empresa operativa Atlas Technologies B.V. fue declarada en quiebra a principios de 2023, poniendo fin al programa original de fabricación de automóviles."
      ]
     ]
+   },
+   "WOODS": {
+    "t": "Woods Motor Vehicle Company fue un fabricante estadounidense de automóviles eléctricos e híbridos fundado en Chicago, Illinois, en 1899. La empresa operó de forma independiente en Chicago y cesó sus actividades en 1918, sin dejar un fabricante activo actual como sucesor. Produjo carruajes y turismos eléctricos de batería junto con el cupé híbrido Woods Dual-Power de 1916.",
+    "f": [
+     "El cupé híbrido Woods Dual-Power de 1916 combinaba un motor de gasolina de cuatro cilindros y 69 pulgadas cúbicas (1,13 l) de 14 caballos de fuerza (10,4 kW) con un motor eléctrico de corriente continua y una batería de plomo-ácido de 24 celdas y 48 voltios.",
+     "El Woods Dual-Power tenía una distancia entre ejes de 110 pulgadas (279 cm), una longitud total de 160 pulgadas (406 cm), un peso de 3 000 libras (1 361 kg) y una velocidad máxima de 35 millas por hora (56 km/h)."
+    ],
+    "e": [
+     [
+      1899,
+      "Se constituyó en Chicago Woods Motor Vehicle Company como uno de los primeros fabricantes estadounidenses de automóviles eléctricos de batería."
+     ],
+     [
+      1916,
+      "Woods presentó el cupé híbrido Dual-Power que combinaba un motor de gasolina, un embrague magnético, un motor eléctrico y una batería de plomo-ácido de 48 voltios."
+     ],
+     [
+      1918,
+      "Finalizaron la producción del Dual-Power y las operaciones de Woods Motor Vehicle Company."
+     ]
+    ]
+   },
+   "RAUCH & LANG": {
+    "t": "Rauch & Lang Carriage Company surgió en Cleveland, Ohio, donde Jacob Rauch y Charles Lang fabricaban carruajes de caballos antes de iniciar la producción de automóviles eléctricos hacia 1905. Tras su fusión en 1915 con Baker Motor Vehicle Company para formar Baker, Rauch & Lang y la posterior producción en Chicopee Falls, Massachusetts, la marca cesó la fabricación de automóviles hacia 1932 sin dejar un fabricante activo actual. Produjo coches urbanos cerrados, broughams y roadsters eléctricos equipados con doble mando de conducción y ejes de tornillo sinfín.",
+    "f": [
+     "El National Museum of American History de la Smithsonian Institution conserva un automóvil eléctrico Rauch & Lang de 1914 construido en 1915 (dimensiones totales 88 × 65 × 142 pulgadas, o 224 × 165 × 361 cm), donado en 1929 y vinculado al cirujano general del Ejército de EE. UU. William C. Gorgas y a su esposa.",
+     "Un catálogo comercial de Rauch & Lang Carriage Company de 1917 conservado en el museo The Henry Ford ilustraba la recarga en un garaje doméstico con un niño sosteniendo el enchufe para destacar la seguridad de uso."
+    ],
+    "e": [
+     [
+      1905,
+      "Rauch & Lang Carriage Company en Cleveland, Ohio, comenzó a fabricar turismos eléctricos de batería."
+     ],
+     [
+      1915,
+      "Rauch & Lang se fusionó con el también fabricante de automóviles eléctricos de Cleveland Baker Motor Vehicle Company para constituir Baker, Rauch & Lang."
+     ],
+     [
+      1932,
+      "Finalizó la producción de automóviles bajo la marca Rauch & Lang tras una última fabricación en serie corta de turismos y taxis eléctricos."
+     ]
+    ]
+   },
+   "JEANTAUD": {
+    "t": "La marca Jeantaud fue fundada por el carrocero francés Charles Jeantaud en París, quien comenzó a construir vehículos eléctricos en 1881 y fabricó coches de ciudad, taxis y automóviles de récord eléctricos hasta 1906. La empresa histórica no tiene sucesor automovilístico activo actual. Sus automóviles de carreras eléctricos de batería pilotados por el conde Gaston de Chasseloup-Laubat establecieron los primeros récords mundiales reconocidos de velocidad terrestre automovilística en 1898 y 1899 en rivalidad con Camille Jenatzy.",
+    "f": [
+     "El 18 de diciembre de 1898, el conde Gaston de Chasseloup-Laubat estableció al volante de un automóvil eléctrico Jeantaud en Achères, cerca de París, el primer récord mundial de velocidad terrestre de un automóvil con 63,13 km/h (39,2 mph) en un kilómetro.",
+     "El primer vehículo eléctrico de carretera de Charles Jeantaud de 1881 adaptó un motor eléctrico de corriente continua Gramme a un carruaje tradicional tirado por caballos."
+    ],
+    "e": [
+     [
+      1881,
+      "El carrocero francés Charles Jeantaud construyó en París su primer vehículo eléctrico de carretera instalando un motor de corriente continua Gramme en un coche de caballos."
+     ],
+     [
+      1893,
+      "Charles Jeantaud retomó en París la construcción de carruajes y taxis urbanos eléctricos de batería diseñados específicamente."
+     ],
+     [
+      1898,
+      "El 18 de diciembre, el conde Gaston de Chasseloup-Laubat estableció el primer récord de velocidad automovilística en 63,13 km/h (39,2 mph) con un coche eléctrico Jeantaud en Achères."
+     ],
+     [
+      1899,
+      "El conde Gaston de Chasseloup-Laubat elevó el récord de velocidad en automóviles eléctricos Jeantaud durante sus duelos con Camille Jenatzy antes de que La Jamais Contente superara los 100 km/h en abril."
+     ]
+    ]
    }
   },
   "it": {
@@ -9052,6 +9454,73 @@
      [
       2023,
       "La società operativa Atlas Technologies B.V. è stata dichiarata fallita all’inizio del 2023, ponendo fine all’originario programma di produzione di vetture."
+     ]
+    ]
+   },
+   "WOODS": {
+    "t": "La Woods Motor Vehicle Company fu una casa automobilistica statunitense di veicoli elettrici e ibridi fondata a Chicago, nell’Illinois, nel 1899. L’azienda operò in modo indipendente a Chicago e cessò l’attività nel 1918, senza lasciare un costruttore attivo odierno come successore. Produsse carrozze e autovetture elettriche a batteria insieme alla coupé ibrida Woods Dual-Power del 1916.",
+    "f": [
+     "La coupé ibrida Woods Dual-Power del 1916 abbinava un motore a benzina a quattro cilindri da 69 pollici cubi (1,13 l) e 14 cavalli (10,4 kW) a un motore elettrico a corrente continua e a una batteria al piombo-acido da 24 celle e 48 volt.",
+     "La Woods Dual-Power aveva un passo di 110 pollici (279 cm), una lunghezza complessiva di 160 pollici (406 cm), un peso di 3 000 libbre (1 361 kg) e una velocità massima di 35 miglia orarie (56 km/h)."
+    ],
+    "e": [
+     [
+      1899,
+      "A Chicago fu fondata la Woods Motor Vehicle Company come uno dei primi costruttori statunitensi di automobili elettriche a batteria."
+     ],
+     [
+      1916,
+      "Woods introdusse la coupé ibrida Dual-Power che combinava un motore a benzina, una frizione magnetica, un motore elettrico e una batteria al piombo-acido da 48 volt."
+     ],
+     [
+      1918,
+      "La produzione della Dual-Power e le attività della Woods Motor Vehicle Company giunsero al termine."
+     ]
+    ]
+   },
+   "RAUCH & LANG": {
+    "t": "La Rauch & Lang Carriage Company nacque a Cleveland, nell’Ohio, dove Jacob Rauch e Charles Lang costruivano carrozze a cavalli prima di avviare la produzione di automobili elettriche intorno al 1905. In seguito alla fusione nel 1915 con la Baker Motor Vehicle Company nella Baker, Rauch & Lang e alla successiva produzione a Chicopee Falls, nel Massachusetts, il marchio cessò la fabbricazione automobilistica intorno al 1932 senza lasciare un successore attivo odierno. Produsse vetture urbane chiuse, brougham e roadster elettrici dotati di doppio comando di guida e assali con trasmissione a vite senza fine.",
+    "f": [
+     "Il National Museum of American History della Smithsonian Institution conserva un’automobile elettrica Rauch & Lang del 1914 costruita nel 1915 (dimensioni complessive 88 × 65 × 142 pollici, pari a 224 × 165 × 361 cm), donata nel 1929 e legata al chirurgo generale dell’esercito statunitense William C. Gorgas e a sua moglie.",
+     "Un catalogo commerciale della Rauch & Lang Carriage Company del 1917 conservato presso il museo The Henry Ford illustrava la ricarica in un garage domestico con un bambino che regge la spina per sottolineare la sicurezza d’impiego."
+    ],
+    "e": [
+     [
+      1905,
+      "La Rauch & Lang Carriage Company di Cleveland, Ohio, avviò la produzione di autovetture elettriche a batteria."
+     ],
+     [
+      1915,
+      "Rauch & Lang si fuse con un altro costruttore di auto elettriche di Cleveland, la Baker Motor Vehicle Company, formando la Baker, Rauch & Lang."
+     ],
+     [
+      1932,
+      "La produzione automobilistica a marchio Rauch & Lang terminò dopo un’ultima fabbricazione in piccola serie di autovetture e taxi elettrici."
+     ]
+    ]
+   },
+   "JEANTAUD": {
+    "t": "Il marchio Jeantaud fu fondato dal carrozziere francese Charles Jeantaud a Parigi, che iniziò a costruire veicoli elettrici nel 1881 e produsse carrozze urbane, taxi e vetture da record elettriche fino al 1906. L’impresa storica non ha alcun successore automobilistico attivo odierno. Le sue vetture da corsa elettriche a batteria guidate dal conte Gaston de Chasseloup-Laubat stabilirono i primi primati mondiali riconosciuti di velocità terrestre automobilistica nel 1898 e nel 1899 in rivalità con Camille Jenatzy.",
+    "f": [
+     "Il 18 dicembre 1898 il conte Gaston de Chasseloup-Laubat stabilì al volante di un’auto elettrica Jeantaud ad Achères, vicino a Parigi, il primo primato mondiale di velocità terrestre automobilistica con 63,13 km/h (39,2 mph) su un chilometro.",
+     "Il primissimo veicolo stradale elettrico di Charles Jeantaud del 1881 adattava un motore elettrico a corrente continua Gramme a una tradizionale carrozza a cavalli."
+    ],
+    "e": [
+     [
+      1881,
+      "Il carrozziere francese Charles Jeantaud costruì a Parigi il suo primo veicolo stradale elettrico montando un motore a corrente continua Gramme su una carrozza a cavalli."
+     ],
+     [
+      1893,
+      "Charles Jeantaud riprese a Parigi la costruzione di carrozze e taxi urbani elettrici a batteria progettati appositamente."
+     ],
+     [
+      1898,
+      "Il 18 dicembre il conte Gaston de Chasseloup-Laubat stabilì il primo primato di velocità automobilistica a 63,13 km/h (39,2 mph) su un’auto elettrica Jeantaud ad Achères."
+     ],
+     [
+      1899,
+      "Il conte Gaston de Chasseloup-Laubat migliorò il primato di velocità su vetture elettriche Jeantaud nei duelli con Camille Jenatzy prima che La Jamais Contente superasse i 100 km/h in aprile."
      ]
     ]
    }
@@ -10571,6 +11040,55 @@
      "https://www.tue.nl/en/our-university/departments/industrial-design/id25-25-years-of-industrial-design/id-25-anniversary-exhibition-in-atlas/lightyear-0-2022"
     ]
    }
+  ],
+  "WOODS": [
+   {
+    "n": "Woods Electric (1913)",
+    "v": "Battery-electric passenger car (1913)",
+    "mk": "US",
+    "kw": null,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://www.thehenryford.org/collections/explore/articles/1916-woods-dual-power-coupe-hybrid-before-hybrids-were-cool"
+    ]
+   }
+  ],
+  "RAUCH & LANG": [
+   {
+    "n": "Rauch & Lang Electric Automobile (1914/1915)",
+    "v": "Enclosed battery-electric coach (1914–1915)",
+    "mk": "US",
+    "kw": null,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://www.si.edu/object/rauch-lang-electric-automobile-1914%3Anmah_1335780"
+    ]
+   }
+  ],
+  "JEANTAUD": [
+   {
+    "n": "Jeantaud Duc / Record Electric Car (1898–1899)",
+    "v": "Land speed record battery-electric car (1898–1899)",
+    "mk": "FR",
+    "kw": null,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://origins.osu.edu/read/jeantaud-electric-car-land-speed-record",
+     "https://chateaudecompiegne.fr/collection/objet/automobile-electrique-la-jamais-contente"
+    ]
+   }
   ]
  },
  "src": {
@@ -10903,6 +11421,18 @@
   "LIGHTYEAR": [
    "https://www.tue.nl/en/our-university/departments/industrial-design/id25-25-years-of-industrial-design/id-25-anniversary-exhibition-in-atlas/lightyear-0-2022",
    "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBMNE:2026:7907"
+  ],
+  "WOODS": [
+   "https://www.thehenryford.org/collections/explore/artifact/38276?AssetId=THF91037",
+   "https://www.thehenryford.org/collections/explore/articles/1916-woods-dual-power-coupe-hybrid-before-hybrids-were-cool"
+  ],
+  "RAUCH & LANG": [
+   "https://www.si.edu/object/rauch-lang-electric-automobile-1914%3Anmah_1335780",
+   "https://www.thehenryford.org/collections/explore/artifact/95366?AssetId=THF123866"
+  ],
+  "JEANTAUD": [
+   "https://origins.osu.edu/read/jeantaud-electric-car-land-speed-record",
+   "https://chateaudecompiegne.fr/collection/objet/automobile-electrique-la-jamais-contente"
   ]
  },
  "ev_src": {
@@ -11580,6 +12110,42 @@
    [
     "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBMNE:2026:7907"
    ]
+  ],
+  "WOODS": [
+   [
+    "https://www.thehenryford.org/collections/explore/articles/hybrid-cars-an-old-idea-comes-of-age"
+   ],
+   [
+    "https://www.thehenryford.org/collections/explore/artifact/38276?AssetId=THF91037"
+   ],
+   [
+    "https://www.thehenryford.org/collections/explore/articles/1916-woods-dual-power-coupe-hybrid-before-hybrids-were-cool"
+   ]
+  ],
+  "RAUCH & LANG": [
+   [
+    "https://www.si.edu/object/rauch-lang-electric-automobile-1914%3Anmah_1335780"
+   ],
+   [
+    "https://www.thehenryford.org/collections/explore/artifact/95366?AssetId=THF123866"
+   ],
+   [
+    "https://www.si.edu/object/rauch-lang-electric-automobile-1914%3Anmah_1335780"
+   ]
+  ],
+  "JEANTAUD": [
+   [
+    "https://origins.osu.edu/read/jeantaud-electric-car-land-speed-record"
+   ],
+   [
+    "https://origins.osu.edu/read/jeantaud-electric-car-land-speed-record"
+   ],
+   [
+    "https://origins.osu.edu/read/jeantaud-electric-car-land-speed-record"
+   ],
+   [
+    "https://chateaudecompiegne.fr/collection/objet/automobile-electrique-la-jamais-contente"
+   ]
   ]
  },
  "ev_chem": {
@@ -11866,6 +12432,22 @@
    "Li-ion",
    "Li-ion",
    null
+  ],
+  "WOODS": [
+   "Pb",
+   "Pb",
+   null
+  ],
+  "RAUCH & LANG": [
+   null,
+   null,
+   null
+  ],
+  "JEANTAUD": [
+   null,
+   null,
+   null,
+   null
   ]
  },
  "page": {
@@ -11882,7 +12464,7 @@
    "desc": "{b} v Autopedii FutureOfCars.eu: historie značky, elektromobily v její historii, vybrané modely s bateriemi a podíl na evropském trhu elektromobilů.",
    "allH1": "Značky aut a jejich elektromobily",
    "allTitle": "Značky aut a elektromobily | Autopedie FutureOfCars.eu",
-   "allLead": "67 automobilových značek: historie, elektromobily v jejich historii, modely s bateriemi a podíl na evropském trhu.",
+   "allLead": "70 automobilových značek: historie, elektromobily v jejich historii, modely s bateriemi a podíl na evropském trhu.",
    "histH": "Úplná historie",
    "histMeta": "{n} {ch} · asi {m} min čtení",
    "histEn": "Úplná historie je zatím jen v angličtině.",
@@ -11905,7 +12487,7 @@
    "desc": "{b} in the FutureOfCars.eu Autopedia: brand history, electric cars in its history, selected models with batteries and share of the European EV market.",
    "allH1": "Car brands and their electric cars",
    "allTitle": "Car brands and electric cars | FutureOfCars.eu Autopedia",
-   "allLead": "67 car brands: history, electric cars in their history, models with batteries and share of the European market.",
+   "allLead": "70 car brands: history, electric cars in their history, models with batteries and share of the European market.",
    "histH": "Full history",
    "histMeta": "{n} {ch} · about {m} min read",
    "histEn": "",
@@ -11928,7 +12510,7 @@
    "desc": "{b} in der Autopedia von FutureOfCars.eu: Markengeschichte, Elektroautos in ihrer Geschichte, ausgewählte Modelle mit Batterien und Anteil am europäischen E-Auto-Markt.",
    "allH1": "Automarken und ihre Elektroautos",
    "allTitle": "Automarken und Elektroautos | Autopedia FutureOfCars.eu",
-   "allLead": "67 Automarken: Geschichte, Elektroautos in ihrer Geschichte, Modelle mit Batterien und Anteil am europäischen Markt.",
+   "allLead": "70 Automarken: Geschichte, Elektroautos in ihrer Geschichte, Modelle mit Batterien und Anteil am europäischen Markt.",
    "histH": "Vollständige Geschichte",
    "histMeta": "{n} {ch} · etwa {m} Min. Lesezeit",
    "histEn": "Die vollständige Geschichte gibt es vorerst nur auf Englisch.",
@@ -11951,7 +12533,7 @@
    "desc": "{b} w Autopedii FutureOfCars.eu: historia marki, samochody elektryczne w jej historii, wybrane modele z bateriami i udział w europejskim rynku elektryków.",
    "allH1": "Marki samochodów i ich elektryki",
    "allTitle": "Marki samochodów i elektryki | Autopedia FutureOfCars.eu",
-   "allLead": "67 marek samochodów: historia, elektryki w ich historii, modele z bateriami i udział w rynku europejskim.",
+   "allLead": "70 marek samochodów: historia, elektryki w ich historii, modele z bateriami i udział w rynku europejskim.",
    "histH": "Pełna historia",
    "histMeta": "{n} {ch} · ok. {m} min czytania",
    "histEn": "Pełna historia jest na razie dostępna tylko po angielsku.",
@@ -11974,7 +12556,7 @@
    "desc": "{b} dans l’Autopédie de FutureOfCars.eu : histoire de la marque, voitures électriques dans son histoire, modèles choisis avec batteries et part du marché européen des VE.",
    "allH1": "Marques automobiles et leurs voitures électriques",
    "allTitle": "Marques automobiles et voitures électriques | Autopédie FutureOfCars.eu",
-   "allLead": "67 marques automobiles : histoire, voitures électriques dans leur histoire, modèles avec batteries et part du marché européen.",
+   "allLead": "70 marques automobiles : histoire, voitures électriques dans leur histoire, modèles avec batteries et part du marché européen.",
    "histH": "Histoire complète",
    "histMeta": "{n} {ch} · environ {m} min de lecture",
    "histEn": "L’histoire complète n’existe pour l’instant qu’en anglais.",
@@ -11997,7 +12579,7 @@
    "desc": "{b} en la Autopedia de FutureOfCars.eu: historia de la marca, eléctricos en su historia, modelos seleccionados con baterías y cuota del mercado europeo de eléctricos.",
    "allH1": "Marcas de coches y sus eléctricos",
    "allTitle": "Marcas de coches y eléctricos | Autopedia FutureOfCars.eu",
-   "allLead": "67 marcas de coches: historia, eléctricos en su historia, modelos con baterías y cuota del mercado europeo.",
+   "allLead": "70 marcas de coches: historia, eléctricos en su historia, modelos con baterías y cuota del mercado europeo.",
    "histH": "Historia completa",
    "histMeta": "{n} {ch} · unos {m} min de lectura",
    "histEn": "Por ahora la historia completa solo está en inglés.",
@@ -12020,7 +12602,7 @@
    "desc": "{b} nell’Autopedia di FutureOfCars.eu: storia del marchio, auto elettriche nella sua storia, modelli scelti con batterie e quota del mercato europeo delle elettriche.",
    "allH1": "Marchi auto e le loro elettriche",
    "allTitle": "Marchi auto ed elettriche | Autopedia FutureOfCars.eu",
-   "allLead": "67 marchi auto: storia, elettriche nella loro storia, modelli con batterie e quota del mercato europeo.",
+   "allLead": "70 marchi auto: storia, elettriche nella loro storia, modelli con batterie e quota del mercato europeo.",
    "histH": "Storia completa",
    "histMeta": "{n} {ch} · circa {m} min di lettura",
    "histEn": "Per ora la storia completa è disponibile solo in inglese.",
