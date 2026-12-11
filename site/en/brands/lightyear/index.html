@@ -28,6 +28,12 @@ table{width:100%;border-collapse:collapse;font-size:.95rem}td,th{padding:7px 6px
 .bp-note{border-left:3px solid #f59e0b;padding:6px 10px;color:#cbd5e1;background:#1a1a12;border-radius:6px;font-size:.92rem}
 .bp-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}.bp-grid a{display:block;border:1px solid #1e293b;border-radius:10px;padding:10px;text-decoration:none;color:#e2e8f0;background:#0f1726}
 .bp-grid a span{display:block;color:#94a3b8;font-size:.8rem}.bp-grid a{border-left:4px solid var(--c);position:relative}.bp-grid a.h:after{content:"";position:absolute;top:8px;right:8px;width:8px;height:8px;border-radius:50%;background:#06b6d4;box-shadow:0 0 6px #06b6d4}
+.bp-f>input{position:absolute;opacity:0;pointer-events:none}.bp-f>label{display:inline-block;margin:0 6px 8px 0;padding:6px 12px;border:1px solid #334155;border-radius:999px;color:#94a3b8;cursor:pointer;font-size:.9rem;user-select:none}
+.bp-f>input:checked+label{background:#06b6d4;border-color:#06b6d4;color:#0b111e;font-weight:700}.bp-f>input:focus-visible+label{outline:2px solid #f59e0b}
+.bp-w{display:flex;flex-direction:column;counter-reset:n}.bp-cnt{order:-1;color:#94a3b8;font-size:.85rem;margin:2px 0 10px}.bp-cnt b:before{content:counter(n)}.bp-cnt i{color:#06b6d4;font-style:normal}
+.bp-grid a{counter-increment:n}.bp-none{display:none;order:-1;color:#f59e0b}
+#fA:not(:checked)~.bp-w a.cA,#fB:not(:checked)~.bp-w a.cB,#fC:not(:checked)~.bp-w a.cC{display:none}
+#fA:not(:checked)~#fB:not(:checked)~#fC:not(:checked)~.bp-w .bp-none{display:block}
 .sup{margin:22px 0 14px;padding:14px 16px;border:1px solid rgba(6,182,212,.35);border-top:3px solid #06b6d4;border-radius:12px;background:linear-gradient(180deg,rgba(6,182,212,.10),#0b1220 70%);color:#94a3b8;font-size:.9rem}
 .sup h3{margin:0 0 4px;font-size:1.05rem;color:#e2e8f0}.sup p{margin:0 0 10px;line-height:1.45}.sup div{display:flex;flex-wrap:wrap;gap:8px}
 .sup a{text-decoration:none;border:1px solid #475569;color:#e2e8f0;font-weight:700;border-radius:22px;padding:7px 16px}.sup a.on{background:#06b6d4;border-color:#06b6d4;color:#05121c}.sup a.o{font-weight:500;color:#94a3b8}
