@@ -3,10 +3,10 @@
   "foc_web": "2.2",
   "citation": "Source: ACEA, new passenger-car registrations; calculations and frozen baseline: EuroFleet Data Lab (EFDL).",
   "historical_anchor": "2026-Q3",
-  "db_updated_at": "2026-12-11T08:10:23Z",
+  "db_updated_at": "2026-12-11T08:54:21Z",
   "files": {
     "foc_market_series.csv": "8729233765a9558d520f1895d9f73129aba5820360b2d0d9c4ae84c10f8fc691",
-    "efdl_explorer_facts.csv": "0767e1568d84f6e014b404846b7d8d5d0cc028f85aad869a5393ecb7b5fcdb06",
+    "efdl_explorer_facts.csv": "fb6c800bca115ceada0e8838bb153a842727f18603d48ffb54f24bd8a83ef259",
     "foc_mhev_share_by_market.csv": "93e4bafffbe7ef15fee35be1d8f87e82345126986c97b2d6d9147827fa5d7495",
     "foc_fleet_projection.csv": "631d47be7dfcdd814ff775652b7cd80212fd9451da963dcf15ab5c3217991eeb",
     "foc_fuel.csv": "f6e69c095308d3a02bcb08ebdb73081f56395f0e04c317ea70ad469fc47cfac9",
@@ -43,7 +43,7 @@
   },
   "rows": {
     "foc_market_series.csv": 45702,
-    "efdl_explorer_facts.csv": 41749,
+    "efdl_explorer_facts.csv": 41785,
     "foc_mhev_share_by_market.csv": 32,
     "foc_fleet_projection.csv": 15168,
     "foc_fuel.csv": 3888,
