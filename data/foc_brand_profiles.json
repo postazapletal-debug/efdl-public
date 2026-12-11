@@ -951,6 +951,65 @@
       "Výroční zpráva dodavatele Ener1 za tento rok popsala lithium-iontový bateriový paket o kapacitě 23,7 kWh pro Think City."
      ]
     ]
+   },
+   "KŘIŽÍK": {
+    "t": "František Křižík zahájil pokusy s elektrickými silničními vozidly v Praze v roce 1895, kdy sestrojil první český elektromobil. Jednalo se o samostatnou konstrukční činnost zakladatele českého elektrotechnického průmyslu v pražském Karlíně, nikoli o sériovou automobilku. Po několika bateriových vozech sestrojil v roce 1908 také benzinoelektrický hybrid na bázi automobilu Laurin & Klement typu E.",
+    "f": [
+     "V roce 1908 upravil František Křižík vůz Laurin & Klement typu E na benzinoelektrický hybrid, v němž spalovací čtyřválec poháněl dynamo napájející dva stejnosměrné elektromotory.",
+     "Křižíkovy elektrické vozy navazovaly na jeho širší elektrotechnickou výrobu v pražském Karlíně, která zahrnovala obloukové lampy, dynama, elektromotory i elektrické tramvaje."
+    ],
+    "e": [
+     [
+      1895,
+      "František Křižík sestrojil v Praze svůj první elektromobil poháněný akumulátory a stejnosměrným elektromotorem."
+     ],
+     [
+      1908,
+      "František Křižík postavil na podvozku Laurin & Klement typu E benzinoelektrický hybridní vůz se dvěma stejnosměrnými elektromotory."
+     ]
+    ]
+   },
+   "BERSEY": {
+    "t": "Značka Bersey byla spjata s elektrickými vozy taxi navrženými britským konstruktérem Walterem Berseyem pro londýnskou společnost London Electrical Cab Company v roce 1897. Společnost sídlila v Londýně a zanikla v srpnu 1899 kvůli vysokým nákladům na baterie a pneumatiky i technickým poruchám. Vozy Bersey byly čistě bateriovými elektromobily nasazenými jako první motorové vozy taxi v Londýně.",
+    "f": [
+     "Podle záznamů britského Science Museum Group bylo celkem postaveno 77 elektrických vozů taxi podle konstrukce Waltera Berseyho.",
+     "Zachovaný vůz Bersey z roku 1897, vyrobený společností Great Horseless Carriage Company v Coventry, je součástí sbírek Science Museum v Londýně."
+    ],
+    "e": [
+     [
+      1897,
+      "Společnost London Electrical Cab Company zahájila v Londýně provoz elektrických vozů taxi navržených Walterem Berseyem."
+     ],
+     [
+      1899,
+      "V srpnu ukončila London Electrical Cab Company činnost kvůli provozní ztrátovosti způsobené poruchami a vysokými náklady na baterie a pneumatiky."
+     ]
+    ]
+   },
+   "BAKER": {
+    "t": "Baker Motor Vehicle Company byla americká automobilka založená v roce 1899 v Clevelandu v Ohiu Walterem C. Bakerem a F. Philipem Dornem. Výrobce sídlil v Clevelandu a jako samostatná značka zanikl po fúzi se společností Rauch & Lang v letech 1915–1916. Podnik se od svého vzniku specializoval výhradně na osobní a užitkové bateriové elektromobily.",
+    "f": [
+     "První dáma USA Helen Taftová si v roce 1909 vybrala osobní elektromobil Baker Electric a v roce 1912 jej nahradila modelem Baker Electric Victoria, který v Bílém domě sloužil pěti prvním dámám až do roku 1928.",
+     "Spoluzakladatel Walter Baker propagoval sériové vozy prostřednictvím aerodynamických elektrických rekordních vozů řady Torpedo a Torpedo Kid."
+    ],
+    "e": [
+     [
+      1899,
+      "Walter C. Baker a F. Philip Dorn založili v Clevelandu společnost Baker Motor Vehicle Company zaměřenou na výrobu elektromobilů."
+     ],
+     [
+      1902,
+      "Walter Baker zahájil rychlostní jízdy se svými aerodynamickými elektrickými závodními vozy řady Torpedo."
+     ],
+     [
+      1909,
+      "Elektromobil Baker Electric byl zařazen do vozového parku Bílého domu jako osobní vůz první dámy Helen Taftové."
+     ],
+     [
+      1916,
+      "Samostatná výroba vozů značky Baker skončila v důsledku sloučení s výrobcem elektromobilů Rauch & Lang."
+     ]
+    ]
    }
   },
   "en": {
@@ -1897,6 +1956,65 @@
      [
       2010,
       "Supplier Ener1’s annual report for this year described a 23.7 kWh lithium-ion battery pack for the Think City."
+     ]
+    ]
+   },
+   "KŘIŽÍK": {
+    "t": "František Křižík began experimenting with electric road vehicles in Prague in 1895, when he built the first Czech electric car. This was an independent engineering activity by the founder of the Czech electrical engineering industry in Prague’s Karlín district rather than a series-production carmaker. Following several battery-powered vehicles, he also built a petrol-electric hybrid based on the Laurin & Klement Type E in 1908.",
+    "f": [
+     "In 1908, František Křižík converted a Laurin & Klement Type E into a petrol-electric hybrid in which a four-cylinder petrol engine drove a dynamo supplying two direct-current electric motors.",
+     "Křižík’s electric cars built upon his broader electrical engineering manufacturing in Prague’s Karlín district, which included arc lamps, dynamos, electric motors and electric tramways."
+    ],
+    "e": [
+     [
+      1895,
+      "František Křižík built his first electric car in Prague, powered by storage batteries and a direct-current electric motor."
+     ],
+     [
+      1908,
+      "František Křižík built a petrol-electric hybrid car on a Laurin & Klement Type E chassis using two direct-current electric motors."
+     ]
+    ]
+   },
+   "BERSEY": {
+    "t": "The Bersey marque was associated with electric taxi cabs designed by British engineer Walter Bersey for the London Electrical Cab Company in 1897. The company was based in London and closed down in August 1899 due to breakdowns and the high cost of batteries and tyres. Bersey cabs were pure battery-electric vehicles deployed as London’s first self-propelled taxi cabs.",
+    "f": [
+     "According to Science Museum Group records, a total of 77 electric taxi cabs were built to Walter Bersey’s design.",
+     "A surviving 1897 Bersey cab, built by the Great Horseless Carriage Company in Coventry, is preserved in the Science Museum collection in London."
+    ],
+    "e": [
+     [
+      1897,
+      "The London Electrical Cab Company introduced electric taxi cabs designed by Walter Bersey into service in London."
+     ],
+     [
+      1899,
+      "In August, the London Electrical Cab Company closed down after breakdowns and high battery and tyre costs made operations unprofitable."
+     ]
+    ]
+   },
+   "BAKER": {
+    "t": "The Baker Motor Vehicle Company was an American carmaker founded in 1899 in Cleveland, Ohio, by Walter C. Baker and F. Philip Dorn. The manufacturer was headquartered in Cleveland and ceased to exist as an independent marque following its merger with Rauch & Lang in 1915–1916. From its inception, the enterprise specialised exclusively in passenger and commercial battery-electric vehicles.",
+    "f": [
+     "First Lady Helen Taft selected a Baker Electric as her personal vehicle in 1909 and replaced it in 1912 with a Baker Electric Victoria that served five First Ladies at the White House until 1928.",
+     "Co-founder Walter Baker promoted his production cars using streamlined electric record-breaking race cars known as the Torpedo and Torpedo Kid."
+    ],
+    "e": [
+     [
+      1899,
+      "Walter C. Baker and F. Philip Dorn organised the Baker Motor Vehicle Company in Cleveland to manufacture electric vehicles."
+     ],
+     [
+      1902,
+      "Walter Baker began land-speed runs with his streamlined electric racing cars of the Torpedo series."
+     ],
+     [
+      1909,
+      "A Baker Electric was added to the White House fleet as the personal car of First Lady Helen Taft."
+     ],
+     [
+      1916,
+      "Independent production of Baker-badged vehicles ended as a result of merging with fellow electric carmaker Rauch & Lang."
      ]
     ]
    }
@@ -2847,6 +2965,65 @@
       "Der Geschäftsbericht des Zulieferers Ener1 für dieses Jahr beschrieb ein Lithium-Ionen-Batteriepaket mit 23,7 kWh für den Think City."
      ]
     ]
+   },
+   "KŘIŽÍK": {
+    "t": "František Křižík begann 1895 in Prag mit Versuchen an elektrischen Straßenfahrzeugen, als er das erste tschechische Elektroauto konstruierte. Dabei handelte es sich um eine eigenständige Konstruktionstätigkeit des Begründers der tschechischen elektrotechnischen Industrie im Prager Stadtteil Karlín und nicht um einen Serienautomobilhersteller. Nach mehreren Batteriefahrzeugen baute er 1908 auch einen benzin-elektrischen Hybrid auf Basis des Laurin & Klement Typ E.",
+    "f": [
+     "Im Jahr 1908 baute František Křižík einen Laurin & Klement Typ E zu einem benzin-elektrischen Hybrid um, bei dem ein Vierzylinder-Benzinmotor einen Dynamo antrieb, der zwei Gleichstrom-Elektromotoren speiste.",
+     "Křižíks Elektrofahrzeuge knüpften an seine breitere elektrotechnische Fertigung in Prag-Karlín an, die Bogenlampen, Dynamos, Elektromotoren und elektrische Straßenbahnen umfasste."
+    ],
+    "e": [
+     [
+      1895,
+      "František Křižík baute in Prag sein erstes Elektroauto, angetrieben von Akkumulatoren und einem Gleichstrom-Elektromotor."
+     ],
+     [
+      1908,
+      "František Křižík baute auf dem Fahrgestell des Laurin & Klement Typ E einen benzin-elektrischen Hybridwagen mit zwei Gleichstrom-Elektromotoren."
+     ]
+    ]
+   },
+   "BERSEY": {
+    "t": "Die Marke Bersey war mit elektrischen Taxis verbunden, die der britische Ingenieur Walter Bersey 1897 für die London Electrical Cab Company entwarf. Das Unternehmen hatte seinen Sitz in London und wurde im August 1899 aufgrund von Pannen sowie hohen Kosten für Batterien und Reifen geschlossen. Die Bersey-Wagen waren reine batterieelektrische Fahrzeuge und wurden als erste motorisierte Taxis in London eingesetzt.",
+    "f": [
+     "Nach Unterlagen der britischen Science Museum Group wurden insgesamt 77 elektrische Taxis nach dem Entwurf von Walter Bersey gebaut.",
+     "Ein erhaltenes Bersey-Taxi von 1897, gebaut von der Great Horseless Carriage Company in Coventry, gehört zu den Sammlungen des Science Museum in London."
+    ],
+    "e": [
+     [
+      1897,
+      "Die London Electrical Cab Company nahm in London von Walter Bersey entworfene elektrische Taxis in Betrieb."
+     ],
+     [
+      1899,
+      "Im August stellte die London Electrical Cab Company ihren Betrieb ein, nachdem Pannen sowie hohe Kosten für Batterien und Reifen den Betrieb unrentabel gemacht hatten."
+     ]
+    ]
+   },
+   "BAKER": {
+    "t": "Die Baker Motor Vehicle Company war ein US-amerikanischer Automobilhersteller, der 1899 in Cleveland, Ohio, von Walter C. Baker und F. Philip Dorn gegründet wurde. Der Hersteller hatte seinen Sitz in Cleveland und endete als eigenständige Marke nach dem Zusammenschluss mit Rauch & Lang in den Jahren 1915–1916. Seit seiner Gründung spezialisierte sich das Unternehmen ausschließlich auf batterieelektrische Personen- und Nutzfahrzeuge.",
+    "f": [
+     "First Lady Helen Taft wählte 1909 einen Baker Electric als persönliches Fahrzeug und ersetzte ihn 1912 durch einen Baker Electric Victoria, der bis 1928 fünf First Ladies im Weißen Haus diente.",
+     "Mitgründer Walter Baker warb für seine Serienwagen mit stromlinienförmigen elektrischen Rekordrennwagen der Reihen Torpedo und Torpedo Kid."
+    ],
+    "e": [
+     [
+      1899,
+      "Walter C. Baker und F. Philip Dorn gründeten in Cleveland die Baker Motor Vehicle Company zur Herstellung von Elektrofahrzeugen."
+     ],
+     [
+      1902,
+      "Walter Baker begann Geschwindigkeitsfahrten mit seinen stromlinienförmigen elektrischen Rennwagen der Reihe Torpedo."
+     ],
+     [
+      1909,
+      "Ein Baker Electric wurde als persönliches Fahrzeug von First Lady Helen Taft in den Fuhrpark des Weißen Hauses aufgenommen."
+     ],
+     [
+      1916,
+      "Die eigenständige Produktion von Fahrzeugen der Marke Baker endete infolge des Zusammenschlusses mit dem Elektroautohersteller Rauch & Lang."
+     ]
+    ]
    }
   },
   "pl": {
@@ -3793,6 +3970,65 @@
      [
       2010,
       "Raport roczny dostawcy Ener1 za ten rok opisał pakiet akumulatorowy litowo-jonowy o pojemności 23,7 kWh dla modelu Think City."
+     ]
+    ]
+   },
+   "KŘIŽÍK": {
+    "t": "František Křižík rozpoczął próby z elektrycznymi pojazdami drogowymi w Pradze w 1895 roku, kiedy skonstruował pierwszy czeski samochód elektryczny. Była to samodzielna działalność konstrukcyjna założyciela czeskiego przemysłu elektrotechnicznego w praskiej dzielnicy Karlín, a nie seryjny producent samochodów. Po kilku pojazdach akumulatorowych zbudował w 1908 roku także hybrydę spalinowo-elektryczną na bazie samochodu Laurin & Klement typu E.",
+    "f": [
+     "W 1908 roku František Křižík przebudował samochód Laurin & Klement typu E na hybrydę spalinowo-elektryczną, w której czterocylindrowy silnik benzynowy napędzał prądnicę zasilającą dwa silniki elektryczne prądu stałego.",
+     "Samochody elektryczne Křižíka nawiązywały do jego szerszej produkcji elektrotechnicznej w praskim Karlínie, obejmującej lampy łukowe, prądnice, silniki elektryczne oraz tramwaje elektryczne."
+    ],
+    "e": [
+     [
+      1895,
+      "František Křižík skonstruował w Pradze swój pierwszy samochód elektryczny napędzany akumulatorami i silnikiem elektrycznym prądu stałego."
+     ],
+     [
+      1908,
+      "František Křižík zbudował na podwoziu Laurin & Klement typu E spalinowo-elektryczny samochód hybrydowy z dwoma silnikami elektrycznymi prądu stałego."
+     ]
+    ]
+   },
+   "BERSEY": {
+    "t": "Marka Bersey była związana z elektrycznymi taksówkami zaprojektowanymi przez brytyjskiego inżyniera Waltera Berseya dla londyńskiej spółki London Electrical Cab Company w 1897 roku. Spółka miała siedzibę w Londynie i została zamknięta w sierpniu 1899 roku z powodu awarii oraz wysokich kosztów akumulatorów i opon. Pojazdy Bersey były czysto bateryjnymi samochodami elektrycznymi wdrożonymi jako pierwsze zmotoryzowane taksówki w Londynie.",
+    "f": [
+     "Według zapisów brytyjskiej Science Museum Group zbudowano łącznie 77 taksówek elektrycznych według projektu Waltera Berseya.",
+     "Zachowany egzemplarz taksówki Bersey z 1897 roku, zbudowany przez Great Horseless Carriage Company w Coventry, znajduje się w zbiorach Science Museum w Londynie."
+    ],
+    "e": [
+     [
+      1897,
+      "Spółka London Electrical Cab Company uruchomiła w Londynie elektryczne taksówki zaprojektowane przez Waltera Berseya."
+     ],
+     [
+      1899,
+      "W sierpniu London Electrical Cab Company zakończyła działalność po tym, jak awarie oraz wysokie koszty akumulatorów i opon uczyniły eksploatację nierentowną."
+     ]
+    ]
+   },
+   "BAKER": {
+    "t": "Baker Motor Vehicle Company była amerykańską wytwórnią samochodów założoną w 1899 roku w Cleveland w stanie Ohio przez Waltera C. Bakera i F. Philipa Dorna. Producent miał siedzibę w Cleveland i przestał istnieć jako samodzielna marka po fuzji ze spółką Rauch & Lang w latach 1915–1916. Od początku działalności przedsiębiorstwo specjalizowało się wyłącznie w osobowych i użytkowych samochodach elektrycznych zasilanych z akumulatorów.",
+    "f": [
+     "Pierwsza dama USA Helen Taft wybrała w 1909 roku osobisty samochód elektryczny Baker Electric, a w 1912 roku zastąpiła go modelem Baker Electric Victoria, który służył pięciu pierwszym damom w Białym Domu aż do 1928 roku.",
+     "Współzałożyciel Walter Baker promował samochody seryjne za pomocą opływowych elektrycznych pojazdów rekordowych serii Torpedo i Torpedo Kid."
+    ],
+    "e": [
+     [
+      1899,
+      "Walter C. Baker i F. Philip Dorn założyli w Cleveland spółkę Baker Motor Vehicle Company nastawioną na produkcję pojazdów elektrycznych."
+     ],
+     [
+      1902,
+      "Walter Baker rozpoczął próby prędkości swoimi opływowymi elektrycznymi samochodami wyścigowymi serii Torpedo."
+     ],
+     [
+      1909,
+      "Samochód elektryczny Baker Electric został włączony do floty Białego Domu jako osobiste auto pierwszej damy Helen Taft."
+     ],
+     [
+      1916,
+      "Samodzielna produkcja pojazdów marki Baker zakończyła się w wyniku połączenia z producentem samochodów elektrycznych Rauch & Lang."
      ]
     ]
    }
@@ -4743,6 +4979,65 @@
       "Le rapport annuel du fournisseur Ener1 pour cette année décrivait un pack batterie lithium-ion de 23,7 kWh pour la Think City."
      ]
     ]
+   },
+   "KŘIŽÍK": {
+    "t": "František Křižík entreprit des essais de véhicules routiers électriques à Prague en 1895, lorsqu’il construisit la première voiture électrique tchèque. Il s’agissait d’une activité d’ingénierie indépendante du fondateur de l’industrie électrotechnique tchèque dans le quartier pragois de Karlín, et non d’un constructeur automobile de série. Après plusieurs véhicules à batteries, il construisit également en 1908 un hybride pétroléo-électrique sur la base de la Laurin & Klement Type E.",
+    "f": [
+     "En 1908, František Křižík transforma une Laurin & Klement Type E en hybride pétroléo-électrique dans lequel un moteur à essence quatre cylindres entraînait une dynamo alimentant deux moteurs électriques à courant continu.",
+     "Les voitures électriques de Křižík s’inscrivaient dans le prolongement de sa production électrotechnique plus large à Prague-Karlín, comprenant des lampes à arc, des dynamos, des moteurs électriques et des tramways électriques."
+    ],
+    "e": [
+     [
+      1895,
+      "František Křižík construisit à Prague sa première voiture électrique alimentée par des accumulateurs et un moteur électrique à courant continu."
+     ],
+     [
+      1908,
+      "František Křižík réalisa sur un châssis Laurin & Klement Type E une voiture hybride pétroléo-électrique dotée de deux moteurs électriques à courant continu."
+     ]
+    ]
+   },
+   "BERSEY": {
+    "t": "La marque Bersey était associée aux taxis électriques conçus par l’ingénieur britannique Walter Bersey pour la London Electrical Cab Company en 1897. La société était basée à Londres et ferma en août 1899 en raison de pannes et du coût élevé des batteries et des pneumatiques. Les voitures Bersey étaient des véhicules électriques à batterie purs déployés comme les premiers taxis motorisés de Londres.",
+    "f": [
+     "Selon les archives du Science Museum Group britannique, 77 taxis électriques au total furent construits selon les plans de Walter Bersey.",
+     "Un taxi Bersey conservé de 1897, fabriqué par la Great Horseless Carriage Company à Coventry, fait partie des collections du Science Museum à Londres."
+    ],
+    "e": [
+     [
+      1897,
+      "La London Electrical Cab Company mit en service à Londres des taxis électriques conçus par Walter Bersey."
+     ],
+     [
+      1899,
+      "En août, la London Electrical Cab Company cessa ses activités après que les pannes et le coût élevé des batteries et des pneumatiques eurent rendu l’exploitation déficitaire."
+     ]
+    ]
+   },
+   "BAKER": {
+    "t": "La Baker Motor Vehicle Company était un constructeur automobile américain fondé en 1899 à Cleveland, dans l’Ohio, par Walter C. Baker et F. Philip Dorn. Le fabricant avait son siège à Cleveland et disparut en tant que marque indépendante à la suite de sa fusion avec Rauch & Lang en 1915–1916. Dès sa création, l’entreprise se spécialisa exclusivement dans les véhicules électriques à batterie particuliers et utilitaires.",
+    "f": [
+     "La Première dame Helen Taft choisit une Baker Electric comme voiture personnelle en 1909 et la remplaça en 1912 par une Baker Electric Victoria qui servit cinq Premières dames à la Maison-Blanche jusqu’en 1928.",
+     "Le cofondateur Walter Baker assura la promotion de ses voitures de série à l’aide de voitures de course électriques profilées de record baptisées Torpedo et Torpedo Kid."
+    ],
+    "e": [
+     [
+      1899,
+      "Walter C. Baker et F. Philip Dorn fondèrent à Cleveland la Baker Motor Vehicle Company dédiée à la fabrication de véhicules électriques."
+     ],
+     [
+      1902,
+      "Walter Baker entreprit des tentatives de record de vitesse avec ses voitures de course électriques profilées de la série Torpedo."
+     ],
+     [
+      1909,
+      "Une Baker Electric intégra le parc automobile de la Maison-Blanche comme voiture personnelle de la Première dame Helen Taft."
+     ],
+     [
+      1916,
+      "La production indépendante de véhicules sous la marque Baker prit fin à la suite de la fusion avec le constructeur électrique Rauch & Lang."
+     ]
+    ]
    }
   },
   "es": {
@@ -5691,6 +5986,65 @@
       "El informe anual del proveedor Ener1 correspondiente a ese año describió un paquete de baterías de iones de litio de 23,7 kWh para el Think City."
      ]
     ]
+   },
+   "KŘIŽÍK": {
+    "t": "František Křižík inició sus ensayos con vehículos eléctricos de carretera en Praga en 1895, cuando construyó el primer automóvil eléctrico checo. Se trató de una actividad independiente de ingeniería del fundador de la industria electrotécnica checa en el barrio praguense de Karlín, y no de un fabricante de automóviles en serie. Tras varios vehículos de baterías, construyó también en 1908 un híbrido de gasolina y electricidad sobre la base del Laurin & Klement Tipo E.",
+    "f": [
+     "En 1908, František Křižík modificó un Laurin & Klement Tipo E convirtiéndolo en un híbrido de gasolina y electricidad en el que un motor de gasolina de cuatro cilindros accionaba una dinamo que alimentaba dos motores eléctricos de corriente continua.",
+     "Los automóviles eléctricos de Křižík continuaban su actividad electrotécnica más amplia en Praga-Karlín, que incluía lámparas de arco, dinamos, motores eléctricos y tranvías eléctricos."
+    ],
+    "e": [
+     [
+      1895,
+      "František Křižík construyó en Praga su primer automóvil eléctrico impulsado por acumuladores y un motor eléctrico de corriente continua."
+     ],
+     [
+      1908,
+      "František Křižík construyó sobre un chasis Laurin & Klement Tipo E un automóvil híbrido de gasolina y electricidad con dos motores eléctricos de corriente continua."
+     ]
+    ]
+   },
+   "BERSEY": {
+    "t": "La marca Bersey estuvo asociada a los taxis eléctricos diseñados por el ingeniero británico Walter Bersey para la London Electrical Cab Company en 1897. La empresa tenía su sede en Londres y cerró en agosto de 1899 debido a las averías y al elevado coste de las baterías y los neumáticos. Los vehículos Bersey eran automóviles eléctricos puros de batería desplegados como los primeros taxis autopropulsados de Londres.",
+    "f": [
+     "Según los registros del Science Museum Group británico, se fabricaron un total de 77 taxis eléctricos siguiendo el diseño de Walter Bersey.",
+     "Un taxi Bersey conservado de 1897, construido por la Great Horseless Carriage Company en Coventry, forma parte de las colecciones del Science Museum de Londres."
+    ],
+    "e": [
+     [
+      1897,
+      "La London Electrical Cab Company puso en servicio en Londres taxis eléctricos diseñados por Walter Bersey."
+     ],
+     [
+      1899,
+      "En agosto, la London Electrical Cab Company cerró sus operaciones después de que las averías y los elevados costes de baterías y neumáticos hicieran inviable la explotación."
+     ]
+    ]
+   },
+   "BAKER": {
+    "t": "Baker Motor Vehicle Company fue un fabricante estadounidense de automóviles fundado en 1899 en Cleveland, Ohio, por Walter C. Baker y F. Philip Dorn. El fabricante tenía su sede en Cleveland y desapareció como marca independiente tras su fusión con Rauch & Lang en 1915–1916. Desde su creación, la empresa se especializó exclusivamente en vehículos eléctricos de batería de pasajeros y comerciales.",
+    "f": [
+     "La primera dama Helen Taft eligió un Baker Electric como su automóvil personal en 1909 y lo sustituyó en 1912 por un Baker Electric Victoria que prestó servicio a cinco primeras damas en la Casa Blanca hasta 1928.",
+     "El cofundador Walter Baker promocionó sus automóviles de serie mediante automóviles eléctricos aerodinámicos de récord denominados Torpedo y Torpedo Kid."
+    ],
+    "e": [
+     [
+      1899,
+      "Walter C. Baker y F. Philip Dorn fundaron en Cleveland la Baker Motor Vehicle Company dedicada a la fabricación de vehículos eléctricos."
+     ],
+     [
+      1902,
+      "Walter Baker inició pruebas de velocidad con sus automóviles eléctricos aerodinámicos de competición de la serie Torpedo."
+     ],
+     [
+      1909,
+      "Un Baker Electric se incorporó a la flota de la Casa Blanca como automóvil personal de la primera dama Helen Taft."
+     ],
+     [
+      1916,
+      "La producción independiente de vehículos bajo la marca Baker finalizó como consecuencia de la fusión con el fabricante de automóviles eléctricos Rauch & Lang."
+     ]
+    ]
    }
   },
   "it": {
@@ -6637,6 +6991,65 @@
      [
       2010,
       "Il bilancio annuale del fornitore Ener1 per quell’anno descrisse un pacco batteria agli ioni di litio da 23,7 kWh per la Think City."
+     ]
+    ]
+   },
+   "KŘIŽÍK": {
+    "t": "František Křižík avviò le sperimentazioni sui veicoli stradali elettrici a Praga nel 1895, quando costruì la prima automobile elettrica ceca. Si trattò di un’attività progettuale indipendente del fondatore dell’industria elettrotecnica ceca nel quartiere praghese di Karlín, e non di una casa automobilistica di serie. Dopo diversi veicoli a batterie, realizzò nel 1908 anche un’ibrida benzina-elettrica sulla base della Laurin & Klement Tipo E.",
+    "f": [
+     "Nel 1908 František Křižík modificò una Laurin & Klement Tipo E in un’ibrida benzina-elettrica in cui un motore a benzina a quattro cilindri azionava una dinamo che alimentava due motori elettrici a corrente continua.",
+     "Le vetture elettriche di Křižík si collegavano alla sua più ampia produzione elettrotecnica a Praga-Karlín, che comprendeva lampade ad arco, dinamo, motori elettrici e tram elettrici."
+    ],
+    "e": [
+     [
+      1895,
+      "František Křižík costruì a Praga la sua prima automobile elettrica alimentata da accumulatori e da un motore elettrico a corrente continua."
+     ],
+     [
+      1908,
+      "František Křižík realizzò su telaio Laurin & Klement Tipo E una vettura ibrida benzina-elettrica dotata di due motori elettrici a corrente continua."
+     ]
+    ]
+   },
+   "BERSEY": {
+    "t": "Il marchio Bersey fu legato ai taxi elettrici progettati dall’ingegnere britannico Walter Bersey per la London Electrical Cab Company nel 1897. La società aveva sede a Londra e chiuse nell’agosto 1899 a causa dei guasti e degli elevati costi di batterie e pneumatici. Le vetture Bersey erano veicoli elettrici puri a batteria impiegati come i primi taxi semoventi di Londra.",
+    "f": [
+     "Secondo i registri del Science Museum Group britannico, furono costruiti complessivamente 77 taxi elettrici su progetto di Walter Bersey.",
+     "Un esemplare superstite del taxi Bersey del 1897, costruito dalla Great Horseless Carriage Company a Coventry, è conservato nelle collezioni del Science Museum di Londra."
+    ],
+    "e": [
+     [
+      1897,
+      "La London Electrical Cab Company mise in servizio a Londra i taxi elettrici progettati da Walter Bersey."
+     ],
+     [
+      1899,
+      "In agosto la London Electrical Cab Company chiuse l’attività dopo che i guasti e gli elevati costi di batterie e pneumatici resero non redditizio il servizio."
+     ]
+    ]
+   },
+   "BAKER": {
+    "t": "La Baker Motor Vehicle Company fu una casa automobilistica statunitense fondata nel 1899 a Cleveland, Ohio, da Walter C. Baker e F. Philip Dorn. Il costruttore aveva sede a Cleveland e cessò di esistere come marchio indipendente in seguito alla fusione con Rauch & Lang nel 1915–1916. Fin dalla fondazione l’impresa si specializzò esclusivamente in veicoli elettrici a batteria passeggeri e commerciali.",
+    "f": [
+     "La First Lady Helen Taft scelse una Baker Electric come vettura personale nel 1909 e la sostituì nel 1912 con una Baker Electric Victoria che servì cinque First Lady alla Casa Bianca fino al 1928.",
+     "Il cofondatore Walter Baker promosse le vetture di serie mediante auto elettriche aerodinamiche da record denominate Torpedo e Torpedo Kid."
+    ],
+    "e": [
+     [
+      1899,
+      "Walter C. Baker e F. Philip Dorn fondarono a Cleveland la Baker Motor Vehicle Company dedicata alla produzione di veicoli elettrici."
+     ],
+     [
+      1902,
+      "Walter Baker avviò tentativi di record di velocità con le sue vetture elettriche aerodinamiche da competizione della serie Torpedo."
+     ],
+     [
+      1909,
+      "Una Baker Electric entrò nel parco auto della Casa Bianca come vettura personale della First Lady Helen Taft."
+     ],
+     [
+      1916,
+      "La produzione indipendente di veicoli a marchio Baker terminò in seguito alla fusione con il costruttore di auto elettriche Rauch & Lang."
      ]
     ]
    }
@@ -7781,6 +8194,68 @@
      "https://static.nhtsa.gov/nhtsa/downloads/MfrMail/ORG9563.pdf"
     ]
    }
+  ],
+  "KŘIŽÍK": [
+   {
+    "n": "Křižík Elektromobil (1895)",
+    "v": "Battery electric carriage (1895)",
+    "mk": "CZ",
+    "kw": null,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://www.ntm.cz/o-muzeu/muzea-ntm/muzeum-elektrotechniky-a-medii/energetika"
+    ]
+   }
+  ],
+  "BERSEY": [
+   {
+    "n": "Bersey Electric Taxi Cab",
+    "v": "London Electrical Cab (1897)",
+    "mk": "GB",
+    "kw": null,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://collection.sciencemuseumgroup.org.uk/objects/co24902/bersey-electric-taxi-cab"
+    ]
+   }
+  ],
+  "BAKER": [
+   {
+    "n": "Baker Electric Runabout (1901)",
+    "v": "Open electric runabout (1901)",
+    "mk": "US",
+    "kw": null,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://www.thehenryford.org/collections/explore/artifact/255661"
+    ]
+   },
+   {
+    "n": "Baker Electric Victoria (1912)",
+    "v": "White House electric carriage (1912)",
+    "mk": "US",
+    "kw": null,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://www.thehenryford.org/collections/explore/artifact/195103?AssetId=THF67884"
+    ]
+   }
   ]
  },
  "src": {
@@ -8043,6 +8518,17 @@
    "https://www.tekniskmuseum.no/norsk-elbil-historie",
    "https://www.sec.gov/Archives/edgar/data/895642/000114420412004253/v300429_ex99-1.htm",
    "https://static.nhtsa.gov/nhtsa/downloads/MfrMail/ORG9563.pdf"
+  ],
+  "KŘIŽÍK": [
+   "https://www.ntm.cz/o-muzeu/muzea-ntm/muzeum-elektrotechniky-a-medii/energetika",
+   "https://www.skoda-storyboard.com/cs/skoda-svet/inovace-technika/laurin-klement-typ-e-krizik-hybrid-z-roku-1908/"
+  ],
+  "BERSEY": [
+   "https://collection.sciencemuseumgroup.org.uk/objects/co24902/bersey-electric-taxi-cab"
+  ],
+  "BAKER": [
+   "https://www.thehenryford.org/collections/explore/artifact/255661",
+   "https://www.thehenryford.org/collections/explore/articles/1912-baker-electric-victoria-transportation-for-five-first-ladies"
   ]
  },
  "ev_src": {
@@ -8525,6 +9011,37 @@
    [
     "https://www.sec.gov/Archives/edgar/data/895642/000114420411014018/v214062_10k.htm"
    ]
+  ],
+  "KŘIŽÍK": [
+   [
+    "https://www.ntm.cz/o-muzeu/muzea-ntm/muzeum-elektrotechniky-a-medii/energetika"
+   ],
+   [
+    "https://www.skoda-storyboard.com/cs/skoda-svet/inovace-technika/laurin-klement-typ-e-krizik-hybrid-z-roku-1908/",
+    "https://www.skoda-storyboard.com/cs/e-mobilita-cs/pres-sto-let-ve-znameni-elektromobility/"
+   ]
+  ],
+  "BERSEY": [
+   [
+    "https://collection.sciencemuseumgroup.org.uk/objects/co24902/bersey-electric-taxi-cab"
+   ],
+   [
+    "https://collection.sciencemuseumgroup.org.uk/objects/co24902/bersey-electric-taxi-cab"
+   ]
+  ],
+  "BAKER": [
+   [
+    "https://www.thehenryford.org/collections/explore/artifact/255661"
+   ],
+   [
+    "https://www.thehenryford.org/collections/explore/artifact/460287"
+   ],
+   [
+    "https://www.thehenryford.org/collections/explore/articles/1912-baker-electric-victoria-transportation-for-five-first-ladies"
+   ],
+   [
+    "https://www.thehenryford.org/collections/explore/sets/detail/electric-cars-for-well-to-do-women?AssetId=THF91019"
+   ]
   ]
  },
  "ev_chem": {
@@ -8729,6 +9246,20 @@
    "Na",
    "LFP",
    "Li-ion"
+  ],
+  "KŘIŽÍK": [
+   "Pb",
+   null
+  ],
+  "BERSEY": [
+   "Pb",
+   null
+  ],
+  "BAKER": [
+   "Pb",
+   null,
+   null,
+   null
   ]
  },
  "page": {
@@ -8745,7 +9276,7 @@
    "desc": "{b} v Autopedii FutureOfCars.eu: historie značky, elektromobily v její historii, vybrané modely s bateriemi a podíl na evropském trhu elektromobilů.",
    "allH1": "Značky aut a jejich elektromobily",
    "allTitle": "Značky aut a elektromobily | Autopedie FutureOfCars.eu",
-   "allLead": "50 automobilových značek: historie, elektromobily v jejich historii, modely s bateriemi a podíl na evropském trhu.",
+   "allLead": "53 automobilových značek: historie, elektromobily v jejich historii, modely s bateriemi a podíl na evropském trhu.",
    "histH": "Úplná historie",
    "histMeta": "{n} {ch} · asi {m} min čtení",
    "histEn": "Úplná historie je zatím jen v angličtině.",
@@ -8768,7 +9299,7 @@
    "desc": "{b} in the FutureOfCars.eu Autopedia: brand history, electric cars in its history, selected models with batteries and share of the European EV market.",
    "allH1": "Car brands and their electric cars",
    "allTitle": "Car brands and electric cars | FutureOfCars.eu Autopedia",
-   "allLead": "50 car brands: history, electric cars in their history, models with batteries and share of the European market.",
+   "allLead": "53 car brands: history, electric cars in their history, models with batteries and share of the European market.",
    "histH": "Full history",
    "histMeta": "{n} {ch} · about {m} min read",
    "histEn": "",
@@ -8791,7 +9322,7 @@
    "desc": "{b} in der Autopedia von FutureOfCars.eu: Markengeschichte, Elektroautos in ihrer Geschichte, ausgewählte Modelle mit Batterien und Anteil am europäischen E-Auto-Markt.",
    "allH1": "Automarken und ihre Elektroautos",
    "allTitle": "Automarken und Elektroautos | Autopedia FutureOfCars.eu",
-   "allLead": "50 Automarken: Geschichte, Elektroautos in ihrer Geschichte, Modelle mit Batterien und Anteil am europäischen Markt.",
+   "allLead": "53 Automarken: Geschichte, Elektroautos in ihrer Geschichte, Modelle mit Batterien und Anteil am europäischen Markt.",
    "histH": "Vollständige Geschichte",
    "histMeta": "{n} {ch} · etwa {m} Min. Lesezeit",
    "histEn": "Die vollständige Geschichte gibt es vorerst nur auf Englisch.",
@@ -8814,7 +9345,7 @@
    "desc": "{b} w Autopedii FutureOfCars.eu: historia marki, samochody elektryczne w jej historii, wybrane modele z bateriami i udział w europejskim rynku elektryków.",
    "allH1": "Marki samochodów i ich elektryki",
    "allTitle": "Marki samochodów i elektryki | Autopedia FutureOfCars.eu",
-   "allLead": "50 marek samochodów: historia, elektryki w ich historii, modele z bateriami i udział w rynku europejskim.",
+   "allLead": "53 marek samochodów: historia, elektryki w ich historii, modele z bateriami i udział w rynku europejskim.",
    "histH": "Pełna historia",
    "histMeta": "{n} {ch} · ok. {m} min czytania",
    "histEn": "Pełna historia jest na razie dostępna tylko po angielsku.",
@@ -8837,7 +9368,7 @@
    "desc": "{b} dans l’Autopédie de FutureOfCars.eu : histoire de la marque, voitures électriques dans son histoire, modèles choisis avec batteries et part du marché européen des VE.",
    "allH1": "Marques automobiles et leurs voitures électriques",
    "allTitle": "Marques automobiles et voitures électriques | Autopédie FutureOfCars.eu",
-   "allLead": "50 marques automobiles : histoire, voitures électriques dans leur histoire, modèles avec batteries et part du marché européen.",
+   "allLead": "53 marques automobiles : histoire, voitures électriques dans leur histoire, modèles avec batteries et part du marché européen.",
    "histH": "Histoire complète",
    "histMeta": "{n} {ch} · environ {m} min de lecture",
    "histEn": "L’histoire complète n’existe pour l’instant qu’en anglais.",
@@ -8860,7 +9391,7 @@
    "desc": "{b} en la Autopedia de FutureOfCars.eu: historia de la marca, eléctricos en su historia, modelos seleccionados con baterías y cuota del mercado europeo de eléctricos.",
    "allH1": "Marcas de coches y sus eléctricos",
    "allTitle": "Marcas de coches y eléctricos | Autopedia FutureOfCars.eu",
-   "allLead": "50 marcas de coches: historia, eléctricos en su historia, modelos con baterías y cuota del mercado europeo.",
+   "allLead": "53 marcas de coches: historia, eléctricos en su historia, modelos con baterías y cuota del mercado europeo.",
    "histH": "Historia completa",
    "histMeta": "{n} {ch} · unos {m} min de lectura",
    "histEn": "Por ahora la historia completa solo está en inglés.",
@@ -8883,7 +9414,7 @@
    "desc": "{b} nell’Autopedia di FutureOfCars.eu: storia del marchio, auto elettriche nella sua storia, modelli scelti con batterie e quota del mercato europeo delle elettriche.",
    "allH1": "Marchi auto e le loro elettriche",
    "allTitle": "Marchi auto ed elettriche | Autopedia FutureOfCars.eu",
-   "allLead": "50 marchi auto: storia, elettriche nella loro storia, modelli con batterie e quota del mercato europeo.",
+   "allLead": "53 marchi auto: storia, elettriche nella loro storia, modelli con batterie e quota del mercato europeo.",
    "histH": "Storia completa",
    "histMeta": "{n} {ch} · circa {m} min di lettura",
    "histEn": "Per ora la storia completa è disponibile solo in inglese.",
