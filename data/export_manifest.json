@@ -3,10 +3,10 @@
   "foc_web": "2.2",
   "citation": "Source: ACEA, new passenger-car registrations; calculations and frozen baseline: EuroFleet Data Lab (EFDL).",
   "historical_anchor": "2026-Q3",
-  "db_updated_at": "2026-12-11T08:54:21Z",
+  "db_updated_at": "2026-12-11T10:28:11Z",
   "files": {
     "foc_market_series.csv": "8729233765a9558d520f1895d9f73129aba5820360b2d0d9c4ae84c10f8fc691",
-    "efdl_explorer_facts.csv": "fb6c800bca115ceada0e8838bb153a842727f18603d48ffb54f24bd8a83ef259",
+    "efdl_explorer_facts.csv": "74059cf332d3d8dc0b76cde12d3565703eab890e56aeedc4f77de40006a0e126",
     "foc_mhev_share_by_market.csv": "93e4bafffbe7ef15fee35be1d8f87e82345126986c97b2d6d9147827fa5d7495",
     "foc_fleet_projection.csv": "631d47be7dfcdd814ff775652b7cd80212fd9451da963dcf15ab5c3217991eeb",
     "foc_fuel.csv": "f6e69c095308d3a02bcb08ebdb73081f56395f0e04c317ea70ad469fc47cfac9",
@@ -39,11 +39,11 @@
     "foc_used_trade_flows.csv": "24c795c7f2e670d4ab8f719614a4ef0bd1b6dab94b054a97f316715c0dfb487b",
     "foc_used_unit_value.csv": "78b7e82d402fe116c7226bb9ba6e0a82fd87b4bbd975a996f09c4ddde4b57887",
     "foc_used_price_index.csv": "5d0ef36214039b00f501fa0d0827287a4752c794be1ce734e691416324ec4927",
-    "foc_texts.json": "e3f6ad672d23d82722871cd0c877ed574ad464bf5d895aa7a405e0b0d0735aff"
+    "foc_texts.json": "7cfba4073d230bb35d49d8da6212fdff41c249a40f60f350d9ea287bdb591e70"
   },
   "rows": {
     "foc_market_series.csv": 45702,
-    "efdl_explorer_facts.csv": 41785,
+    "efdl_explorer_facts.csv": 41821,
     "foc_mhev_share_by_market.csv": 32,
     "foc_fleet_projection.csv": 15168,
     "foc_fuel.csv": 3888,
