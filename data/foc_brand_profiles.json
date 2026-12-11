@@ -1241,6 +1241,61 @@
       "Alpine představilo a na konci roku otevřelo objednávky druhého elektrického modelu A390."
      ]
     ]
+   },
+   "ENFIELD": {
+    "t": "Enfield Automotive byl britský výrobce elektromobilů založený na konci 60. let a spojený s řeckým podnikatelem Giannisem Goulandrisem, s výrobou na ostrově Wight a později v návaznosti na řecký ostrov Syros. Historická elektromobilová firma nemá žádného aktivního automobilového nástupce a ukončila výrobu v roce 1976. Vyráběla malý dvoumístný bateriový městský elektromobil Enfield 8000 s olověnými akumulátory.",
+    "f": [
+     "Vůz Enfield 8000 vzešel ze soutěže vyhlášené britským Electricity Council na malý elektrický městský automobil, přičemž úvodní flotily odebraly energetické podniky.",
+     "Dochované exempláře modelu Enfield 8000 jsou uchovávány v muzejních sbírkách, mimo jiné v Lane Motor Museum v USA a v Průmyslovém muzeu v Hermoupoli v Řecku."
+    ],
+    "e": [
+     [
+      1973,
+      "Začala výroba dvoumístného bateriového městského elektromobilu Enfield 8000 poháněného olověnými akumulátory."
+     ],
+     [
+      1976,
+      "Výroba modelu Enfield 8000 skončila v roce 1976 po nízkém zájmu veřejnosti."
+     ]
+    ]
+   },
+   "COLUMBIA": {
+    "t": "Značka elektromobilů Columbia vznikla v Hartfordu ve státě Connecticut na konci 90. let 19. století v rámci společnosti Pope Manufacturing Company Alberta Augusta Popeho a později byla spojena se společnostmi Electric Vehicle Company a Columbia Motor Car Company. Historický provoz elektromobilů nemá žádného aktivního automobilového nástupce a skončil kolem roku 1913. Patřila mezi první sériově vyráběné bateriové elektromobily v USA a zahrnovala elektrické runabouty, městské kočáry a taxíky.",
+    "f": [
+     "První dáma Helen Taftová a prezident William Howard Taft využívali v roce 1909 ve vozovém parku Bílého domu elektromobil Columbia.",
+     "Dochované elektromobily Columbia jsou uchovávány v muzejních sbírkách, mimo jiné v Smithsonian Institution (National Museum of American History) a v Louwman Museum."
+    ],
+    "e": [
+     [
+      1897,
+      "Společnost Pope Manufacturing Company začala v Hartfordu ve státě Connecticut stavět rané bateriové motorové vozy pod značkou Columbia."
+     ],
+     [
+      1904,
+      "Columbia vyráběla bateriové runabouty a městské kočáry doložené v muzejních sbírkách, jako jsou Smithsonian Institution a The Henry Ford."
+     ]
+    ]
+   },
+   "LIGHTYEAR": {
+    "t": "Lightyear byl nizozemský výrobce elektromobilů založený v roce 2016 v Helmondu absolventy Technické univerzity v Eindhovenu z týmu Solar Team Eindhoven, přičemž provozní činnost souvisela se společností Atlas Technologies. Původní podnikání ve výrobě automobilů skončilo v roce 2023 úpadkem, zatímco nástupnický subjekt se přeorientoval na solární technologii pro mobilitu. Vyvinul solární bateriový elektromobil Lightyear 0, montovaný v malé sérii u Valmet Automotive ve Finsku.",
+    "f": [
+     "Společnost Lightyear založilo v roce 2016 pět absolventů Technické univerzity v Eindhovenu, kteří předtím startovali s týmem Solar Team Eindhoven ve World Solar Challenge.",
+     "Technická univerzita v Eindhovenu uvádí u modelu Lightyear 0 využitelnou kapacitu baterie 60 kWh, dojezd 625 km podle WLTP a solární články integrované do karoserie."
+    ],
+    "e": [
+     [
+      2019,
+      "Společnost Lightyear představila prototyp svého koncepčního elektromobilu s podporou solárního nabíjení a dlouhým dojezdem."
+     ],
+     [
+      2022,
+      "Ve spolupráci se společností Valmet Automotive ve Finsku začala malosériová montáž solárního elektromobilu Lightyear 0."
+     ],
+     [
+      2023,
+      "Provozní společnost Atlas Technologies B.V. byla na začátku roku 2023 prohlášena za úpadce, čímž skončil původní program výroby vozů."
+     ]
+    ]
    }
   },
   "en": {
@@ -2477,6 +2532,61 @@
      [
       2025,
       "Alpine presented its second electric model, the A390, and opened orders towards the end of the year."
+     ]
+    ]
+   },
+   "ENFIELD": {
+    "t": "Enfield Automotive was a British electric car manufacturer founded in the late 1960s and associated with Greek industrialist Giannis Goulandris, with production based on the Isle of Wight and later linked to Syros in Greece. The historical electric vehicle business has no modern active carmaker successor and ceased production in 1976. It produced the compact two-seat battery-electric Enfield 8000 city car using lead-acid batteries.",
+    "f": [
+     "The Enfield 8000 originated from a competition launched by the British Electricity Council for a small electric town car, with initial fleets supplied to electricity boards.",
+     "Surviving Enfield 8000 vehicles are preserved in museum collections, including the Lane Motor Museum in the United States and the Industrial Museum of Hermoupolis in Greece."
+    ],
+    "e": [
+     [
+      1973,
+      "Production of the two-seat battery-electric Enfield 8000 city car powered by lead-acid batteries began."
+     ],
+     [
+      1976,
+      "Production of the Enfield 8000 ended in 1976 after low public demand."
+     ]
+    ]
+   },
+   "COLUMBIA": {
+    "t": "The Columbia electric automobile marque originated in Hartford, Connecticut, in the late 1890s under Albert Augustus Pope’s Pope Manufacturing Company and was later associated with the Electric Vehicle Company and Columbia Motor Car Company. The historical electric vehicle operation has no modern active carmaker successor and ended around 1913. It was among the earliest series-built battery-electric automobiles in the United States, producing electric runabouts, town carriages and cabs.",
+    "f": [
+     "First Lady Helen Taft and President William Howard Taft used a Columbia electric carriage in the White House fleet in 1909.",
+     "Surviving Columbia electric automobiles are preserved in museum collections, including the Smithsonian’s National Museum of American History and the Louwman Museum."
+    ],
+    "e": [
+     [
+      1897,
+      "Pope Manufacturing Company began building early battery-electric motor carriages under the Columbia name in Hartford, Connecticut."
+     ],
+     [
+      1904,
+      "Columbia produced battery-electric runabouts and town carriages represented in museum collections such as the Smithsonian Institution and The Henry Ford."
+     ]
+    ]
+   },
+   "LIGHTYEAR": {
+    "t": "Lightyear was a Dutch electric car manufacturer founded in 2016 in Helmond by alumni of Eindhoven University of Technology’s Solar Team Eindhoven, with operating activities linked to Atlas Technologies. Its original vehicle manufacturing business ended in bankruptcy in 2023, while a successor entity pivoted toward solar mobility technology. It developed the solar-assisted battery-electric Lightyear 0, assembled in small series with Valmet Automotive in Finland.",
+    "f": [
+     "Lightyear was founded in 2016 by five alumni of Eindhoven University of Technology who previously competed with Solar Team Eindhoven in the World Solar Challenge.",
+     "Eindhoven University of Technology documents the Lightyear 0 with a 60 kWh usable battery, a 625 km WLTP range and solar cells integrated into the vehicle body."
+    ],
+    "e": [
+     [
+      2019,
+      "Lightyear unveiled a prototype of its long-range solar-assisted electric car concept."
+     ],
+     [
+      2022,
+      "Small-series assembly of the solar-electric Lightyear 0 began with Valmet Automotive in Finland."
+     ],
+     [
+      2023,
+      "Operating company Atlas Technologies was declared bankrupt in early 2023, ending the original car manufacturing programme."
      ]
     ]
    }
@@ -3717,6 +3827,61 @@
       "Alpine präsentierte sein zweites Elektromodell, den A390, und öffnete gegen Jahresende die Bestellungen."
      ]
     ]
+   },
+   "ENFIELD": {
+    "t": "Enfield Automotive war ein britischer Elektroautohersteller, der Ende der 1960er Jahre gegründet wurde, mit dem griechischen Unternehmer Giannis Goulandris verbunden war und auf der Isle of Wight sowie später im Zusammenhang mit der griechischen Insel Syros produzierte. Das historische Elektrofahrzeuggeschäft hat keinen aktiven Automobilnachfolger und stellte die Produktion 1976 ein. Es fertigte den kompakten zweisitzigen batterieelektrischen Stadt-Pkw Enfield 8000 mit Blei-Säure-Batterien.",
+    "f": [
+     "Der Enfield 8000 ging aus einer Ausschreibung des britischen Electricity Council für ein kleines elektrisches Stadtauto hervor, wobei erste Flotten an Stromversorger gingen.",
+     "Erhaltene Exemplare des Enfield 8000 befinden sich in Museumssammlungen, unter anderem im Lane Motor Museum in den USA und im Industriemuseum von Hermoupolis in Griechenland."
+    ],
+    "e": [
+     [
+      1973,
+      "Die Produktion des zweisitzigen batterieelektrischen Stadtautos Enfield 8000 mit Blei-Säure-Batterien begann."
+     ],
+     [
+      1976,
+      "Die Produktion des Enfield 8000 endete 1976 nach geringer Nachfrage in der Öffentlichkeit."
+     ]
+    ]
+   },
+   "COLUMBIA": {
+    "t": "Die Elektroautomarke Columbia entstand Ende der 1890er Jahre in Hartford, Connecticut, im Rahmen der Pope Manufacturing Company von Albert Augustus Pope und war später mit der Electric Vehicle Company sowie der Columbia Motor Car Company verbunden. Der historische Elektrofahrzeugbetrieb hat keinen aktiven Automobilnachfolger und endete um 1913. Sie gehörte zu den frühen in Serie gefertigten batterieelektrischen Automobilen in den USA und umfasste elektrische Runabouts, Stadtwagen und Taxis.",
+    "f": [
+     "First Lady Helen Taft und Präsident William Howard Taft nutzten 1909 im Fuhrpark des Weißen Hauses einen Elektro-Columbia.",
+     "Erhaltene Columbia-Elektroautos werden in Museumssammlungen aufbewahrt, unter anderem im National Museum of American History der Smithsonian Institution und im Louwman Museum."
+    ],
+    "e": [
+     [
+      1897,
+      "Die Pope Manufacturing Company begann in Hartford, Connecticut, mit dem Bau früher batterieelektrischer Motorwagen unter dem Namen Columbia."
+     ],
+     [
+      1904,
+      "Columbia fertigte batterieelektrische Runabouts und Stadtwagen, die in Museumssammlungen wie der Smithsonian Institution und The Henry Ford vertreten sind."
+     ]
+    ]
+   },
+   "LIGHTYEAR": {
+    "t": "Lightyear war ein niederländischer Elektroautohersteller, der 2016 in Helmond von Absolventen der Technischen Universität Eindhoven aus dem Solar Team Eindhoven gegründet wurde und dessen Betrieb mit Atlas Technologies verbunden war. Das ursprüngliche Geschäft mit der Fahrzeugherstellung endete 2023 in Insolvenz, während sich eine Nachfolgegesellschaft auf Solartechnologie für die Mobilität ausrichtete. Es entwickelte das solarunterstützte batterieelektrische Fahrzeug Lightyear 0, das in Kleinserie bei Valmet Automotive in Finnland montiert wurde.",
+    "f": [
+     "Lightyear wurde 2016 von fünf Absolventen der Technischen Universität Eindhoven gegründet, die zuvor mit dem Solar Team Eindhoven an der World Solar Challenge teilgenommen hatten.",
+     "Die Technische Universität Eindhoven nennt für den Lightyear 0 eine nutzbare Batteriekapazität von 60 kWh, eine WLTP-Reichweite von 625 km und in die Karosserie integrierte Solarzellen."
+    ],
+    "e": [
+     [
+      2019,
+      "Lightyear präsentierte einen Prototyp seines Konzepts für ein Elektroauto mit Solarunterstützung und großer Reichweite."
+     ],
+     [
+      2022,
+      "In Zusammenarbeit mit Valmet Automotive in Finnland begann die Kleinserienmontage des Solarelektroautos Lightyear 0."
+     ],
+     [
+      2023,
+      "Die Betriebsgesellschaft Atlas Technologies B.V. wurde Anfang 2023 für insolvent erklärt, womit das ursprüngliche Fahrzeugprogramm endete."
+     ]
+    ]
    }
   },
   "pl": {
@@ -4953,6 +5118,61 @@
      [
       2025,
       "Alpine zaprezentowało swój drugi model elektryczny, A390, i pod koniec roku otworzyło na niego zamówienia."
+     ]
+    ]
+   },
+   "ENFIELD": {
+    "t": "Enfield Automotive był brytyjskim producentem samochodów elektrycznych założonym pod koniec lat 60., powiązanym z greckim przedsiębiorcą Giannisem Goulandrisem, z produkcją na wyspie Wight oraz później w związku z grecką wyspą Syros. Historyczna działalność w zakresie pojazdów elektrycznych nie ma aktywnego następcy w branży motoryzacyjnej i zakończyła produkcję w 1976 roku. Wytwarzał mały dwumiejscowy bateryjny samochód miejski Enfield 8000 z akumulatorami kwasowo-ołowiowymi.",
+    "f": [
+     "Model Enfield 8000 powstał w wyniku konkursu ogłoszonego przez brytyjski Electricity Council na mały elektryczny samochód miejski, a początkowe floty trafiły do zakładów energetycznych.",
+     "Zachowane egzemplarze modelu Enfield 8000 znajdują się w zbiorach muzealnych, m.in. w Lane Motor Museum w USA oraz w Muzeum Przemysłowym w Hermupolis w Grecji."
+    ],
+    "e": [
+     [
+      1973,
+      "Rozpoczęła się produkcja dwumiejscowego bateryjnego samochodu miejskiego Enfield 8000 napędzanego akumulatorami kwasowo-ołowiowymi."
+     ],
+     [
+      1976,
+      "Produkcja modelu Enfield 8000 zakończyła się w 1976 roku z powodu niskiego zainteresowania odbiorców."
+     ]
+    ]
+   },
+   "COLUMBIA": {
+    "t": "Marka samochodów elektrycznych Columbia powstała w Hartford w stanie Connecticut pod koniec lat 90. XIX wieku w ramach spółki Pope Manufacturing Company Alberta Augusta Pope’a, a później była związana z Electric Vehicle Company oraz Columbia Motor Car Company. Historyczna działalność w zakresie pojazdów elektrycznych nie ma aktywnego następcy w branży motoryzacyjnej i zakończyła się około 1913 roku. Należała do jednych z pierwszych seryjnie produkowanych bateryjnych samochodów elektrycznych w USA i obejmowała elektryczne runabouty, powozy miejskie oraz taksówki.",
+    "f": [
+     "Pierwsza dama Helen Taft oraz prezydent William Howard Taft korzystali w 1909 roku we flocie Białego Domu z samochodu elektrycznego Columbia.",
+     "Zachowane samochody elektryczne Columbia znajdują się w zbiorach muzealnych, m.in. w National Museum of American History w ramach Smithsonian Institution oraz w Louwman Museum."
+    ],
+    "e": [
+     [
+      1897,
+      "Spółka Pope Manufacturing Company rozpoczęła w Hartford w stanie Connecticut budowę wczesnych bateryjnych pojazdów silnikowych pod nazwą Columbia."
+     ],
+     [
+      1904,
+      "Columbia wytwarzała bateryjne runabouty i powozy miejskie reprezentowane w kolekcjach muzealnych, takich jak Smithsonian Institution i The Henry Ford."
+     ]
+    ]
+   },
+   "LIGHTYEAR": {
+    "t": "Lightyear był holenderskim producentem samochodów elektrycznych założonym w 2016 roku w Helmond przez absolwentów Politechniki w Eindhoven z zespołu Solar Team Eindhoven, z działalnością operacyjną powiązaną ze spółką Atlas Technologies. Pierwotna działalność w zakresie produkcji samochodów zakończyła się w 2023 roku upadłością, podczas gdy podmiot będący następcą skupił się na technologii solarnej dla mobilności. Opracował solarny samochód bateryjny Lightyear 0, montowany małoseryjnie u Valmet Automotive w Finlandii.",
+    "f": [
+     "Spółkę Lightyear założyło w 2016 roku pięciu absolwentów Politechniki w Eindhoven, którzy wcześniej startowali z zespołem Solar Team Eindhoven w World Solar Challenge.",
+     "Politechnika w Eindhoven podaje dla modelu Lightyear 0 użytkową pojemność akumulatora 60 kWh, zasięg 625 km według WLTP oraz ogniwa słoneczne zintegrowane z nadwoziem."
+    ],
+    "e": [
+     [
+      2019,
+      "Lightyear zaprezentował prototyp swojego koncepcyjnego samochodu elektrycznego wspomaganego energią słoneczną o dużym zasięgu."
+     ],
+     [
+      2022,
+      "We współpracy z Valmet Automotive w Finlandii rozpoczęto małoseryjny montaż solarnego samochodu elektrycznego Lightyear 0."
+     ],
+     [
+      2023,
+      "Spółka operacyjna Atlas Technologies B.V. została na początku 2023 roku ogłoszona upadłą, co zakończyło pierwotny program budowy samochodów."
      ]
     ]
    }
@@ -6193,6 +6413,61 @@
       "Alpine a présenté son second modèle électrique, l’A390, et ouvert les commandes en fin d’année."
      ]
     ]
+   },
+   "ENFIELD": {
+    "t": "Enfield Automotive était un constructeur britannique de véhicules électriques fondé à la fin des années 1960, lié à l’industriel grec Giannis Goulandris, avec une fabrication sur l’île de Wight puis rattachée à l’île grecque de Syros. L’activité historique liée aux véhicules électriques n’a aucun successeur automobile actif et a cessé sa production en 1976. Elle a produit la petite citadine électrique à batterie deux places Enfield 8000 équipée de batteries plomb-acide.",
+    "f": [
+     "L’Enfield 8000 est issue d’un concours lancé par le British Electricity Council pour une petite voiture électrique urbaine, avec des premières flottes fournies à des compagnies d’électricité.",
+     "Des exemplaires conservés de l’Enfield 8000 figurent dans des collections muséales, notamment au Lane Motor Museum aux États-Unis et au Musée industriel d’Hermoupolis en Grèce."
+    ],
+    "e": [
+     [
+      1973,
+      "La production de la citadine électrique à batterie deux places Enfield 8000 alimentée par batteries plomb-acide a débuté."
+     ],
+     [
+      1976,
+      "La production de l’Enfield 8000 a pris fin en 1976 en raison d’une faible demande du public."
+     ]
+    ]
+   },
+   "COLUMBIA": {
+    "t": "La marque d’automobiles électriques Columbia est née à Hartford, dans le Connecticut, à la fin des années 1890 au sein de la Pope Manufacturing Company d’Albert Augustus Pope, puis a été associée à l’Electric Vehicle Company et à la Columbia Motor Car Company. L’activité historique liée aux véhicules électriques n’a aucun successeur automobile actif et a pris fin vers 1913. Elle a figuré parmi les premières automobiles électriques à batterie produites en série aux États-Unis, avec des runabouts, voitures de ville et taxis électriques.",
+    "f": [
+     "La Première dame Helen Taft et le président William Howard Taft ont utilisé une voiture électrique Columbia dans le parc de la Maison-Blanche en 1909.",
+     "Des automobiles électriques Columbia conservées figurent dans des collections muséales, notamment au National Museum of American History de la Smithsonian Institution et au Louwman Museum."
+    ],
+    "e": [
+     [
+      1897,
+      "La Pope Manufacturing Company a commencé à construire à Hartford, dans le Connecticut, de premières voitures électriques à batterie sous le nom Columbia."
+     ],
+     [
+      1904,
+      "Columbia a produit des runabouts et voitures de ville électriques à batterie représentés dans des collections muséales telles que la Smithsonian Institution et The Henry Ford."
+     ]
+    ]
+   },
+   "LIGHTYEAR": {
+    "t": "Lightyear était un constructeur néerlandais de véhicules électriques fondé en 2016 à Helmond par des anciens étudiants du Solar Team Eindhoven de l’Université de technologie d’Eindhoven, avec une activité opérationnelle liée à Atlas Technologies. Son activité initiale de construction automobile s’est achevée par une faillite en 2023, tandis qu’une entité successeure s’est réorientée vers la technologie solaire pour la mobilité. Il a développé le véhicule électrique à batterie à assistance solaire Lightyear 0, assemblé en petite série chez Valmet Automotive en Finlande.",
+    "f": [
+     "Lightyear a été fondée en 2016 par cinq diplômés de l’Université de technologie d’Eindhoven qui avaient précédemment participé au World Solar Challenge avec le Solar Team Eindhoven.",
+     "L’Université de technologie d’Eindhoven documente la Lightyear 0 avec une batterie utile de 60 kWh, une autonomie WLTP de 625 km et des cellules solaires intégrées à la carrosserie."
+    ],
+    "e": [
+     [
+      2019,
+      "Lightyear a dévoilé un prototype de son concept de voiture électrique à assistance solaire et grande autonomie."
+     ],
+     [
+      2022,
+      "L’assemblage en petite série de la voiture électrique solaire Lightyear 0 a débuté avec Valmet Automotive en Finlande."
+     ],
+     [
+      2023,
+      "La société d’exploitation Atlas Technologies B.V. a été déclarée en faillite début 2023, mettant fin au programme initial de fabrication automobile."
+     ]
+    ]
    }
   },
   "es": {
@@ -7431,6 +7706,61 @@
       "Alpine presentó su segundo modelo eléctrico, el A390, y abrió los pedidos hacia finales de año."
      ]
     ]
+   },
+   "ENFIELD": {
+    "t": "Enfield Automotive fue un fabricante británico de vehículos eléctricos fundado a finales de los años 60, vinculado al empresario griego Giannis Goulandris, con producción en la isla de Wight y posteriormente ligada a la isla griega de Syros. El negocio histórico de vehículos eléctricos no tiene sucesor automovilístico activo y cesó su producción en 1976. Fabricó el pequeño automóvil urbano eléctrico de batería biplaza Enfield 8000 con baterías de plomo-ácido.",
+    "f": [
+     "El Enfield 8000 surgió de un concurso convocado por el British Electricity Council para un automóvil eléctrico urbano pequeño, con flotas iniciales destinadas a empresas eléctricas.",
+     "Ejemplares conservados del Enfield 8000 se encuentran en colecciones museísticas, entre ellas el Lane Motor Museum en Estados Unidos y el Museo Industrial de Hermúpolis en Grecia."
+    ],
+    "e": [
+     [
+      1973,
+      "Comenzó la fabricación del automóvil urbano eléctrico de batería biplaza Enfield 8000 impulsado por baterías de plomo-ácido."
+     ],
+     [
+      1976,
+      "La producción del Enfield 8000 finalizó en 1976 tras una escasa demanda del público."
+     ]
+    ]
+   },
+   "COLUMBIA": {
+    "t": "La marca de automóviles eléctricos Columbia surgió en Hartford, Connecticut, a finales de los años 1890 dentro de la Pope Manufacturing Company de Albert Augustus Pope y estuvo vinculada más tarde a la Electric Vehicle Company y a la Columbia Motor Car Company. La operación histórica de vehículos eléctricos no tiene sucesor automovilístico activo y concluyó hacia 1913. Figuró entre los primeros automóviles eléctricos de batería fabricados en serie en Estados Unidos, con runabouts, coches de ciudad y taxis eléctricos.",
+    "f": [
+     "La primera dama Helen Taft y el presidente William Howard Taft utilizaron un automóvil eléctrico Columbia en la flota de la Casa Blanca en 1909.",
+     "Automóviles eléctricos Columbia conservados se encuentran en colecciones museísticas, entre ellas el National Museum of American History de la Smithsonian Institution y el Louwman Museum."
+    ],
+    "e": [
+     [
+      1897,
+      "Pope Manufacturing Company comenzó a construir en Hartford, Connecticut, los primeros automóviles eléctricos de batería bajo el nombre Columbia."
+     ],
+     [
+      1904,
+      "Columbia fabricó runabouts y coches de ciudad eléctricos de batería representados en colecciones museísticas como la Smithsonian Institution y The Henry Ford."
+     ]
+    ]
+   },
+   "LIGHTYEAR": {
+    "t": "Lightyear fue un fabricante neerlandés de automóviles eléctricos fundado en 2016 en Helmond por antiguos alumnos del Solar Team Eindhoven de la Universidad Tecnológica de Eindhoven, con actividad operativa vinculada a Atlas Technologies. Su negocio original de fabricación de vehículos terminó en quiebra en 2023, mientras que una entidad sucesora reorientó su actividad hacia la tecnología solar para la movilidad. Desarrolló el automóvil eléctrico de batería con apoyo solar Lightyear 0, ensamblado en serie corta con Valmet Automotive en Finlandia.",
+    "f": [
+     "Lightyear fue fundada en 2016 por cinco titulados de la Universidad Tecnológica de Eindhoven que habían competido previamente con Solar Team Eindhoven en la World Solar Challenge.",
+     "La Universidad Tecnológica de Eindhoven documenta el Lightyear 0 con una batería útil de 60 kWh, una autonomía WLTP de 625 km y células solares integradas en la carrocería."
+    ],
+    "e": [
+     [
+      2019,
+      "Lightyear presentó un prototipo de su concepto de automóvil eléctrico con apoyo solar y gran autonomía."
+     ],
+     [
+      2022,
+      "Comenzó el montaje en serie corta del automóvil eléctrico solar Lightyear 0 con Valmet Automotive en Finlandia."
+     ],
+     [
+      2023,
+      "La empresa operativa Atlas Technologies B.V. fue declarada en quiebra a principios de 2023, poniendo fin al programa original de fabricación de automóviles."
+     ]
+    ]
    }
   },
   "it": {
@@ -8667,6 +8997,61 @@
      [
       2025,
       "Alpine ha presentato il suo secondo modello elettrico, la A390, aprendo gli ordini verso la fine dell’anno."
+     ]
+    ]
+   },
+   "ENFIELD": {
+    "t": "Enfield Automotive fu un costruttore britannico di veicoli elettrici fondato alla fine degli anni Sessanta, legato all’imprenditore greco Giannis Goulandris, con produzione sull’isola di Wight e successivamente collegata all’isola greca di Siro. L’attività storica sui veicoli elettrici non ha alcun successore automobilistico attivo e cessò la produzione nel 1976. Realizzò la piccola city car elettrica a batteria a due posti Enfield 8000 con batterie al piombo-acido.",
+    "f": [
+     "La Enfield 8000 nacque da un concorso indetto dal British Electricity Council per una piccola auto elettrica urbana, con prime flotte destinate ad aziende elettriche.",
+     "Esemplari superstiti della Enfield 8000 sono conservati in raccolte museali, tra cui il Lane Motor Museum negli Stati Uniti e il Museo Industriale di Ermopoli in Grecia."
+    ],
+    "e": [
+     [
+      1973,
+      "Iniziò la produzione della city car elettrica a batteria a due posti Enfield 8000 alimentata da batterie al piombo-acido."
+     ],
+     [
+      1976,
+      "La produzione della Enfield 8000 terminò nel 1976 a causa della scarsa domanda del pubblico."
+     ]
+    ]
+   },
+   "COLUMBIA": {
+    "t": "Il marchio di automobili elettriche Columbia nacque a Hartford, nel Connecticut, alla fine degli anni Novanta dell’Ottocento nell’ambito della Pope Manufacturing Company di Albert Augustus Pope e fu poi legato alla Electric Vehicle Company e alla Columbia Motor Car Company. L’attività storica sui veicoli elettrici non ha alcun successore automobilistico attivo e si concluse intorno al 1913. Rientrò tra le prime automobili elettriche a batteria costruite in serie negli Stati Uniti, comprendendo runabout, vetture da città e taxi elettrici.",
+    "f": [
+     "La First Lady Helen Taft e il presidente William Howard Taft utilizzarono un’automobile elettrica Columbia nel parco auto della Casa Bianca nel 1909.",
+     "Automobili elettriche Columbia superstiti sono conservate in raccolte museali, tra cui il National Museum of American History della Smithsonian Institution e il Louwman Museum."
+    ],
+    "e": [
+     [
+      1897,
+      "La Pope Manufacturing Company avviò a Hartford, nel Connecticut, la costruzione delle prime vetture elettriche a batteria a marchio Columbia."
+     ],
+     [
+      1904,
+      "Columbia realizzò runabout e vetture da città elettriche a batteria rappresentati in collezioni museali quali la Smithsonian Institution e The Henry Ford."
+     ]
+    ]
+   },
+   "LIGHTYEAR": {
+    "t": "Lightyear fu un costruttore olandese di auto elettriche fondato nel 2016 a Helmond da ex studenti del Solar Team Eindhoven della Technische Universiteit Eindhoven, con attività operativa legata ad Atlas Technologies. L’originaria attività di produzione automobilistica si è conclusa con il fallimento nel 2023, mentre una società succeditrice si è orientata verso la tecnologia solare per la mobilità. Ha sviluppato il veicolo elettrico a batteria con supporto solare Lightyear 0, assemblato in piccola serie presso Valmet Automotive in Finlandia.",
+    "f": [
+     "Lightyear fu fondata nel 2016 da cinque laureati della Technische Universiteit Eindhoven che avevano in precedenza gareggiato con il Solar Team Eindhoven nella World Solar Challenge.",
+     "La Technische Universiteit Eindhoven documenta la Lightyear 0 con una batteria utile da 60 kWh, un’autonomia WLTP di 625 km e celle solari integrate nella carrozzeria."
+    ],
+    "e": [
+     [
+      2019,
+      "Lightyear ha presentato un prototipo del proprio concept di auto elettrica a supporto solare e lunga autonomia."
+     ],
+     [
+      2022,
+      "È iniziato l’assemblaggio in piccola serie dell’auto elettrica solare Lightyear 0 con Valmet Automotive in Finlandia."
+     ],
+     [
+      2023,
+      "La società operativa Atlas Technologies B.V. è stata dichiarata fallita all’inizio del 2023, ponendo fine all’originario programma di produzione di vetture."
      ]
     ]
    }
@@ -10138,6 +10523,54 @@
      "https://cdn.group.renault.com/alp/at/price_list/Preisliste_Alpine%20A390_10_2026.pdf.asset.pdf/1791266024792.pdf"
     ]
    }
+  ],
+  "ENFIELD": [
+   {
+    "n": "Enfield 8000",
+    "v": "Two-seat urban battery-electric car (1973–1976)",
+    "mk": "GB",
+    "kw": null,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://www.lanemotormuseum.org/collection/cars/item/enfield-e8000-electric-1975/"
+    ]
+   }
+  ],
+  "COLUMBIA": [
+   {
+    "n": "Columbia Electric Runabout (1904)",
+    "v": "Early battery-electric runabout (1904)",
+    "mk": "US",
+    "kw": null,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://www.si.edu/newsdesk/releases/100-years-personal-electric-transportation-goes-view-america-move-exhibition-smithsonian"
+    ]
+   }
+  ],
+  "LIGHTYEAR": [
+   {
+    "n": "Lightyear 0",
+    "v": "Solar-assisted battery-electric vehicle (2022–2023)",
+    "mk": "NL",
+    "kw": null,
+    "kwh": 60,
+    "kb": "u",
+    "tech": "BEV",
+    "r": 625,
+    "dc": null,
+    "s": [
+     "https://www.tue.nl/en/our-university/departments/industrial-design/id25-25-years-of-industrial-design/id-25-anniversary-exhibition-in-atlas/lightyear-0-2022"
+    ]
+   }
   ]
  },
  "src": {
@@ -10459,6 +10892,17 @@
    "https://www.user-manual.alpinecars.com/sites/alpine/files/GUI_NW_ALP_CCS2_1680_2_0_LHD-RHD_PRNT-pl-PL.pdf",
    "https://media.alpinecars.com/alpine-arrives-to-slovenia/?lang=eng",
    "https://www.renaultgroup.com/groupe/implantations/usine-dieppe/"
+  ],
+  "ENFIELD": [
+   "https://www.lanemotormuseum.org/collection/cars/item/enfield-e8000-electric-1975/"
+  ],
+  "COLUMBIA": [
+   "https://www.thehenryford.org/collections/explore/artifact/548435",
+   "https://www.si.edu/newsdesk/releases/100-years-personal-electric-transportation-goes-view-america-move-exhibition-smithsonian"
+  ],
+  "LIGHTYEAR": [
+   "https://www.tue.nl/en/our-university/departments/industrial-design/id25-25-years-of-industrial-design/id-25-anniversary-exhibition-in-atlas/lightyear-0-2022",
+   "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBMNE:2026:7907"
   ]
  },
  "ev_src": {
@@ -11108,6 +11552,34 @@
     "https://media.alpinecars.com/alpine-a390-the-brands-new-sport-fastback-available-to-order-from-4-november-2025/?lang=eng",
     "https://media.alpinecars.com/triple-digit-growth-for-alpine-in-2025/?lang=eng"
    ]
+  ],
+  "ENFIELD": [
+   [
+    "https://www.lanemotormuseum.org/collection/cars/item/enfield-e8000-electric-1975/"
+   ],
+   [
+    "https://www.lanemotormuseum.org/collection/cars/item/enfield-e8000-electric-1975/"
+   ]
+  ],
+  "COLUMBIA": [
+   [
+    "https://www.thehenryford.org/collections/explore/artifact/286101"
+   ],
+   [
+    "https://www.si.edu/newsdesk/releases/100-years-personal-electric-transportation-goes-view-america-move-exhibition-smithsonian",
+    "https://www.thehenryford.org/collections/explore/artifact/548435"
+   ]
+  ],
+  "LIGHTYEAR": [
+   [
+    "https://www.tue.nl/en/news/news-overview/lightyear-unveils-the-worlds-first-long-range-solar-car"
+   ],
+   [
+    "https://www.tue.nl/en/our-university/departments/industrial-design/id25-25-years-of-industrial-design/id-25-anniversary-exhibition-in-atlas/lightyear-0-2022"
+   ],
+   [
+    "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBMNE:2026:7907"
+   ]
   ]
  },
  "ev_chem": {
@@ -11381,6 +11853,19 @@
    null,
    null,
    null
+  ],
+  "ENFIELD": [
+   "Pb",
+   "Pb"
+  ],
+  "COLUMBIA": [
+   "Pb",
+   "Pb"
+  ],
+  "LIGHTYEAR": [
+   "Li-ion",
+   "Li-ion",
+   null
   ]
  },
  "page": {
@@ -11397,7 +11882,7 @@
    "desc": "{b} v Autopedii FutureOfCars.eu: historie značky, elektromobily v její historii, vybrané modely s bateriemi a podíl na evropském trhu elektromobilů.",
    "allH1": "Značky aut a jejich elektromobily",
    "allTitle": "Značky aut a elektromobily | Autopedie FutureOfCars.eu",
-   "allLead": "64 automobilových značek: historie, elektromobily v jejich historii, modely s bateriemi a podíl na evropském trhu.",
+   "allLead": "67 automobilových značek: historie, elektromobily v jejich historii, modely s bateriemi a podíl na evropském trhu.",
    "histH": "Úplná historie",
    "histMeta": "{n} {ch} · asi {m} min čtení",
    "histEn": "Úplná historie je zatím jen v angličtině.",
@@ -11420,7 +11905,7 @@
    "desc": "{b} in the FutureOfCars.eu Autopedia: brand history, electric cars in its history, selected models with batteries and share of the European EV market.",
    "allH1": "Car brands and their electric cars",
    "allTitle": "Car brands and electric cars | FutureOfCars.eu Autopedia",
-   "allLead": "64 car brands: history, electric cars in their history, models with batteries and share of the European market.",
+   "allLead": "67 car brands: history, electric cars in their history, models with batteries and share of the European market.",
    "histH": "Full history",
    "histMeta": "{n} {ch} · about {m} min read",
    "histEn": "",
@@ -11443,7 +11928,7 @@
    "desc": "{b} in der Autopedia von FutureOfCars.eu: Markengeschichte, Elektroautos in ihrer Geschichte, ausgewählte Modelle mit Batterien und Anteil am europäischen E-Auto-Markt.",
    "allH1": "Automarken und ihre Elektroautos",
    "allTitle": "Automarken und Elektroautos | Autopedia FutureOfCars.eu",
-   "allLead": "64 Automarken: Geschichte, Elektroautos in ihrer Geschichte, Modelle mit Batterien und Anteil am europäischen Markt.",
+   "allLead": "67 Automarken: Geschichte, Elektroautos in ihrer Geschichte, Modelle mit Batterien und Anteil am europäischen Markt.",
    "histH": "Vollständige Geschichte",
    "histMeta": "{n} {ch} · etwa {m} Min. Lesezeit",
    "histEn": "Die vollständige Geschichte gibt es vorerst nur auf Englisch.",
@@ -11466,7 +11951,7 @@
    "desc": "{b} w Autopedii FutureOfCars.eu: historia marki, samochody elektryczne w jej historii, wybrane modele z bateriami i udział w europejskim rynku elektryków.",
    "allH1": "Marki samochodów i ich elektryki",
    "allTitle": "Marki samochodów i elektryki | Autopedia FutureOfCars.eu",
-   "allLead": "64 marek samochodów: historia, elektryki w ich historii, modele z bateriami i udział w rynku europejskim.",
+   "allLead": "67 marek samochodów: historia, elektryki w ich historii, modele z bateriami i udział w rynku europejskim.",
    "histH": "Pełna historia",
    "histMeta": "{n} {ch} · ok. {m} min czytania",
    "histEn": "Pełna historia jest na razie dostępna tylko po angielsku.",
@@ -11489,7 +11974,7 @@
    "desc": "{b} dans l’Autopédie de FutureOfCars.eu : histoire de la marque, voitures électriques dans son histoire, modèles choisis avec batteries et part du marché européen des VE.",
    "allH1": "Marques automobiles et leurs voitures électriques",
    "allTitle": "Marques automobiles et voitures électriques | Autopédie FutureOfCars.eu",
-   "allLead": "64 marques automobiles : histoire, voitures électriques dans leur histoire, modèles avec batteries et part du marché européen.",
+   "allLead": "67 marques automobiles : histoire, voitures électriques dans leur histoire, modèles avec batteries et part du marché européen.",
    "histH": "Histoire complète",
    "histMeta": "{n} {ch} · environ {m} min de lecture",
    "histEn": "L’histoire complète n’existe pour l’instant qu’en anglais.",
@@ -11512,7 +11997,7 @@
    "desc": "{b} en la Autopedia de FutureOfCars.eu: historia de la marca, eléctricos en su historia, modelos seleccionados con baterías y cuota del mercado europeo de eléctricos.",
    "allH1": "Marcas de coches y sus eléctricos",
    "allTitle": "Marcas de coches y eléctricos | Autopedia FutureOfCars.eu",
-   "allLead": "64 marcas de coches: historia, eléctricos en su historia, modelos con baterías y cuota del mercado europeo.",
+   "allLead": "67 marcas de coches: historia, eléctricos en su historia, modelos con baterías y cuota del mercado europeo.",
    "histH": "Historia completa",
    "histMeta": "{n} {ch} · unos {m} min de lectura",
    "histEn": "Por ahora la historia completa solo está en inglés.",
@@ -11535,7 +12020,7 @@
    "desc": "{b} nell’Autopedia di FutureOfCars.eu: storia del marchio, auto elettriche nella sua storia, modelli scelti con batterie e quota del mercato europeo delle elettriche.",
    "allH1": "Marchi auto e le loro elettriche",
    "allTitle": "Marchi auto ed elettriche | Autopedia FutureOfCars.eu",
-   "allLead": "64 marchi auto: storia, elettriche nella loro storia, modelli con batterie e quota del mercato europeo.",
+   "allLead": "67 marchi auto: storia, elettriche nella loro storia, modelli con batterie e quota del mercato europeo.",
    "histH": "Storia completa",
    "histMeta": "{n} {ch} · circa {m} min di lettura",
    "histEn": "Per ora la storia completa è disponibile solo in inglese.",
