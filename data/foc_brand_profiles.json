@@ -1363,6 +1363,57 @@
       "Hrabě Gaston de Chasseloup-Laubat dále posunul rychlostní rekord v elektromobilech Jeantaud během soubojů s Camillem Jenatzym, než Jenatzyho La Jamais Contente v dubnu překonala 100 km/h."
      ]
     ]
+   },
+   "WAVERLEY": {
+    "t": "Značka elektromobilů Waverley vznikla v Indianapolisu ve státě Indiana v roce 1898 v návaznosti na společnost Indiana Bicycle Company, v letech 1903–1908 krátce působila jako Pope-Waverley a později pokračovala jako The Waverley Company. Historický výrobce elektromobilů nemá žádného dnešního aktivního automobilového nástupce a výrobu ukončil v roce 1916. Vyráběl bateriové runabouty, uzavřená kupé i lehké rozvážkové vozy pro městský provoz.",
+    "f": [
+     "Během své podnikové historie v Indianapolisu vystupovala značka pod ranými označeními Waverley / Indiana Bicycle Company i jako Pope-Waverley (1903–1908), než se vrátila jako The Waverley Company.",
+     "Dochované rané elektromobily a dobová propagační literatura, například prodejní katalog Waverley Electric z roku 1899, jsou doloženy v muzejních sbírkách včetně muzea The Henry Ford."
+    ],
+    "e": [
+     [
+      1898,
+      "V Indianapolisu ve státě Indiana vznikla bateriová vozidla pod jménem Waverley spojená se společností Indiana Bicycle Company."
+     ],
+     [
+      1903,
+      "Waverley se stal součástí skupiny Pope / American Bicycle Company jako Pope-Waverley (1903–1908), než se vrátil jako The Waverley Company."
+     ]
+    ]
+   },
+   "FRITCHLE": {
+    "t": "Společnost Fritchle Automobile & Battery Company založil v roce 1908 v Denveru ve státě Colorado Oliver Parker Fritchle pro výrobu bateriových elektromobilů a vlastních akumulátorů. Podnik působil v Denveru a výrobu elektromobilů ukončil kolem roku 1917 bez dnešního aktivního automobilového nástupce. Proslul dálkovými jízdami elektromobilů – včetně cesty z Lincolnu v Nebrasce do New Yorku v roce 1908 – a uváděl dojezd 100 mil (161 km) na jedno nabití.",
+    "f": [
+     "V roce 1908 jel Oliver Parker Fritchle s bateriovým elektromobilem Fritchle na dálkové trase z Lincolnu v Nebrasce do New Yorku, spojované v historických pramenech s údajem o 100 mílích (161 km) na jedno nabití.",
+     "Dochovaný elektromobil Fritchle z roku 1914 je uchováván ve sbírkách instituce History Colorado."
+    ],
+    "e": [
+     [
+      1908,
+      "Oliver Parker Fritchle založil v Denveru ve státě Colorado společnost Fritchle Automobile & Battery Company a uskutečnil dálkovou elektrickou jízdu z Lincolnu v Nebrasce do New Yorku."
+     ],
+     [
+      1914,
+      "Značka Fritchle vyráběla bateriové osobní elektromobily doložené dochovaným vozem z roku 1914 v History Colorado."
+     ]
+    ]
+   },
+   "HENNEY": {
+    "t": "Projekt elektromobilu Henney Kilowatt vznikl ve Freeportu ve státě Illinois v letech 1959–1961 za účasti společnosti Henney Motor Company společně s National Union Electric / Eureka Williams a elektrárenskými partnery. Historický program elektromobilů nemá žádného dnešního aktivního automobilového nástupce a skončil v roce 1961 po malosériové výrobě. Přestavoval karoserie Renault Dauphine na bateriové elektromobily pracující zpočátku na 36 voltů a později na 72 voltů.",
+    "f": [
+     "Vůz Henney Kilowatt využíval karoserii Renault Dauphine přestavěnou na bateriový elektrický pohon a zpočátku pracoval s napětím 36 voltů, než přešel na 72voltový elektrický systém.",
+     "Dochované vozy Henney Kilowatt a dobová prodejní literatura (kolem roku 1960) se nacházejí v muzejních sbírkách včetně muzea The Henry Ford a Lane Motor Museum."
+    ],
+    "e": [
+     [
+      1959,
+      "Ve Freeportu ve státě Illinois vznikl projekt bateriového elektromobilu Henney Kilowatt na karoserii Renault Dauphine."
+     ],
+     [
+      1961,
+      "Malosériová výroba modelu Henney Kilowatt skončila v roce 1961."
+     ]
+    ]
    }
   },
   "en": {
@@ -2721,6 +2772,57 @@
      [
       1899,
       "Count Gaston de Chasseloup-Laubat raised the land speed record in Jeantaud electric cars during speed duels with Camille Jenatzy before Jenatzy’s La Jamais Contente surpassed 100 km/h in April."
+     ]
+    ]
+   },
+   "WAVERLEY": {
+    "t": "The Waverley electric automobile marque originated in Indianapolis, Indiana, in 1898 through the Indiana Bicycle Company, briefly operated as Pope-Waverley between 1903 and 1908, and later continued as The Waverley Company. The historical electric vehicle manufacturer has no modern active carmaker successor and ceased production in 1916. It built battery-electric runabouts, enclosed coupes and light delivery vehicles for urban transport.",
+    "f": [
+     "During its corporate history in Indianapolis, the marque appeared both under early Waverley / Indiana Bicycle Company designations and under Pope-Waverley (1903–1908) before returning as The Waverley Company.",
+     "Surviving early electric vehicles and period sales literature such as the 1899 Waverley Electric catalog are documented in museum collections including The Henry Ford."
+    ],
+    "e": [
+     [
+      1898,
+      "Battery-electric vehicles under the Waverley name emerged in Indianapolis, Indiana, linked to the Indiana Bicycle Company."
+     ],
+     [
+      1903,
+      "Waverley became part of the Pope / American Bicycle Company group as Pope-Waverley (1903–1908) before returning as The Waverley Company."
+     ]
+    ]
+   },
+   "FRITCHLE": {
+    "t": "The Fritchle Automobile & Battery Company was founded in Denver, Colorado, in 1908 by Oliver Parker Fritchle to build battery-electric automobiles and proprietary storage batteries. The enterprise operated in Denver and ceased electric car manufacturing around 1917 with no modern active carmaker successor. It became known for long-distance electric road demonstrations—including the 1908 run from Lincoln, Nebraska, to New York—and claimed 100 miles (161 km) per charge.",
+    "f": [
+     "In 1908, Oliver Parker Fritchle drove a Fritchle battery-electric automobile on a long-distance journey from Lincoln, Nebraska, to New York City, associated in historical accounts with claims of 100 miles (161 km) on a single charge.",
+     "A surviving 1914 Fritchle electric automobile is preserved in the collections of History Colorado."
+    ],
+    "e": [
+     [
+      1908,
+      "Oliver Parker Fritchle established the Fritchle Automobile & Battery Company in Denver, Colorado, and completed the Lincoln, Nebraska, to New York long-distance electric drive."
+     ],
+     [
+      1914,
+      "Fritchle built battery-electric passenger automobiles represented by the surviving 1914 vehicle in History Colorado."
+     ]
+    ]
+   },
+   "HENNEY": {
+    "t": "The Henney Kilowatt electric automobile project emerged in Freeport, Illinois, between 1959 and 1961 involving the Henney Motor Company alongside National Union Electric / Eureka Williams and electric utility partners. The historical electric vehicle programme has no modern active carmaker successor and ended in 1961 after small-volume production. It converted Renault Dauphine bodies into battery-electric vehicles operating initially at 36 volts and later at 72 volts.",
+    "f": [
+     "The Henney Kilowatt used a Renault Dauphine body converted for battery-electric propulsion and operated at 36 volts initially before moving to a 72-volt electrical system.",
+     "Surviving Henney Kilowatt vehicles and period sales literature (circa 1960) are preserved in museum collections including The Henry Ford and the Lane Motor Museum."
+    ],
+    "e": [
+     [
+      1959,
+      "The Henney Kilowatt battery-electric vehicle project emerged in Freeport, Illinois, on a Renault Dauphine body."
+     ],
+     [
+      1961,
+      "Small-volume production of the Henney Kilowatt ended in 1961."
      ]
     ]
    }
@@ -4083,6 +4185,57 @@
       "Graf Gaston de Chasseloup-Laubat steigerte den Geschwindigkeitsrekord in Jeantaud-Elektrowagen bei Duellen mit Camille Jenatzy, bevor Jenatzys La Jamais Contente im April 100 km/h übertraf."
      ]
     ]
+   },
+   "WAVERLEY": {
+    "t": "Die Elektroautomarke Waverley entstand 1898 in Indianapolis, Indiana, im Umfeld der Indiana Bicycle Company, firmierte von 1903 bis 1908 kurzzeitig als Pope-Waverley und setzte ihre Tätigkeit danach als The Waverley Company fort. Der historische Elektroautohersteller hat keinen heutigen aktiven Automobilnachfolger und stellte die Produktion 1916 ein. Er baute batterieelektrische Runabouts, geschlossene Coupés und leichte Lieferwagen für den Stadtverkehr.",
+    "f": [
+     "Während seiner Unternehmensgeschichte in Indianapolis trat die Marke sowohl unter frühen Waverley- / Indiana Bicycle Company-Bezeichnungen als auch als Pope-Waverley (1903–1908) auf, bevor sie als The Waverley Company zurückkehrte.",
+     "Erhaltene frühe Elektrofahrzeuge und zeitgenössische Verkaufsliteratur wie der Verkaufskatalog Waverley Electric von 1899 sind in Museumssammlungen einschließlich The Henry Ford dokumentiert."
+    ],
+    "e": [
+     [
+      1898,
+      "In Indianapolis, Indiana, entstanden batterieelektrische Fahrzeuge unter dem Namen Waverley in Verbindung mit der Indiana Bicycle Company."
+     ],
+     [
+      1903,
+      "Waverley gehörte als Pope-Waverley (1903–1908) zum Unternehmenskreis von Pope / American Bicycle Company, bevor es als The Waverley Company zurückkehrte."
+     ]
+    ]
+   },
+   "FRITCHLE": {
+    "t": "Die Fritchle Automobile & Battery Company wurde 1908 in Denver, Colorado, von Oliver Parker Fritchle gegründet, um batterieelektrische Automobile und eigene Akkumulatoren zu fertigen. Das Unternehmen arbeitete in Denver und stellte die Elektroauto-Produktion um 1917 ohne heutigen aktiven Automobilnachfolger ein. Bekannt wurde es durch Langstreckenfahrten mit Elektroautos – darunter die Fahrt 1908 von Lincoln, Nebraska, nach New York – und Angaben von 100 Meilen (161 km) pro Ladung.",
+    "f": [
+     "Im Jahr 1908 fuhr Oliver Parker Fritchle ein batterieelektrisches Automobil von Fritchle auf einer Langstrecke von Lincoln, Nebraska, nach New York City, die in historischen Berichten mit Angaben von 100 Meilen (161 km) mit einer Batterieladung verbunden ist.",
+     "Ein erhaltenes Fritchle-Elektroautomobil von 1914 wird in den Sammlungen von History Colorado bewahrt."
+    ],
+    "e": [
+     [
+      1908,
+      "Oliver Parker Fritchle gründete in Denver, Colorado, die Fritchle Automobile & Battery Company und absolvierte die elektrische Langstreckenfahrt von Lincoln, Nebraska, nach New York."
+     ],
+     [
+      1914,
+      "Fritchle fertigte batterieelektrische Personenwagen, die durch das erhaltene Fahrzeug von 1914 in History Colorado vertreten sind."
+     ]
+    ]
+   },
+   "HENNEY": {
+    "t": "Das Elektroauto-Projekt Henney Kilowatt entstand 1959–1961 in Freeport, Illinois, unter Beteiligung der Henney Motor Company zusammen mit National Union Electric / Eureka Williams und Energieversorgern. Das historische Elektrofahrzeugprogramm hat keinen heutigen aktiven Automobilnachfolger und endete 1961 nach einer Kleinserienfertigung. Es baute Karosserien des Renault Dauphine auf batterieelektrischen Antrieb um, zunächst mit 36 Volt und später mit 72 Volt.",
+    "f": [
+     "Der Henney Kilowatt nutzte eine für den batterieelektrischen Antrieb umgebaute Karosserie des Renault Dauphine und arbeitete zunächst mit 36 Volt, bevor er auf ein 72-Volt-System wechselte.",
+     "Erhaltene Fahrzeuge des Typs Henney Kilowatt und zeitgenössische Verkaufsliteratur (um 1960) werden in Museumssammlungen einschließlich The Henry Ford und dem Lane Motor Museum bewahrt."
+    ],
+    "e": [
+     [
+      1959,
+      "In Freeport, Illinois, entstand das Projekt des batterieelektrischen Fahrzeugs Henney Kilowatt auf Basis des Renault Dauphine."
+     ],
+     [
+      1961,
+      "Die Kleinserienfertigung des Henney Kilowatt endete 1961."
+     ]
+    ]
    }
   },
   "pl": {
@@ -5441,6 +5594,57 @@
      [
       1899,
       "Hrabia Gaston de Chasseloup-Laubat poprawiał rekord prędkości w samochodach elektrycznych Jeantaud podczas pojedynków z Camille’em Jenatzym, zanim La Jamais Contente Jenatzy’ego przekroczyła w kwietniu 100 km/h."
+     ]
+    ]
+   },
+   "WAVERLEY": {
+    "t": "Marka samochodów elektrycznych Waverley powstała w Indianapolis w stanie Indiana w 1898 roku w powiązaniu ze spółką Indiana Bicycle Company, w latach 1903–1908 krótko działała jako Pope-Waverley, a następnie kontynuowała działalność jako The Waverley Company. Historyczny producent pojazdów elektrycznych nie ma współczesnego aktywnego następcy motoryzacyjnego i zakończył produkcję w 1916 roku. Budował bateryjne runabouty, zamknięte coupé oraz lekkie pojazdy dostawcze do ruchu miejskiego.",
+    "f": [
+     "W swojej historii w Indianapolis marka występowała zarówno pod wczesnymi oznaczeniami Waverley / Indiana Bicycle Company, jak i jako Pope-Waverley (1903–1908), po czym powróciła jako The Waverley Company.",
+     "Zachowane wczesne pojazdy elektryczne oraz dawna literatura handlowa, w tym katalog sprzedaży Waverley Electric z 1899 roku, są udokumentowane w kolekcjach muzealnych, m.in. w muzeum The Henry Ford."
+    ],
+    "e": [
+     [
+      1898,
+      "W Indianapolis w stanie Indiana powstały pojazdy bateryjne pod nazwą Waverley związane ze spółką Indiana Bicycle Company."
+     ],
+     [
+      1903,
+      "Waverley wszedł w krąg Pope / American Bicycle Company jako Pope-Waverley (1903–1908), zanim powrócił jako The Waverley Company."
+     ]
+    ]
+   },
+   "FRITCHLE": {
+    "t": "Spółkę Fritchle Automobile & Battery Company założył w 1908 roku w Denver w stanie Kolorado Oliver Parker Fritchle w celu budowy bateryjnych samochodów elektrycznych oraz własnych akumulatorów. Przedsiębiorstwo działało w Denver i zakończyło produkcję aut elektrycznych około 1917 roku, nie pozostawiając współczesnego aktywnego następcy motoryzacyjnego. Zasłynęło długodystansowymi przejazdami samochodów elektrycznych – w tym trasą z Lincoln w Nebrasce do Nowego Jorku w 1908 roku – oraz deklaracją 100 mil (161 km) na jednym ładowaniu.",
+    "f": [
+     "W 1908 roku Oliver Parker Fritchle przejechał bateryjnym samochodem elektrycznym Fritchle długą trasę z Lincoln w Nebrasce do Nowego Jorku, łączoną w przekazach historycznych z deklaracją 100 mil (161 km) na jednym ładowaniu.",
+     "Zachowany egzemplarz samochodu elektrycznego Fritchle z 1914 roku znajduje się w zbiorach instytucji History Colorado."
+    ],
+    "e": [
+     [
+      1908,
+      "Oliver Parker Fritchle założył w Denver w stanie Kolorado spółkę Fritchle Automobile & Battery Company i odbył długodystansowy przejazd elektryczny z Lincoln w Nebrasce do Nowego Jorku."
+     ],
+     [
+      1914,
+      "Fritchle wytwarzał bateryjne samochody osobowe reprezentowane przez zachowany pojazd z 1914 roku w History Colorado."
+     ]
+    ]
+   },
+   "HENNEY": {
+    "t": "Projekt samochodu elektrycznego Henney Kilowatt powstał we Freeport w stanie Illinois w latach 1959–1961 z udziałem Henney Motor Company oraz National Union Electric / Eureka Williams i przedsiębiorstw energetycznych. Historyczny program pojazdów elektrycznych nie ma współczesnego aktywnego następcy motoryzacyjnego i zakończył się w 1961 roku po małoseryjnej produkcji. Przebudowywał nadwozia Renault Dauphine na pojazdy bateryjne działające początkowo pod napięciem 36 woltów, a później 72 woltów.",
+    "f": [
+     "Model Henney Kilowatt wykorzystywał nadwozie Renault Dauphine przebudowane do napędu bateryjnego i początkowo pracował przy 36 woltach, zanim przeszedł na instalację 72-woltową.",
+     "Zachowane egzemplarze Henney Kilowatt oraz dawna literatura handlowa (około 1960 roku) znajdują się w zbiorach muzealnych, m.in. w muzeum The Henry Ford oraz Lane Motor Museum."
+    ],
+    "e": [
+     [
+      1959,
+      "We Freeport w stanie Illinois powstał projekt bateryjnego pojazdu elektrycznego Henney Kilowatt na nadwoziu Renault Dauphine."
+     ],
+     [
+      1961,
+      "Małoseryjna produkcja modelu Henney Kilowatt zakończyła się w 1961 roku."
      ]
     ]
    }
@@ -6803,6 +7007,57 @@
       "Le comte Gaston de Chasseloup-Laubat a amélioré le record de vitesse à bord de voitures électriques Jeantaud lors de duels avec Camille Jenatzy avant que La Jamais Contente ne dépasse 100 km/h en avril."
      ]
     ]
+   },
+   "WAVERLEY": {
+    "t": "La marque d’automobiles électriques Waverley est née à Indianapolis, dans l’Indiana, en 1898 dans le prolongement de l’Indiana Bicycle Company, a opéré brièvement sous le nom de Pope-Waverley entre 1903 et 1908, puis s’est poursuivie sous l’appellation The Waverley Company. Le constructeur historique de véhicules électriques n’a aucun successeur automobile actif actuel et a cessé sa production en 1916. Il a fabriqué des runabouts, coupés fermés et utilitaires légers électriques à batterie pour les déplacements urbains.",
+    "f": [
+     "Au cours de son histoire industrielle à Indianapolis, la marque est apparue sous les premières désignations Waverley / Indiana Bicycle Company ainsi que sous Pope-Waverley (1903–1908) avant de revenir sous The Waverley Company.",
+     "Des véhicules électriques anciens conservés et des imprimés commerciaux d’époque tels que le catalogue de vente Waverley Electric de 1899 sont documentés dans des collections muséales dont The Henry Ford."
+    ],
+    "e": [
+     [
+      1898,
+      "Des véhicules électriques à batterie sous le nom Waverley sont apparus à Indianapolis, dans l’Indiana, en lien avec l’Indiana Bicycle Company."
+     ],
+     [
+      1903,
+      "Waverley a intégré l’ensemble Pope / American Bicycle Company sous le nom Pope-Waverley (1903–1908) avant de revenir comme The Waverley Company."
+     ]
+    ]
+   },
+   "FRITCHLE": {
+    "t": "La Fritchle Automobile & Battery Company a été fondée à Denver, dans le Colorado, en 1908 par Oliver Parker Fritchle afin de construire des automobiles électriques à batterie et des accumulateurs maison. L’entreprise a opéré à Denver et a cessé la fabrication de voitures électriques vers 1917 sans successeur automobile actif actuel. Elle s’est fait connaître par des essais routiers longue distance – dont le trajet 1908 de Lincoln, dans le Nebraska, à New York – et par des annonces de 100 milles (161 km) par charge.",
+    "f": [
+     "En 1908, Oliver Parker Fritchle a effectué un parcours longue distance au volant d’une automobile électrique à batterie Fritchle entre Lincoln, dans le Nebraska, et New York, associé dans les récits historiques à des annonces de 100 milles (161 km) sur une seule charge.",
+     "Un exemplaire conservé d’automobile électrique Fritchle de 1914 figure dans les collections de History Colorado."
+    ],
+    "e": [
+     [
+      1908,
+      "Oliver Parker Fritchle a créé la Fritchle Automobile & Battery Company à Denver, dans le Colorado, et accompli le parcours électrique longue distance de Lincoln, dans le Nebraska, à New York."
+     ],
+     [
+      1914,
+      "Fritchle a fabriqué des automobiles particulières électriques à batterie illustrées par le véhicule conservé de 1914 à History Colorado."
+     ]
+    ]
+   },
+   "HENNEY": {
+    "t": "Le projet de voiture électrique Henney Kilowatt a vu le jour à Freeport, dans l’Illinois, entre 1959 et 1961, associant la Henney Motor Company à National Union Electric / Eureka Williams et à des compagnies d’électricité. Ce programme historique de véhicule électrique n’a aucun successeur automobile actif actuel et a pris fin en 1961 après une production en faible volume. Il convertissait des caisses de Renault Dauphine en véhicules électriques à batterie fonctionnant d’abord sous 36 volts puis sous 72 volts.",
+    "f": [
+     "La Henney Kilowatt utilisait une caisse de Renault Dauphine convertie à la propulsion électrique à batterie et fonctionnait d’abord sous 36 volts avant de passer à un système de 72 volts.",
+     "Des exemplaires conservés de Henney Kilowatt et des brochures commerciales d’époque (vers 1960) figurent dans des collections muséales dont The Henry Ford et le Lane Motor Museum."
+    ],
+    "e": [
+     [
+      1959,
+      "Le projet de véhicule électrique à batterie Henney Kilowatt a émergé à Freeport, dans l’Illinois, sur une caisse de Renault Dauphine."
+     ],
+     [
+      1961,
+      "La production en faible volume de la Henney Kilowatt a pris fin en 1961."
+     ]
+    ]
    }
   },
   "es": {
@@ -8163,6 +8418,57 @@
       "El conde Gaston de Chasseloup-Laubat elevó el récord de velocidad en automóviles eléctricos Jeantaud durante sus duelos con Camille Jenatzy antes de que La Jamais Contente superara los 100 km/h en abril."
      ]
     ]
+   },
+   "WAVERLEY": {
+    "t": "La marca de automóviles eléctricos Waverley surgió en Indianápolis, Indiana, en 1898 vinculada a Indiana Bicycle Company, operó brevemente como Pope-Waverley entre 1903 y 1908 y continuó más tarde como The Waverley Company. El fabricante histórico de vehículos eléctricos no tiene sucesor automovilístico activo actual y cesó su producción en 1916. Construyó runabouts, cupés cerrados y vehículos ligeros de reparto eléctricos de batería para el transporte urbano.",
+    "f": [
+     "Durante su trayectoria empresarial en Indianápolis, la marca figuró tanto bajo las primeras denominaciones Waverley / Indiana Bicycle Company como bajo Pope-Waverley (1903–1908) antes de regresar como The Waverley Company.",
+     "Vehículos eléctricos antiguos conservados e impresos comerciales de época como el catálogo de ventas Waverley Electric de 1899 están documentados en colecciones museísticas, entre ellas The Henry Ford."
+    ],
+    "e": [
+     [
+      1898,
+      "En Indianápolis, Indiana, surgieron vehículos eléctricos de batería bajo el nombre Waverley vinculados a Indiana Bicycle Company."
+     ],
+     [
+      1903,
+      "Waverley pasó a formar parte del ámbito de Pope / American Bicycle Company como Pope-Waverley (1903–1908) antes de volver como The Waverley Company."
+     ]
+    ]
+   },
+   "FRITCHLE": {
+    "t": "Fritchle Automobile & Battery Company fue fundada en Denver, Colorado, en 1908 por Oliver Parker Fritchle para fabricar automóviles eléctricos de batería y acumuladores propios. La empresa operó en Denver y cesó la fabricación de automóviles eléctricos hacia 1917 sin dejar un fabricante activo actual. Se dio a conocer por demostraciones de ruta de larga distancia —incluido el viaje de 1908 desde Lincoln, Nebraska, hasta Nueva York— y por afirmaciones de 100 millas (161 km) por carga.",
+    "f": [
+     "En 1908, Oliver Parker Fritchle condujo un automóvil eléctrico de batería Fritchle en un recorrido de larga distancia desde Lincoln, Nebraska, hasta la ciudad de Nueva York, vinculado en relatos históricos a afirmaciones de 100 millas (161 km) con una sola carga.",
+     "Un automóvil eléctrico Fritchle conservado de 1914 se guarda en las colecciones de History Colorado."
+    ],
+    "e": [
+     [
+      1908,
+      "Oliver Parker Fritchle fundó Fritchle Automobile & Battery Company en Denver, Colorado, y completó el recorrido eléctrico de larga distancia desde Lincoln, Nebraska, hasta Nueva York."
+     ],
+     [
+      1914,
+      "Fritchle fabricó automóviles eléctricos de batería para pasajeros representados por el vehículo conservado de 1914 en History Colorado."
+     ]
+    ]
+   },
+   "HENNEY": {
+    "t": "El proyecto de automóvil eléctrico Henney Kilowatt surgió en Freeport, Illinois, entre 1959 y 1961 con la participación de Henney Motor Company junto con National Union Electric / Eureka Williams y empresas eléctricas. El programa histórico de vehículos eléctricos no tiene sucesor automovilístico activo actual y concluyó en 1961 tras una producción de volumen reducido. Adaptaba carrocerías de Renault Dauphine como vehículos eléctricos de batería operando inicialmente a 36 voltios y más tarde a 72 voltios.",
+    "f": [
+     "El Henney Kilowatt empleaba una carrocería de Renault Dauphine adaptada a la propulsión eléctrica de batería y funcionaba al principio a 36 voltios antes de pasar a un sistema de 72 voltios.",
+     "Ejemplares conservados del Henney Kilowatt y literatura comercial de época (hacia 1960) se encuentran en colecciones museísticas como The Henry Ford y el Lane Motor Museum."
+    ],
+    "e": [
+     [
+      1959,
+      "En Freeport, Illinois, surgió el proyecto del vehículo eléctrico de batería Henney Kilowatt sobre una carrocería de Renault Dauphine."
+     ],
+     [
+      1961,
+      "La producción de volumen reducido del Henney Kilowatt finalizó en 1961."
+     ]
+    ]
    }
   },
   "it": {
@@ -9521,6 +9827,57 @@
      [
       1899,
       "Il conte Gaston de Chasseloup-Laubat migliorò il primato di velocità su vetture elettriche Jeantaud nei duelli con Camille Jenatzy prima che La Jamais Contente superasse i 100 km/h in aprile."
+     ]
+    ]
+   },
+   "WAVERLEY": {
+    "t": "Il marchio di automobili elettriche Waverley nacque a Indianapolis, nell’Indiana, nel 1898 in relazione alla Indiana Bicycle Company, operò brevemente come Pope-Waverley tra il 1903 e il 1908 e proseguì in seguito come The Waverley Company. Il costruttore storico di veicoli elettrici non ha alcun successore automobilistico attivo odierno e cessò la produzione nel 1916. Costruì runabout, coupé chiusi e veicoli leggeri da consegna elettrici a batteria per l’impiego urbano.",
+    "f": [
+     "Nel corso della propria storia industriale a Indianapolis il marchio comparve sia sotto le prime denominazioni Waverley / Indiana Bicycle Company sia come Pope-Waverley (1903–1908) prima di tornare come The Waverley Company.",
+     "Veicoli elettrici d’epoca superstiti e pubblicazioni commerciali del tempo quali il catalogo di vendita Waverley Electric del 1899 sono documentati in raccolte museali tra cui The Henry Ford."
+    ],
+    "e": [
+     [
+      1898,
+      "A Indianapolis, nell’Indiana, nacquero veicoli elettrici a batteria con il nome Waverley collegati alla Indiana Bicycle Company."
+     ],
+     [
+      1903,
+      "Waverley entrò nell’ambito di Pope / American Bicycle Company come Pope-Waverley (1903–1908) prima di tornare come The Waverley Company."
+     ]
+    ]
+   },
+   "FRITCHLE": {
+    "t": "La Fritchle Automobile & Battery Company fu fondata a Denver, nel Colorado, nel 1908 da Oliver Parker Fritchle per costruire automobili elettriche a batteria e accumulatori proprietari. L’impresa operò a Denver e cessò la fabbricazione di auto elettriche intorno al 1917 senza lasciare un costruttore attivo odierno. Divenne nota per dimostrazioni su lunga distanza — tra cui il viaggio del 1908 da Lincoln, Nebraska, a New York — e per dichiarazioni di 100 miglia (161 km) per singola carica.",
+    "f": [
+     "Nel 1908 Oliver Parker Fritchle guidò un’automobile elettrica a batteria Fritchle in un viaggio a lunga distanza da Lincoln, nel Nebraska, a New York City, associato nei resoconti storici a dichiarazioni di 100 miglia (161 km) con una singola carica.",
+     "Un’automobile elettrica Fritchle superstite del 1914 è conservata nelle raccolte di History Colorado."
+    ],
+    "e": [
+     [
+      1908,
+      "Oliver Parker Fritchle fondò la Fritchle Automobile & Battery Company a Denver, nel Colorado, e completò il viaggio elettrico a lunga distanza da Lincoln, nel Nebraska, a New York."
+     ],
+     [
+      1914,
+      "Fritchle costruì autovetture elettriche a batteria rappresentate dal veicolo superstite del 1914 presso History Colorado."
+     ]
+    ]
+   },
+   "HENNEY": {
+    "t": "Il progetto di automobile elettrica Henney Kilowatt nacque a Freeport, nell’Illinois, tra il 1959 e il 1961 coinvolgendo la Henney Motor Company insieme a National Union Electric / Eureka Williams e a società elettriche. Il programma storico di veicoli elettrici non ha alcun successore automobilistico attivo odierno e si concluse nel 1961 dopo una produzione in piccoli numeri. Convertiva carrozzerie Renault Dauphine in veicoli elettrici a batteria funzionanti inizialmente a 36 volt e poi a 72 volt.",
+    "f": [
+     "La Henney Kilowatt utilizzava una carrozzeria Renault Dauphine convertita alla trazione elettrica a batteria e operava inizialmente a 36 volt prima di passare a un sistema a 72 volt.",
+     "Esemplari superstiti di Henney Kilowatt e pubblicazioni commerciali d’epoca (intorno al 1960) sono conservati in raccolte museali tra cui The Henry Ford e il Lane Motor Museum."
+    ],
+    "e": [
+     [
+      1959,
+      "A Freeport, nell’Illinois, nacque il progetto del veicolo elettrico a batteria Henney Kilowatt su carrozzeria Renault Dauphine."
+     ],
+     [
+      1961,
+      "La produzione in piccoli numeri della Henney Kilowatt terminò nel 1961."
      ]
     ]
    }
@@ -11089,6 +11446,55 @@
      "https://chateaudecompiegne.fr/collection/objet/automobile-electrique-la-jamais-contente"
     ]
    }
+  ],
+  "WAVERLEY": [
+   {
+    "n": "Waverley Electric (1899)",
+    "v": "Early battery-electric vehicle (1899)",
+    "mk": "US",
+    "kw": null,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://www.thehenryford.org/collections/explore/artifact/363900"
+    ]
+   }
+  ],
+  "FRITCHLE": [
+   {
+    "n": "Fritchle Electric Automobile (1914)",
+    "v": "Battery-electric passenger car (1914)",
+    "mk": "US",
+    "kw": null,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://www.historycolorado.org/node/57094"
+    ]
+   }
+  ],
+  "HENNEY": [
+   {
+    "n": "Henney Kilowatt",
+    "v": "Battery-electric Renault Dauphine conversion (1959–1961)",
+    "mk": "US",
+    "kw": null,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://www.thehenryford.org/collections/explore/artifact/367236",
+     "https://www.lanemotormuseum.org/collection/cars/item/renault-dauphine-henney-1959"
+    ]
+   }
   ]
  },
  "src": {
@@ -11433,6 +11839,18 @@
   "JEANTAUD": [
    "https://origins.osu.edu/read/jeantaud-electric-car-land-speed-record",
    "https://chateaudecompiegne.fr/collection/objet/automobile-electrique-la-jamais-contente"
+  ],
+  "WAVERLEY": [
+   "https://www.thehenryford.org/collections/explore/artifact/363900",
+   "https://www.thehenryford.org/collections/explore/sets/detail/electrics-and-hybrids-at-the-henry-ford?AssetId=THF103766"
+  ],
+  "FRITCHLE": [
+   "https://www.si.edu/object/fritchle-electric-automobile%3Anmah_843699",
+   "https://www.historycolorado.org/node/57094"
+  ],
+  "HENNEY": [
+   "https://www.thehenryford.org/collections/explore/artifact/367236",
+   "https://www.lanemotormuseum.org/collection/cars/item/renault-dauphine-henney-1959"
   ]
  },
  "ev_src": {
@@ -12146,6 +12564,32 @@
    [
     "https://chateaudecompiegne.fr/collection/objet/automobile-electrique-la-jamais-contente"
    ]
+  ],
+  "WAVERLEY": [
+   [
+    "https://www.thehenryford.org/collections/explore/artifact/363900"
+   ],
+   [
+    "https://www.thehenryford.org/collections/explore/sets/detail/electrics-and-hybrids-at-the-henry-ford?AssetId=THF103766"
+   ]
+  ],
+  "FRITCHLE": [
+   [
+    "https://www.si.edu/object/fritchle-electric-automobile%3Anmah_843699",
+    "https://www.historycolorado.org/node/57094"
+   ],
+   [
+    "https://www.historycolorado.org/node/57094"
+   ]
+  ],
+  "HENNEY": [
+   [
+    "https://www.thehenryford.org/collections/explore/artifact/367236",
+    "https://www.lanemotormuseum.org/collection/cars/item/renault-dauphine-henney-1959"
+   ],
+   [
+    "https://www.lanemotormuseum.org/collection/cars/item/renault-dauphine-henney-1959"
+   ]
   ]
  },
  "ev_chem": {
@@ -12448,6 +12892,18 @@
    null,
    null,
    null
+  ],
+  "WAVERLEY": [
+   null,
+   null
+  ],
+  "FRITCHLE": [
+   null,
+   null
+  ],
+  "HENNEY": [
+   null,
+   null
   ]
  },
  "page": {
@@ -12464,7 +12920,7 @@
    "desc": "{b} v Autopedii FutureOfCars.eu: historie značky, elektromobily v její historii, vybrané modely s bateriemi a podíl na evropském trhu elektromobilů.",
    "allH1": "Značky aut a jejich elektromobily",
    "allTitle": "Značky aut a elektromobily | Autopedie FutureOfCars.eu",
-   "allLead": "70 automobilových značek: historie, elektromobily v jejich historii, modely s bateriemi a podíl na evropském trhu.",
+   "allLead": "73 automobilových značek: historie, elektromobily v jejich historii, modely s bateriemi a podíl na evropském trhu.",
    "histH": "Úplná historie",
    "histMeta": "{n} {ch} · asi {m} min čtení",
    "histEn": "Úplná historie je zatím jen v angličtině.",
@@ -12492,7 +12948,7 @@
    "desc": "{b} in the FutureOfCars.eu Autopedia: brand history, electric cars in its history, selected models with batteries and share of the European EV market.",
    "allH1": "Car brands and their electric cars",
    "allTitle": "Car brands and electric cars | FutureOfCars.eu Autopedia",
-   "allLead": "70 car brands: history, electric cars in their history, models with batteries and share of the European market.",
+   "allLead": "73 car brands: history, electric cars in their history, models with batteries and share of the European market.",
    "histH": "Full history",
    "histMeta": "{n} {ch} · about {m} min read",
    "histEn": "",
@@ -12520,7 +12976,7 @@
    "desc": "{b} in der Autopedia von FutureOfCars.eu: Markengeschichte, Elektroautos in ihrer Geschichte, ausgewählte Modelle mit Batterien und Anteil am europäischen E-Auto-Markt.",
    "allH1": "Automarken und ihre Elektroautos",
    "allTitle": "Automarken und Elektroautos | Autopedia FutureOfCars.eu",
-   "allLead": "70 Automarken: Geschichte, Elektroautos in ihrer Geschichte, Modelle mit Batterien und Anteil am europäischen Markt.",
+   "allLead": "73 Automarken: Geschichte, Elektroautos in ihrer Geschichte, Modelle mit Batterien und Anteil am europäischen Markt.",
    "histH": "Vollständige Geschichte",
    "histMeta": "{n} {ch} · etwa {m} Min. Lesezeit",
    "histEn": "Die vollständige Geschichte gibt es vorerst nur auf Englisch.",
@@ -12548,7 +13004,7 @@
    "desc": "{b} w Autopedii FutureOfCars.eu: historia marki, samochody elektryczne w jej historii, wybrane modele z bateriami i udział w europejskim rynku elektryków.",
    "allH1": "Marki samochodów i ich elektryki",
    "allTitle": "Marki samochodów i elektryki | Autopedia FutureOfCars.eu",
-   "allLead": "70 marek samochodów: historia, elektryki w ich historii, modele z bateriami i udział w rynku europejskim.",
+   "allLead": "73 marek samochodów: historia, elektryki w ich historii, modele z bateriami i udział w rynku europejskim.",
    "histH": "Pełna historia",
    "histMeta": "{n} {ch} · ok. {m} min czytania",
    "histEn": "Pełna historia jest na razie dostępna tylko po angielsku.",
@@ -12576,7 +13032,7 @@
    "desc": "{b} dans l’Autopédie de FutureOfCars.eu : histoire de la marque, voitures électriques dans son histoire, modèles choisis avec batteries et part du marché européen des VE.",
    "allH1": "Marques automobiles et leurs voitures électriques",
    "allTitle": "Marques automobiles et voitures électriques | Autopédie FutureOfCars.eu",
-   "allLead": "70 marques automobiles : histoire, voitures électriques dans leur histoire, modèles avec batteries et part du marché européen.",
+   "allLead": "73 marques automobiles : histoire, voitures électriques dans leur histoire, modèles avec batteries et part du marché européen.",
    "histH": "Histoire complète",
    "histMeta": "{n} {ch} · environ {m} min de lecture",
    "histEn": "L’histoire complète n’existe pour l’instant qu’en anglais.",
@@ -12604,7 +13060,7 @@
    "desc": "{b} en la Autopedia de FutureOfCars.eu: historia de la marca, eléctricos en su historia, modelos seleccionados con baterías y cuota del mercado europeo de eléctricos.",
    "allH1": "Marcas de coches y sus eléctricos",
    "allTitle": "Marcas de coches y eléctricos | Autopedia FutureOfCars.eu",
-   "allLead": "70 marcas de coches: historia, eléctricos en su historia, modelos con baterías y cuota del mercado europeo.",
+   "allLead": "73 marcas de coches: historia, eléctricos en su historia, modelos con baterías y cuota del mercado europeo.",
    "histH": "Historia completa",
    "histMeta": "{n} {ch} · unos {m} min de lectura",
    "histEn": "Por ahora la historia completa solo está en inglés.",
@@ -12632,7 +13088,7 @@
    "desc": "{b} nell’Autopedia di FutureOfCars.eu: storia del marchio, auto elettriche nella sua storia, modelli scelti con batterie e quota del mercato europeo delle elettriche.",
    "allH1": "Marchi auto e le loro elettriche",
    "allTitle": "Marchi auto ed elettriche | Autopedia FutureOfCars.eu",
-   "allLead": "70 marchi auto: storia, elettriche nella loro storia, modelli con batterie e quota del mercato europeo.",
+   "allLead": "73 marchi auto: storia, elettriche nella loro storia, modelli con batterie e quota del mercato europeo.",
    "histH": "Storia completa",
    "histMeta": "{n} {ch} · circa {m} min di lettura",
    "histEn": "Per ora la storia completa è disponibile solo in inglese.",
@@ -12877,6 +13333,18 @@
   },
   "ŠKODA": {
    "c": "A"
+  },
+  "WAVERLEY": {
+   "c": "C",
+   "y": "1898–1916"
+  },
+  "FRITCHLE": {
+   "c": "C",
+   "y": "1908–1917"
+  },
+  "HENNEY": {
+   "c": "C",
+   "y": "1959–1961"
   }
  }
 }
