@@ -1099,6 +1099,61 @@
       "Andrew Riker jel s bateriovým závodním vozem Riker Torpedo z roku 1901 na Coney Islandu v New Yorku rychlostí 57,1 mil za hodinu (92 km/h)."
      ]
     ]
+   },
+   "BOLLORÉ": {
+    "t": "Program elektromobilů Bolloré kolem modelu Bluecar vznikl v prvních desetiletích 21. století ve francouzské skupině Bolloré a její bateriové divizi Blue Solutions. Samotná skupina Bolloré nadále působí ve Francii, zatímco program osobního elektromobilu Bluecar skončil v roce 2018. Bluecar byl čtyřmístný bateriový elektromobil (BEV) s baterií LMP (lithium-metal-polymer) nasazený především ve sdílené mobilitě Autolib' v Paříži.",
+    "f": [
+     "Vůz Bluecar využíval baterii LMP (lithium-metal-polymer) vyvinutou divizí Blue Solutions skupiny Bolloré, která pracovala za zvýšené teploty a byla doplněna superkondenzátorem.",
+     "V pařížské službě sdílených elektromobilů Autolib' sloužily vozy Bolloré k městskému sdílení mezi stanicemi s dobíjecími body."
+    ],
+    "e": [
+     [
+      2011,
+      "Skupina Bolloré zahájila provoz elektromobilu Bluecar a služby sdílení elektromobilů Autolib' v oblasti Paříže."
+     ],
+     [
+      2018,
+      "Skupina Bolloré ukončila program elektromobilu Bluecar i provoz služby Autolib' v oblasti Paříže."
+     ]
+    ]
+   },
+   "REVA": {
+    "t": "Společnost Reva Electric Car Company vznikla v indickém Bengaluru na konci 90. let se zahájením výroby v roce 2001 pro stavbu malých bateriových městských elektromobilů. Po získání většinového podílu automobilkou Mahindra v roce 2010 a přejmenování na Mahindra Reva Electric Vehicles samostatná značka REVA zanikla a přešla na řadu Mahindra e2o. Vyráběla kompaktní městský elektromobil REVA / REVAi, ve Spojeném království prodávaný pod označením G-Wiz.",
+    "f": [
+     "Ve Spojeném království se kompaktní městský elektromobil REVAi prodával pod názvem G-Wiz a je zastoupen ve sbírkách Science Museum Group.",
+     "Po převzetí a přejmenování podniku skupinou Mahindra pokračovala linie malého elektromobilu pod označením Mahindra e2o."
+    ],
+    "e": [
+     [
+      2001,
+      "Společnost Reva Electric Car Company zahájila v indickém Bengaluru výrobu malého bateriového městského elektromobilu REVA."
+     ],
+     [
+      2010,
+      "Automobilka Mahindra získala většinový podíl v Reva Electric Car Company a přejmenovala podnik na Mahindra Reva Electric Vehicles."
+     ]
+    ]
+   },
+   "FISKER": {
+    "t": "Název Fisker v oblasti elektrifikovaných automobilů zahrnuje společnosti Fisker Automotive (založenou v roce 2007 a zlikvidovanou v roce 2014) a Fisker Inc. (založenou v roce 2016, která v roce 2024 vstoupila do insolvenčního řízení a ukončila činnost). Ani jedna z těchto historických firem pod názvem Fisker nepokračuje jako aktivní automobilka, zatímco linie vozu Karma později pokračovala pod značkou Karma Automotive. Fisker Automotive vyráběla plug-in hybrid Karma a Fisker Inc. dodávala bateriové SUV Ocean vyráběné u Magna Steyr ve Štýrském Hradci.",
+    "f": [
+     "Společnost Fisker Inc. uzavřela smlouvu se společností Magna Steyr ve Štýrském Hradci na výrobu bateriového SUV Ocean.",
+     "Linie elektromobilu Karma od Fisker Automotive později pokračovala samostatně pod značkou Karma Automotive, nikoli pod jménem Fisker."
+    ],
+    "e": [
+     [
+      2007,
+      "Vznikla společnost Fisker Automotive pro vývoj plug-in hybridních vozidel s prodlouženým dojezdem, završený modelem Karma."
+     ],
+     [
+      2016,
+      "Byla založena společnost Fisker Inc. zaměřená na bateriové elektromobily, která následně uvedla elektrické SUV Ocean."
+     ],
+     [
+      2024,
+      "Společnost Fisker Inc. vstoupila do insolvenčního řízení a ukončila své podnikání v oblasti elektromobilů."
+     ]
+    ]
    }
   },
   "en": {
@@ -2193,6 +2248,61 @@
      [
       1901,
       "Andrew Riker ran the battery-electric 1901 Riker Torpedo race car at Coney Island, New York, reaching 57.1 mph (92 km/h)."
+     ]
+    ]
+   },
+   "BOLLORÉ": {
+    "t": "The Bolloré electric car programme around the Bluecar emerged in the 2000s within the French Bolloré group and its battery subsidiary Blue Solutions. Its core automotive operations remain part of the Bolloré group in France, while the Bluecar electric car programme ended in 2018. The Bluecar was a four-seat battery-electric car powered by a solid-state lithium-metal-polymer (LMP) battery and deployed widely in shared mobility services such as Autolib' in Paris.",
+    "f": [
+     "The Bluecar used a solid-state lithium-metal-polymer (LMP) battery developed by Bolloré’s Blue Solutions subsidiary that operated at elevated temperature and was paired with a supercapacitor.",
+     "In the Paris Autolib' shared electric car service, Bolloré vehicles supported urban point-to-point rental across stations equipped with charging points."
+    ],
+    "e": [
+     [
+      2011,
+      "Bolloré launched the Bluecar electric vehicle programme and the Autolib' electric car-sharing service in the Paris area."
+     ],
+     [
+      2018,
+      "Bolloré ended the Bluecar electric car programme and the Autolib' service in the Paris area."
+     ]
+    ]
+   },
+   "REVA": {
+    "t": "The Reva Electric Car Company was established in Bengaluru, India, in the late 1990s with production starting in 2001 to build compact battery-electric city cars. After Mahindra acquired a majority stake in 2010 and renamed the business Mahindra Reva Electric Vehicles, the standalone REVA marque ended and transitioned into the Mahindra e2o lineup. It produced the compact REVA / REVAi electric city car, sold in the United Kingdom under the G-Wiz badge.",
+    "f": [
+     "In the United Kingdom, the compact REVAi electric city car was marketed as the G-Wiz and is represented in the Science Museum Group collection.",
+     "Following Mahindra’s acquisition and rebranding of the business in India, the compact electric car lineage continued under the Mahindra e2o name."
+    ],
+    "e": [
+     [
+      2001,
+      "Reva Electric Car Company launched the compact battery-electric REVA city car in Bengaluru, India."
+     ],
+     [
+      2010,
+      "Mahindra acquired a majority stake in Reva Electric Car Company, renaming the enterprise Mahindra Reva Electric Vehicles."
+     ]
+    ]
+   },
+   "FISKER": {
+    "t": "The Fisker name in electrified automobiles encompasses Fisker Automotive (founded in 2007 and liquidated in 2014) and Fisker Inc. (founded in 2016, which filed for bankruptcy in 2024 and ended its electric vehicle operations). Neither historical Fisker company continues as an active carmaker, while the Karma nameplate lineage later continued under Karma Automotive. Fisker Automotive produced the extended-range plug-in hybrid Karma, and Fisker Inc. delivered the battery-electric Ocean SUV built by Magna Steyr in Graz, Austria.",
+    "f": [
+     "Fisker Inc. contracted with Magna Steyr in Graz, Austria, to manufacture the battery-electric Ocean SUV.",
+     "The Karma electric vehicle lineage from Fisker Automotive later continued separately under Karma Automotive rather than the Fisker company name."
+    ],
+    "e": [
+     [
+      2007,
+      "Fisker Automotive was established to develop extended-range plug-in hybrid vehicles, leading to the Karma model."
+     ],
+     [
+      2016,
+      "Fisker Inc. was founded to develop battery-electric vehicles, subsequently launching the Ocean electric SUV."
+     ],
+     [
+      2024,
+      "Fisker Inc. entered bankruptcy proceedings and ceased its electric vehicle business."
      ]
     ]
    }
@@ -3291,6 +3401,61 @@
       "Andrew Riker fuhr den batterieelektrischen Rennwagen Riker Torpedo von 1901 auf Coney Island, New York, und erreichte 57,1 Meilen pro Stunde (92 km/h)."
      ]
     ]
+   },
+   "BOLLORÉ": {
+    "t": "Das Elektrofahrzeugprogramm von Bolloré rund um den Bluecar entstand in den ersten Jahrzehnten des 21. Jahrhunderts innerhalb der französischen Gruppe Bolloré und ihrer Batteriesparte Blue Solutions. Die Gruppe Bolloré besteht in Frankreich fort, während das Elektroauto-Programm Bluecar 2018 endete. Der Bluecar war ein viersitziges batterieelektrisches Fahrzeug (BEV) mit einer Lithium-Metall-Polymer-Batterie (LMP) und wurde vor allem im Carsharing-Dienst Autolib' in Paris eingesetzt.",
+    "f": [
+     "Der Bluecar nutzte eine von der Bolloré-Tochter Blue Solutions entwickelte Lithium-Metall-Polymer-Batterie (LMP), die bei erhöhter Temperatur arbeitete und mit einem Superkondensator kombiniert war.",
+     "Im Pariser Elektro-Carsharing Autolib' unterstützten Bolloré-Fahrzeuge die städtische Nutzung zwischen Stationen mit Ladepunkten."
+    ],
+    "e": [
+     [
+      2011,
+      "Bolloré startete das Elektrofahrzeugprogramm Bluecar und den Elektro-Carsharing-Dienst Autolib' im Großraum Paris."
+     ],
+     [
+      2018,
+      "Bolloré beendete das Elektrofahrzeugprogramm Bluecar sowie den Dienst Autolib' im Großraum Paris."
+     ]
+    ]
+   },
+   "REVA": {
+    "t": "Die Reva Electric Car Company entstand Ende der 1990er Jahre im indischen Bengaluru mit Produktionsbeginn 2001 zum Bau kompakter batterieelektrischer Stadtautos. Nachdem Mahindra 2010 die Mehrheitsbeteiligung übernahm und das Unternehmen in Mahindra Reva Electric Vehicles umbenannte, endete die eigenständige Marke REVA und ging in die Baureihe Mahindra e2o über. Sie fertigte den kompakten Elektro-Stadtflitzer REVA / REVAi, der in Großbritannien unter dem Namen G-Wiz verkauft wurde.",
+    "f": [
+     "In Großbritannien wurde der kompakte Elektro-Stadtflitzer REVAi als G-Wiz vertrieben und ist in der Sammlung der Science Museum Group vertreten.",
+     "Nach der Übernahme und Umbenennung des Betriebs durch Mahindra setzte sich die Linie des kleinen Elektroautos unter der Bezeichnung Mahindra e2o fort."
+    ],
+    "e": [
+     [
+      2001,
+      "Die Reva Electric Car Company nahm im indischen Bengaluru die Fertigung des kompakten batterieelektrischen Stadtautos REVA auf."
+     ],
+     [
+      2010,
+      "Mahindra übernahm die Mehrheitsbeteiligung an der Reva Electric Car Company und benannte das Unternehmen in Mahindra Reva Electric Vehicles um."
+     ]
+    ]
+   },
+   "FISKER": {
+    "t": "Der Name Fisker umfasst im Bereich elektrifizierter Automobile Fisker Automotive (gegründet 2007, liquidiert 2014) und Fisker Inc. (gegründet 2016, 2024 in Insolvenz gegangen und eingestellt). Keines der beiden historischen Fisker-Unternehmen besteht als aktiver Automobilhersteller fort, während die Linie des Fahrzeugs Karma später unter Karma Automotive weitergeführt wurde. Fisker Automotive fertigte den Plug-in-Hybrid Karma und Fisker Inc. lieferte das batterieelektrische SUV Ocean, das bei Magna Steyr in Graz gebaut wurde.",
+    "f": [
+     "Fisker Inc. schloss einen Vertrag mit Magna Steyr in Graz zur Fertigung des batterieelektrischen SUV Ocean.",
+     "Die Linie des Elektrofahrzeugs Karma von Fisker Automotive wurde später eigenständig unter Karma Automotive und nicht unter dem Namen Fisker fortgesetzt."
+    ],
+    "e": [
+     [
+      2007,
+      "Fisker Automotive wurde zur Entwicklung von Plug-in-Hybridfahrzeugen mit Reichweitenverlängerung gegründet, aus der das Modell Karma hervorging."
+     ],
+     [
+      2016,
+      "Fisker Inc. wurde mit Ausrichtung auf batterieelektrische Fahrzeuge gegründet und brachte in der Folge das Elektro-SUV Ocean auf den Markt."
+     ],
+     [
+      2024,
+      "Fisker Inc. trat in ein Insolvenzverfahren ein und stellte sein Elektrofahrzeuggeschäft ein."
+     ]
+    ]
    }
   },
   "pl": {
@@ -4385,6 +4550,61 @@
      [
       1901,
       "Andrew Riker prowadził bateryjny samochód wyścigowy Riker Torpedo z 1901 roku na Coney Island w Nowym Jorku, osiągając 57,1 mil na godzinę (92 km/h)."
+     ]
+    ]
+   },
+   "BOLLORÉ": {
+    "t": "Program samochodów elektrycznych Bolloré wokół modelu Bluecar powstał w pierwszych dekadach XXI wieku we francuskiej grupie Bolloré oraz jej bateryjnej spółce Blue Solutions. Sama grupa Bolloré działa we Francji nadal, natomiast program samochodu elektrycznego Bluecar zakończył się w 2018 roku. Bluecar był czteromiejscowym samochodem bateryjnym (BEV) z baterią litowo-metalowo-polimerową (LMP), wykorzystywanym przede wszystkim w usłudze współdzielenia aut Autolib' w Paryżu.",
+    "f": [
+     "Model Bluecar wykorzystywał baterię litowo-metalowo-polimerową (LMP) opracowaną przez spółkę Blue Solutions z grupy Bolloré, pracującą w podwyższonej temperaturze i połączoną z superkondensatorem.",
+     "W paryskiej usłudze współdzielenia samochodów elektrycznych Autolib' pojazdy Bolloré obsługiwały miejski wynajem pomiędzy stacjami wyposażonymi w punkty ładowania."
+    ],
+    "e": [
+     [
+      2011,
+      "Grupa Bolloré uruchomiła program samochodu elektrycznego Bluecar oraz usługę współdzielenia aut elektrycznych Autolib' w rejonie Paryża."
+     ],
+     [
+      2018,
+      "Grupa Bolloré zakończyła program samochodu elektrycznego Bluecar oraz działanie usługi Autolib' w rejonie Paryża."
+     ]
+    ]
+   },
+   "REVA": {
+    "t": "Spółka Reva Electric Car Company powstała w indyjskim Bengaluru pod koniec lat 90., a produkcję rozpoczęła w 2001 roku, aby budować kompaktowe bateryjne samochody miejskie. Po przejęciu pakietu większościowego przez koncern Mahindra w 2010 roku i zmianie nazwy na Mahindra Reva Electric Vehicles samodzielna marka REVA zakończyła istnienie i przeszła w linię Mahindra e2o. Wytwarzała kompaktowy samochód elektryczny REVA / REVAi, sprzedawany w Wielkiej Brytanii pod nazwą G-Wiz.",
+    "f": [
+     "W Wielkiej Brytanii kompaktowy samochód miejski REVAi był sprzedawany jako G-Wiz i znajduje się w zbiorach Science Museum Group.",
+     "Po przejęciu i zmianie nazwy przedsiębiorstwa przez Mahindrę linia małego samochodu elektrycznego była kontynuowana pod nazwą Mahindra e2o."
+    ],
+    "e": [
+     [
+      2001,
+      "Spółka Reva Electric Car Company uruchomiła w indyjskim Bengaluru produkcję kompaktowego samochodu bateryjnego REVA."
+     ],
+     [
+      2010,
+      "Koncern Mahindra nabył pakiet większościowy w Reva Electric Car Company i zmienił nazwę firmy na Mahindra Reva Electric Vehicles."
+     ]
+    ]
+   },
+   "FISKER": {
+    "t": "Nazwa Fisker w obszarze samochodów zelektryfikowanych obejmuje spółki Fisker Automotive (założoną w 2007 roku i zlikwidowaną w 2014 roku) oraz Fisker Inc. (założoną w 2016 roku, która w 2024 roku weszła w postępowanie upadłościowe i zakończyła działalność). Żadna z tych historycznych spółek pod nazwą Fisker nie działa jako aktywny producent samochodów, podczas gdy linia pojazdu Karma była później kontynuowana pod nazwą Karma Automotive. Fisker Automotive produkowała hybrydę plug-in Karma, a Fisker Inc. dostarczała bateryjnego SUV-a Ocean produkowanego przez Magna Steyr w Grazu w Austrii.",
+    "f": [
+     "Spółka Fisker Inc. zawarła umowę z Magna Steyr w Grazu w Austrii na produkcję bateryjnego SUV-a Ocean.",
+     "Linia pojazdu elektrycznego Karma ze spółki Fisker Automotive była później kontynuowana odrębnie pod marką Karma Automotive, a nie pod nazwą Fisker."
+    ],
+    "e": [
+     [
+      2007,
+      "Powstała spółka Fisker Automotive w celu rozwoju pojazdów hybrydowych plug-in o wydłużonym zasięgu, czego efektem był model Karma."
+     ],
+     [
+      2016,
+      "Założono spółkę Fisker Inc. ukierunkowaną na samochody elektryczne zasilane z akumulatorów, która następnie wprowadziła elektrycznego SUV-a Ocean."
+     ],
+     [
+      2024,
+      "Spółka Fisker Inc. weszła w postępowanie upadłościowe i zakończyła działalność w obszarze pojazdów elektrycznych."
      ]
     ]
    }
@@ -5483,6 +5703,61 @@
       "Andrew Riker fit rouler la voiture de course à batterie Riker Torpedo de 1901 à Coney Island, New York, atteignant 57,1 milles par heure (92 km/h)."
      ]
     ]
+   },
+   "BOLLORÉ": {
+    "t": "Le programme de voiture électrique Bolloré autour de la Bluecar est né dans les premières décennies du XXIe siècle au sein du groupe français Bolloré et de sa filiale batteries Blue Solutions. Le groupe Bolloré poursuit ses activités en France, tandis que le programme de voiture électrique Bluecar a pris fin en 2018. La Bluecar était une voiture électrique à batterie (BEV) quatre places dotée d’une batterie lithium-métal-polymère (LMP) et déployée principalement dans le service d’autopartage Autolib' à Paris.",
+    "f": [
+     "La Bluecar utilisait une batterie lithium-métal-polymère (LMP) mise au point par la filiale Blue Solutions de Bolloré, fonctionnant à température élevée et associée à un supercondensateur.",
+     "Dans le service parisien d’autopartage électrique Autolib', les véhicules Bolloré assuraient la location urbaine entre des stations équipées de bornes de recharge."
+    ],
+    "e": [
+     [
+      2011,
+      "Bolloré a lancé le programme du véhicule électrique Bluecar et le service d’autopartage électrique Autolib' dans la région parisienne."
+     ],
+     [
+      2018,
+      "Bolloré a mis fin au programme du véhicule électrique Bluecar ainsi qu’au service Autolib' dans la région parisienne."
+     ]
+    ]
+   },
+   "REVA": {
+    "t": "La Reva Electric Car Company a été créée à Bengaluru, en Inde, à la fin des années 1990 avec un démarrage de la production en 2001 pour construire des citadines électriques à batterie compactes. Après la prise de participation majoritaire par Mahindra en 2010 et le changement de nom en Mahindra Reva Electric Vehicles, la marque autonome REVA a pris fin et s’est orientée vers la gamme Mahindra e2o. Elle a produit la citadine électrique compacte REVA / REVAi, commercialisée au Royaume-Uni sous le nom de G-Wiz.",
+    "f": [
+     "Au Royaume-Uni, la citadine électrique compacte REVAi était vendue sous l’appellation G-Wiz et figure dans les collections du Science Museum Group.",
+     "À la suite du rachat et du changement de nom de l’entreprise par Mahindra, la lignée de la petite voiture électrique s’est poursuivie sous le nom Mahindra e2o."
+    ],
+    "e": [
+     [
+      2001,
+      "La Reva Electric Car Company a lancé la citadine électrique à batterie compacte REVA à Bengaluru, en Inde."
+     ],
+     [
+      2010,
+      "Mahindra a acquis une participation majoritaire dans la Reva Electric Car Company et a renommé l’entreprise Mahindra Reva Electric Vehicles."
+     ]
+    ]
+   },
+   "FISKER": {
+    "t": "Le nom Fisker dans le domaine des automobiles électrifiées recouvre Fisker Automotive (créée en 2007 et liquidée en 2014) ainsi que Fisker Inc. (créée en 2016, placée en procédure de faillite en 2024 et ayant mis fin à ses activités). Aucune de ces deux sociétés historiques sous le nom Fisker ne subsiste comme constructeur automobile actif, tandis que la lignée du véhicule Karma s’est ensuite poursuivie sous Karma Automotive. Fisker Automotive a produit l’hybride rechargeable Karma et Fisker Inc. a livré le SUV électrique à batterie Ocean fabriqué chez Magna Steyr à Graz, en Autriche.",
+    "f": [
+     "Fisker Inc. a passé contrat avec Magna Steyr à Graz, en Autriche, pour fabriquer le SUV électrique à batterie Ocean.",
+     "La lignée du véhicule électrique Karma issue de Fisker Automotive s’est ensuite poursuivie séparément sous Karma Automotive plutôt que sous le nom Fisker."
+    ],
+    "e": [
+     [
+      2007,
+      "Fisker Automotive a été créée pour développer des véhicules hybrides rechargeables à autonomie étendue, aboutissant au modèle Karma."
+     ],
+     [
+      2016,
+      "Fisker Inc. a été fondée pour développer des véhicules électriques à batterie, lançant ensuite le SUV électrique Ocean."
+     ],
+     [
+      2024,
+      "Fisker Inc. est entrée en procédure de faillite et a mis fin à son activité de véhicules électriques."
+     ]
+    ]
    }
   },
   "es": {
@@ -6579,6 +6854,61 @@
       "Andrew Riker rodó con el coche de carreras de batería Riker Torpedo de 1901 en Coney Island, Nueva York, alcanzando 57,1 millas por hora (92 km/h)."
      ]
     ]
+   },
+   "BOLLORÉ": {
+    "t": "El programa de automóvil eléctrico de Bolloré en torno al Bluecar surgió en las primeras décadas del siglo XXI dentro del grupo francés Bolloré y su filial de baterías Blue Solutions. El propio grupo Bolloré continúa operando en Francia, mientras que el programa del automóvil eléctrico Bluecar finalizó en 2018. El Bluecar era un automóvil eléctrico de batería (BEV) de cuatro plazas equipado con batería de litio-metal-polímero (LMP) y empleado principalmente en el servicio de coche compartido Autolib' en París.",
+    "f": [
+     "El Bluecar empleaba una batería de litio-metal-polímero (LMP) desarrollada por la filial Blue Solutions de Bolloré, que operaba a temperatura elevada y estaba combinada con un supercondensador.",
+     "En el servicio parisino de coche compartido eléctrico Autolib', los vehículos de Bolloré atendían los desplazamientos urbanos entre estaciones provistas de puntos de recarga."
+    ],
+    "e": [
+     [
+      2011,
+      "Bolloré puso en marcha el programa del vehículo eléctrico Bluecar y el servicio de coche compartido eléctrico Autolib' en el área de París."
+     ],
+     [
+      2018,
+      "Bolloré puso fin al programa del vehículo eléctrico Bluecar y al servicio Autolib' en el área de París."
+     ]
+    ]
+   },
+   "REVA": {
+    "t": "Reva Electric Car Company se constituyó en Bengaluru, India, a finales de los años 90, iniciando la fabricación en 2001 para construir automóviles urbanos eléctricos de batería compactos. Después de que Mahindra adquiriera una participación mayoritaria en 2010 y rebautizara el negocio como Mahindra Reva Electric Vehicles, la marca independiente REVA concluyó y dio paso a la gama Mahindra e2o. Fabricó el automóvil urbano eléctrico compacto REVA / REVAi, vendido en el Reino Unido bajo la denominación G-Wiz.",
+    "f": [
+     "En el Reino Unido, el automóvil urbano eléctrico compacto REVAi se comercializó como G-Wiz y está representado en la colección del Science Museum Group.",
+     "Tras la adquisición y el cambio de denominación de la empresa por parte de Mahindra, la línea del automóvil eléctrico pequeño continuó bajo el nombre Mahindra e2o."
+    ],
+    "e": [
+     [
+      2001,
+      "Reva Electric Car Company lanzó el automóvil eléctrico de batería compacto REVA en Bengaluru, India."
+     ],
+     [
+      2010,
+      "Mahindra adquirió una participación mayoritaria en Reva Electric Car Company y rebautizó la empresa como Mahindra Reva Electric Vehicles."
+     ]
+    ]
+   },
+   "FISKER": {
+    "t": "El nombre Fisker en el ámbito de los automóviles electrificados abarca Fisker Automotive (fundada en 2007 y liquidada en 2014) y Fisker Inc. (fundada en 2016, que entró en procedimiento de quiebra en 2024 y cesó su actividad). Ninguna de las dos empresas históricas bajo el nombre Fisker continúa como fabricante activo de automóviles, mientras que la línea del vehículo Karma prosiguió más tarde bajo Karma Automotive. Fisker Automotive fabricó el híbrido enchufable Karma y Fisker Inc. entregó el SUV eléctrico de batería Ocean fabricado por Magna Steyr en Graz, Austria.",
+    "f": [
+     "Fisker Inc. contrató con Magna Steyr en Graz, Austria, la fabricación del SUV eléctrico de batería Ocean.",
+     "La línea del vehículo eléctrico Karma procedente de Fisker Automotive continuó más adelante de forma independiente bajo Karma Automotive en lugar del nombre Fisker."
+    ],
+    "e": [
+     [
+      2007,
+      "Se creó Fisker Automotive para desarrollar vehículos híbridos enchufables de autonomía extendida, lo que dio lugar al modelo Karma."
+     ],
+     [
+      2016,
+      "Se fundó Fisker Inc. enfocada en vehículos eléctricos de batería, lanzando posteriormente el SUV eléctrico Ocean."
+     ],
+     [
+      2024,
+      "Fisker Inc. entró en procedimiento de quiebra y cesó su negocio de vehículos eléctricos."
+     ]
+    ]
    }
   },
   "it": {
@@ -7673,6 +8003,61 @@
      [
       1901,
       "Andrew Riker fece correre l’auto da corsa a batteria Riker Torpedo del 1901 a Coney Island, New York, raggiungendo 57,1 miglia orarie (92 km/h)."
+     ]
+    ]
+   },
+   "BOLLORÉ": {
+    "t": "Il programma di auto elettrica Bolloré legato alla Bluecar nacque nei primi decenni del XXI secolo all’interno del gruppo francese Bolloré e della sua controllata per le batterie Blue Solutions. Lo stesso gruppo Bolloré prosegue in Francia, mentre il programma dell’auto elettrica Bluecar si è concluso nel 2018. La Bluecar era un’auto elettrica a batteria (BEV) a quattro posti dotata di batteria al litio-metallo-polimero (LMP) e impiegata soprattutto nel servizio di car sharing Autolib' a Parigi.",
+    "f": [
+     "La Bluecar utilizzava una batteria al litio-metallo-polimero (LMP) sviluppata dalla controllata Blue Solutions di Bolloré, operante a temperatura elevata e abbinata a un supercondensatore.",
+     "Nel servizio parigino di car sharing elettrico Autolib', i veicoli Bolloré svolgevano il noleggio urbano tra stazioni dotate di punti di ricarica."
+    ],
+    "e": [
+     [
+      2011,
+      "Bolloré ha avviato il programma del veicolo elettrico Bluecar e il servizio di car sharing elettrico Autolib' nell’area di Parigi."
+     ],
+     [
+      2018,
+      "Bolloré ha concluso il programma del veicolo elettrico Bluecar e il servizio Autolib' nell’area di Parigi."
+     ]
+    ]
+   },
+   "REVA": {
+    "t": "La Reva Electric Car Company nacque a Bengaluru, in India, alla fine degli anni Novanta con avvio della produzione nel 2001 per realizzare city car elettriche a batteria compatte. Dopo l’acquisizione della quota di maggioranza da parte di Mahindra nel 2010 e la ridenominazione in Mahindra Reva Electric Vehicles, il marchio autonomo REVA si concluse confluendo nella gamma Mahindra e2o. Realizzò la city car elettrica compatta REVA / REVAi, venduta nel Regno Unito con il nome G-Wiz.",
+    "f": [
+     "Nel Regno Unito la city car elettrica compatta REVAi fu commercializzata come G-Wiz ed è presente nella collezione del Science Museum Group.",
+     "In seguito all’acquisizione e alla ridenominazione dell’attività da parte di Mahindra, la linea della piccola auto elettrica proseguì con la denominazione Mahindra e2o."
+    ],
+    "e": [
+     [
+      2001,
+      "La Reva Electric Car Company ha lanciato la city car elettrica a batteria compatta REVA a Bengaluru, in India."
+     ],
+     [
+      2010,
+      "Mahindra ha acquisito una quota di maggioranza nella Reva Electric Car Company, ridenominando l’impresa Mahindra Reva Electric Vehicles."
+     ]
+    ]
+   },
+   "FISKER": {
+    "t": "Il nome Fisker nell’ambito delle automobili elettrificate comprende Fisker Automotive (fondata nel 2007 e liquidata nel 2014) e Fisker Inc. (fondata nel 2016, entrata in procedura fallimentare nel 2024 e cessata). Nessuna delle due società storiche a marchio Fisker prosegue come casa automobilistica attiva, mentre la linea della vettura Karma è proseguita in seguito sotto Karma Automotive. Fisker Automotive ha prodotto l’ibrida plug-in Karma e Fisker Inc. ha consegnato il SUV elettrico a batteria Ocean realizzato da Magna Steyr a Graz, in Austria.",
+    "f": [
+     "Fisker Inc. ha stipulato un contratto con Magna Steyr a Graz, in Austria, per la produzione del SUV elettrico a batteria Ocean.",
+     "La linea del veicolo elettrico Karma nata in Fisker Automotive è proseguita in seguito separatamente sotto Karma Automotive anziché sotto il nome Fisker."
+    ],
+    "e": [
+     [
+      2007,
+      "È stata costituita Fisker Automotive per sviluppare veicoli ibridi plug-in ad autonomia estesa, arrivando al modello Karma."
+     ],
+     [
+      2016,
+      "È stata fondata Fisker Inc. orientata ai veicoli elettrici a batteria, lanciando in seguito il SUV elettrico Ocean."
+     ],
+     [
+      2024,
+      "Fisker Inc. è entrata in procedura fallimentare e ha cessato l’attività legata ai veicoli elettrici."
      ]
     ]
    }
@@ -9003,6 +9388,54 @@
      "https://www.thehenryford.org/collections/explore/artifact/225977?AssetId=THF195852"
     ]
    }
+  ],
+  "BOLLORÉ": [
+   {
+    "n": "Bluecar",
+    "v": "Four-seat LMP battery electric car (2011–2018)",
+    "mk": "FR",
+    "kw": null,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://www.bollore.com/wp-content/uploads/2018/12/bolloreinstitgbsecurise.pdf"
+    ]
+   }
+  ],
+  "REVA": [
+   {
+    "n": "REVA / REVAi (G-Wiz)",
+    "v": "Compact urban battery-electric car (2001–2016)",
+    "mk": "GB",
+    "kw": null,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://collection.sciencemuseumgroup.org.uk/objects/co8414844/reva-electric-car"
+    ]
+   }
+  ],
+  "FISKER": [
+   {
+    "n": "Ocean",
+    "v": "Battery-electric SUV (2023–2024)",
+    "mk": "US",
+    "kw": null,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://www.sec.gov/Archives/edgar/data/1720990/000172099023000020/fsr-20221231.htm"
+    ]
+   }
   ]
  },
  "src": {
@@ -9295,6 +9728,15 @@
   "RIKER": [
    "https://www.si.edu/object/riker-electric-automobile%3Anmah_843698",
    "https://www.si.edu/object/riker-electric-automobile-ca-1900%3Anmah_840488"
+  ],
+  "BOLLORÉ": [
+   "https://www.bollore.com/wp-content/uploads/2018/12/bolloreinstitgbsecurise.pdf"
+  ],
+  "REVA": [
+   "https://collection.sciencemuseumgroup.org.uk/objects/co8414844/reva-electric-car"
+  ],
+  "FISKER": [
+   "https://www.sec.gov/Archives/edgar/data/1720990/000172099023000020/fsr-20221231.htm"
   ]
  },
  "ev_src": {
@@ -9858,6 +10300,33 @@
    [
     "https://www.thehenryford.org/collections/explore/artifact/225977?AssetId=THF195852"
    ]
+  ],
+  "BOLLORÉ": [
+   [
+    "https://www.bollore.com/wp-content/uploads/2018/12/bolloreinstitgbsecurise.pdf"
+   ],
+   [
+    "https://www.bollore.com/wp-content/uploads/2018/12/bolloreinstitgbsecurise.pdf"
+   ]
+  ],
+  "REVA": [
+   [
+    "https://collection.sciencemuseumgroup.org.uk/objects/co8414844/reva-electric-car"
+   ],
+   [
+    "https://collection.sciencemuseumgroup.org.uk/objects/co8414844/reva-electric-car"
+   ]
+  ],
+  "FISKER": [
+   [
+    "https://www.sec.gov/Archives/edgar/data/1720990/000172099023000020/fsr-20221231.htm"
+   ],
+   [
+    "https://www.sec.gov/Archives/edgar/data/1720990/000172099023000020/fsr-20221231.htm"
+   ],
+   [
+    "https://www.sec.gov/Archives/edgar/data/1720990/000172099023000020/fsr-20221231.htm"
+   ]
   ]
  },
  "ev_chem": {
@@ -10097,6 +10566,19 @@
   "RIKER": [
    null,
    null
+  ],
+  "BOLLORÉ": [
+   "Li-ion",
+   "Li-ion"
+  ],
+  "REVA": [
+   null,
+   null
+  ],
+  "FISKER": [
+   "Li-ion",
+   "NMC",
+   null
   ]
  },
  "page": {
@@ -10113,7 +10595,7 @@
    "desc": "{b} v Autopedii FutureOfCars.eu: historie značky, elektromobily v její historii, vybrané modely s bateriemi a podíl na evropském trhu elektromobilů.",
    "allH1": "Značky aut a jejich elektromobily",
    "allTitle": "Značky aut a elektromobily | Autopedie FutureOfCars.eu",
-   "allLead": "58 automobilových značek: historie, elektromobily v jejich historii, modely s bateriemi a podíl na evropském trhu.",
+   "allLead": "61 automobilových značek: historie, elektromobily v jejich historii, modely s bateriemi a podíl na evropském trhu.",
    "histH": "Úplná historie",
    "histMeta": "{n} {ch} · asi {m} min čtení",
    "histEn": "Úplná historie je zatím jen v angličtině.",
@@ -10136,7 +10618,7 @@
    "desc": "{b} in the FutureOfCars.eu Autopedia: brand history, electric cars in its history, selected models with batteries and share of the European EV market.",
    "allH1": "Car brands and their electric cars",
    "allTitle": "Car brands and electric cars | FutureOfCars.eu Autopedia",
-   "allLead": "58 car brands: history, electric cars in their history, models with batteries and share of the European market.",
+   "allLead": "61 car brands: history, electric cars in their history, models with batteries and share of the European market.",
    "histH": "Full history",
    "histMeta": "{n} {ch} · about {m} min read",
    "histEn": "",
@@ -10159,7 +10641,7 @@
    "desc": "{b} in der Autopedia von FutureOfCars.eu: Markengeschichte, Elektroautos in ihrer Geschichte, ausgewählte Modelle mit Batterien und Anteil am europäischen E-Auto-Markt.",
    "allH1": "Automarken und ihre Elektroautos",
    "allTitle": "Automarken und Elektroautos | Autopedia FutureOfCars.eu",
-   "allLead": "58 Automarken: Geschichte, Elektroautos in ihrer Geschichte, Modelle mit Batterien und Anteil am europäischen Markt.",
+   "allLead": "61 Automarken: Geschichte, Elektroautos in ihrer Geschichte, Modelle mit Batterien und Anteil am europäischen Markt.",
    "histH": "Vollständige Geschichte",
    "histMeta": "{n} {ch} · etwa {m} Min. Lesezeit",
    "histEn": "Die vollständige Geschichte gibt es vorerst nur auf Englisch.",
@@ -10182,7 +10664,7 @@
    "desc": "{b} w Autopedii FutureOfCars.eu: historia marki, samochody elektryczne w jej historii, wybrane modele z bateriami i udział w europejskim rynku elektryków.",
    "allH1": "Marki samochodów i ich elektryki",
    "allTitle": "Marki samochodów i elektryki | Autopedia FutureOfCars.eu",
-   "allLead": "58 marek samochodów: historia, elektryki w ich historii, modele z bateriami i udział w rynku europejskim.",
+   "allLead": "61 marek samochodów: historia, elektryki w ich historii, modele z bateriami i udział w rynku europejskim.",
    "histH": "Pełna historia",
    "histMeta": "{n} {ch} · ok. {m} min czytania",
    "histEn": "Pełna historia jest na razie dostępna tylko po angielsku.",
@@ -10205,7 +10687,7 @@
    "desc": "{b} dans l’Autopédie de FutureOfCars.eu : histoire de la marque, voitures électriques dans son histoire, modèles choisis avec batteries et part du marché européen des VE.",
    "allH1": "Marques automobiles et leurs voitures électriques",
    "allTitle": "Marques automobiles et voitures électriques | Autopédie FutureOfCars.eu",
-   "allLead": "58 marques automobiles : histoire, voitures électriques dans leur histoire, modèles avec batteries et part du marché européen.",
+   "allLead": "61 marques automobiles : histoire, voitures électriques dans leur histoire, modèles avec batteries et part du marché européen.",
    "histH": "Histoire complète",
    "histMeta": "{n} {ch} · environ {m} min de lecture",
    "histEn": "L’histoire complète n’existe pour l’instant qu’en anglais.",
@@ -10228,7 +10710,7 @@
    "desc": "{b} en la Autopedia de FutureOfCars.eu: historia de la marca, eléctricos en su historia, modelos seleccionados con baterías y cuota del mercado europeo de eléctricos.",
    "allH1": "Marcas de coches y sus eléctricos",
    "allTitle": "Marcas de coches y eléctricos | Autopedia FutureOfCars.eu",
-   "allLead": "58 marcas de coches: historia, eléctricos en su historia, modelos con baterías y cuota del mercado europeo.",
+   "allLead": "61 marcas de coches: historia, eléctricos en su historia, modelos con baterías y cuota del mercado europeo.",
    "histH": "Historia completa",
    "histMeta": "{n} {ch} · unos {m} min de lectura",
    "histEn": "Por ahora la historia completa solo está en inglés.",
@@ -10251,7 +10733,7 @@
    "desc": "{b} nell’Autopedia di FutureOfCars.eu: storia del marchio, auto elettriche nella sua storia, modelli scelti con batterie e quota del mercato europeo delle elettriche.",
    "allH1": "Marchi auto e le loro elettriche",
    "allTitle": "Marchi auto ed elettriche | Autopedia FutureOfCars.eu",
-   "allLead": "58 marchi auto: storia, elettriche nella loro storia, modelli con batterie e quota del mercato europeo.",
+   "allLead": "61 marchi auto: storia, elettriche nella loro storia, modelli con batterie e quota del mercato europeo.",
    "histH": "Storia completa",
    "histMeta": "{n} {ch} · circa {m} min di lettura",
    "histEn": "Per ora la storia completa è disponibile solo in inglese.",
