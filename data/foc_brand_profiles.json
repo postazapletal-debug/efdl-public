@@ -970,19 +970,19 @@
     ]
    },
    "BERSEY": {
-    "t": "Značka Bersey byla spjata s elektrickými vozy taxi navrženými britským konstruktérem Walterem Berseyem pro londýnskou společnost London Electrical Cab Company v roce 1897. Společnost sídlila v Londýně a zanikla v srpnu 1899 kvůli vysokým nákladům na baterie a pneumatiky i technickým poruchám. Vozy Bersey byly čistě bateriovými elektromobily nasazenými jako první motorové vozy taxi v Londýně.",
+    "t": "Bersey označuje britské elektrické taxíky navržené Walterem Berseym a uvedené v Londýně v roce 1897. Provozovala je londýnská London Electrical Cab Company, jejíž služba skončila v roce 1899. Vozy používaly bateriový elektrický pohon a výměnné akumulátorové sestavy.",
     "f": [
-     "Podle záznamů britského Science Museum Group bylo celkem postaveno 77 elektrických vozů taxi podle konstrukce Waltera Berseyho.",
-     "Zachovaný vůz Bersey z roku 1897, vyrobený společností Great Horseless Carriage Company v Coventry, je součástí sbírek Science Museum v Londýně."
+     "Baterie se vyměňovaly hydraulickým zvedákem přibližně za dvě až tři minuty.",
+     "První vozy stavěla Great Horseless Carriage Company, nikoli samostatná továrna nazvaná Bersey."
     ],
     "e": [
      [
       1897,
-      "Společnost London Electrical Cab Company zahájila v Londýně provoz elektrických vozů taxi navržených Walterem Berseyem."
+      "Dne 19. srpna byl zahájen londýnský provoz bateriových taxíků Bersey."
      ],
      [
       1899,
-      "V srpnu ukončila London Electrical Cab Company činnost kvůli provozní ztrátovosti způsobené poruchami a vysokými náklady na baterie a pneumatiky."
+      "V srpnu skončil provoz společnosti po problémech se spolehlivostí a náklady."
      ]
     ]
    },
@@ -1067,19 +1067,23 @@
     ]
    },
    "KRIÉGER": {
-    "t": "Značka Kriéger byla spojena s francouzským konstruktérem Louisem Kriégrem a společností Compagnie Parisienne des Voitures Électriques (Procédés Kriéger), založenou v roce 1897 se sídlem v Paříži a továrnou v Courbevoie. Historický podnik nemá žádného dnešního automobilového nástupce a výrobu elektrických vozidel v rámci této organizace ukončil v roce 1909. Proslul elektrickými městskými kočáry a fiakry s pohonem předních kol, rekuperačním brzděním i benzinoelektrickými hybridy.",
+    "t": "Kriéger byla francouzská značka elektrických vozů pařížské společnosti založené roku 1897. Výroba probíhala v Courbevoie a původní podnik dospěl do likvidační etapy roku 1909. Bateriové kočáry používaly samostatné motory předních kol, zatímco další konstrukce přenášely výkon spalovacího motoru elektricky.",
     "f": [
-     "Podle záznamů Science Museum Group umožňoval válcový kontrolér Kriéger sedm jízdních stupňů vpřed bez odporů a dále polohy setrvačného dojezdu, rekuperace, zpětného chodu a nouzového brzdění.",
-     "Louis Kriéger absolvoval v roce 1901 dálkovou jízdu na trase Paříž–Châtellerault o délce 307 kilometrů elektrickým vozidlem."
+     "Baterie Electrolette z roku 1901 se vysouvala zadním otvorem rámu.",
+     "Kriégerův Brougham z roku 1904 umožňoval rekuperační brzdění."
     ],
     "e": [
      [
       1897,
-      "V Paříži vznikla společnost Compagnie Parisienne des Voitures Électriques (Procédés Kriéger) s výrobou v Courbevoie zaměřená na elektrická silniční vozidla."
+      "Vznikla Compagnie parisienne des voitures électriques používající Kriégerovy konstrukce."
      ],
      [
       1901,
-      "Louis Kriéger absolvoval dálkovou elektrickou jízdu mezi Paříží a Châtellerault v délce 307 kilometrů."
+      "Electrolette používala výsuvnou baterii Fulmen se 44 články."
+     ],
+     [
+      1904,
+      "Vznikl dochovaný bateriový Brougham se samostatným pohonem předních kol."
      ]
     ]
    },
@@ -1260,19 +1264,23 @@
     ]
    },
    "COLUMBIA": {
-    "t": "Značka elektromobilů Columbia vznikla v Hartfordu ve státě Connecticut na konci 90. let 19. století v rámci společnosti Pope Manufacturing Company Alberta Augusta Popeho a později byla spojena se společnostmi Electric Vehicle Company a Columbia Motor Car Company. Historický provoz elektromobilů nemá žádného aktivního automobilového nástupce a skončil kolem roku 1913. Patřila mezi první sériově vyráběné bateriové elektromobily v USA a zahrnovala elektrické runabouty, městské kočáry a taxíky.",
+    "t": "Columbia byla americká značka automobilů navazující na jízdní kola podniku Alberta Popa, s elektrickými vozy od roku 1897. Výrobní zázemí měla v Hartfordu a prošla několika podnikovými reorganizacemi před koncem značky v roce 1913. Nabízela bateriové automobily, ale také vozy se spalovacím motorem.",
     "f": [
-     "První dáma Helen Taftová a prezident William Howard Taft využívali v roce 1909 ve vozovém parku Bílého domu elektromobil Columbia.",
-     "Dochované elektromobily Columbia jsou uchovávány v muzejních sbírkách, mimo jiné v Smithsonian Institution (National Museum of American History) a v Louwman Museum."
+     "Řidič Columbie Victoria z roku 1901 ovládal vůz ze stanoviště za cestujícími.",
+     "Lékař John Oscar Skinner používal elektrickou Columbii z roku 1904 až do roku 1932."
     ],
     "e": [
      [
       1897,
-      "Společnost Pope Manufacturing Company začala v Hartfordu ve státě Connecticut stavět rané bateriové motorové vozy pod značkou Columbia."
+      "Pope Manufacturing uvedla elektrické automobily Columbia."
+     ],
+     [
+      1899,
+      "Vznikl dochovaný bateriový Columbia Electric Landaulet se dvěma motory zadních kol."
      ],
      [
       1904,
-      "Columbia vyráběla bateriové runabouty a městské kočáry doložené v muzejních sbírkách, jako jsou Smithsonian Institution a The Henry Ford."
+      "Electric Vehicle Company vyrobila elektrický runabout později používaný lékařem Johnem Oscarem Skinnerem."
      ]
     ]
    },
@@ -1365,53 +1373,61 @@
     ]
    },
    "WAVERLEY": {
-    "t": "Značka elektromobilů Waverley vznikla v Indianapolisu ve státě Indiana v roce 1898 v návaznosti na společnost Indiana Bicycle Company, v letech 1903–1908 krátce působila jako Pope-Waverley a později pokračovala jako The Waverley Company. Historický výrobce elektromobilů nemá žádného dnešního aktivního automobilového nástupce a výrobu ukončil v roce 1916. Vyráběl bateriové runabouty, uzavřená kupé i lehké rozvážkové vozy pro městský provoz.",
+    "t": "Waverley byla americká značka elektrických vozů vyráběných v Indianapolis od konce devatenáctého století. Navazovala na Indiana Bicycle Company a po etapě Pope-Waverley pokračovala pod místními vlastníky jako Waverley Company. Nabízela bateriové osobní i užitkové automobily až přibližně do roku 1916.",
     "f": [
-     "Během své podnikové historie v Indianapolisu vystupovala značka pod ranými označeními Waverley / Indiana Bicycle Company i jako Pope-Waverley (1903–1908), než se vrátila jako The Waverley Company.",
-     "Dochované rané elektromobily a dobová propagační literatura, například prodejní katalog Waverley Electric z roku 1899, jsou doloženy v muzejních sbírkách včetně muzea The Henry Ford."
+     "Waverley používalo společný přístroj pro měření napětí baterie a proudu odebíraného pohonem.",
+     "Předváděcí cesta do Redlands a zpět v roce 1910 zahrnovala dodatečné nabíjení, nikoli jedinou bateriovou dávku."
     ],
     "e": [
      [
-      1898,
-      "V Indianapolisu ve státě Indiana vznikla bateriová vozidla pod jménem Waverley spojená se společností Indiana Bicycle Company."
+      1899,
+      "Indiana Bicycle Company vydala katalog elektrických vozů Waverley."
      ],
      [
-      1903,
-      "Waverley se stal součástí skupiny Pope / American Bicycle Company jako Pope-Waverley (1903–1908), než se vrátil jako The Waverley Company."
+      1904,
+      "Elektrická automobilová řada přijala jméno Pope-Waverley."
+     ],
+     [
+      1909,
+      "Výroba elektrických automobilů pokračovala pod samostatným jménem Waverley Company."
      ]
     ]
    },
    "FRITCHLE": {
-    "t": "Společnost Fritchle Automobile & Battery Company založil v roce 1908 v Denveru ve státě Colorado Oliver Parker Fritchle pro výrobu bateriových elektromobilů a vlastních akumulátorů. Podnik působil v Denveru a výrobu elektromobilů ukončil kolem roku 1917 bez dnešního aktivního automobilového nástupce. Proslul dálkovými jízdami elektromobilů – včetně cesty z Lincolnu v Nebrasce do New Yorku v roce 1908 – a uváděl dojezd 100 mil (161 km) na jedno nabití.",
+    "t": "Fritchle byla americká značka bateriových automobilů spojená s vynálezcem Oliverem Parkerem Fritchlem. Jeho automobilový podnik sídlil v Denveru a činnost ukončil v roce 1917. Spojoval vlastní bateriovou techniku s elektrickými osobními vozy a jejich dálkovým předváděním.",
     "f": [
-     "V roce 1908 jel Oliver Parker Fritchle s bateriovým elektromobilem Fritchle na dálkové trase z Lincolnu v Nebrasce do New Yorku, spojované v historických pramenech s údajem o 100 mílích (161 km) na jedno nabití.",
-     "Dochovaný elektromobil Fritchle z roku 1914 je uchováván ve sbírkách instituce History Colorado."
+     "Fritchle v roce 1908 podnikl elektrickým automobilem cestu z Lincolnu do New Yorku s průběžným nabíjením.",
+     "Patent z roku 1915 se zabýval ukazováním stavu nabití a odhadem zbývajícího dosahu."
     ],
     "e": [
      [
-      1908,
-      "Oliver Parker Fritchle založil v Denveru ve státě Colorado společnost Fritchle Automobile & Battery Company a uskutečnil dálkovou elektrickou jízdu z Lincolnu v Nebrasce do New Yorku."
+      1906,
+      "Fritchle prodal svůj první elektrický automobil."
      ],
      [
-      1914,
-      "Značka Fritchle vyráběla bateriové osobní elektromobily doložené dochovaným vozem z roku 1914 v History Colorado."
+      1908,
+      "Absolvoval předváděcí jízdu elektrickým vozem z Lincolnu do New Yorku."
+     ],
+     [
+      1915,
+      "Byl udělen patent na zařízení pro zjišťování stavu nabití akumulátoru."
      ]
     ]
    },
    "HENNEY": {
-    "t": "Projekt elektromobilu Henney Kilowatt vznikl ve Freeportu ve státě Illinois v letech 1959–1961 za účasti společnosti Henney Motor Company společně s National Union Electric / Eureka Williams a elektrárenskými partnery. Historický program elektromobilů nemá žádného dnešního aktivního automobilového nástupce a skončil v roce 1961 po malosériové výrobě. Přestavoval karoserie Renault Dauphine na bateriové elektromobily pracující zpočátku na 36 voltů a později na 72 voltů.",
+    "t": "Henney byla americká karosářská značka spojená s Freeportem v Illinois. Její historický elektrický program vznikl ve skupině National Union Electric s montáží u Eureka Williams v Bloomingtonu. Henney Kilowatt z let 1959–1961 používal základ Renaultu Dauphine a olověné baterie.",
     "f": [
-     "Vůz Henney Kilowatt využíval karoserii Renault Dauphine přestavěnou na bateriový elektrický pohon a zpočátku pracoval s napětím 36 voltů, než přešel na 72voltový elektrický systém.",
-     "Dochované vozy Henney Kilowatt a dobová prodejní literatura (kolem roku 1960) se nacházejí v muzejních sbírkách včetně muzea The Henry Ford a Lane Motor Museum."
+     "Elektrický vůz montoval podnik známý také vysavači Eureka.",
+     "Dobová reklama nabízela podle klimatu benzinové odmrazování, ačkoli samotná trakce byla elektrická."
     ],
     "e": [
      [
       1959,
-      "Ve Freeportu ve státě Illinois vznikl projekt bateriového elektromobilu Henney Kilowatt na karoserii Renault Dauphine."
+      "Henney Kilowatt vstoupil do nabídky jako BEV s olověnou bateriovou soustavou 36 V."
      ],
      [
-      1961,
-      "Malosériová výroba modelu Henney Kilowatt skončila v roce 1961."
+      1960,
+      "Pro Kilowatt byla připravena modernizovaná bateriová soustava 72 V."
      ]
     ]
    },
@@ -1504,6 +1520,78 @@
      [
       2026,
       "Byly uvedeny bateriové e-Hijet Cargo a e-Atrai s akumulátorem LFP 36,6 kWh."
+     ]
+    ]
+   },
+   "BUDDY": {
+    "t": "Buddy je norská značka malých elektromobilů navazující na dánský Kewet a na provozní historii od roku 1992. Aktivní společnost Buddy Electric AS sídlí v Oslu a byla založena v roce 2010. Výroba automobilů skončila v roce 2014, zatímco podnik pokračoval s elektrokoly Buddy Bike.",
+    "f": [
+     "Buddy měl tři místa, ale byl homologován jako čtyřkolový motocykl.",
+     "Historická provedení zahrnovala olověné i lithium-iontové baterie."
+    ],
+    "e": [
+     [
+      2005,
+      "Kewet Buddy byl dokončen a získal evropské schválení."
+     ],
+     [
+      2009,
+      "Nová generace byla představena pod jménem MetroBuddy."
+     ],
+     [
+      2014,
+      "Skončila výroba automobilů a následovalo zaměření na elektrokola Buddy Bike."
+     ]
+    ]
+   },
+   "MIA ELECTRIC": {
+    "t": "Mia Electric byla francouzská automobilová společnost založená v roce 2009 s návazností na Heuliez. Sídlila a vyráběla v Cerizay a její automobilová činnost skončila v soudní likvidaci roku 2014. Bateriový model Mia se uplatnil také v institucionálních vozových parcích.",
+    "f": [
+     "Mia se objevovala ve vozovém parku regionu Nouvelle-Aquitaine ještě v roce 2018.",
+     "Soudní likvidace roku 2014 a rejstříkové uzavření společnosti roku 2025 jsou různá data."
+    ],
+    "e": [
+     [
+      2012,
+      "Mia je doložena mezi bateriovými elektromobily vyráběnými ve Francii v Cerizay."
+     ],
+     [
+      2013,
+      "Mia Electric figurovala mezi vybranými dodavateli společného nákupu elektrických osobních vozidel."
+     ],
+     [
+      2014,
+      "Dne 12. března byla Mia Electric uvedena do soudní likvidace."
+     ]
+    ]
+   },
+   "SOUSEDÍK": {
+    "t": "Josef Sousedík založil ve Vsetíně roku 1919 elektrotechnický podnik a vyvíjel také silniční elektrické pohony. Továrna se roku 1934 začlenila do Ringhoffer-Tatry a od roku 1946 pokračovala jako MEZ Vsetín. Jeho experimentální automobil používal čtyři nábojové elektromotory; doložena je také benzinoelektrická automobilová konstrukce.",
+    "f": [
+     "Sousedíkův dochovaný automobilový motor má vnější kotvu a dutý nosný čep.",
+     "Jeho experimentální automobil měl samostatný elektromotor u každého ze čtyř kol."
+    ],
+    "e": [
+     [
+      1927,
+      "Sousedík získal patent týkající se elektrického automobilu."
+     ],
+     [
+      1930,
+      "Do období 1930–1931 je datován dochovaný nábojový motor jeho experimentálního automobilu."
+     ]
+    ]
+   },
+   "TROUVÉ": {
+    "t": "Gustave Trouvé byl francouzský vynálezce působící v pařížské dílně. Jeho dopravní experimenty patřily k širší konstrukční činnosti, kterou ukončila jeho smrt roku 1902. V dubnu 1881 předvedl elektrickou tříkolku a následně také elektrický člun.",
+    "f": [
+     "Tříkolka předvedená roku 1881 byla jednotlivý experimentální exemplář, nikoli sériový automobil.",
+     "Elektrický člun Le Téléphone používal primární dichromanové články."
+    ],
+    "e": [
+     [
+      1881,
+      "V dubnu proběhly jízdy akumulátorové tříkolky v pařížské rue de Valois."
      ]
     ]
    }
@@ -2473,19 +2561,19 @@
     ]
    },
    "BERSEY": {
-    "t": "The Bersey marque was associated with electric taxi cabs designed by British engineer Walter Bersey for the London Electrical Cab Company in 1897. The company was based in London and closed down in August 1899 due to breakdowns and the high cost of batteries and tyres. Bersey cabs were pure battery-electric vehicles deployed as London’s first self-propelled taxi cabs.",
+    "t": "Bersey identifies British electric taxis designed by Walter Bersey and introduced in London in 1897. They were operated by London Electrical Cab Company, whose service ended in 1899. The vehicles used battery-electric propulsion and exchangeable battery assemblies.",
     "f": [
-     "According to Science Museum Group records, a total of 77 electric taxi cabs were built to Walter Bersey’s design.",
-     "A surviving 1897 Bersey cab, built by the Great Horseless Carriage Company in Coventry, is preserved in the Science Museum collection in London."
+     "Batteries were exchanged using hydraulic lifting equipment in approximately two to three minutes.",
+     "Great Horseless Carriage Company built the first vehicles, rather than an independent factory named Bersey."
     ],
     "e": [
      [
       1897,
-      "The London Electrical Cab Company introduced electric taxi cabs designed by Walter Bersey into service in London."
+      "London service of Bersey battery-electric taxis began on 19 August."
      ],
      [
       1899,
-      "In August, the London Electrical Cab Company closed down after breakdowns and high battery and tyre costs made operations unprofitable."
+      "The company’s operation ended in August following reliability and cost problems."
      ]
     ]
    },
@@ -2570,19 +2658,23 @@
     ]
    },
    "KRIÉGER": {
-    "t": "The Kriéger marque was associated with French engineer Louis Kriéger and the Compagnie Parisienne des Voitures Électriques (Procédés Kriéger), founded in 1897 with offices in Paris and a factory in Courbevoie. The historical enterprise has no modern automotive successor and ceased electric vehicle production under this organisation in 1909. It became known for electric town carriages and cabs with front-wheel electric drive, regenerative braking and petrol-electric hybrid vehicles.",
+    "t": "Kriéger was a French electric-vehicle brand of a Paris company founded in 1897. Manufacturing took place in Courbevoie, and the original enterprise had entered a liquidation phase by 1909. Its battery carriages used independent front-wheel motors, while other designs transmitted combustion-engine power electrically.",
     "f": [
-     "According to Science Museum Group records, Kriéger’s drum-type controller provided seven forward speeds without resistances alongside coasting, regenerative, reverse and emergency braking positions.",
-     "Louis Kriéger completed a 307-kilometre long-distance journey between Paris and Châtellerault in 1901 using an electric vehicle."
+     "The battery of the 1901 Electrolette slid out through a rear opening in the frame.",
+     "Kriéger’s 1904 Brougham provided regenerative braking."
     ],
     "e": [
      [
       1897,
-      "The Compagnie Parisienne des Voitures Électriques (Procédés Kriéger) was established in Paris with manufacturing at Courbevoie to build electric road vehicles."
+      "Compagnie parisienne des voitures électriques was established to use Kriéger designs."
      ],
      [
       1901,
-      "Louis Kriéger completed a 307-kilometre electric road run between Paris and Châtellerault."
+      "Electrolette used a removable Fulmen battery with 44 cells."
+     ],
+     [
+      1904,
+      "The surviving battery-electric Brougham with independent front-wheel drive was built."
      ]
     ]
    },
@@ -2763,19 +2855,23 @@
     ]
    },
    "COLUMBIA": {
-    "t": "The Columbia electric automobile marque originated in Hartford, Connecticut, in the late 1890s under Albert Augustus Pope’s Pope Manufacturing Company and was later associated with the Electric Vehicle Company and Columbia Motor Car Company. The historical electric vehicle operation has no modern active carmaker successor and ended around 1913. It was among the earliest series-built battery-electric automobiles in the United States, producing electric runabouts, town carriages and cabs.",
+    "t": "Columbia was an American car brand descended from Albert Pope’s bicycle business, with electric vehicles from 1897. Its manufacturing base was in Hartford, and it passed through several corporate reorganisations before the brand ended in 1913. It offered battery-electric cars as well as combustion-engine vehicles.",
     "f": [
-     "First Lady Helen Taft and President William Howard Taft used a Columbia electric carriage in the White House fleet in 1909.",
-     "Surviving Columbia electric automobiles are preserved in museum collections, including the Smithsonian’s National Museum of American History and the Louwman Museum."
+     "The driver of the 1901 Columbia Victoria controlled the car from a position behind the passengers.",
+     "Physician John Oscar Skinner used his 1904 electric Columbia until 1932."
     ],
     "e": [
      [
       1897,
-      "Pope Manufacturing Company began building early battery-electric motor carriages under the Columbia name in Hartford, Connecticut."
+      "Pope Manufacturing introduced Columbia electric automobiles."
+     ],
+     [
+      1899,
+      "The surviving battery-electric Columbia Electric Landaulet was built with two rear-wheel motors."
      ],
      [
       1904,
-      "Columbia produced battery-electric runabouts and town carriages represented in museum collections such as the Smithsonian Institution and The Henry Ford."
+      "Electric Vehicle Company built the electric runabout later used by physician John Oscar Skinner."
      ]
     ]
    },
@@ -2868,53 +2964,61 @@
     ]
    },
    "WAVERLEY": {
-    "t": "The Waverley electric automobile marque originated in Indianapolis, Indiana, in 1898 through the Indiana Bicycle Company, briefly operated as Pope-Waverley between 1903 and 1908, and later continued as The Waverley Company. The historical electric vehicle manufacturer has no modern active carmaker successor and ceased production in 1916. It built battery-electric runabouts, enclosed coupes and light delivery vehicles for urban transport.",
+    "t": "Waverley was an American electric-vehicle brand manufactured in Indianapolis from the late nineteenth century. It developed from Indiana Bicycle Company and continued under local owners as Waverley Company after the Pope-Waverley period. It offered battery-electric passenger and commercial vehicles until approximately 1916.",
     "f": [
-     "During its corporate history in Indianapolis, the marque appeared both under early Waverley / Indiana Bicycle Company designations and under Pope-Waverley (1903–1908) before returning as The Waverley Company.",
-     "Surviving early electric vehicles and period sales literature such as the 1899 Waverley Electric catalog are documented in museum collections including The Henry Ford."
+     "Waverley used a combined instrument measuring battery voltage and current drawn by the drivetrain.",
+     "The demonstration journey to Redlands and back in 1910 included additional charging rather than a single battery charge."
     ],
     "e": [
      [
-      1898,
-      "Battery-electric vehicles under the Waverley name emerged in Indianapolis, Indiana, linked to the Indiana Bicycle Company."
+      1899,
+      "Indiana Bicycle Company issued a catalogue of Waverley electric vehicles."
      ],
      [
-      1903,
-      "Waverley became part of the Pope / American Bicycle Company group as Pope-Waverley (1903–1908) before returning as The Waverley Company."
+      1904,
+      "The electric vehicle range adopted the Pope-Waverley name."
+     ],
+     [
+      1909,
+      "Electric-car manufacturing continued under the independent Waverley Company name."
      ]
     ]
    },
    "FRITCHLE": {
-    "t": "The Fritchle Automobile & Battery Company was founded in Denver, Colorado, in 1908 by Oliver Parker Fritchle to build battery-electric automobiles and proprietary storage batteries. The enterprise operated in Denver and ceased electric car manufacturing around 1917 with no modern active carmaker successor. It became known for long-distance electric road demonstrations—including the 1908 run from Lincoln, Nebraska, to New York—and claimed 100 miles (161 km) per charge.",
+    "t": "Fritchle was an American battery-electric car brand associated with inventor Oliver Parker Fritchle. His automotive business was based in Denver and ended its activity in 1917. It combined proprietary battery technology with electric passenger cars and long-distance demonstrations.",
     "f": [
-     "In 1908, Oliver Parker Fritchle drove a Fritchle battery-electric automobile on a long-distance journey from Lincoln, Nebraska, to New York City, associated in historical accounts with claims of 100 miles (161 km) on a single charge.",
-     "A surviving 1914 Fritchle electric automobile is preserved in the collections of History Colorado."
+     "In 1908 Fritchle travelled by electric car from Lincoln to New York with charging along the route.",
+     "A patent granted in 1915 addressed indicating state of charge and estimating remaining reach."
     ],
     "e": [
      [
-      1908,
-      "Oliver Parker Fritchle established the Fritchle Automobile & Battery Company in Denver, Colorado, and completed the Lincoln, Nebraska, to New York long-distance electric drive."
+      1906,
+      "Fritchle sold his first electric automobile."
      ],
      [
-      1914,
-      "Fritchle built battery-electric passenger automobiles represented by the surviving 1914 vehicle in History Colorado."
+      1908,
+      "He completed a demonstration journey by electric car from Lincoln to New York."
+     ],
+     [
+      1915,
+      "A patent was granted for a device determining battery state of charge."
      ]
     ]
    },
    "HENNEY": {
-    "t": "The Henney Kilowatt electric automobile project emerged in Freeport, Illinois, between 1959 and 1961 involving the Henney Motor Company alongside National Union Electric / Eureka Williams and electric utility partners. The historical electric vehicle programme has no modern active carmaker successor and ended in 1961 after small-volume production. It converted Renault Dauphine bodies into battery-electric vehicles operating initially at 36 volts and later at 72 volts.",
+    "t": "Henney was an American coachbuilding brand associated with Freeport, Illinois. Its historical electric programme originated within National Union Electric, with assembly at Eureka Williams in Bloomington. The 1959–1961 Henney Kilowatt used a Renault Dauphine basis and lead-acid batteries.",
     "f": [
-     "The Henney Kilowatt used a Renault Dauphine body converted for battery-electric propulsion and operated at 36 volts initially before moving to a 72-volt electrical system.",
-     "Surviving Henney Kilowatt vehicles and period sales literature (circa 1960) are preserved in museum collections including The Henry Ford and the Lane Motor Museum."
+     "The electric car was assembled by a business also known for Eureka vacuum cleaners.",
+     "Period advertising offered petrol-powered defrosting according to climate, although traction itself was electric."
     ],
     "e": [
      [
       1959,
-      "The Henney Kilowatt battery-electric vehicle project emerged in Freeport, Illinois, on a Renault Dauphine body."
+      "Henney Kilowatt entered the range as a BEV with a 36 V lead-acid battery system."
      ],
      [
-      1961,
-      "Small-volume production of the Henney Kilowatt ended in 1961."
+      1960,
+      "An upgraded 72 V battery system was prepared for Kilowatt."
      ]
     ]
    },
@@ -3007,6 +3111,78 @@
      [
       2026,
       "Battery-electric e-Hijet Cargo and e-Atrai were introduced with a 36.6 kWh LFP battery."
+     ]
+    ]
+   },
+   "BUDDY": {
+    "t": "Buddy is a Norwegian small-electric-vehicle brand descended from the Danish Kewet and an operating history beginning in 1992. The active company Buddy Electric AS is based in Oslo and was incorporated in 2010. Car production ended in 2014 while the business continued with Buddy Bike electric bicycles.",
+    "f": [
+     "Buddy accommodated three people but was approved as a four-wheel motorcycle.",
+     "Historical versions included both lead and lithium-ion batteries."
+    ],
+    "e": [
+     [
+      2005,
+      "Kewet Buddy was completed and received European approval."
+     ],
+     [
+      2009,
+      "A new generation was presented under the MetroBuddy name."
+     ],
+     [
+      2014,
+      "Car production ended and a focus on Buddy Bike electric bicycles followed."
+     ]
+    ]
+   },
+   "MIA ELECTRIC": {
+    "t": "Mia Electric was a French automobile company established in 2009 with a connection to Heuliez. It was based and manufactured in Cerizay, and its automobile business ended in judicial liquidation in 2014. The battery-electric Mia also entered institutional vehicle fleets.",
+    "f": [
+     "Mia still appeared in Nouvelle-Aquitaine’s vehicle fleet in 2018.",
+     "Judicial liquidation in 2014 and the company’s registered closure in 2025 are different dates."
+    ],
+    "e": [
+     [
+      2012,
+      "Mia is documented among battery-electric vehicles manufactured in France at Cerizay."
+     ],
+     [
+      2013,
+      "Mia Electric appeared among selected suppliers for a joint purchase of electric passenger vehicles."
+     ],
+     [
+      2014,
+      "Mia Electric entered judicial liquidation on 12 March."
+     ]
+    ]
+   },
+   "SOUSEDÍK": {
+    "t": "Josef Sousedík established an electrical-engineering business in Vsetín in 1919 and also developed electric road-vehicle drives. The works joined Ringhoffer-Tatra in 1934 and continued as MEZ Vsetín from 1946. His experimental car used four hub motors; a petrol-electric automobile design is also documented.",
+    "f": [
+     "Sousedík’s surviving automotive motor has an external armature and a hollow supporting spindle.",
+     "His experimental car had a separate electric motor at each of its four wheels."
+    ],
+    "e": [
+     [
+      1927,
+      "Sousedík obtained a patent concerning an electric automobile."
+     ],
+     [
+      1930,
+      "The surviving hub motor of his experimental car is dated to 1930–1931."
+     ]
+    ]
+   },
+   "TROUVÉ": {
+    "t": "Gustave Trouvé was a French inventor working in a Paris workshop. His transport experiments formed part of a broader engineering activity that ended with his death in 1902. In April 1881 he demonstrated an electric tricycle, followed by an electric boat.",
+    "f": [
+     "The tricycle demonstrated in 1881 was an individual experimental vehicle rather than a series-production automobile.",
+     "The electric boat Le Téléphone used primary dichromate cells."
+    ],
+    "e": [
+     [
+      1881,
+      "Storage-battery tricycle trials took place in Paris’s rue de Valois in April."
      ]
     ]
    }
@@ -3976,19 +4152,19 @@
     ]
    },
    "BERSEY": {
-    "t": "Die Marke Bersey war mit elektrischen Taxis verbunden, die der britische Ingenieur Walter Bersey 1897 für die London Electrical Cab Company entwarf. Das Unternehmen hatte seinen Sitz in London und wurde im August 1899 aufgrund von Pannen sowie hohen Kosten für Batterien und Reifen geschlossen. Die Bersey-Wagen waren reine batterieelektrische Fahrzeuge und wurden als erste motorisierte Taxis in London eingesetzt.",
+    "t": "Bersey bezeichnet britische Elektrotaxis, die von Walter Bersey entworfen und 1897 in London eingeführt wurden. Betrieben wurden sie von der London Electrical Cab Company, deren Dienst 1899 endete. Die Fahrzeuge nutzten batterieelektrischen Antrieb und austauschbare Akkupakete.",
     "f": [
-     "Nach Unterlagen der britischen Science Museum Group wurden insgesamt 77 elektrische Taxis nach dem Entwurf von Walter Bersey gebaut.",
-     "Ein erhaltenes Bersey-Taxi von 1897, gebaut von der Great Horseless Carriage Company in Coventry, gehört zu den Sammlungen des Science Museum in London."
+     "Batterien wurden mithilfe einer hydraulischen Hebevorrichtung in etwa zwei bis drei Minuten gewechselt.",
+     "Die ersten Fahrzeuge baute die Great Horseless Carriage Company und nicht ein eigenes Werk namens Bersey."
     ],
     "e": [
      [
       1897,
-      "Die London Electrical Cab Company nahm in London von Walter Bersey entworfene elektrische Taxis in Betrieb."
+      "Am 19. August begann in London der Betrieb der batterieelektrischen Bersey-Taxis."
      ],
      [
       1899,
-      "Im August stellte die London Electrical Cab Company ihren Betrieb ein, nachdem Pannen sowie hohe Kosten für Batterien und Reifen den Betrieb unrentabel gemacht hatten."
+      "Im August endete der Betrieb des Unternehmens nach Problemen mit Zuverlässigkeit und Kosten."
      ]
     ]
    },
@@ -4073,19 +4249,23 @@
     ]
    },
    "KRIÉGER": {
-    "t": "Die Marke Kriéger war mit dem französischen Konstrukteur Louis Kriéger und der Compagnie Parisienne des Voitures Électriques (Procédés Kriéger) verbunden, die 1897 mit Sitz in Paris und Werk in Courbevoie gegründet wurde. Das historische Unternehmen hat keinen heutigen Automobilnachfolger und beendete die Elektrofahrzeugfertigung unter dieser Organisation 1909. Bekannt wurde es durch elektrische Stadtwagen und Droschken mit Vorderrad-Elektroantrieb, Rekuperationsbremse sowie benzin-elektrische Hybridfahrzeuge.",
+    "t": "Kriéger war eine französische Marke für Elektrofahrzeuge eines 1897 gegründeten Pariser Unternehmens. Die Fertigung fand in Courbevoie statt, und das ursprüngliche Unternehmen trat bis 1909 in eine Liquidationsphase ein. Seine Batteriewagen nutzten unabhängige Vorderradmotoren, während andere Ausführungen die Leistung eines Verbrennungsmotors elektrisch übertrugen.",
     "f": [
-     "Nach Angaben der Science Museum Group bot der Walzenfahrschalter von Kriéger sieben Vorwärtsstufen ohne Widerstände sowie Stellungen für Auslauf, Rekuperation, Rückwärtsfahrt und Notbremsung.",
-     "Louis Kriéger legte 1901 mit einem Elektrofahrzeug eine Langstreckenfahrt von 307 Kilometern zwischen Paris und Châtellerault zurück."
+     "Die Batterie des Electrolette von 1901 ließ sich durch eine hintere Öffnung im Rahmen herausziehen.",
+     "Kriégers Brougham von 1904 ermöglichte Rekuperationsbremsen."
     ],
     "e": [
      [
       1897,
-      "In Paris wurde die Compagnie Parisienne des Voitures Électriques (Procédés Kriéger) mit Fertigung in Courbevoie zum Bau elektrischer Straßenfahrzeuge gegründet."
+      "Die Compagnie parisienne des voitures électriques wurde gegründet, um Kriéger-Konstruktionen zu nutzen."
      ],
      [
       1901,
-      "Louis Kriéger absolvierte eine elektrische Langstreckenfahrt über 307 Kilometer zwischen Paris und Châtellerault."
+      "Der Electrolette nutzte eine herausnehmbare Fulmen-Batterie mit 44 Zellen."
+     ],
+     [
+      1904,
+      "Der erhaltene batterieelektrische Brougham mit unabhängigem Vorderradantrieb entstand."
      ]
     ]
    },
@@ -4266,19 +4446,23 @@
     ]
    },
    "COLUMBIA": {
-    "t": "Die Elektroautomarke Columbia entstand Ende der 1890er Jahre in Hartford, Connecticut, im Rahmen der Pope Manufacturing Company von Albert Augustus Pope und war später mit der Electric Vehicle Company sowie der Columbia Motor Car Company verbunden. Der historische Elektrofahrzeugbetrieb hat keinen aktiven Automobilnachfolger und endete um 1913. Sie gehörte zu den frühen in Serie gefertigten batterieelektrischen Automobilen in den USA und umfasste elektrische Runabouts, Stadtwagen und Taxis.",
+    "t": "Columbia war eine US-amerikanische Automobilmarke, die auf das Fahrradgeschäft von Albert Pope zurückging und ab 1897 Elektrofahrzeuge anbot. Ihre Fertigungsstätte lag in Hartford, und vor dem Ende der Marke im Jahr 1913 durchlief sie mehrere Unternehmensreorganisationen. Sie bot batterieelektrische Wagen ebenso wie Fahrzeuge mit Verbrennungsmotor an.",
     "f": [
-     "First Lady Helen Taft und Präsident William Howard Taft nutzten 1909 im Fuhrpark des Weißen Hauses einen Elektro-Columbia.",
-     "Erhaltene Columbia-Elektroautos werden in Museumssammlungen aufbewahrt, unter anderem im National Museum of American History der Smithsonian Institution und im Louwman Museum."
+     "Der Fahrer des Columbia Victoria von 1901 steuerte den Wagen von einem Platz hinter den Fahrgästen aus.",
+     "Der Arzt John Oscar Skinner nutzte seinen elektrischen Columbia von 1904 bis 1932."
     ],
     "e": [
      [
       1897,
-      "Die Pope Manufacturing Company begann in Hartford, Connecticut, mit dem Bau früher batterieelektrischer Motorwagen unter dem Namen Columbia."
+      "Pope Manufacturing führte Columbia-Elektroautomobile ein."
+     ],
+     [
+      1899,
+      "Der erhaltene batterieelektrische Columbia Electric Landaulet mit zwei Hinterradmotoren entstand."
      ],
      [
       1904,
-      "Columbia fertigte batterieelektrische Runabouts und Stadtwagen, die in Museumssammlungen wie der Smithsonian Institution und The Henry Ford vertreten sind."
+      "Die Electric Vehicle Company baute den elektrischen Runabout, den später der Arzt John Oscar Skinner nutzte."
      ]
     ]
    },
@@ -4371,53 +4555,61 @@
     ]
    },
    "WAVERLEY": {
-    "t": "Die Elektroautomarke Waverley entstand 1898 in Indianapolis, Indiana, im Umfeld der Indiana Bicycle Company, firmierte von 1903 bis 1908 kurzzeitig als Pope-Waverley und setzte ihre Tätigkeit danach als The Waverley Company fort. Der historische Elektroautohersteller hat keinen heutigen aktiven Automobilnachfolger und stellte die Produktion 1916 ein. Er baute batterieelektrische Runabouts, geschlossene Coupés und leichte Lieferwagen für den Stadtverkehr.",
+    "t": "Waverley war eine US-amerikanische Marke für Elektrofahrzeuge, die ab dem späten 19. Jahrhundert in Indianapolis gefertigt wurde. Sie entwickelte sich aus der Indiana Bicycle Company und bestand nach der Pope-Waverley-Zeit unter örtlichen Eigentümern als Waverley Company weiter. Sie bot bis etwa 1916 batterieelektrische Personen- und Nutzfahrzeuge an.",
     "f": [
-     "Während seiner Unternehmensgeschichte in Indianapolis trat die Marke sowohl unter frühen Waverley- / Indiana Bicycle Company-Bezeichnungen als auch als Pope-Waverley (1903–1908) auf, bevor sie als The Waverley Company zurückkehrte.",
-     "Erhaltene frühe Elektrofahrzeuge und zeitgenössische Verkaufsliteratur wie der Verkaufskatalog Waverley Electric von 1899 sind in Museumssammlungen einschließlich The Henry Ford dokumentiert."
+     "Waverley verwendete ein kombiniertes Messgerät, das Batteriespannung und den vom Antrieb aufgenommenen Strom erfasste.",
+     "Die Vorführfahrt nach Redlands und zurück im Jahr 1910 umfasste zusätzliches Nachladen und keine einzelne Batterieladung."
     ],
     "e": [
      [
-      1898,
-      "In Indianapolis, Indiana, entstanden batterieelektrische Fahrzeuge unter dem Namen Waverley in Verbindung mit der Indiana Bicycle Company."
+      1899,
+      "Die Indiana Bicycle Company gab einen Katalog von Waverley-Elektrofahrzeugen heraus."
      ],
      [
-      1903,
-      "Waverley gehörte als Pope-Waverley (1903–1908) zum Unternehmenskreis von Pope / American Bicycle Company, bevor es als The Waverley Company zurückkehrte."
+      1904,
+      "Die Elektrofahrzeugreihe nahm den Namen Pope-Waverley an."
+     ],
+     [
+      1909,
+      "Die Fertigung von Elektroautos setzte sich unter dem eigenständigen Namen Waverley Company fort."
      ]
     ]
    },
    "FRITCHLE": {
-    "t": "Die Fritchle Automobile & Battery Company wurde 1908 in Denver, Colorado, von Oliver Parker Fritchle gegründet, um batterieelektrische Automobile und eigene Akkumulatoren zu fertigen. Das Unternehmen arbeitete in Denver und stellte die Elektroauto-Produktion um 1917 ohne heutigen aktiven Automobilnachfolger ein. Bekannt wurde es durch Langstreckenfahrten mit Elektroautos – darunter die Fahrt 1908 von Lincoln, Nebraska, nach New York – und Angaben von 100 Meilen (161 km) pro Ladung.",
+    "t": "Fritchle war eine US-amerikanische Marke für Batterie-Elektroautomobile, die mit dem Erfinder Oliver Parker Fritchle verbunden war. Sein Automobilbetrieb war in Denver ansässig und beendete seine Tätigkeit 1917. Er verband eigene Batterietechnik mit elektrischen Personenwagen und Langstreckenfahrten zu Demonstrationszwecken.",
     "f": [
-     "Im Jahr 1908 fuhr Oliver Parker Fritchle ein batterieelektrisches Automobil von Fritchle auf einer Langstrecke von Lincoln, Nebraska, nach New York City, die in historischen Berichten mit Angaben von 100 Meilen (161 km) mit einer Batterieladung verbunden ist.",
-     "Ein erhaltenes Fritchle-Elektroautomobil von 1914 wird in den Sammlungen von History Colorado bewahrt."
+     "Im Jahr 1908 reiste Fritchle mit einem Elektroauto von Lincoln nach New York und lud unterwegs nach.",
+     "Ein 1915 erteiltes Patent betraf die Anzeige des Ladezustands und die Abschätzung der verbleibenden Reichweite."
     ],
     "e": [
      [
-      1908,
-      "Oliver Parker Fritchle gründete in Denver, Colorado, die Fritchle Automobile & Battery Company und absolvierte die elektrische Langstreckenfahrt von Lincoln, Nebraska, nach New York."
+      1906,
+      "Fritchle verkaufte sein erstes Elektroautomobil."
      ],
      [
-      1914,
-      "Fritchle fertigte batterieelektrische Personenwagen, die durch das erhaltene Fahrzeug von 1914 in History Colorado vertreten sind."
+      1908,
+      "Er absolvierte eine Demonstrationsfahrt mit einem Elektroauto von Lincoln nach New York."
+     ],
+     [
+      1915,
+      "Es wurde ein Patent für eine Vorrichtung zur Bestimmung des Batterieladezustands erteilt."
      ]
     ]
    },
    "HENNEY": {
-    "t": "Das Elektroauto-Projekt Henney Kilowatt entstand 1959–1961 in Freeport, Illinois, unter Beteiligung der Henney Motor Company zusammen mit National Union Electric / Eureka Williams und Energieversorgern. Das historische Elektrofahrzeugprogramm hat keinen heutigen aktiven Automobilnachfolger und endete 1961 nach einer Kleinserienfertigung. Es baute Karosserien des Renault Dauphine auf batterieelektrischen Antrieb um, zunächst mit 36 Volt und später mit 72 Volt.",
+    "t": "Henney war eine US-amerikanische Karosseriebaumeister-Marke mit Sitz in Freeport, Illinois. Ihr historisches Elektroprogramm entstand innerhalb der National Union Electric mit Montage bei Eureka Williams in Bloomington. Der Henney Kilowatt der Jahre 1959–1961 nutzte die Basis des Renault Dauphine und Blei-Säure-Batterien.",
     "f": [
-     "Der Henney Kilowatt nutzte eine für den batterieelektrischen Antrieb umgebaute Karosserie des Renault Dauphine und arbeitete zunächst mit 36 Volt, bevor er auf ein 72-Volt-System wechselte.",
-     "Erhaltene Fahrzeuge des Typs Henney Kilowatt und zeitgenössische Verkaufsliteratur (um 1960) werden in Museumssammlungen einschließlich The Henry Ford und dem Lane Motor Museum bewahrt."
+     "Das Elektrofahrzeug wurde von einem Unternehmen montiert, das auch durch Eureka-Staubsauger bekannt war.",
+     "Zeitgenössische Werbung bot je nach Klima benzinbetriebene Enteisung an, obwohl der Antrieb selbst elektrisch war."
     ],
     "e": [
      [
       1959,
-      "In Freeport, Illinois, entstand das Projekt des batterieelektrischen Fahrzeugs Henney Kilowatt auf Basis des Renault Dauphine."
+      "Der Henney Kilowatt kam als BEV mit einem 36-V-Blei-Säure-Batteriesystem in das Programm."
      ],
      [
-      1961,
-      "Die Kleinserienfertigung des Henney Kilowatt endete 1961."
+      1960,
+      "Für den Kilowatt wurde ein verbessertes 72-V-Batteriesystem vorbereitet."
      ]
     ]
    },
@@ -4510,6 +4702,78 @@
      [
       2026,
       "Die batterieelektrischen Modelle e-Hijet Cargo und e-Atrai wurden mit einer 36,6-kWh-LFP-Batterie eingeführt."
+     ]
+    ]
+   },
+   "BUDDY": {
+    "t": "Buddy ist eine norwegische Marke für kleine Elektrofahrzeuge, die an den dänischen Kewet und an eine Betriebshistorie ab 1992 anknüpft. Das aktive Unternehmen Buddy Electric AS hat seinen Sitz in Oslo und wurde 2010 eingetragen. Der Automobilbau endete 2014, während das Unternehmen mit Buddy-Bike-Elektrofahrrädern fortfuhr.",
+    "f": [
+     "Buddy bot Platz für drei Personen, war aber als vierrädriges Motorrad homologiert.",
+     "Historische Ausführungen umfassten sowohl Blei- als auch Lithium-Ionen-Batterien."
+    ],
+    "e": [
+     [
+      2005,
+      "Der Kewet Buddy wurde fertiggestellt und erhielt die europäische Zulassung."
+     ],
+     [
+      2009,
+      "Eine neue Generation wurde unter dem Namen MetroBuddy vorgestellt."
+     ],
+     [
+      2014,
+      "Der Automobilbau endete, und es folgte eine Ausrichtung auf Buddy-Bike-Elektrofahrräder."
+     ]
+    ]
+   },
+   "MIA ELECTRIC": {
+    "t": "Mia Electric war ein 2009 gegründetes französisches Automobilunternehmen mit Verbindung zu Heuliez. Es hatte seinen Sitz und seine Fertigung in Cerizay, und sein Automobilgeschäft endete 2014 in einer gerichtlichen Liquidation. Der batterieelektrische Mia fand auch in institutionellen Fahrzeugflotten Verwendung.",
+    "f": [
+     "Der Mia tauchte 2018 noch im Fahrzeugbestand der Region Nouvelle-Aquitaine auf.",
+     "Die gerichtliche Liquidation 2014 und die registerrechtliche Schließung des Unternehmens 2025 sind unterschiedliche Daten."
+    ],
+    "e": [
+     [
+      2012,
+      "Der Mia ist unter den in Frankreich in Cerizay gefertigten Batterie-Elektrofahrzeugen belegt."
+     ],
+     [
+      2013,
+      "Mia Electric gehörte zu den ausgewählten Lieferanten für einen gemeinsamen Einkauf elektrischer Personenkraftwagen."
+     ],
+     [
+      2014,
+      "Am 12. März wurde Mia Electric in gerichtliche Liquidation versetzt."
+     ]
+    ]
+   },
+   "SOUSEDÍK": {
+    "t": "Josef Sousedík gründete 1919 in Vsetín ein elektrotechnisches Unternehmen und entwickelte auch elektrische Antriebe für Straßenfahrzeuge. Das Werk schloss sich 1934 Ringhoffer-Tatra an und setzte seine Tätigkeit ab 1946 als MEZ Vsetín fort. Sein Versuchswagen nutzte vier Radnabenmotoren; belegt ist auch eine benzin-elektrische Automobilkonstruktion.",
+    "f": [
+     "Sousedíks erhaltener Automobilmotor besitzt einen Außenläufer und einen hohlen Tragzapfen.",
+     "Sein Versuchswagen hatte an jedem der vier Räder einen eigenen Elektromotor."
+    ],
+    "e": [
+     [
+      1927,
+      "Sousedík erhielt ein Patent betreffend ein Elektroautomobil."
+     ],
+     [
+      1930,
+      "Auf den Zeitraum 1930–1931 ist der erhaltene Radnabenmotor seines Versuchswagens datiert."
+     ]
+    ]
+   },
+   "TROUVÉ": {
+    "t": "Gustave Trouvé war ein französischer Erfinder, der in einer Pariser Werkstatt tätig war. Seine Transportversuche gehörten zu einer breiteren Ingenieurtätigkeit, die 1902 mit seinem Tod endete. Im April 1881 führte er ein Dreirad mit Elektroantrieb und anschließend ein Elektroboot vor.",
+    "f": [
+     "Das 1881 vorgeführte Dreirad war ein einzelnes Versuchsfahrzeug und kein Serienautomobil.",
+     "Das Elektroboot Le Téléphone verwendete Primär-Dichromatzellen."
+    ],
+    "e": [
+     [
+      1881,
+      "Im April fanden in der Pariser Rue de Valois Fahrversuche mit einem Akkumulatoren-Dreirad statt."
      ]
     ]
    }
@@ -5479,19 +5743,19 @@
     ]
    },
    "BERSEY": {
-    "t": "Marka Bersey była związana z elektrycznymi taksówkami zaprojektowanymi przez brytyjskiego inżyniera Waltera Berseya dla londyńskiej spółki London Electrical Cab Company w 1897 roku. Spółka miała siedzibę w Londynie i została zamknięta w sierpniu 1899 roku z powodu awarii oraz wysokich kosztów akumulatorów i opon. Pojazdy Bersey były czysto bateryjnymi samochodami elektrycznymi wdrożonymi jako pierwsze zmotoryzowane taksówki w Londynie.",
+    "t": "Bersey oznacza brytyjskie taksówki elektryczne zaprojektowane przez Waltera Berseya i wprowadzone w Londynie w 1897 roku. Obsługiwała je londyńska London Electrical Cab Company, której działalność zakończyła się w 1899 roku. Pojazdy wykorzystywały napęd elektryczny z akumulatorów oraz wymienne zestawy baterii.",
     "f": [
-     "Według zapisów brytyjskiej Science Museum Group zbudowano łącznie 77 taksówek elektrycznych według projektu Waltera Berseya.",
-     "Zachowany egzemplarz taksówki Bersey z 1897 roku, zbudowany przez Great Horseless Carriage Company w Coventry, znajduje się w zbiorach Science Museum w Londynie."
+     "Baterie wymieniano za pomocą podnośnika hydraulicznego w około dwie do trzech minut.",
+     "Pierwsze pojazdy budowała Great Horseless Carriage Company, a nie osobna fabryka o nazwie Bersey."
     ],
     "e": [
      [
       1897,
-      "Spółka London Electrical Cab Company uruchomiła w Londynie elektryczne taksówki zaprojektowane przez Waltera Berseya."
+      "19 sierpnia rozpoczęto w Londynie eksploatację bateryjnych taksówek Bersey."
      ],
      [
       1899,
-      "W sierpniu London Electrical Cab Company zakończyła działalność po tym, jak awarie oraz wysokie koszty akumulatorów i opon uczyniły eksploatację nierentowną."
+      "W sierpniu działalność spółki zakończyła się po problemach z niezawodnością i kosztami."
      ]
     ]
    },
@@ -5576,19 +5840,23 @@
     ]
    },
    "KRIÉGER": {
-    "t": "Marka Kriéger była związana z francuskim konstruktorem Louisem Kriégrem oraz spółką Compagnie Parisienne des Voitures Électriques (Procédés Kriéger), założoną w 1897 roku z siedzibą w Paryżu i fabryką w Courbevoie. Historyczne przedsiębiorstwo nie ma współczesnego następcy motoryzacyjnego i zakończyło produkcję pojazdów elektrycznych w ramach tej organizacji w 1909 roku. Zasłynęło elektrycznymi powozami miejskimi i dorożkami z napędem elektrycznym na przednie koła, hamowaniem odzyskowym oraz hybrydami spalinowo-elektrycznymi.",
+    "t": "Kriéger była francuską marką pojazdów elektrycznych paryskiej spółki założonej w 1897 roku. Produkcja odbywała się w Courbevoie, a pierwotne przedsiębiorstwo weszło w etap likwidacji w 1909 roku. Jego pojazdy akumulatorowe stosowały niezależne silniki kół przednich, podczas gdy inne konstrukcje przenosiły moc silnika spalinowego elektrycznie.",
     "f": [
-     "Według zapisów Science Museum Group bębnowy nastawnik Kriégra zapewniał siedem biegów do przodu bez oporników oraz położenia jazdy wybiegiem, hamowania odzyskowego, biegu wstecznego i hamowania awaryjnego.",
-     "Louis Kriéger odbył w 1901 roku długodystansowy przejazd na trasie Paryż–Châtellerault o długości 307 kilometrów pojazdem elektrycznym."
+     "Akumulator modelu Electrolette z 1901 roku wysuwał się tylnym otworem w ramie.",
+     "Brougham Kriégera z 1904 roku zapewniał hamowanie odzyskowe."
     ],
     "e": [
      [
       1897,
-      "W Paryżu powstała spółka Compagnie Parisienne des Voitures Électriques (Procédés Kriéger) z produkcją w Courbevoie, nastawiona na elektryczne pojazdy drogowe."
+      "Powstała Compagnie parisienne des voitures électriques wykorzystująca konstrukcje Kriégera."
      ],
      [
       1901,
-      "Louis Kriéger ukończył długodystansowy przejazd elektryczny między Paryżem a Châtellerault o długości 307 kilometrów."
+      "Electrolette stosował wyjmowany akumulator Fulmen o 44 ogniwach."
+     ],
+     [
+      1904,
+      "Powstał zachowany bateryjny Brougham z niezależnym napędem kół przednich."
      ]
     ]
    },
@@ -5769,19 +6037,23 @@
     ]
    },
    "COLUMBIA": {
-    "t": "Marka samochodów elektrycznych Columbia powstała w Hartford w stanie Connecticut pod koniec lat 90. XIX wieku w ramach spółki Pope Manufacturing Company Alberta Augusta Pope’a, a później była związana z Electric Vehicle Company oraz Columbia Motor Car Company. Historyczna działalność w zakresie pojazdów elektrycznych nie ma aktywnego następcy w branży motoryzacyjnej i zakończyła się około 1913 roku. Należała do jednych z pierwszych seryjnie produkowanych bateryjnych samochodów elektrycznych w USA i obejmowała elektryczne runabouty, powozy miejskie oraz taksówki.",
+    "t": "Columbia była amerykańską marką samochodową wywodzącą się z biznesu rowerowego Alberta Pope’a, z pojazdami elektrycznymi od 1897 roku. Jej zaplecze produkcyjne znajdowało się w Hartford, a przed końcem marki w 1913 roku przeszła kilka reorganizacji korporacyjnych. Oferowała samochody bateryjne oraz pojazdy z silnikiem spalinowym.",
     "f": [
-     "Pierwsza dama Helen Taft oraz prezydent William Howard Taft korzystali w 1909 roku we flocie Białego Domu z samochodu elektrycznego Columbia.",
-     "Zachowane samochody elektryczne Columbia znajdują się w zbiorach muzealnych, m.in. w National Museum of American History w ramach Smithsonian Institution oraz w Louwman Museum."
+     "Kierowca modelu Columbia Victoria z 1901 roku sterował pojazdem ze stanowiska znajdującego się za pasażerami.",
+     "Lekarz John Oscar Skinner użytkował elektryczną Columbię z 1904 roku aż do 1932 roku."
     ],
     "e": [
      [
       1897,
-      "Spółka Pope Manufacturing Company rozpoczęła w Hartford w stanie Connecticut budowę wczesnych bateryjnych pojazdów silnikowych pod nazwą Columbia."
+      "Pope Manufacturing wprowadziło samochody elektryczne Columbia."
+     ],
+     [
+      1899,
+      "Powstał zachowany bateryjny Columbia Electric Landaulet z dwoma silnikami kół tylnych."
      ],
      [
       1904,
-      "Columbia wytwarzała bateryjne runabouty i powozy miejskie reprezentowane w kolekcjach muzealnych, takich jak Smithsonian Institution i The Henry Ford."
+      "Electric Vehicle Company zbudowała elektryczny runabout użytkowany później przez lekarza Johna Oscara Skinnera."
      ]
     ]
    },
@@ -5874,53 +6146,61 @@
     ]
    },
    "WAVERLEY": {
-    "t": "Marka samochodów elektrycznych Waverley powstała w Indianapolis w stanie Indiana w 1898 roku w powiązaniu ze spółką Indiana Bicycle Company, w latach 1903–1908 krótko działała jako Pope-Waverley, a następnie kontynuowała działalność jako The Waverley Company. Historyczny producent pojazdów elektrycznych nie ma współczesnego aktywnego następcy motoryzacyjnego i zakończył produkcję w 1916 roku. Budował bateryjne runabouty, zamknięte coupé oraz lekkie pojazdy dostawcze do ruchu miejskiego.",
+    "t": "Waverley była amerykańską marką pojazdów elektrycznych produkowanych w Indianapolis od końca XIX wieku. Rozwinęła się z Indiana Bicycle Company i po okresie Pope-Waverley działała pod lokalnymi właścicielami jako Waverley Company. Oferowała bateryjne pojazdy osobowe oraz użytkowe mniej więcej do 1916 roku.",
     "f": [
-     "W swojej historii w Indianapolis marka występowała zarówno pod wczesnymi oznaczeniami Waverley / Indiana Bicycle Company, jak i jako Pope-Waverley (1903–1908), po czym powróciła jako The Waverley Company.",
-     "Zachowane wczesne pojazdy elektryczne oraz dawna literatura handlowa, w tym katalog sprzedaży Waverley Electric z 1899 roku, są udokumentowane w kolekcjach muzealnych, m.in. w muzeum The Henry Ford."
+     "Waverley stosowało połączony przyrząd mierzący napięcie akumulatora oraz natężenie prądu pobieranego przez układ napędowy.",
+     "Pokazowy przejazd do Redlands i z powrotem w 1910 roku obejmował dodatkowe ładowanie, a nie pojedyncze ładowanie akumulatora."
     ],
     "e": [
      [
-      1898,
-      "W Indianapolis w stanie Indiana powstały pojazdy bateryjne pod nazwą Waverley związane ze spółką Indiana Bicycle Company."
+      1899,
+      "Indiana Bicycle Company wydała katalog pojazdów elektrycznych Waverley."
      ],
      [
-      1903,
-      "Waverley wszedł w krąg Pope / American Bicycle Company jako Pope-Waverley (1903–1908), zanim powrócił jako The Waverley Company."
+      1904,
+      "Gama pojazdów elektrycznych przyjęła nazwę Pope-Waverley."
+     ],
+     [
+      1909,
+      "Produkcja samochodów elektrycznych trwała pod niezależną nazwą Waverley Company."
      ]
     ]
    },
    "FRITCHLE": {
-    "t": "Spółkę Fritchle Automobile & Battery Company założył w 1908 roku w Denver w stanie Kolorado Oliver Parker Fritchle w celu budowy bateryjnych samochodów elektrycznych oraz własnych akumulatorów. Przedsiębiorstwo działało w Denver i zakończyło produkcję aut elektrycznych około 1917 roku, nie pozostawiając współczesnego aktywnego następcy motoryzacyjnego. Zasłynęło długodystansowymi przejazdami samochodów elektrycznych – w tym trasą z Lincoln w Nebrasce do Nowego Jorku w 1908 roku – oraz deklaracją 100 mil (161 km) na jednym ładowaniu.",
+    "t": "Fritchle była amerykańską marką bateryjnych samochodów elektrycznych związaną z wynalazcą Oliverem Parkerem Fritchlem. Jego przedsiębiorstwo motoryzacyjne miało siedzibę w Denver i zakończyło działalność w 1917 roku. Łączyło własną technikę akumulatorową z elektrycznymi samochodami osobowymi oraz ich pokazami na długich trasach.",
     "f": [
-     "W 1908 roku Oliver Parker Fritchle przejechał bateryjnym samochodem elektrycznym Fritchle długą trasę z Lincoln w Nebrasce do Nowego Jorku, łączoną w przekazach historycznych z deklaracją 100 mil (161 km) na jednym ładowaniu.",
-     "Zachowany egzemplarz samochodu elektrycznego Fritchle z 1914 roku znajduje się w zbiorach instytucji History Colorado."
+     "W 1908 roku Fritchle odbył podróż samochodem elektrycznym z Lincoln do Nowego Jorku z doładowywaniem po drodze.",
+     "Patent udzielony w 1915 roku dotyczył wskazywania stanu naładowania oraz szacowania pozostałego zasięgu."
     ],
     "e": [
      [
-      1908,
-      "Oliver Parker Fritchle założył w Denver w stanie Kolorado spółkę Fritchle Automobile & Battery Company i odbył długodystansowy przejazd elektryczny z Lincoln w Nebrasce do Nowego Jorku."
+      1906,
+      "Fritchle sprzedał swój pierwszy samochód elektryczny."
      ],
      [
-      1914,
-      "Fritchle wytwarzał bateryjne samochody osobowe reprezentowane przez zachowany pojazd z 1914 roku w History Colorado."
+      1908,
+      "Ukończył pokazową podróż samochodem elektrycznym z Lincoln do Nowego Jorku."
+     ],
+     [
+      1915,
+      "Udzielono patentu na urządzenie określające stan naładowania akumulatora."
      ]
     ]
    },
    "HENNEY": {
-    "t": "Projekt samochodu elektrycznego Henney Kilowatt powstał we Freeport w stanie Illinois w latach 1959–1961 z udziałem Henney Motor Company oraz National Union Electric / Eureka Williams i przedsiębiorstw energetycznych. Historyczny program pojazdów elektrycznych nie ma współczesnego aktywnego następcy motoryzacyjnego i zakończył się w 1961 roku po małoseryjnej produkcji. Przebudowywał nadwozia Renault Dauphine na pojazdy bateryjne działające początkowo pod napięciem 36 woltów, a później 72 woltów.",
+    "t": "Henney była amerykańską marką nadwoziową związaną z Freeport w stanie Illinois. Jej historyczny program elektryczny powstał w grupie National Union Electric z montażem w Eureka Williams w Bloomington. Henney Kilowatt z lat 1959–1961 wykorzystywał bazę Renault Dauphine oraz akumulatory kwasowo-ołowiowe.",
     "f": [
-     "Model Henney Kilowatt wykorzystywał nadwozie Renault Dauphine przebudowane do napędu bateryjnego i początkowo pracował przy 36 woltach, zanim przeszedł na instalację 72-woltową.",
-     "Zachowane egzemplarze Henney Kilowatt oraz dawna literatura handlowa (około 1960 roku) znajdują się w zbiorach muzealnych, m.in. w muzeum The Henry Ford oraz Lane Motor Museum."
+     "Pojazd elektryczny montowało przedsiębiorstwo znane również z odkurzaczy marki Eureka.",
+     "Reklama z epoki oferowała w zależności od klimatu odmrażanie benzynowe, chociaż sam napęd był elektryczny."
     ],
     "e": [
      [
       1959,
-      "We Freeport w stanie Illinois powstał projekt bateryjnego pojazdu elektrycznego Henney Kilowatt na nadwoziu Renault Dauphine."
+      "Henney Kilowatt wszedł do oferty jako BEV z kwasowo-ołowiowym układem akumulatorowym 36 V."
      ],
      [
-      1961,
-      "Małoseryjna produkcja modelu Henney Kilowatt zakończyła się w 1961 roku."
+      1960,
+      "Dla modelu Kilowatt przygotowano zmodernizowany układ akumulatorowy 72 V."
      ]
     ]
    },
@@ -6013,6 +6293,78 @@
      [
       2026,
       "Wprowadzono bateryjne modele e-Hijet Cargo i e-Atrai z akumulatorem LFP o pojemności 36,6 kWh."
+     ]
+    ]
+   },
+   "BUDDY": {
+    "t": "Buddy to norweska marka małych pojazdów elektrycznych nawiązująca do duńskiego Keweta oraz do ciągłości operacyjnej od 1992 roku. Aktywna spółka Buddy Electric AS ma siedzibę w Oslo i została zarejestrowana w 2010 roku. Produkcja samochodów zakończyła się w 2014 roku, podczas gdy działalność kontynuowano z rowerami elektrycznymi Buddy Bike.",
+    "f": [
+     "Buddy mieścił trzy osoby, lecz był homologowany jako czterokołowy motocykl.",
+     "Historyczne wersje obejmowały zarówno akumulatory ołowiowe, jak i litowo-jonowe."
+    ],
+    "e": [
+     [
+      2005,
+      "Kewet Buddy został ukończony i uzyskał europejską homologację."
+     ],
+     [
+      2009,
+      "Nową generację zaprezentowano pod nazwą MetroBuddy."
+     ],
+     [
+      2014,
+      "Zakończyła się produkcja samochodów, po czym nastąpiło skupienie na rowerach elektrycznych Buddy Bike."
+     ]
+    ]
+   },
+   "MIA ELECTRIC": {
+    "t": "Mia Electric była francuską spółką motoryzacyjną utworzoną w 2009 roku w powiązaniu z Heuliez. Siedzibę i produkcję miała w Cerizay, a jej działalność samochodowa zakończyła się likwidacją sądową w 2014 roku. Bateryjny model Mia trafił również do flot instytucjonalnych.",
+    "f": [
+     "Mia pojawiała się jeszcze we flocie pojazdów regionu Nouvelle-Aquitaine w 2018 roku.",
+     "Likwidacja sądowa w 2014 roku oraz zamknięcie spółki w rejestrze w 2025 roku to różne daty."
+    ],
+    "e": [
+     [
+      2012,
+      "Mia jest udokumentowana wśród samochodów elektrycznych zasilanych z akumulatorów produkowanych we Francji w Cerizay."
+     ],
+     [
+      2013,
+      "Mia Electric figurowała wśród wybranych dostawców wspólnego zakupu elektrycznych samochodów osobowych."
+     ],
+     [
+      2014,
+      "12 marca Mia Electric została postawiona w stan likwidacji sądowej."
+     ]
+    ]
+   },
+   "SOUSEDÍK": {
+    "t": "Josef Sousedík założył w 1919 roku we Vsetínie przedsiębiorstwo elektrotechniczne i opracowywał również elektryczne napędy pojazdów drogowych. Zakład dołączył do koncernu Ringhoffer-Tatra w 1934 roku, a od 1946 roku działał jako MEZ Vsetín. Jego samochód eksperymentalny wykorzystywał cztery silniki w piastach kół; udokumentowana jest także spalinowo-elektryczna konstrukcja samochodowa.",
+    "f": [
+     "Zachowany silnik samochodowy Sousedíka ma wirnik zewnętrzny oraz drążony czop nośny.",
+     "Jego samochód eksperymentalny miał osobny silnik elektryczny przy każdym z czterech kół."
+    ],
+    "e": [
+     [
+      1927,
+      "Sousedík uzyskał patent dotyczący samochodu elektrycznego."
+     ],
+     [
+      1930,
+      "Na lata 1930–1931 datowany jest zachowany silnik w piaście koła jego samochodu eksperymentalnego."
+     ]
+    ]
+   },
+   "TROUVÉ": {
+    "t": "Gustave Trouvé był francuskim wynalazcą działającym w paryskim warsztacie. Jego eksperymenty transportowe stanowiły część szerszej działalności inżynieryjnej, którą zakończyła jego śmierć w 1902 roku. W kwietniu 1881 roku zademonstrował trójkołowiec elektryczny, a następnie również łódź elektryczną.",
+    "f": [
+     "Trójkołowiec zademonstrowany w 1881 roku był pojedynczym pojazdem eksperymentalnym, a nie samochodem produkowanym seryjnie.",
+     "Łódź elektryczna Le Téléphone wykorzystywała ogniwa pierwotne dwuchromianowe."
+    ],
+    "e": [
+     [
+      1881,
+      "W kwietniu odbyły się próby trójkołowca z akumulatorami na paryskiej rue de Valois."
      ]
     ]
    }
@@ -6982,19 +7334,19 @@
     ]
    },
    "BERSEY": {
-    "t": "La marque Bersey était associée aux taxis électriques conçus par l’ingénieur britannique Walter Bersey pour la London Electrical Cab Company en 1897. La société était basée à Londres et ferma en août 1899 en raison de pannes et du coût élevé des batteries et des pneumatiques. Les voitures Bersey étaient des véhicules électriques à batterie purs déployés comme les premiers taxis motorisés de Londres.",
+    "t": "Bersey désigne des taxis électriques britanniques conçus par Walter Bersey et mis en service à Londres en 1897. Ils étaient exploités par la London Electrical Cab Company, dont l’activité a pris fin en 1899. Les véhicules utilisaient une propulsion électrique par batterie et des ensembles de batteries interchangeables.",
     "f": [
-     "Selon les archives du Science Museum Group britannique, 77 taxis électriques au total furent construits selon les plans de Walter Bersey.",
-     "Un taxi Bersey conservé de 1897, fabriqué par la Great Horseless Carriage Company à Coventry, fait partie des collections du Science Museum à Londres."
+     "Les batteries étaient remplacées à l’aide d’un appareil de levage hydraulique en deux à trois minutes environ.",
+     "La Great Horseless Carriage Company a construit les premiers véhicules, plutôt qu’une usine indépendante nommée Bersey."
     ],
     "e": [
      [
       1897,
-      "La London Electrical Cab Company mit en service à Londres des taxis électriques conçus par Walter Bersey."
+      "Le service londonien des taxis électriques à batterie Bersey a débuté le 19 août."
      ],
      [
       1899,
-      "En août, la London Electrical Cab Company cessa ses activités après que les pannes et le coût élevé des batteries et des pneumatiques eurent rendu l’exploitation déficitaire."
+      "L’exploitation de l’entreprise a cessé en août à la suite de problèmes de fiabilité et de coûts."
      ]
     ]
    },
@@ -7079,19 +7431,23 @@
     ]
    },
    "KRIÉGER": {
-    "t": "La marque Kriéger était associée à l’ingénieur français Louis Kriéger et à la Compagnie Parisienne des Voitures Électriques (Procédés Kriéger), fondée en 1897 avec des bureaux à Paris et une usine à Courbevoie. L’entreprise historique n’a aucun successeur automobile actuel et cessa la fabrication de véhicules électriques sous cette organisation en 1909. Elle s’est fait connaître par ses voitures de ville et fiacres électriques à traction avant électrique, freinage régénératif et véhicules hybrides pétroléo-électriques.",
+    "t": "Kriéger était une marque française de véhicules électriques d’une société parisienne fondée en 1897. La fabrication avait lieu à Courbevoie, et l’entreprise d’origine était entrée dans une phase de liquidation en 1909. Ses voitures à batterie utilisaient des moteurs indépendants sur les roues avant, tandis que d’autres modèles transmettaient électriquement la puissance d’un moteur thermique.",
     "f": [
-     "Selon les archives du Science Museum Group, le contrôleur à tambour de Kriéger offrait sept vitesses avant sans résistances ainsi que des positions de roue libre, de freinage régénératif, de marche arrière et de freinage d’urgence.",
-     "Louis Kriéger effectua en 1901 un parcours longue distance de 307 kilomètres entre Paris et Châtellerault à bord d’un véhicule électrique."
+     "La batterie de l’Electrolette de 1901 coulissait par une ouverture arrière du châssis.",
+     "Le Brougham de Kriéger de 1904 assurait le freinage régénératif."
     ],
     "e": [
      [
       1897,
-      "La Compagnie Parisienne des Voitures Électriques (Procédés Kriéger) fut créée à Paris avec une fabrication à Courbevoie pour construire des véhicules routiers électriques."
+      "La Compagnie parisienne des voitures électriques a été créée pour exploiter les conceptions de Kriéger."
      ],
      [
       1901,
-      "Louis Kriéger accomplit un parcours routier électrique de 307 kilomètres entre Paris et Châtellerault."
+      "L’Electrolette utilisait une batterie amovible Fulmen de 44 éléments."
+     ],
+     [
+      1904,
+      "Le Brougham électrique à batterie conservé, à propulsion avant indépendante, a été construit."
      ]
     ]
    },
@@ -7272,19 +7628,23 @@
     ]
    },
    "COLUMBIA": {
-    "t": "La marque d’automobiles électriques Columbia est née à Hartford, dans le Connecticut, à la fin des années 1890 au sein de la Pope Manufacturing Company d’Albert Augustus Pope, puis a été associée à l’Electric Vehicle Company et à la Columbia Motor Car Company. L’activité historique liée aux véhicules électriques n’a aucun successeur automobile actif et a pris fin vers 1913. Elle a figuré parmi les premières automobiles électriques à batterie produites en série aux États-Unis, avec des runabouts, voitures de ville et taxis électriques.",
+    "t": "Columbia était une marque automobile américaine issue de l’activité cycliste d’Albert Pope, avec des véhicules électriques dès 1897. Sa base de fabrication se trouvait à Hartford et elle a traversé plusieurs réorganisations d’entreprise avant la disparition de la marque en 1913. Elle proposait des voitures électriques à batterie ainsi que des véhicules à moteur thermique.",
     "f": [
-     "La Première dame Helen Taft et le président William Howard Taft ont utilisé une voiture électrique Columbia dans le parc de la Maison-Blanche en 1909.",
-     "Des automobiles électriques Columbia conservées figurent dans des collections muséales, notamment au National Museum of American History de la Smithsonian Institution et au Louwman Museum."
+     "Le conducteur de la Columbia Victoria de 1901 commandait la voiture depuis un poste situé derrière les passagers.",
+     "Le médecin John Oscar Skinner a utilisé sa Columbia électrique de 1904 jusqu’en 1932."
     ],
     "e": [
      [
       1897,
-      "La Pope Manufacturing Company a commencé à construire à Hartford, dans le Connecticut, de premières voitures électriques à batterie sous le nom Columbia."
+      "Pope Manufacturing a lancé les automobiles électriques Columbia."
+     ],
+     [
+      1899,
+      "La Columbia Electric Landaulet électrique à batterie conservée a été construite avec deux moteurs sur les roues arrière."
      ],
      [
       1904,
-      "Columbia a produit des runabouts et voitures de ville électriques à batterie représentés dans des collections muséales telles que la Smithsonian Institution et The Henry Ford."
+      "Electric Vehicle Company a construit le runabout électrique utilisé ensuite par le médecin John Oscar Skinner."
      ]
     ]
    },
@@ -7377,53 +7737,61 @@
     ]
    },
    "WAVERLEY": {
-    "t": "La marque d’automobiles électriques Waverley est née à Indianapolis, dans l’Indiana, en 1898 dans le prolongement de l’Indiana Bicycle Company, a opéré brièvement sous le nom de Pope-Waverley entre 1903 et 1908, puis s’est poursuivie sous l’appellation The Waverley Company. Le constructeur historique de véhicules électriques n’a aucun successeur automobile actif actuel et a cessé sa production en 1916. Il a fabriqué des runabouts, coupés fermés et utilitaires légers électriques à batterie pour les déplacements urbains.",
+    "t": "Waverley était une marque américaine de véhicules électriques fabriqués à Indianapolis à partir de la fin du XIXe siècle. Elle s’est développée à partir de l’Indiana Bicycle Company et a poursuivi son activité sous des propriétaires locaux en tant que Waverley Company après la période Pope-Waverley. Elle a proposé des véhicules électriques à batterie particuliers et utilitaires jusque vers 1916.",
     "f": [
-     "Au cours de son histoire industrielle à Indianapolis, la marque est apparue sous les premières désignations Waverley / Indiana Bicycle Company ainsi que sous Pope-Waverley (1903–1908) avant de revenir sous The Waverley Company.",
-     "Des véhicules électriques anciens conservés et des imprimés commerciaux d’époque tels que le catalogue de vente Waverley Electric de 1899 sont documentés dans des collections muséales dont The Henry Ford."
+     "Waverley utilisait un instrument combiné mesurant la tension de la batterie et le courant absorbé par la chaîne de traction.",
+     "Le trajet de démonstration aller-retour vers Redlands en 1910 a comporté une recharge complémentaire plutôt qu’une charge unique de batterie."
     ],
     "e": [
      [
-      1898,
-      "Des véhicules électriques à batterie sous le nom Waverley sont apparus à Indianapolis, dans l’Indiana, en lien avec l’Indiana Bicycle Company."
+      1899,
+      "L’Indiana Bicycle Company a publié un catalogue de véhicules électriques Waverley."
      ],
      [
-      1903,
-      "Waverley a intégré l’ensemble Pope / American Bicycle Company sous le nom Pope-Waverley (1903–1908) avant de revenir comme The Waverley Company."
+      1904,
+      "La gamme de véhicules électriques a adopté le nom de Pope-Waverley."
+     ],
+     [
+      1909,
+      "La fabrication de voitures électriques s’est poursuivie sous le nom indépendant de Waverley Company."
      ]
     ]
    },
    "FRITCHLE": {
-    "t": "La Fritchle Automobile & Battery Company a été fondée à Denver, dans le Colorado, en 1908 par Oliver Parker Fritchle afin de construire des automobiles électriques à batterie et des accumulateurs maison. L’entreprise a opéré à Denver et a cessé la fabrication de voitures électriques vers 1917 sans successeur automobile actif actuel. Elle s’est fait connaître par des essais routiers longue distance – dont le trajet 1908 de Lincoln, dans le Nebraska, à New York – et par des annonces de 100 milles (161 km) par charge.",
+    "t": "Fritchle était une marque américaine de voitures électriques à batterie associée à l’inventeur Oliver Parker Fritchle. Son activité automobile était implantée à Denver et a pris fin en 1917. Elle associait une technologie de batterie propre à des voitures particulières électriques et à des démonstrations longue distance.",
     "f": [
-     "En 1908, Oliver Parker Fritchle a effectué un parcours longue distance au volant d’une automobile électrique à batterie Fritchle entre Lincoln, dans le Nebraska, et New York, associé dans les récits historiques à des annonces de 100 milles (161 km) sur une seule charge.",
-     "Un exemplaire conservé d’automobile électrique Fritchle de 1914 figure dans les collections de History Colorado."
+     "En 1908, Fritchle a voyagé en voiture électrique de Lincoln à New York avec des recharges en cours de route.",
+     "Un brevet accordé en 1915 portait sur l’indication de l’état de charge et l’estimation de l’autonomie restante."
     ],
     "e": [
      [
-      1908,
-      "Oliver Parker Fritchle a créé la Fritchle Automobile & Battery Company à Denver, dans le Colorado, et accompli le parcours électrique longue distance de Lincoln, dans le Nebraska, à New York."
+      1906,
+      "Fritchle a vendu sa première automobile électrique."
      ],
      [
-      1914,
-      "Fritchle a fabriqué des automobiles particulières électriques à batterie illustrées par le véhicule conservé de 1914 à History Colorado."
+      1908,
+      "Il a accompli un trajet de démonstration en voiture électrique de Lincoln à New York."
+     ],
+     [
+      1915,
+      "Un brevet a été accordé pour un dispositif déterminant l’état de charge d’une batterie."
      ]
     ]
    },
    "HENNEY": {
-    "t": "Le projet de voiture électrique Henney Kilowatt a vu le jour à Freeport, dans l’Illinois, entre 1959 et 1961, associant la Henney Motor Company à National Union Electric / Eureka Williams et à des compagnies d’électricité. Ce programme historique de véhicule électrique n’a aucun successeur automobile actif actuel et a pris fin en 1961 après une production en faible volume. Il convertissait des caisses de Renault Dauphine en véhicules électriques à batterie fonctionnant d’abord sous 36 volts puis sous 72 volts.",
+    "t": "Henney était une marque américaine de carrosserie associée à Freeport, dans l’Illinois. Son programme électrique historique est né au sein de National Union Electric avec un assemblage chez Eureka Williams à Bloomington. La Henney Kilowatt de 1959–1961 utilisait la base d’une Renault Dauphine et des batteries plomb-acide.",
     "f": [
-     "La Henney Kilowatt utilisait une caisse de Renault Dauphine convertie à la propulsion électrique à batterie et fonctionnait d’abord sous 36 volts avant de passer à un système de 72 volts.",
-     "Des exemplaires conservés de Henney Kilowatt et des brochures commerciales d’époque (vers 1960) figurent dans des collections muséales dont The Henry Ford et le Lane Motor Museum."
+     "La voiture électrique était assemblée par une entreprise également connue pour les aspirateurs Eureka.",
+     "La publicité d’époque proposait selon le climat un dégivrage à essence, bien que la traction elle-même fût électrique."
     ],
     "e": [
      [
       1959,
-      "Le projet de véhicule électrique à batterie Henney Kilowatt a émergé à Freeport, dans l’Illinois, sur une caisse de Renault Dauphine."
+      "La Henney Kilowatt est entrée dans la gamme comme BEV dotée d’un système de batterie plomb-acide 36 V."
      ],
      [
-      1961,
-      "La production en faible volume de la Henney Kilowatt a pris fin en 1961."
+      1960,
+      "Un système de batterie amélioré de 72 V a été préparé pour la Kilowatt."
      ]
     ]
    },
@@ -7516,6 +7884,78 @@
      [
       2026,
       "Les modèles électriques à batterie e-Hijet Cargo et e-Atrai ont été lancés avec une batterie LFP de 36,6 kWh."
+     ]
+    ]
+   },
+   "BUDDY": {
+    "t": "Buddy est une marque norvégienne de petits véhicules électriques issue de la danoise Kewet et d’une continuité d’exploitation débutant en 1992. La société active Buddy Electric AS est basée à Oslo et a été immatriculée en 2010. La fabrication automobile a pris fin en 2014 tandis que l’activité s’est poursuivie avec les vélos électriques Buddy Bike.",
+    "f": [
+     "Buddy accueillait trois personnes mais était homologué comme quadricycle à moteur / motocycle à quatre roues.",
+     "Les versions historiques comprenaient à la fois des batteries au plomb et des batteries lithium-ion."
+    ],
+    "e": [
+     [
+      2005,
+      "La Kewet Buddy a été achevée et a reçu l’homologation européenne."
+     ],
+     [
+      2009,
+      "Une nouvelle génération a été présentée sous le nom de MetroBuddy."
+     ],
+     [
+      2014,
+      "La fabrication automobile a pris fin, suivie d’une orientation vers les vélos électriques Buddy Bike."
+     ]
+    ]
+   },
+   "MIA ELECTRIC": {
+    "t": "Mia Electric était une société automobile française créée en 2009 en lien avec Heuliez. Elle était implantée et fabriquait à Cerizay, et son activité automobile a pris fin par une liquidation judiciaire en 2014. La Mia électrique à batterie a également intégré des flottes de véhicules institutionnelles.",
+    "f": [
+     "La Mia figurait encore dans le parc de véhicules de Nouvelle-Aquitaine en 2018.",
+     "La liquidation judiciaire en 2014 et la radiation administrative de la société en 2025 sont deux dates distinctes."
+    ],
+    "e": [
+     [
+      2012,
+      "La Mia est documentée parmi les véhicules électriques à batterie fabriqués en France à Cerizay."
+     ],
+     [
+      2013,
+      "Mia Electric figurait parmi les fournisseurs retenus pour un achat groupé de véhicules particuliers électriques."
+     ],
+     [
+      2014,
+      "Mia Electric a été placée en liquidation judiciaire le 12 mars."
+     ]
+    ]
+   },
+   "SOUSEDÍK": {
+    "t": "Josef Sousedík a fondé une entreprise de construction électrique à Vsetín en 1919 et a également développé des entraînements électriques pour véhicules routiers. L’usine a rejoint Ringhoffer-Tatra en 1934 et s’est poursuivie sous le nom de MEZ Vsetín à partir de 1946. Sa voiture expérimentale utilisait quatre moteurs-roues ; une conception automobile pétrolo-électrique est également documentée.",
+    "f": [
+     "Le moteur automobile conservé de Sousedík comporte un induit extérieur et une fusée-support creuse.",
+     "Sa voiture expérimentale disposait d’un moteur électrique distinct sur chacune de ses quatre roues."
+    ],
+    "e": [
+     [
+      1927,
+      "Sousedík a obtenu un brevet concernant une automobile électrique."
+     ],
+     [
+      1930,
+      "Le moteur-roue conservé de sa voiture expérimentale est daté de 1930–1931."
+     ]
+    ]
+   },
+   "TROUVÉ": {
+    "t": "Gustave Trouvé était un inventeur français travaillant dans un atelier parisien. Ses essais de transport s’inscrivaient dans une activité d’ingénierie plus large qui a pris fin à sa mort en 1902. En avril 1881, il a présenté un tricycle électrique, puis un bateau électrique.",
+    "f": [
+     "Le tricycle présenté en 1881 était un véhicule expérimental isolé plutôt qu’une automobile de série.",
+     "Le bateau électrique Le Téléphone utilisait des piles primaires au bichromate."
+    ],
+    "e": [
+     [
+      1881,
+      "Des essais de tricycle à accumulateurs ont eu lieu rue de Valois à Paris en avril."
      ]
     ]
    }
@@ -8485,19 +8925,19 @@
     ]
    },
    "BERSEY": {
-    "t": "La marca Bersey estuvo asociada a los taxis eléctricos diseñados por el ingeniero británico Walter Bersey para la London Electrical Cab Company en 1897. La empresa tenía su sede en Londres y cerró en agosto de 1899 debido a las averías y al elevado coste de las baterías y los neumáticos. Los vehículos Bersey eran automóviles eléctricos puros de batería desplegados como los primeros taxis autopropulsados de Londres.",
+    "t": "Bersey designa los taxis eléctricos británicos proyectados por Walter Bersey e introducidos en Londres en 1897. Los operaba la London Electrical Cab Company, cuyo servicio concluyó en 1899. Los vehículos empleaban propulsión eléctrica de batería y conjuntos de baterías intercambiables.",
     "f": [
-     "Según los registros del Science Museum Group británico, se fabricaron un total de 77 taxis eléctricos siguiendo el diseño de Walter Bersey.",
-     "Un taxi Bersey conservado de 1897, construido por la Great Horseless Carriage Company en Coventry, forma parte de las colecciones del Science Museum de Londres."
+     "Las baterías se sustituían mediante un equipo elevador hidráulico en aproximadamente dos o tres minutos.",
+     "Great Horseless Carriage Company construyó los primeros vehículos, en lugar de una fábrica independiente llamada Bersey."
     ],
     "e": [
      [
       1897,
-      "La London Electrical Cab Company puso en servicio en Londres taxis eléctricos diseñados por Walter Bersey."
+      "El servicio en Londres de los taxis eléctricos de batería Bersey comenzó el 19 de agosto."
      ],
      [
       1899,
-      "En agosto, la London Electrical Cab Company cerró sus operaciones después de que las averías y los elevados costes de baterías y neumáticos hicieran inviable la explotación."
+      "La operación de la compañía finalizó en agosto tras problemas de fiabilidad y costes."
      ]
     ]
    },
@@ -8582,19 +9022,23 @@
     ]
    },
    "KRIÉGER": {
-    "t": "La marca Kriéger estuvo asociada al ingeniero francés Louis Kriéger y a la Compagnie Parisienne des Voitures Électriques (Procédés Kriéger), fundada en 1897 con oficinas en París y fábrica en Courbevoie. La empresa histórica no tiene sucesor automovilístico actual y cesó la fabricación de vehículos eléctricos bajo esta organización en 1909. Se dio a conocer por sus coches urbanos y taxis eléctricos con tracción delantera eléctrica, frenada regenerativa y vehículos híbridos de gasolina y electricidad.",
+    "t": "Kriéger fue una marca francesa de vehículos eléctricos de una sociedad parisina fundada en 1897. La fabricación tenía lugar en Courbevoie y la empresa original había entrado en una fase de liquidación en 1909. Sus carruajes de batería empleaban motores independientes en las ruedas delanteras, mientras que otros diseños transmitían eléctricamente la potencia de un motor de combustión.",
     "f": [
-     "Según los registros del Science Museum Group, el controlador de tambor de Kriéger ofrecía siete marchas adelante sin resistencias junto con posiciones de marcha por inercia, frenada regenerativa, marcha atrás y frenada de emergencia.",
-     "Louis Kriéger completó en 1901 un recorrido de larga distancia de 307 kilómetros entre París y Châtellerault utilizando un vehículo eléctrico."
+     "La batería del Electrolette de 1901 se deslizaba hacia fuera por una abertura trasera del bastidor.",
+     "El Brougham de Kriéger de 1904 proporcionaba frenada regenerativa."
     ],
     "e": [
      [
       1897,
-      "Se constituyó en París la Compagnie Parisienne des Voitures Électriques (Procédés Kriéger) con fabricación en Courbevoie para construir vehículos eléctricos de carretera."
+      "Se constituyó Compagnie parisienne des voitures électriques para utilizar los diseños de Kriéger."
      ],
      [
       1901,
-      "Louis Kriéger completó un recorrido eléctrico de larga distancia de 307 kilómetros entre París y Châtellerault."
+      "Electrolette empleaba una batería extraíble Fulmen de 44 celdas."
+     ],
+     [
+      1904,
+      "Se construyó el Brougham eléctrico de batería conservado con tracción delantera independiente."
      ]
     ]
    },
@@ -8775,19 +9219,23 @@
     ]
    },
    "COLUMBIA": {
-    "t": "La marca de automóviles eléctricos Columbia surgió en Hartford, Connecticut, a finales de los años 1890 dentro de la Pope Manufacturing Company de Albert Augustus Pope y estuvo vinculada más tarde a la Electric Vehicle Company y a la Columbia Motor Car Company. La operación histórica de vehículos eléctricos no tiene sucesor automovilístico activo y concluyó hacia 1913. Figuró entre los primeros automóviles eléctricos de batería fabricados en serie en Estados Unidos, con runabouts, coches de ciudad y taxis eléctricos.",
+    "t": "Columbia fue una marca automovilística estadounidense surgida del negocio de bicicletas de Albert Pope, con vehículos eléctricos desde 1897. Su base fabril estaba en Hartford y atravesó varias reorganizaciones corporativas antes de que la marca concluyera en 1913. Ofreció automóviles eléctricos de batería así como vehículos con motor de combustión.",
     "f": [
-     "La primera dama Helen Taft y el presidente William Howard Taft utilizaron un automóvil eléctrico Columbia en la flota de la Casa Blanca en 1909.",
-     "Automóviles eléctricos Columbia conservados se encuentran en colecciones museísticas, entre ellas el National Museum of American History de la Smithsonian Institution y el Louwman Museum."
+     "El conductor del Columbia Victoria de 1901 manejaba el coche desde un puesto situado detrás de los pasajeros.",
+     "El médico John Oscar Skinner utilizó su Columbia eléctrico de 1904 hasta 1932."
     ],
     "e": [
      [
       1897,
-      "Pope Manufacturing Company comenzó a construir en Hartford, Connecticut, los primeros automóviles eléctricos de batería bajo el nombre Columbia."
+      "Pope Manufacturing introdujo los automóviles eléctricos Columbia."
+     ],
+     [
+      1899,
+      "Se construyó el Columbia Electric Landaulet eléctrico de batería conservado con dos motores en las ruedas traseras."
      ],
      [
       1904,
-      "Columbia fabricó runabouts y coches de ciudad eléctricos de batería representados en colecciones museísticas como la Smithsonian Institution y The Henry Ford."
+      "Electric Vehicle Company fabricó el runabout eléctrico utilizado más adelante por el médico John Oscar Skinner."
      ]
     ]
    },
@@ -8880,53 +9328,61 @@
     ]
    },
    "WAVERLEY": {
-    "t": "La marca de automóviles eléctricos Waverley surgió en Indianápolis, Indiana, en 1898 vinculada a Indiana Bicycle Company, operó brevemente como Pope-Waverley entre 1903 y 1908 y continuó más tarde como The Waverley Company. El fabricante histórico de vehículos eléctricos no tiene sucesor automovilístico activo actual y cesó su producción en 1916. Construyó runabouts, cupés cerrados y vehículos ligeros de reparto eléctricos de batería para el transporte urbano.",
+    "t": "Waverley fue una marca estadounidense de vehículos eléctricos fabricados en Indianápolis desde finales del siglo XIX. Se desarrolló a partir de Indiana Bicycle Company y continuó bajo propietarios locales como Waverley Company tras el periodo Pope-Waverley. Ofreció vehículos eléctricos de batería de pasajeros y comerciales hasta aproximadamente 1916.",
     "f": [
-     "Durante su trayectoria empresarial en Indianápolis, la marca figuró tanto bajo las primeras denominaciones Waverley / Indiana Bicycle Company como bajo Pope-Waverley (1903–1908) antes de regresar como The Waverley Company.",
-     "Vehículos eléctricos antiguos conservados e impresos comerciales de época como el catálogo de ventas Waverley Electric de 1899 están documentados en colecciones museísticas, entre ellas The Henry Ford."
+     "Waverley empleaba un instrumento combinado que medía la tensión de la batería y la corriente absorbida por el tren motriz.",
+     "El viaje de demostración a Redlands y vuelta en 1910 incluyó recarga adicional en lugar de una única carga de batería."
     ],
     "e": [
      [
-      1898,
-      "En Indianápolis, Indiana, surgieron vehículos eléctricos de batería bajo el nombre Waverley vinculados a Indiana Bicycle Company."
+      1899,
+      "Indiana Bicycle Company publicó un catálogo de vehículos eléctricos Waverley."
      ],
      [
-      1903,
-      "Waverley pasó a formar parte del ámbito de Pope / American Bicycle Company como Pope-Waverley (1903–1908) antes de volver como The Waverley Company."
+      1904,
+      "La gama de vehículos eléctricos adoptó el nombre Pope-Waverley."
+     ],
+     [
+      1909,
+      "La fabricación de automóviles eléctricos continuó bajo el nombre independiente Waverley Company."
      ]
     ]
    },
    "FRITCHLE": {
-    "t": "Fritchle Automobile & Battery Company fue fundada en Denver, Colorado, en 1908 por Oliver Parker Fritchle para fabricar automóviles eléctricos de batería y acumuladores propios. La empresa operó en Denver y cesó la fabricación de automóviles eléctricos hacia 1917 sin dejar un fabricante activo actual. Se dio a conocer por demostraciones de ruta de larga distancia —incluido el viaje de 1908 desde Lincoln, Nebraska, hasta Nueva York— y por afirmaciones de 100 millas (161 km) por carga.",
+    "t": "Fritchle fue una marca estadounidense de automóviles eléctricos de batería vinculada al inventor Oliver Parker Fritchle. Su negocio automovilístico tenía sede en Denver y finalizó su actividad en 1917. Combinó tecnología propia de baterías con turismos eléctricos y demostraciones de larga distancia.",
     "f": [
-     "En 1908, Oliver Parker Fritchle condujo un automóvil eléctrico de batería Fritchle en un recorrido de larga distancia desde Lincoln, Nebraska, hasta la ciudad de Nueva York, vinculado en relatos históricos a afirmaciones de 100 millas (161 km) con una sola carga.",
-     "Un automóvil eléctrico Fritchle conservado de 1914 se guarda en las colecciones de History Colorado."
+     "En 1908 Fritchle viajó en coche eléctrico desde Lincoln hasta Nueva York con recargas a lo largo del recorrido.",
+     "Una patente concedida en 1915 abordaba indicar el estado de carga y estimar el alcance restante."
     ],
     "e": [
      [
-      1908,
-      "Oliver Parker Fritchle fundó Fritchle Automobile & Battery Company en Denver, Colorado, y completó el recorrido eléctrico de larga distancia desde Lincoln, Nebraska, hasta Nueva York."
+      1906,
+      "Fritchle vendió su primer automóvil eléctrico."
      ],
      [
-      1914,
-      "Fritchle fabricó automóviles eléctricos de batería para pasajeros representados por el vehículo conservado de 1914 en History Colorado."
+      1908,
+      "Completó un viaje de demostración en automóvil eléctrico desde Lincoln hasta Nueva York."
+     ],
+     [
+      1915,
+      "Se concedió una patente para un dispositivo que determina el estado de carga de la batería."
      ]
     ]
    },
    "HENNEY": {
-    "t": "El proyecto de automóvil eléctrico Henney Kilowatt surgió en Freeport, Illinois, entre 1959 y 1961 con la participación de Henney Motor Company junto con National Union Electric / Eureka Williams y empresas eléctricas. El programa histórico de vehículos eléctricos no tiene sucesor automovilístico activo actual y concluyó en 1961 tras una producción de volumen reducido. Adaptaba carrocerías de Renault Dauphine como vehículos eléctricos de batería operando inicialmente a 36 voltios y más tarde a 72 voltios.",
+    "t": "Henney fue una marca estadounidense de carrocería vinculada a Freeport, Illinois. Su programa eléctrico histórico nació dentro de National Union Electric con montaje en Eureka Williams, en Bloomington. El Henney Kilowatt de 1959–1961 empleó la base del Renault Dauphine y baterías de plomo-ácido.",
     "f": [
-     "El Henney Kilowatt empleaba una carrocería de Renault Dauphine adaptada a la propulsión eléctrica de batería y funcionaba al principio a 36 voltios antes de pasar a un sistema de 72 voltios.",
-     "Ejemplares conservados del Henney Kilowatt y literatura comercial de época (hacia 1960) se encuentran en colecciones museísticas como The Henry Ford y el Lane Motor Museum."
+     "El vehículo eléctrico lo ensambló una empresa conocida también por las aspiradoras Eureka.",
+     "La publicidad de época ofrecía descongelación por gasolina según el clima, aunque la tracción en sí era eléctrica."
     ],
     "e": [
      [
       1959,
-      "En Freeport, Illinois, surgió el proyecto del vehículo eléctrico de batería Henney Kilowatt sobre una carrocería de Renault Dauphine."
+      "Henney Kilowatt entró en la gama como BEV con un sistema de batería de plomo-ácido de 36 V."
      ],
      [
-      1961,
-      "La producción de volumen reducido del Henney Kilowatt finalizó en 1961."
+      1960,
+      "Se preparó un sistema de batería mejorado de 72 V para el Kilowatt."
      ]
     ]
    },
@@ -9019,6 +9475,78 @@
      [
       2026,
       "Se introdujeron los modelos eléctricos de batería e-Hijet Cargo y e-Atrai con una batería LFP de 36,6 kWh."
+     ]
+    ]
+   },
+   "BUDDY": {
+    "t": "Buddy es una marca noruega de vehículos eléctricos pequeños derivada de la danesa Kewet y de una continuidad operativa iniciada en 1992. La compañía activa Buddy Electric AS tiene su sede en Oslo y se constituyó en 2010. La fabricación de automóviles concluyó en 2014, mientras el negocio continuó con las bicicletas eléctricas Buddy Bike.",
+    "f": [
+     "Buddy acomodaba a tres personas, pero estaba homologado como motocicleta de cuatro ruedas.",
+     "Las versiones históricas incluyeron tanto baterías de plomo como de iones de litio."
+    ],
+    "e": [
+     [
+      2005,
+      "Kewet Buddy se completó y obtuvo la homologación europea."
+     ],
+     [
+      2009,
+      "Se presentó una nueva generación bajo el nombre MetroBuddy."
+     ],
+     [
+      2014,
+      "Concluyó la fabricación de automóviles y siguió un enfoque en bicicletas eléctricas Buddy Bike."
+     ]
+    ]
+   },
+   "MIA ELECTRIC": {
+    "t": "Mia Electric fue una empresa automovilística francesa creada en 2009 vinculada a Heuliez. Tenía su sede y fabricaba en Cerizay, y su actividad automovilística concluyó en liquidación judicial en 2014. El Mia eléctrico de batería entró también en flotas institucionales de vehículos.",
+    "f": [
+     "Mia seguía figurando en el parque de vehículos de Nouvelle-Aquitaine en 2018.",
+     "La liquidación judicial en 2014 y el cierre registral de la compañía en 2025 son fechas distintas."
+    ],
+    "e": [
+     [
+      2012,
+      "Mia figura documentado entre los vehículos eléctricos de batería fabricados en Francia en Cerizay."
+     ],
+     [
+      2013,
+      "Mia Electric apareció entre los proveedores seleccionados para una compra conjunta de turismos eléctricos."
+     ],
+     [
+      2014,
+      "Mia Electric entró en liquidación judicial el 12 de marzo."
+     ]
+    ]
+   },
+   "SOUSEDÍK": {
+    "t": "Josef Sousedík fundó un negocio de ingeniería eléctrica en Vsetín en 1919 y desarrolló también transmisiones eléctricas para vehículos de carretera. La fábrica se integró en Ringhoffer-Tatra en 1934 y continuó como MEZ Vsetín desde 1946. Su automóvil experimental empleaba cuatro motores en los cubos de rueda; también consta un diseño automovilístico de gasolina y electricidad.",
+    "f": [
+     "El motor automovilístico conservado de Sousedík presenta inducido exterior y eje soporte hueco.",
+     "Su automóvil experimental contaba con un motor eléctrico independiente en cada una de sus cuatro ruedas."
+    ],
+    "e": [
+     [
+      1927,
+      "Sousedík obtuvo una patente relativa a un automóvil eléctrico."
+     ],
+     [
+      1930,
+      "El motor en cubo de rueda conservado de su automóvil experimental se fecha en 1930–1931."
+     ]
+    ]
+   },
+   "TROUVÉ": {
+    "t": "Gustave Trouvé fue un inventor francés que trabajó en un taller de París. Sus experimentos de transporte formaron parte de una actividad de ingeniería más amplia que concluyó con su fallecimiento en 1902. En abril de 1881 demostró un triciclo eléctrico y, a continuación, una embarcación eléctrica.",
+    "f": [
+     "El triciclo demostrado en 1881 fue un vehículo experimental individual más que un automóvil de producción en serie.",
+     "La embarcación eléctrica Le Téléphone empleaba pilas primarias de bicromato."
+    ],
+    "e": [
+     [
+      1881,
+      "En abril tuvieron lugar pruebas de triciclo con acumuladores en la rue de Valois de París."
      ]
     ]
    }
@@ -9988,19 +10516,19 @@
     ]
    },
    "BERSEY": {
-    "t": "Il marchio Bersey fu legato ai taxi elettrici progettati dall’ingegnere britannico Walter Bersey per la London Electrical Cab Company nel 1897. La società aveva sede a Londra e chiuse nell’agosto 1899 a causa dei guasti e degli elevati costi di batterie e pneumatici. Le vetture Bersey erano veicoli elettrici puri a batteria impiegati come i primi taxi semoventi di Londra.",
+    "t": "Bersey indica i taxi elettrici britannici progettati da Walter Bersey e introdotti a Londra nel 1897. Erano gestiti dalla London Electrical Cab Company, il cui servizio terminò nel 1899. I veicoli impiegavano trazione elettrica a batteria e gruppi batteria intercambiabili.",
     "f": [
-     "Secondo i registri del Science Museum Group britannico, furono costruiti complessivamente 77 taxi elettrici su progetto di Walter Bersey.",
-     "Un esemplare superstite del taxi Bersey del 1897, costruito dalla Great Horseless Carriage Company a Coventry, è conservato nelle collezioni del Science Museum di Londra."
+     "Le batterie venivano sostituite mediante un sollevatore idraulico in circa due o tre minuti.",
+     "La Great Horseless Carriage Company costruì i primi veicoli, anziché una fabbrica indipendente chiamata Bersey."
     ],
     "e": [
      [
       1897,
-      "La London Electrical Cab Company mise in servizio a Londra i taxi elettrici progettati da Walter Bersey."
+      "Il servizio londinese dei taxi elettrici a batteria Bersey iniziò il 19 agosto."
      ],
      [
       1899,
-      "In agosto la London Electrical Cab Company chiuse l’attività dopo che i guasti e gli elevati costi di batterie e pneumatici resero non redditizio il servizio."
+      "L’attività della società cessò in agosto a seguito di problemi di affidabilità e costi."
      ]
     ]
    },
@@ -10085,19 +10613,23 @@
     ]
    },
    "KRIÉGER": {
-    "t": "Il marchio Kriéger fu legato all’ingegnere francese Louis Kriéger e alla Compagnie Parisienne des Voitures Électriques (Procédés Kriéger), fondata nel 1897 con uffici a Parigi e stabilimento a Courbevoie. L’impresa storica non ha alcun successore automobilistico odierno e cessò la produzione di veicoli elettrici nell’ambito di tale organizzazione nel 1909. Divenne nota per vetture urbane e vetture da piazza elettriche con trazione anteriore elettrica, frenatura rigenerativa e veicoli ibridi benzina-elettrici.",
+    "t": "Kriéger fu un marchio francese di veicoli elettrici di una società parigina fondata nel 1897. La fabbricazione avveniva a Courbevoie e l’impresa originaria era entrata in una fase di liquidazione nel 1909. Le sue vetture a batteria impiegavano motori indipendenti sulle ruote anteriori, mentre altri progetti trasmettevano elettricamente la potenza di un motore a combustione.",
     "f": [
-     "Secondo i registri del Science Museum Group, il controller a tamburo di Kriéger forniva sette marce avanti senza resistenze insieme alle posizioni di marcia per inerzia, frenatura rigenerativa, retromarcia e frenata d’emergenza.",
-     "Louis Kriéger completò nel 1901 una percorrenza a lunga distanza di 307 chilometri tra Parigi e Châtellerault utilizzando un veicolo elettrico."
+     "La batteria della Electrolette del 1901 scorreva all’esterno attraverso un’apertura posteriore nel telaio.",
+     "La Brougham di Kriéger del 1904 consentiva la frenatura rigenerativa."
     ],
     "e": [
      [
       1897,
-      "A Parigi fu costituita la Compagnie Parisienne des Voitures Électriques (Procédés Kriéger) con produzione a Courbevoie per costruire veicoli stradali elettrici."
+      "Fu costituita la Compagnie parisienne des voitures électriques per utilizzare i progetti Kriéger."
      ],
      [
       1901,
-      "Louis Kriéger completò una percorrenza stradale elettrica di 307 chilometri tra Parigi e Châtellerault."
+      "La Electrolette utilizzava una batteria estraibile Fulmen a 44 celle."
+     ],
+     [
+      1904,
+      "Fu costruita la Brougham elettrica a batteria superstite con trazione anteriore indipendente."
      ]
     ]
    },
@@ -10278,19 +10810,23 @@
     ]
    },
    "COLUMBIA": {
-    "t": "Il marchio di automobili elettriche Columbia nacque a Hartford, nel Connecticut, alla fine degli anni Novanta dell’Ottocento nell’ambito della Pope Manufacturing Company di Albert Augustus Pope e fu poi legato alla Electric Vehicle Company e alla Columbia Motor Car Company. L’attività storica sui veicoli elettrici non ha alcun successore automobilistico attivo e si concluse intorno al 1913. Rientrò tra le prime automobili elettriche a batteria costruite in serie negli Stati Uniti, comprendendo runabout, vetture da città e taxi elettrici.",
+    "t": "Columbia fu un marchio automobilistico statunitense derivato dall’attività ciclistica di Albert Pope, con veicoli elettrici dal 1897. La sua base produttiva era ad Hartford e attraversò diverse riorganizzazioni societarie prima della fine del marchio nel 1913. Offrì auto elettriche a batteria nonché veicoli con motore a combustione.",
     "f": [
-     "La First Lady Helen Taft e il presidente William Howard Taft utilizzarono un’automobile elettrica Columbia nel parco auto della Casa Bianca nel 1909.",
-     "Automobili elettriche Columbia superstiti sono conservate in raccolte museali, tra cui il National Museum of American History della Smithsonian Institution e il Louwman Museum."
+     "Il conducente della Columbia Victoria del 1901 guidava la vettura da una postazione posta dietro i passeggeri.",
+     "Il medico John Oscar Skinner utilizzò la propria Columbia elettrica del 1904 fino al 1932."
     ],
     "e": [
      [
       1897,
-      "La Pope Manufacturing Company avviò a Hartford, nel Connecticut, la costruzione delle prime vetture elettriche a batteria a marchio Columbia."
+      "Pope Manufacturing introdusse le automobili elettriche Columbia."
+     ],
+     [
+      1899,
+      "Fu costruita la Columbia Electric Landaulet elettrica a batteria superstite con due motori sulle ruote posteriori."
      ],
      [
       1904,
-      "Columbia realizzò runabout e vetture da città elettriche a batteria rappresentati in collezioni museali quali la Smithsonian Institution e The Henry Ford."
+      "La Electric Vehicle Company realizzò il runabout elettrico utilizzato in seguito dal medico John Oscar Skinner."
      ]
     ]
    },
@@ -10383,53 +10919,61 @@
     ]
    },
    "WAVERLEY": {
-    "t": "Il marchio di automobili elettriche Waverley nacque a Indianapolis, nell’Indiana, nel 1898 in relazione alla Indiana Bicycle Company, operò brevemente come Pope-Waverley tra il 1903 e il 1908 e proseguì in seguito come The Waverley Company. Il costruttore storico di veicoli elettrici non ha alcun successore automobilistico attivo odierno e cessò la produzione nel 1916. Costruì runabout, coupé chiusi e veicoli leggeri da consegna elettrici a batteria per l’impiego urbano.",
+    "t": "Waverley fu un marchio statunitense di veicoli elettrici costruiti a Indianapolis dalla fine dell’Ottocento. Si sviluppò dalla Indiana Bicycle Company e proseguì sotto proprietari locali come Waverley Company dopo il periodo Pope-Waverley. Offrì veicoli elettrici a batteria passeggeri e commerciali fino all’incirca al 1916.",
     "f": [
-     "Nel corso della propria storia industriale a Indianapolis il marchio comparve sia sotto le prime denominazioni Waverley / Indiana Bicycle Company sia come Pope-Waverley (1903–1908) prima di tornare come The Waverley Company.",
-     "Veicoli elettrici d’epoca superstiti e pubblicazioni commerciali del tempo quali il catalogo di vendita Waverley Electric del 1899 sono documentati in raccolte museali tra cui The Henry Ford."
+     "Waverley impiegava uno strumento combinato che misurava la tensione della batteria e la corrente assorbita dalla catena di trazione.",
+     "Il viaggio dimostrativo di andata e ritorno per Redlands nel 1910 comprese una ricarica aggiuntiva anziché una singola carica di batteria."
     ],
     "e": [
      [
-      1898,
-      "A Indianapolis, nell’Indiana, nacquero veicoli elettrici a batteria con il nome Waverley collegati alla Indiana Bicycle Company."
+      1899,
+      "La Indiana Bicycle Company pubblicò un catalogo di veicoli elettrici Waverley."
      ],
      [
-      1903,
-      "Waverley entrò nell’ambito di Pope / American Bicycle Company come Pope-Waverley (1903–1908) prima di tornare come The Waverley Company."
+      1904,
+      "La gamma di veicoli elettrici adottò la denominazione Pope-Waverley."
+     ],
+     [
+      1909,
+      "La costruzione di auto elettriche proseguì con il nome autonomo Waverley Company."
      ]
     ]
    },
    "FRITCHLE": {
-    "t": "La Fritchle Automobile & Battery Company fu fondata a Denver, nel Colorado, nel 1908 da Oliver Parker Fritchle per costruire automobili elettriche a batteria e accumulatori proprietari. L’impresa operò a Denver e cessò la fabbricazione di auto elettriche intorno al 1917 senza lasciare un costruttore attivo odierno. Divenne nota per dimostrazioni su lunga distanza — tra cui il viaggio del 1908 da Lincoln, Nebraska, a New York — e per dichiarazioni di 100 miglia (161 km) per singola carica.",
+    "t": "Fritchle fu un marchio statunitense di automobili elettriche a batteria legato all’inventore Oliver Parker Fritchle. La sua attività automobilistica aveva sede a Denver e concluse la propria operatività nel 1917. Abbinava tecnologia proprietaria delle batterie ad autovetture elettriche e dimostrazioni su lunga distanza.",
     "f": [
-     "Nel 1908 Oliver Parker Fritchle guidò un’automobile elettrica a batteria Fritchle in un viaggio a lunga distanza da Lincoln, nel Nebraska, a New York City, associato nei resoconti storici a dichiarazioni di 100 miglia (161 km) con una singola carica.",
-     "Un’automobile elettrica Fritchle superstite del 1914 è conservata nelle raccolte di History Colorado."
+     "Nel 1908 Fritchle viaggiò in auto elettrica da Lincoln a New York effettuando ricariche lungo il percorso.",
+     "Un brevetto rilasciato nel 1915 riguardava l’indicazione dello stato di carica e la stima dell’autonomia residua."
     ],
     "e": [
      [
-      1908,
-      "Oliver Parker Fritchle fondò la Fritchle Automobile & Battery Company a Denver, nel Colorado, e completò il viaggio elettrico a lunga distanza da Lincoln, nel Nebraska, a New York."
+      1906,
+      "Fritchle vendette la propria prima automobile elettrica."
      ],
      [
-      1914,
-      "Fritchle costruì autovetture elettriche a batteria rappresentate dal veicolo superstite del 1914 presso History Colorado."
+      1908,
+      "Completò un viaggio dimostrativo in auto elettrica da Lincoln a New York."
+     ],
+     [
+      1915,
+      "Fu rilasciato un brevetto per un dispositivo che determina lo stato di carica della batteria."
      ]
     ]
    },
    "HENNEY": {
-    "t": "Il progetto di automobile elettrica Henney Kilowatt nacque a Freeport, nell’Illinois, tra il 1959 e il 1961 coinvolgendo la Henney Motor Company insieme a National Union Electric / Eureka Williams e a società elettriche. Il programma storico di veicoli elettrici non ha alcun successore automobilistico attivo odierno e si concluse nel 1961 dopo una produzione in piccoli numeri. Convertiva carrozzerie Renault Dauphine in veicoli elettrici a batteria funzionanti inizialmente a 36 volt e poi a 72 volt.",
+    "t": "Henney fu un marchio statunitense di carrozzeria legato a Freeport, nell’Illinois. Il suo programma elettrico storico nacque nell’ambito di National Union Electric con assemblaggio presso Eureka Williams a Bloomington. La Henney Kilowatt del 1959–1961 utilizzava la base della Renault Dauphine e batterie al piombo-acido.",
     "f": [
-     "La Henney Kilowatt utilizzava una carrozzeria Renault Dauphine convertita alla trazione elettrica a batteria e operava inizialmente a 36 volt prima di passare a un sistema a 72 volt.",
-     "Esemplari superstiti di Henney Kilowatt e pubblicazioni commerciali d’epoca (intorno al 1960) sono conservati in raccolte museali tra cui The Henry Ford e il Lane Motor Museum."
+     "L’auto elettrica era assemblata da un’azienda nota anche per gli aspirapolvere Eureka.",
+     "La pubblicità d’epoca offriva a seconda del clima uno sbrinamento a benzina, sebbene la trazione in sé fosse elettrica."
     ],
     "e": [
      [
       1959,
-      "A Freeport, nell’Illinois, nacque il progetto del veicolo elettrico a batteria Henney Kilowatt su carrozzeria Renault Dauphine."
+      "La Henney Kilowatt entrò in gamma come BEV con impianto batteria al piombo-acido da 36 V."
      ],
      [
-      1961,
-      "La produzione in piccoli numeri della Henney Kilowatt terminò nel 1961."
+      1960,
+      "Per la Kilowatt fu predisposto un impianto batteria potenziato da 72 V."
      ]
     ]
    },
@@ -10522,6 +11066,78 @@
      [
       2026,
       "Furonointrodotti i modelli elettrici a batteria e-Hijet Cargo ed e-Atrai con batteria LFP da 36,6 kWh."
+     ]
+    ]
+   },
+   "BUDDY": {
+    "t": "Buddy è un marchio norvegese di piccoli veicoli elettrici derivato dalla danese Kewet e da una continuità operativa avviata nel 1992. La società attiva Buddy Electric AS ha sede a Oslo ed è stata costituita nel 2010. La produzione automobilistica terminò nel 2014 mentre l’attività proseguì con le biciclette elettriche Buddy Bike.",
+    "f": [
+     "Buddy ospitava tre persone ma era omologato come motociclo a quattro ruote.",
+     "Le versioni storiche compresero sia batterie al piombo sia agli ioni di litio."
+    ],
+    "e": [
+     [
+      2005,
+      "Kewet Buddy fu completato e ottenne l’omologazione europea."
+     ],
+     [
+      2009,
+      "Una nuova generazione fu presentata con il nome MetroBuddy."
+     ],
+     [
+      2014,
+      "Terminò la produzione automobilistica, seguita da un orientamento verso le biciclette elettriche Buddy Bike."
+     ]
+    ]
+   },
+   "MIA ELECTRIC": {
+    "t": "Mia Electric fu una società automobilistica francese costituita nel 2009 in collegamento con Heuliez. Aveva sede e produceva a Cerizay, e la sua attività automobilistica terminò in liquidazione giudiziaria nel 2014. La Mia elettrica a batteria entrò anche in flotte di veicoli istituzionali.",
+    "f": [
+     "La Mia figurava ancora nel parco veicoli della Nouvelle-Aquitaine nel 2018.",
+     "La liquidazione giudiziaria nel 2014 e la chiusura iscritta a registro della società nel 2025 sono date differenti."
+    ],
+    "e": [
+     [
+      2012,
+      "La Mia è documentata tra i veicoli elettrici a batteria fabbricati in Francia a Cerizay."
+     ],
+     [
+      2013,
+      "Mia Electric comparve tra i fornitori selezionati per un acquisto congiunto di autovetture elettriche."
+     ],
+     [
+      2014,
+      "Mia Electric entrò in liquidazione giudiziaria il 12 marzo."
+     ]
+    ]
+   },
+   "SOUSEDÍK": {
+    "t": "Josef Sousedík avviò un’attività elettrotecnica a Vsetín nel 1919 e sviluppò anche trasmissioni elettriche per veicoli stradali. Lo stabilimento entrò in Ringhoffer-Tatra nel 1934 e proseguì come MEZ Vsetín dal 1946. La sua vettura sperimentale utilizzava quattro motori nei mozzi ruota; è documentata anche una realizzazione automobilistica a benzina ed elettricità.",
+    "f": [
+     "Il motore automobilistico superstite di Sousedík presenta indotto esterno e perno di supporto cavo.",
+     "La sua vettura sperimentale aveva un motore elettrico separato su ciascuna delle quattro ruote."
+    ],
+    "e": [
+     [
+      1927,
+      "Sousedík ottenne un brevetto relativo a un’automobile elettrica."
+     ],
+     [
+      1930,
+      "Il motore nel mozzo ruota superstite della sua vettura sperimentale è datato al 1930–1931."
+     ]
+    ]
+   },
+   "TROUVÉ": {
+    "t": "Gustave Trouvé fu un inventore francese attivo in un’officina parigina. I suoi esperimenti di trasporto rientrarono in una più ampia attività ingegneristica che si concluse con la sua morte nel 1902. Nell’aprile 1881 mostrò un triciclo elettrico e successivamente un’imbarcazione elettrica.",
+    "f": [
+     "Il triciclo mostrato nel 1881 fu un singolo veicolo sperimentale anziché un’automobile di serie.",
+     "L’imbarcazione elettrica Le Téléphone impiegava pile primarie al bicromato."
+    ],
+    "e": [
+     [
+      1881,
+      "In aprile si svolsero prove di triciclo ad accumulatori nella rue de Valois a Parigi."
      ]
     ]
    }
@@ -11685,8 +12301,8 @@
   ],
   "BERSEY": [
    {
-    "n": "Bersey Electric Taxi Cab",
-    "v": "London Electrical Cab (1897)",
+    "n": "Electric Taxi Cab",
+    "v": "Initial Lundell-motor version (1897)",
     "mk": "GB",
     "kw": null,
     "kwh": null,
@@ -11809,8 +12425,8 @@
   ],
   "KRIÉGER": [
    {
-    "n": "Kriéger Electric Carriage",
-    "v": "Front-wheel-drive electric road vehicle (1897–1909)",
+    "n": "Electrolette",
+    "v": "1901 battery-electric version",
     "mk": "FR",
     "kw": null,
     "kwh": null,
@@ -11819,7 +12435,21 @@
     "r": null,
     "dc": null,
     "s": [
-     "https://collection.sciencemuseumgroup.org.uk/people/cp129052/compagnie-parisienne-des-voitures-electriques-procedes-krieger"
+     "https://cnum.cnam.fr/pgi/redir.php?ident=4XAE67.16&onglet=c"
+    ]
+   },
+   {
+    "n": "Electric Brougham",
+    "v": "Courbevoie, 1904; surviving vehicle",
+    "mk": "FR",
+    "kw": null,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://collection.sciencemuseumgroup.org.uk/objects/co8038670/electric-brougham"
     ]
    }
   ],
@@ -12012,8 +12642,8 @@
   ],
   "COLUMBIA": [
    {
-    "n": "Columbia Electric Runabout (1904)",
-    "v": "Early battery-electric runabout (1904)",
+    "n": "Electric Landaulet",
+    "v": "Surviving example (1899)",
     "mk": "US",
     "kw": null,
     "kwh": null,
@@ -12022,7 +12652,35 @@
     "r": null,
     "dc": null,
     "s": [
-     "https://www.si.edu/newsdesk/releases/100-years-personal-electric-transportation-goes-view-america-move-exhibition-smithsonian"
+     "https://www.louwmanmuseum.nl/en/collections/automobiles/columbia-electric-landaulet"
+    ]
+   },
+   {
+    "n": "Victoria",
+    "v": "Surviving example (1901)",
+    "mk": "US",
+    "kw": null,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://www.thehenryford.org/collections/explore/artifact/286101"
+    ]
+   },
+   {
+    "n": "Electric Runabout",
+    "v": "Skinner vehicle (1904)",
+    "mk": "US",
+    "kw": null,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://americanhistory.si.edu/collections/object/nmah_1325705"
     ]
    }
   ],
@@ -12093,8 +12751,8 @@
   ],
   "WAVERLEY": [
    {
-    "n": "Waverley Electric (1899)",
-    "v": "Early battery-electric vehicle (1899)",
+    "n": "Brougham",
+    "v": "Advertised 1911 model, contemporary advertisement (1910)",
     "mk": "US",
     "kw": null,
     "kwh": null,
@@ -12103,30 +12761,15 @@
     "r": null,
     "dc": null,
     "s": [
-     "https://www.thehenryford.org/collections/explore/artifact/363900"
+     "https://tile.loc.gov/storage-services/service/ndnp/curiv/batch_curiv_rubidoux_ver01/data/sn85042462/00175035898/1910103001/1350.pdf"
     ]
    }
   ],
-  "FRITCHLE": [
-   {
-    "n": "Fritchle Electric Automobile (1914)",
-    "v": "Battery-electric passenger car (1914)",
-    "mk": "US",
-    "kw": null,
-    "kwh": null,
-    "kb": "",
-    "tech": "BEV",
-    "r": null,
-    "dc": null,
-    "s": [
-     "https://www.historycolorado.org/node/57094"
-    ]
-   }
-  ],
+  "FRITCHLE": [],
   "HENNEY": [
    {
-    "n": "Henney Kilowatt",
-    "v": "Battery-electric Renault Dauphine conversion (1959–1961)",
+    "n": "Kilowatt",
+    "v": "36 V lead-acid version (1959)",
     "mk": "US",
     "kw": null,
     "kwh": null,
@@ -12135,8 +12778,21 @@
     "r": null,
     "dc": null,
     "s": [
-     "https://www.thehenryford.org/collections/explore/artifact/367236",
-     "https://www.lanemotormuseum.org/collection/cars/item/renault-dauphine-henney-1959"
+     "https://www.lanemotormuseum.org/collection/cars/item/renault-dauphine-henney-1959/"
+    ]
+   },
+   {
+    "n": "Kilowatt",
+    "v": "72 V upgraded version (1960)",
+    "mk": "US",
+    "kw": null,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://mchistory.org/research/articles/electric-cars-sparked-local-interest-long-before-rivian"
     ]
    }
   ],
@@ -12248,6 +12904,56 @@
     "s": [
      "https://www.daihatsu.com/jp/news/2026/20260202-1.html",
      "https://www.daihatsu.co.jp/lineup/e-hijetcargo_e-atrai/pdf/specifications.pdf"
+    ]
+   }
+  ],
+  "BUDDY": [
+   {
+    "n": "Buddy",
+    "v": "Lead-battery version documented in 2011",
+    "mk": "NO",
+    "kw": null,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://www.toi.no/getfile.php/1318105-1317638138/Publikasjoner/T%C3%98I%20rapporter/2011/1160-2010/1160-hele%20rapporten%20el.pdf#page=32"
+    ]
+   }
+  ],
+  "MIA ELECTRIC": [
+   {
+    "n": "Mia",
+    "v": "French battery-electric production documented in 2012",
+    "mk": "FR",
+    "kw": null,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://evtcp.org/wp-content/uploads/2023/07/Task-24-Final-Report.pdf#page=84",
+     "https://www.nouvelle-aquitaine.fr/sites/default/files/2020-06/rapport_annuel_developpement_durable2018.pdf#page=162"
+    ]
+   }
+  ],
+  "SOUSEDÍK": [],
+  "TROUVÉ": [
+   {
+    "n": "Electric tricycle",
+    "v": "Paris demonstrator, April 1881",
+    "mk": "FR",
+    "kw": null,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://cnum.cnam.fr/pgi/redir.php?ident=12DE87&onglet=c"
     ]
    }
   ]
@@ -12518,7 +13224,10 @@
    "https://www.skoda-storyboard.com/cs/skoda-svet/inovace-technika/laurin-klement-typ-e-krizik-hybrid-z-roku-1908/"
   ],
   "BERSEY": [
-   "https://collection.sciencemuseumgroup.org.uk/objects/co24902/bersey-electric-taxi-cab"
+   "https://collection.sciencemuseumgroup.org.uk/objects/co24902/bersey-electric-taxi-cab",
+   "https://library.ltmuseum.co.uk/portal/Default/en-GB/RecordView/Index/1184",
+   "https://library.ltmuseum.co.uk/portal/Default/en-GB/RecordView/Index/8",
+   "https://dspace.vut.cz/server/api/core/bitstreams/50993845-fef0-4168-8927-eb38ee1bab5f/content"
   ],
   "BAKER": [
    "https://www.thehenryford.org/collections/explore/artifact/255661",
@@ -12537,7 +13246,11 @@
    "https://www.nhtsa.gov/interpretations/nht73-27"
   ],
   "KRIÉGER": [
-   "https://collection.sciencemuseumgroup.org.uk/people/cp129052/compagnie-parisienne-des-voitures-electriques-procedes-krieger"
+   "https://collection.sciencemuseumgroup.org.uk/people/cp129052/compagnie-parisienne-des-voitures-electriques-procedes-krieger",
+   "https://cnum.cnam.fr/pgi/redir.php?ident=4XAE67.16&onglet=c",
+   "https://collection.sciencemuseumgroup.org.uk/objects/co8038670/electric-brougham",
+   "https://cnum.cnam.fr/pgi/redir.php?ident=8XAE585.3&onglet=c",
+   "https://www.enap.justice.fr/ARCHIVE/19091127.pdf#page=4"
   ],
   "RIKER": [
    "https://www.si.edu/object/riker-electric-automobile%3Anmah_843698",
@@ -12576,8 +13289,10 @@
    "https://www.lanemotormuseum.org/collection/cars/item/enfield-e8000-electric-1975/"
   ],
   "COLUMBIA": [
+   "https://www.thehenryford.org/collections/explore/artifact/363954",
+   "https://www.thehenryford.org/collections/explore/artifact/286101",
    "https://www.thehenryford.org/collections/explore/artifact/548435",
-   "https://www.si.edu/newsdesk/releases/100-years-personal-electric-transportation-goes-view-america-move-exhibition-smithsonian"
+   "https://americanhistory.si.edu/collections/object/nmah_1325705"
   ],
   "LIGHTYEAR": [
    "https://www.tue.nl/en/our-university/departments/industrial-design/id25-25-years-of-industrial-design/id-25-anniversary-exhibition-in-atlas/lightyear-0-2022",
@@ -12596,16 +13311,22 @@
    "https://chateaudecompiegne.fr/collection/objet/automobile-electrique-la-jamais-contente"
   ],
   "WAVERLEY": [
+   "https://indianahistory.org/wp-content/uploads/waverley-company-photographs-1908-1916.pdf",
    "https://www.thehenryford.org/collections/explore/artifact/363900",
-   "https://www.thehenryford.org/collections/explore/sets/detail/electrics-and-hybrids-at-the-henry-ford?AssetId=THF103766"
+   "https://collection.ingenium.ca/en/id/1982.0022.001/",
+   "https://tile.loc.gov/storage-services/service/ndnp/curiv/batch_curiv_rubidoux_ver01/data/sn85042462/00175035898/1910103001/1350.pdf"
   ],
   "FRITCHLE": [
-   "https://www.si.edu/object/fritchle-electric-automobile%3Anmah_843699",
-   "https://www.historycolorado.org/node/57094"
+   "https://5008.sydneyplus.com/HistoryColorado_ArgusNet_Final/Portal/Portal.aspx?component=AAFG&record=05f77a31-c969-4bc8-ac0e-2a9ded0a99f8",
+   "https://history.denverlibrary.org/news/brief-brilliant-reign-fritchle-colorados-first-electric-car",
+   "https://plainshumanities.unl.edu/encyclopedia/doc/egp.ind.006.html",
+   "https://patents.google.com/patent/US1136789A/en"
   ],
   "HENNEY": [
-   "https://www.thehenryford.org/collections/explore/artifact/367236",
-   "https://www.lanemotormuseum.org/collection/cars/item/renault-dauphine-henney-1959"
+   "https://www.lanemotormuseum.org/collection/cars/item/renault-dauphine-henney-1959/",
+   "https://mchistory.org/research/articles/electric-cars-sparked-local-interest-long-before-rivian",
+   "https://www.communitystories.ca/v2/electric-vehicles-canada_vehicules-electriques/gallery/henney-kilowatt-1959/",
+   "https://www.thehenryford.org/collections/explore/articles/president-franklin-d-roosevelts-sunshine-special"
   ],
   "RENAULT KOREA": [
    "https://www.renaultgroup.com/en/group/locations/busan-plant-rkm/",
@@ -12635,6 +13356,35 @@
    "https://www.daihatsu.com/company/history/products_1907.html",
    "https://www.daihatsu.com/news/2021/20211101-2.html",
    "https://www.daihatsu.com/jp/news/2026/20260202-1.html"
+  ],
+  "BUDDY": [
+   "https://virksomhet.brreg.no/nb/oppslag/enheter/996252116",
+   "https://virksomhet.brreg.no/nb/oppslag/underenheter/972870722",
+   "https://www.toi.no/getfile.php/1318105-1317638138/Publikasjoner/T%C3%98I%20rapporter/2011/1160-2010/1160-hele%20rapporten%20el.pdf#page=32",
+   "https://evtcp.org/wp-content/uploads/2024/09/2011_HEVTCP-annual_report.pdf#page=371",
+   "https://buddybike.no/pages/historien-om-buddybike",
+   "https://buddybike.no/pages/om-oss"
+  ],
+  "MIA ELECTRIC": [
+   "https://annuaire-entreprises.data.gouv.fr/entreprise/mia-electric-514133149",
+   "https://evtcp.org/wp-content/uploads/2023/07/Task-24-Final-Report.pdf#page=84",
+   "https://temis.documentation.developpement-durable.gouv.fr/docs/Temis/0079/Temis-0079710/20904_2013.pdf#page=132",
+   "https://www.legifrance.gouv.fr/juri/id/JURITEXT000034171801",
+   "https://www.nouvelle-aquitaine.fr/sites/default/files/2020-06/rapport_annuel_developpement_durable2018.pdf#page=162"
+  ],
+  "SOUSEDÍK": [
+   "https://www.esbirky.cz/predmet/nabojovy-elektromotor-josefa-sousedika-332025",
+   "https://www.ntm.cz/archiv-clanku/josef-sousedik-vyznamna-osobnost-ceske-elektrotechniky",
+   "https://encyklopedie.muzeumvalassko.cz/sousedikova-tovarna",
+   "https://encyklopedie.muzeumvalassko.cz/vyroci-josefa-sousedika",
+   "https://media.muzeumvalassko.cz/mrv/media/data/ostatni/Valassko_23_WEB.pdf#page=14"
+  ],
+  "TROUVÉ": [
+   "https://www.ville-descartes.fr/index.php?id_article=35&id_categorieA=3&page=article",
+   "https://cnum.cnam.fr/pgi/redir.php?ident=12DE87&onglet=c",
+   "https://cnum.cnam.fr/pgi/redir.php?ident=4KY28.17&onglet=c",
+   "https://www.ville-descartes.fr/medias/Espace%20Mus%C3%A9al/FLYER_ESPACE_MUSEAL_2026_VDEF_compressed_page-0001__1_.pdf#page=2",
+   "https://www.ville-descartes.fr/medias/2019Pdfs/FLASH-INFO-N%C2%B059_1erSem2019.pdf#page=8"
   ]
  },
  "ev_src": {
@@ -13129,10 +13879,11 @@
   ],
   "BERSEY": [
    [
-    "https://collection.sciencemuseumgroup.org.uk/objects/co24902/bersey-electric-taxi-cab"
+    "https://library.ltmuseum.co.uk/portal/Default/en-GB/RecordView/Index/1184"
    ],
    [
-    "https://collection.sciencemuseumgroup.org.uk/objects/co24902/bersey-electric-taxi-cab"
+    "https://collection.sciencemuseumgroup.org.uk/objects/co24902/bersey-electric-taxi-cab",
+    "https://library.ltmuseum.co.uk/portal/Default/en-GB/RecordView/Index/8"
    ]
   ],
   "BAKER": [
@@ -13185,10 +13936,14 @@
   ],
   "KRIÉGER": [
    [
-    "https://collection.sciencemuseumgroup.org.uk/people/cp129052/compagnie-parisienne-des-voitures-electriques-procedes-krieger"
+    "https://collection.sciencemuseumgroup.org.uk/people/cp129052/compagnie-parisienne-des-voitures-electriques-procedes-krieger",
+    "https://cnum.cnam.fr/pgi/redir.php?ident=P807.3&onglet=c"
    ],
    [
-    "https://collection.sciencemuseumgroup.org.uk/people/cp129052/compagnie-parisienne-des-voitures-electriques-procedes-krieger"
+    "https://cnum.cnam.fr/pgi/redir.php?ident=4XAE67.16&onglet=c"
+   ],
+   [
+    "https://collection.sciencemuseumgroup.org.uk/objects/co8038670/electric-brougham"
    ]
   ],
   "RIKER": [
@@ -13295,11 +14050,13 @@
   ],
   "COLUMBIA": [
    [
-    "https://www.thehenryford.org/collections/explore/artifact/286101"
+    "https://www.thehenryford.org/collections/explore/artifact/363954"
    ],
    [
-    "https://www.si.edu/newsdesk/releases/100-years-personal-electric-transportation-goes-view-america-move-exhibition-smithsonian",
-    "https://www.thehenryford.org/collections/explore/artifact/548435"
+    "https://www.louwmanmuseum.nl/en/collections/automobiles/columbia-electric-landaulet"
+   ],
+   [
+    "https://americanhistory.si.edu/collections/object/nmah_1325705"
    ]
   ],
   "LIGHTYEAR": [
@@ -13354,25 +14111,29 @@
     "https://www.thehenryford.org/collections/explore/artifact/363900"
    ],
    [
-    "https://www.thehenryford.org/collections/explore/sets/detail/electrics-and-hybrids-at-the-henry-ford?AssetId=THF103766"
+    "https://indianahistory.org/wp-content/uploads/waverley-company-photographs-1908-1916.pdf"
+   ],
+   [
+    "https://indianahistory.org/wp-content/uploads/waverley-company-photographs-1908-1916.pdf"
    ]
   ],
   "FRITCHLE": [
    [
-    "https://www.si.edu/object/fritchle-electric-automobile%3Anmah_843699",
-    "https://www.historycolorado.org/node/57094"
+    "https://history.denverlibrary.org/news/brief-brilliant-reign-fritchle-colorados-first-electric-car"
    ],
    [
-    "https://www.historycolorado.org/node/57094"
+    "https://plainshumanities.unl.edu/encyclopedia/doc/egp.ind.006.html"
+   ],
+   [
+    "https://patents.google.com/patent/US1136789A/en"
    ]
   ],
   "HENNEY": [
    [
-    "https://www.thehenryford.org/collections/explore/artifact/367236",
-    "https://www.lanemotormuseum.org/collection/cars/item/renault-dauphine-henney-1959"
+    "https://www.lanemotormuseum.org/collection/cars/item/renault-dauphine-henney-1959/"
    ],
    [
-    "https://www.lanemotormuseum.org/collection/cars/item/renault-dauphine-henney-1959"
+    "https://mchistory.org/research/articles/electric-cars-sparked-local-interest-long-before-rivian"
    ]
   ],
   "RENAULT KOREA": [
@@ -13426,6 +14187,42 @@
    ],
    [
     "https://www.daihatsu.com/jp/news/2026/20260202-1.html"
+   ]
+  ],
+  "BUDDY": [
+   [
+    "https://www.toi.no/getfile.php/1318105-1317638138/Publikasjoner/T%C3%98I%20rapporter/2011/1160-2010/1160-hele%20rapporten%20el.pdf#page=32"
+   ],
+   [
+    "https://evtcp.org/wp-content/uploads/2024/09/2011_HEVTCP-annual_report.pdf#page=371"
+   ],
+   [
+    "https://buddybike.no/pages/historien-om-buddybike"
+   ]
+  ],
+  "MIA ELECTRIC": [
+   [
+    "https://evtcp.org/wp-content/uploads/2023/07/Task-24-Final-Report.pdf#page=84"
+   ],
+   [
+    "https://temis.documentation.developpement-durable.gouv.fr/docs/Temis/0079/Temis-0079710/20904_2013.pdf#page=132"
+   ],
+   [
+    "https://www.bodacc.fr/telechargements/COMMERCIALES/PDF/A/BODACC-A_20140061_0001_p000.pdf#page=109",
+    "https://www.legifrance.gouv.fr/juri/id/JURITEXT000034171801"
+   ]
+  ],
+  "SOUSEDÍK": [
+   [
+    "https://media.muzeumvalassko.cz/mrv/media/data/ostatni/Valassko_23_WEB.pdf#page=14"
+   ],
+   [
+    "https://www.esbirky.cz/predmet/nabojovy-elektromotor-josefa-sousedika-332025"
+   ]
+  ],
+  "TROUVÉ": [
+   [
+    "https://cnum.cnam.fr/pgi/redir.php?ident=12DE87&onglet=c"
    ]
   ]
  },
@@ -13637,7 +14434,7 @@
    null
   ],
   "BERSEY": [
-   "Pb",
+   null,
    null
   ],
   "BAKER": [
@@ -13660,6 +14457,7 @@
    null
   ],
   "KRIÉGER": [
+   null,
    null,
    null
   ],
@@ -13706,8 +14504,9 @@
    "Pb"
   ],
   "COLUMBIA": [
-   "Pb",
-   "Pb"
+   null,
+   null,
+   null
   ],
   "LIGHTYEAR": [
    "Li-ion",
@@ -13732,15 +14531,17 @@
   ],
   "WAVERLEY": [
    null,
+   null,
    null
   ],
   "FRITCHLE": [
    null,
+   null,
    null
   ],
   "HENNEY": [
-   null,
-   null
+   "Pb",
+   "Pb"
   ],
   "RENAULT KOREA": [
    null,
@@ -13763,6 +14564,23 @@
    null,
    null,
    "LFP"
+  ],
+  "BUDDY": [
+   null,
+   null,
+   null
+  ],
+  "MIA ELECTRIC": [
+   null,
+   null,
+   null
+  ],
+  "SOUSEDÍK": [
+   null,
+   null
+  ],
+  "TROUVÉ": [
+   null
   ]
  },
  "page": {
@@ -13779,7 +14597,7 @@
    "desc": "{b} v Autopedii FutureOfCars.eu: historie značky, elektromobily v její historii, vybrané modely s bateriemi a podíl na evropském trhu elektromobilů.",
    "allH1": "Značky aut a jejich elektromobily",
    "allTitle": "Značky aut a elektromobily | Autopedie FutureOfCars.eu",
-   "allLead": "77 automobilových značek: historie, elektromobily v jejich historii, modely s bateriemi a podíl na evropském trhu.",
+   "allLead": "81 automobilových značek: historie, elektromobily v jejich historii, modely s bateriemi a podíl na evropském trhu.",
    "histH": "Úplná historie",
    "histMeta": "{n} {ch} · asi {m} min čtení",
    "histEn": "Úplná historie je zatím jen v angličtině.",
@@ -13807,7 +14625,7 @@
    "desc": "{b} in the FutureOfCars.eu Autopedia: brand history, electric cars in its history, selected models with batteries and share of the European EV market.",
    "allH1": "Car brands and their electric cars",
    "allTitle": "Car brands and electric cars | FutureOfCars.eu Autopedia",
-   "allLead": "77 car brands: history, electric cars in their history, models with batteries and share of the European market.",
+   "allLead": "81 car brands: history, electric cars in their history, models with batteries and share of the European market.",
    "histH": "Full history",
    "histMeta": "{n} {ch} · about {m} min read",
    "histEn": "",
@@ -13835,7 +14653,7 @@
    "desc": "{b} in der Autopedia von FutureOfCars.eu: Markengeschichte, Elektroautos in ihrer Geschichte, ausgewählte Modelle mit Batterien und Anteil am europäischen E-Auto-Markt.",
    "allH1": "Automarken und ihre Elektroautos",
    "allTitle": "Automarken und Elektroautos | Autopedia FutureOfCars.eu",
-   "allLead": "77 Automarken: Geschichte, Elektroautos in ihrer Geschichte, Modelle mit Batterien und Anteil am europäischen Markt.",
+   "allLead": "81 Automarken: Geschichte, Elektroautos in ihrer Geschichte, Modelle mit Batterien und Anteil am europäischen Markt.",
    "histH": "Vollständige Geschichte",
    "histMeta": "{n} {ch} · etwa {m} Min. Lesezeit",
    "histEn": "Die vollständige Geschichte gibt es vorerst nur auf Englisch.",
@@ -13863,7 +14681,7 @@
    "desc": "{b} w Autopedii FutureOfCars.eu: historia marki, samochody elektryczne w jej historii, wybrane modele z bateriami i udział w europejskim rynku elektryków.",
    "allH1": "Marki samochodów i ich elektryki",
    "allTitle": "Marki samochodów i elektryki | Autopedia FutureOfCars.eu",
-   "allLead": "77 marek samochodów: historia, elektryki w ich historii, modele z bateriami i udział w rynku europejskim.",
+   "allLead": "81 marek samochodów: historia, elektryki w ich historii, modele z bateriami i udział w rynku europejskim.",
    "histH": "Pełna historia",
    "histMeta": "{n} {ch} · ok. {m} min czytania",
    "histEn": "Pełna historia jest na razie dostępna tylko po angielsku.",
@@ -13891,7 +14709,7 @@
    "desc": "{b} dans l’Autopédie de FutureOfCars.eu : histoire de la marque, voitures électriques dans son histoire, modèles choisis avec batteries et part du marché européen des VE.",
    "allH1": "Marques automobiles et leurs voitures électriques",
    "allTitle": "Marques automobiles et voitures électriques | Autopédie FutureOfCars.eu",
-   "allLead": "77 marques automobiles : histoire, voitures électriques dans leur histoire, modèles avec batteries et part du marché européen.",
+   "allLead": "81 marques automobiles : histoire, voitures électriques dans leur histoire, modèles avec batteries et part du marché européen.",
    "histH": "Histoire complète",
    "histMeta": "{n} {ch} · environ {m} min de lecture",
    "histEn": "L’histoire complète n’existe pour l’instant qu’en anglais.",
@@ -13919,7 +14737,7 @@
    "desc": "{b} en la Autopedia de FutureOfCars.eu: historia de la marca, eléctricos en su historia, modelos seleccionados con baterías y cuota del mercado europeo de eléctricos.",
    "allH1": "Marcas de coches y sus eléctricos",
    "allTitle": "Marcas de coches y eléctricos | Autopedia FutureOfCars.eu",
-   "allLead": "77 marcas de coches: historia, eléctricos en su historia, modelos con baterías y cuota del mercado europeo.",
+   "allLead": "81 marcas de coches: historia, eléctricos en su historia, modelos con baterías y cuota del mercado europeo.",
    "histH": "Historia completa",
    "histMeta": "{n} {ch} · unos {m} min de lectura",
    "histEn": "Por ahora la historia completa solo está en inglés.",
@@ -13947,7 +14765,7 @@
    "desc": "{b} nell’Autopedia di FutureOfCars.eu: storia del marchio, auto elettriche nella sua storia, modelli scelti con batterie e quota del mercato europeo delle elettriche.",
    "allH1": "Marchi auto e le loro elettriche",
    "allTitle": "Marchi auto ed elettriche | Autopedia FutureOfCars.eu",
-   "allLead": "77 marchi auto: storia, elettriche nella loro storia, modelli con batterie e quota del mercato europeo.",
+   "allLead": "81 marchi auto: storia, elettriche nella loro storia, modelli con batterie e quota del mercato europeo.",
    "histH": "Storia completa",
    "histMeta": "{n} {ch} · circa {m} min di lettura",
    "histEn": "Per ora la storia completa è disponibile solo in inglese.",
@@ -14217,6 +15035,21 @@
   },
   "DAIHATSU": {
    "c": "B"
+  },
+  "BUDDY": {
+   "c": "C"
+  },
+  "MIA ELECTRIC": {
+   "c": "C",
+   "y": "2011–2014"
+  },
+  "SOUSEDÍK": {
+   "c": "C",
+   "y": "1919–1946"
+  },
+  "TROUVÉ": {
+   "c": "C",
+   "y": "1881"
   }
  }
 }
