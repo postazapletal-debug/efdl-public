@@ -722,7 +722,12 @@
     "smFoot": "Čísla se načítají z databáze EFDL při každé aktualizaci. Metodika: „Chcete vědět víc?“ u slajdu 1.",
     "mxK": "Chcete vědět víc?",
     "mxT": "Jak se měří spotřeba a dojezd",
-    "mxS": "WLTP, NEDC, EPA: co znamená dojezd a spotřeba v katalogu a proč se liší od reality"
+    "mxS": "WLTP, NEDC, EPA: co znamená dojezd a spotřeba v katalogu a proč se liší od reality",
+    "citeK": "Jak citovat",
+    "citeData": "Data k {d}",
+    "citeAcc": "citováno {d}",
+    "citeCopy": "Kopírovat citaci",
+    "citeDone": "Zkopírováno ✓"
    },
    "metaDesc": "Interaktivní datová prezentace o elektromobilech v Evropě 2020–2050: podíl BEV v 31 zemích z registrací ACEA a národních registrů, mild-hybridy, dotace, ojeté spalováky a výhled do roku 2030.",
    "cp": {
@@ -1378,7 +1383,12 @@
     "smFoot": "Numbers are loaded from the EFDL database with every update. Methodology: “Want to know more?” on slide 1.",
     "mxK": "Want to know more?",
     "mxT": "How fuel consumption and range are measured",
-    "mxS": "WLTP, NEDC, EPA: what catalogue range and consumption mean and why they differ from real driving"
+    "mxS": "WLTP, NEDC, EPA: what catalogue range and consumption mean and why they differ from real driving",
+    "citeK": "How to cite",
+    "citeData": "Data as of {d}",
+    "citeAcc": "accessed {d}",
+    "citeCopy": "Copy citation",
+    "citeDone": "Copied ✓"
    },
    "metaDesc": "Interactive data presentation on electric cars in Europe 2020–2050: BEV share in 31 countries from ACEA and national registries, mild hybrids, subsidies, used-car flows and the 2030 outlook.",
    "cp": {
@@ -2034,7 +2044,12 @@
     "smFoot": "Die Zahlen werden bei jeder Aktualisierung aus der EFDL-Datenbank geladen. Methodik: „Mehr erfahren?“ auf Folie 1.",
     "mxK": "Mehr erfahren?",
     "mxT": "Wie Verbrauch und Reichweite gemessen werden",
-    "mxS": "WLTP, NEFZ, EPA: was Katalogreichweite und -verbrauch bedeuten und warum sie von der Praxis abweichen"
+    "mxS": "WLTP, NEFZ, EPA: was Katalogreichweite und -verbrauch bedeuten und warum sie von der Praxis abweichen",
+    "citeK": "Zitieren",
+    "citeData": "Daten vom {d}",
+    "citeAcc": "abgerufen am {d}",
+    "citeCopy": "Zitat kopieren",
+    "citeDone": "Kopiert ✓"
    },
    "metaDesc": "Interaktive Datenpräsentation zu Elektroautos in Europa 2020–2050: BEV-Anteil in 31 Ländern aus ACEA- und nationalen Zulassungsdaten, Mild-Hybride, Förderungen, Gebrauchtwagenströme und Ausblick 2030.",
    "cp": {
@@ -2694,7 +2709,12 @@
     "smFoot": "Liczby są wczytywane z bazy EFDL przy każdej aktualizacji. Metodologia: „Chcesz wiedzieć więcej?” na slajdzie 1.",
     "mxK": "Chcesz wiedzieć więcej?",
     "mxT": "Jak mierzy się zużycie i zasięg",
-    "mxS": "WLTP, NEDC, EPA: co oznaczają katalogowy zasięg i zużycie i dlaczego różnią się od rzeczywistości"
+    "mxS": "WLTP, NEDC, EPA: co oznaczają katalogowy zasięg i zużycie i dlaczego różnią się od rzeczywistości",
+    "citeK": "Jak cytować",
+    "citeData": "Dane z {d}",
+    "citeAcc": "dostęp {d}",
+    "citeCopy": "Kopiuj cytowanie",
+    "citeDone": "Skopiowano ✓"
    },
    "metaDesc": "Interaktywna prezentacja danych o samochodach elektrycznych w Europie 2020–2050: udział BEV w 31 krajach z rejestracji ACEA i rejestrów krajowych, miękkie hybrydy, dopłaty, przepływy aut używanych i prognoza na 2030.",
    "cp": {
@@ -3350,7 +3370,12 @@
     "smFoot": "Les chiffres sont chargés depuis la base EFDL à chaque mise à jour. Méthodologie : « En savoir plus ? » sur la diapositive 1.",
     "mxK": "Envie d'en savoir plus ?",
     "mxT": "Comment sont mesurées la consommation et l'autonomie",
-    "mxS": "WLTP, NEDC, EPA : ce que signifient l'autonomie et la consommation du catalogue et pourquoi elles diffèrent de la réalité"
+    "mxS": "WLTP, NEDC, EPA : ce que signifient l'autonomie et la consommation du catalogue et pourquoi elles diffèrent de la réalité",
+    "citeK": "Comment citer",
+    "citeData": "Données au {d}",
+    "citeAcc": "consulté le {d}",
+    "citeCopy": "Copier la citation",
+    "citeDone": "Copié ✓"
    },
    "metaDesc": "Présentation interactive sur les voitures électriques en Europe de 2020 à 2050 : part des BEV dans 31 pays selon l’ACEA et les registres nationaux, hybrides légères, aides, flux de voitures d’occasion et perspectives pour 2030.",
    "cp": {
@@ -4006,7 +4031,12 @@
     "smFoot": "Las cifras se cargan desde la base de datos EFDL en cada actualización. Metodología: «¿Quiere saber más?» en la diapositiva 1.",
     "mxK": "¿Quiere saber más?",
     "mxT": "Cómo se miden el consumo y la autonomía",
-    "mxS": "WLTP, NEDC, EPA: qué significan la autonomía y el consumo de catálogo y por qué difieren de la realidad"
+    "mxS": "WLTP, NEDC, EPA: qué significan la autonomía y el consumo de catálogo y por qué difieren de la realidad",
+    "citeK": "Cómo citar",
+    "citeData": "Datos a {d}",
+    "citeAcc": "consultado el {d}",
+    "citeCopy": "Copiar cita",
+    "citeDone": "Copiado ✓"
    },
    "metaDesc": "Presentación interactiva sobre los coches eléctricos en Europa de 2020 a 2050: cuota de BEV en 31 países a partir de ACEA y registros nacionales, híbridos ligeros, ayudas, flujos de coches de segunda mano y perspectivas para 2030.",
    "cp": {
@@ -4662,7 +4692,12 @@
     "smFoot": "I numeri vengono caricati dal database EFDL a ogni aggiornamento. Metodologia: «Vuoi saperne di più?» nella slide 1.",
     "mxK": "Vuoi saperne di più?",
     "mxT": "Come si misurano consumo e autonomia",
-    "mxS": "WLTP, NEDC, EPA: cosa significano autonomia e consumi da catalogo e perché differiscono dalla realtà"
+    "mxS": "WLTP, NEDC, EPA: cosa significano autonomia e consumi da catalogo e perché differiscono dalla realtà",
+    "citeK": "Come citare",
+    "citeData": "Dati al {d}",
+    "citeAcc": "consultato il {d}",
+    "citeCopy": "Copia citazione",
+    "citeDone": "Copiato ✓"
    },
    "metaDesc": "Presentazione interattiva sulle auto elettriche in Europa dal 2020 al 2050: quota BEV in 31 paesi secondo ACEA e registri nazionali, ibride leggere, incentivi, flussi di auto usate e prospettive per il 2030.",
    "cp": {
