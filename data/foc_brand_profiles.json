@@ -1594,6 +1594,103 @@
       "V dubnu proběhly jízdy akumulátorové tříkolky v pařížské rue de Valois."
      ]
     ]
+   },
+   "VENTURI": {
+    "t": "Venturi vzniklo ve Francii roku 1984 jako výrobce sportovních vozů. Gildo Pastor podnik převzal roku 2000 a přesunul jeho těžiště do Monaka a k elektrickému pohonu. Elektrická historie zahrnuje sportovní vozy, užitkové přestavby, rychlostní rekordy i polární pásové vozidlo.",
+    "f": [
+     "Solární koncept Astrolab z roku 2006 měl dvě sedadla uspořádaná za sebou.",
+     "Pásová Antarctica verze 2021 používala dva elektromotory, každý o výkonu 60 kW."
+    ],
+    "e": [
+     [
+      2004,
+      "Venturi představilo elektrický dvoumístný Fétish."
+     ],
+     [
+      2006,
+      "Koncept Astrolab spojil bateriový pohon se solárními články."
+     ],
+     [
+      2016,
+      "Venturi a Ohio State University dosáhly s VBB-3 elektrického rychlostního rekordu přibližně 549,4 km/h."
+     ],
+     [
+      2021,
+      "Elektrická Antarctica dorazila na antarktickou stanici Princess Elisabeth."
+     ]
+    ]
+   },
+   "DAVIDSON": {
+    "t": "Davidson označuje historické elektrické experimenty Roberta Davidsona z Aberdeenu, nikoli doloženou sériovou automobilku. Ve třicátých a čtyřicátých letech devatenáctého století spojoval galvanické články s vlastními elektromotory. Jeho lokomotiva Galvani byla roku 1842 zkoušena na železnici mezi Edinburghem a Glasgowem.",
+    "f": [
+     "Galvani vezla vlastní zdroj elektřiny v podobě primárních zinkových článků.",
+     "Grampian Transport Museum představilo funkční repliku Davidsonova reluktančního motoru."
+    ],
+    "e": [
+     [
+      1837,
+      "Davidson rozvíjel elektromotory pro rané pokusy s elektrickým pohonem."
+     ],
+     [
+      1839,
+      "V Aberdeenu předvedl elektricky poháněné vozidlo schopné vézt člověka."
+     ],
+     [
+      1842,
+      "Lokomotiva Galvani absolvovala železniční zkoušku s rychlostí přibližně 6,4 km/h."
+     ]
+    ]
+   },
+   "STUDEBAKER": {
+    "t": "Studebaker vyrostl z výrobce kočárů založeného v South Bendu roku 1852. Do automobilové výroby vstoupil elektrickými vozy roku 1902 a od roku 1904 nabízel také benzínové automobily. Elektrická etapa skončila na začátku následujícího desetiletí, zatímco výroba automobilů pokračovala do roku 1966.",
+    "f": [
+     "Elektrický runabout z roku 1902 zachycuje firemní historie vydaná roku 1918 a digitalizovaná Smithsonian Libraries.",
+     "Studebaker National Museum uchovává elektrické kupé z roku 1911."
+    ],
+    "e": [
+     [
+      1902,
+      "Studebaker zahájil automobilovou výrobu elektrickými vozy včetně malého runaboutu."
+     ],
+     [
+      1911,
+      "Dochované elektrické kupé představuje závěr elektrického období značky."
+     ]
+    ]
+   },
+   "SINCLAIR": {
+    "t": "Sinclair Vehicles založil Clive Sinclair roku 1983 pro vývoj lehké elektrické dopravy. Jeho C5 bylo jednomístné elektricky asistované tříkolové vozítko s pedály, nikoli osobní automobil. Výroba u Hooveru v Merthyr Tydfil začala i skončila roku 1985.",
+    "f": [
+     "Motor Polymotor byl určen pro C5; nešlo o převzatý motor pračky Hoover.",
+     "Na konstrukci C5 se podílela společnost Lotus Engineering."
+    ],
+    "e": [
+     [
+      1985,
+      "Sinclair představil C5 s olověnou baterií a elektrickou asistencí do přibližně 24 km/h."
+     ]
+    ]
+   },
+   "ZAGATO": {
+    "t": "Zagato je italská karosářská a designérská značka založená Ugem Zagatem v Miláně roku 1919. Vedle sportovních karoserií vytvořila malý bateriový elektromobil Zele vyráběný v letech 1974–1976. Značka pokračuje v karosářské a designérské činnosti z ateliéru v Rhu u Milána.",
+    "f": [
+     "Označení Zele 1000, 1500 a 2000 vyjadřovala výkon elektromotoru ve wattech, tedy 1, 1,5 a 2 kW.",
+     "Zele se ve Spojených státech prodával pod jménem Elcar."
+    ],
+    "e": [
+     [
+      1972,
+      "Zagato představilo malý elektrický Zele na ženevském autosalonu."
+     ],
+     [
+      1974,
+      "Začala výroba Zele s lehkou sklolaminátovou karoserií."
+     ],
+     [
+      1976,
+      "Dobový technický přehled popisuje Zele 2000 s olověnými akumulátory a napětím 48 V."
+     ]
+    ]
    }
   },
   "en": {
@@ -3183,6 +3280,103 @@
      [
       1881,
       "Storage-battery tricycle trials took place in Paris’s rue de Valois in April."
+     ]
+    ]
+   },
+   "VENTURI": {
+    "t": "Venturi was established in France in 1984 as a sports-car manufacturer. Gildo Pastor acquired the business in 2000 and shifted its centre of activity to Monaco and electric propulsion. Its electric history encompasses sports cars, utility conversions, speed records and a tracked polar vehicle.",
+    "f": [
+     "The solar Astrolab concept of 2006 had two seats arranged in tandem.",
+     "The 2021 version of the tracked Antarctica used two electric motors, each rated at 60 kW."
+    ],
+    "e": [
+     [
+      2004,
+      "Venturi introduced the electric two-seat Fétish."
+     ],
+     [
+      2006,
+      "The Astrolab concept combined battery propulsion with solar cells."
+     ],
+     [
+      2016,
+      "Venturi and Ohio State University achieved an electric speed record of approximately 549.4 km/h with VBB-3."
+     ],
+     [
+      2021,
+      "The electric Antarctica arrived at the Princess Elisabeth station in Antarctica."
+     ]
+    ]
+   },
+   "DAVIDSON": {
+    "t": "Davidson denotes the historical electrical experiments of Robert Davidson of Aberdeen, rather than an established series-production car manufacturer. During the eighteen-thirties and eighteen-forties he combined galvanic cells with electric motors of his own design. His locomotive Galvani was tested on the railway between Edinburgh and Glasgow in 1842.",
+    "f": [
+     "Galvani carried its own electricity supply in the form of primary zinc cells.",
+     "Grampian Transport Museum presented a working replica of Davidson’s reluctance motor."
+    ],
+    "e": [
+     [
+      1837,
+      "Davidson developed electric motors for early experiments with electric propulsion."
+     ],
+     [
+      1839,
+      "He demonstrated an electrically powered vehicle capable of carrying a person in Aberdeen."
+     ],
+     [
+      1842,
+      "The locomotive Galvani underwent a railway trial at approximately 6.4 km/h."
+     ]
+    ]
+   },
+   "STUDEBAKER": {
+    "t": "Studebaker grew out of a carriage manufacturer established in South Bend in 1852. It entered automobile production with electric vehicles in 1902 and also offered petrol cars from 1904. Its electric period ended early in the following decade, while automobile production continued until 1966.",
+    "f": [
+     "An electric runabout from 1902 appears in the company history published in 1918 and digitised by Smithsonian Libraries.",
+     "Studebaker National Museum preserves an electric coupe from 1911."
+    ],
+    "e": [
+     [
+      1902,
+      "Studebaker began automobile production with electric vehicles, including a small runabout."
+     ],
+     [
+      1911,
+      "A surviving electric coupe represents the closing years of the brand’s electric period."
+     ]
+    ]
+   },
+   "SINCLAIR": {
+    "t": "Clive Sinclair established Sinclair Vehicles in 1983 to develop lightweight electric transport. Its C5 was a single-seat electrically assisted tricycle with pedals, rather than a passenger car. Production at Hoover in Merthyr Tydfil both began and ended in 1985.",
+    "f": [
+     "The Polymotor motor was intended for the C5; it was not a repurposed Hoover washing-machine motor.",
+     "Lotus Engineering contributed to the design of the C5."
+    ],
+    "e": [
+     [
+      1985,
+      "Sinclair introduced the C5 with a lead-acid battery and electric assistance up to approximately 24 km/h."
+     ]
+    ]
+   },
+   "ZAGATO": {
+    "t": "Zagato is an Italian coachbuilding and design brand established by Ugo Zagato in Milan in 1919. Alongside sports-car bodies, it created the small battery-electric Zele, manufactured in 1974–1976. The brand continues its coachbuilding and design activities from its atelier in Rho near Milan.",
+    "f": [
+     "The Zele 1000, 1500 and 2000 designations expressed motor output in watts, equivalent to 1, 1.5 and 2 kW.",
+     "The Zele was sold in the United States under the name Elcar."
+    ],
+    "e": [
+     [
+      1972,
+      "Zagato presented the small electric Zele at the Geneva motor show."
+     ],
+     [
+      1974,
+      "Production began of the Zele with its lightweight fibreglass body."
+     ],
+     [
+      1976,
+      "A contemporary technical survey describes the Zele 2000 with lead-acid batteries and a voltage of 48 V."
      ]
     ]
    }
@@ -4776,6 +4970,103 @@
       "Im April fanden in der Pariser Rue de Valois Fahrversuche mit einem Akkumulatoren-Dreirad statt."
      ]
     ]
+   },
+   "VENTURI": {
+    "t": "Venturi wurde 1984 in Frankreich als Sportwagenhersteller gegründet. Gildo Pastor übernahm das Unternehmen 2000 und verlagerte den Schwerpunkt nach Monaco und auf den Elektroantrieb. Die elektrische Geschichte umfasst Sportwagen, Nutzfahrzeugumbauten, Geschwindigkeitsrekorde und ein polares Kettenfahrzeug.",
+    "f": [
+     "Das solare Astrolab-Konzept von 2006 hatte zwei hintereinander angeordnete Sitze.",
+     "Die 2021 vorgestellte Ausführung des Kettenfahrzeugs Antarctica verwendete zwei Elektromotoren mit jeweils 60 kW."
+    ],
+    "e": [
+     [
+      2004,
+      "Venturi stellte den elektrischen Zweisitzer Fétish vor."
+     ],
+     [
+      2006,
+      "Das Astrolab-Konzept kombinierte Batterieantrieb und Solarzellen."
+     ],
+     [
+      2016,
+      "Venturi und die Ohio State University erreichten mit VBB-3 einen elektrischen Geschwindigkeitsrekord von etwa 549,4 km/h."
+     ],
+     [
+      2021,
+      "Das Elektrofahrzeug Antarctica erreichte die Station Princess Elisabeth in der Antarktis."
+     ]
+    ]
+   },
+   "DAVIDSON": {
+    "t": "Davidson bezeichnet die historischen elektrischen Experimente Robert Davidsons aus Aberdeen und keinen etablierten Automobilhersteller mit Serienfertigung. In den dreißiger und vierziger Jahren des neunzehnten Jahrhunderts kombinierte er galvanische Zellen mit selbst entwickelten Elektromotoren. Seine Lokomotive Galvani wurde 1842 auf der Eisenbahnstrecke zwischen Edinburgh und Glasgow erprobt.",
+    "f": [
+     "Galvani führte ihre Stromversorgung in Form von Zink-Primärzellen mit.",
+     "Das Grampian Transport Museum präsentierte einen funktionsfähigen Nachbau von Davidsons Reluktanzmotor."
+    ],
+    "e": [
+     [
+      1837,
+      "Davidson entwickelte Elektromotoren für frühe Versuche mit elektrischem Antrieb."
+     ],
+     [
+      1839,
+      "In Aberdeen führte er ein elektrisch angetriebenes Fahrzeug vor, das einen Menschen befördern konnte."
+     ],
+     [
+      1842,
+      "Die Lokomotive Galvani wurde bei einer Eisenbahnerprobung mit etwa 6,4 km/h eingesetzt."
+     ]
+    ]
+   },
+   "STUDEBAKER": {
+    "t": "Studebaker ging aus einem 1852 in South Bend gegründeten Kutschenhersteller hervor. Das Unternehmen begann 1902 mit Elektrofahrzeugen die Automobilproduktion und bot ab 1904 auch Benzinautomobile an. Die elektrische Phase endete zu Beginn des folgenden Jahrzehnts, während die Automobilproduktion bis 1966 weiterging.",
+    "f": [
+     "Ein elektrischer Runabout von 1902 ist in der 1918 veröffentlichten und von Smithsonian Libraries digitalisierten Unternehmensgeschichte abgebildet.",
+     "Das Studebaker National Museum bewahrt ein elektrisches Coupé von 1911 auf."
+    ],
+    "e": [
+     [
+      1902,
+      "Studebaker begann die Automobilproduktion mit Elektrofahrzeugen, darunter einem kleinen Runabout."
+     ],
+     [
+      1911,
+      "Ein erhaltenes elektrisches Coupé repräsentiert die letzten Jahre der elektrischen Phase der Marke."
+     ]
+    ]
+   },
+   "SINCLAIR": {
+    "t": "Clive Sinclair gründete Sinclair Vehicles 1983 zur Entwicklung leichter elektrischer Verkehrsmittel. Der C5 war ein einsitziges, elektrisch unterstütztes Dreirad mit Pedalen und kein Personenwagen. Die Fertigung bei Hoover in Merthyr Tydfil begann und endete 1985.",
+    "f": [
+     "Der Polymotor-Motor war für den C5 bestimmt; es handelte sich nicht um einen umfunktionierten Hoover-Waschmaschinenmotor.",
+     "Lotus Engineering wirkte an der Konstruktion des C5 mit."
+    ],
+    "e": [
+     [
+      1985,
+      "Sinclair stellte den C5 mit Bleiakku und elektrischer Unterstützung bis etwa 24 km/h vor."
+     ]
+    ]
+   },
+   "ZAGATO": {
+    "t": "Zagato ist eine italienische Karosseriebau- und Designmarke, die Ugo Zagato 1919 in Mailand gründete. Neben Sportwagenkarosserien entwickelte sie das kleine Batterieelektroauto Zele, das 1974–1976 gefertigt wurde. Die Marke setzt ihre Karosseriebau- und Designtätigkeit im Atelier in Rho bei Mailand fort.",
+    "f": [
+     "Die Bezeichnungen Zele 1000, 1500 und 2000 gaben die Motorleistung in Watt an, entsprechend 1, 1,5 und 2 kW.",
+     "In den Vereinigten Staaten wurde der Zele unter dem Namen Elcar verkauft."
+    ],
+    "e": [
+     [
+      1972,
+      "Zagato stellte den kleinen elektrischen Zele auf dem Genfer Automobilsalon vor."
+     ],
+     [
+      1974,
+      "Die Produktion des Zele mit seiner leichten glasfaserverstärkten Kunststoffkarosserie begann."
+     ],
+     [
+      1976,
+      "Eine zeitgenössische technische Übersicht beschreibt den Zele 2000 mit Bleiakkumulatoren und einer Spannung von 48 V."
+     ]
+    ]
    }
   },
   "pl": {
@@ -6365,6 +6656,103 @@
      [
       1881,
       "W kwietniu odbyły się próby trójkołowca z akumulatorami na paryskiej rue de Valois."
+     ]
+    ]
+   },
+   "VENTURI": {
+    "t": "Venturi powstało we Francji w 1984 roku jako producent samochodów sportowych. Gildo Pastor przejął przedsiębiorstwo w 2000 roku i przesunął środek działalności do Monako oraz ku napędowi elektrycznemu. Historia elektryczna obejmuje samochody sportowe, konwersje użytkowe, rekordy prędkości i gąsienicowy pojazd polarny.",
+    "f": [
+     "Solarny koncept Astrolab z 2006 roku miał dwa siedzenia ustawione jedno za drugim.",
+     "Wersja gąsienicowego pojazdu Antarctica z 2021 roku wykorzystywała dwa silniki elektryczne, każdy o mocy 60 kW."
+    ],
+    "e": [
+     [
+      2004,
+      "Venturi przedstawiło elektryczny, dwuosobowy Fétish."
+     ],
+     [
+      2006,
+      "Koncept Astrolab połączył napęd akumulatorowy z ogniwami słonecznymi."
+     ],
+     [
+      2016,
+      "Venturi i Ohio State University osiągnęły pojazdem VBB-3 elektryczny rekord prędkości około 549,4 km/h."
+     ],
+     [
+      2021,
+      "Elektryczna Antarctica dotarła do stacji Princess Elisabeth w Antarktyce."
+     ]
+    ]
+   },
+   "DAVIDSON": {
+    "t": "Davidson oznacza historyczne eksperymenty elektryczne Roberta Davidsona z Aberdeen, a nie uznanego producenta samochodów seryjnych. W latach trzydziestych i czterdziestych dziewiętnastego wieku łączył ogniwa galwaniczne z silnikami elektrycznymi własnej konstrukcji. Jego lokomotywę Galvani testowano w 1842 roku na linii kolejowej między Edynburgiem a Glasgow.",
+    "f": [
+     "Galvani przewoziła własne źródło energii elektrycznej w postaci pierwotnych ogniw cynkowych.",
+     "Grampian Transport Museum zaprezentowało działającą replikę silnika reluktancyjnego Davidsona."
+    ],
+    "e": [
+     [
+      1837,
+      "Davidson rozwijał silniki elektryczne do wczesnych eksperymentów z napędem elektrycznym."
+     ],
+     [
+      1839,
+      "W Aberdeen zademonstrował pojazd elektryczny zdolny przewozić człowieka."
+     ],
+     [
+      1842,
+      "Lokomotywa Galvani przeszła próbę kolejową z prędkością około 6,4 km/h."
+     ]
+    ]
+   },
+   "STUDEBAKER": {
+    "t": "Studebaker wyrósł z producenta powozów założonego w South Bend w 1852 roku. Produkcję samochodów rozpoczął od pojazdów elektrycznych w 1902 roku, a od 1904 roku oferował również samochody benzynowe. Okres elektryczny zakończył się na początku następnej dekady, natomiast produkcja samochodów trwała do 1966 roku.",
+    "f": [
+     "Elektryczny runabout z 1902 roku pojawia się w historii przedsiębiorstwa wydanej w 1918 roku i zdigitalizowanej przez Smithsonian Libraries.",
+     "Studebaker National Museum przechowuje elektryczne coupe z 1911 roku."
+    ],
+    "e": [
+     [
+      1902,
+      "Studebaker rozpoczął produkcję samochodów od pojazdów elektrycznych, w tym niewielkiego runabouta."
+     ],
+     [
+      1911,
+      "Zachowane elektryczne coupe reprezentuje końcowe lata elektrycznego okresu marki."
+     ]
+    ]
+   },
+   "SINCLAIR": {
+    "t": "Clive Sinclair założył Sinclair Vehicles w 1983 roku w celu rozwijania lekkiego transportu elektrycznego. C5 był jednoosobowym trójkołowcem z pedałami i wspomaganiem elektrycznym, a nie samochodem osobowym. Produkcja u Hoovera w Merthyr Tydfil rozpoczęła się i zakończyła w 1985 roku.",
+    "f": [
+     "Silnik Polymotor był przeznaczony do C5; nie był to zaadaptowany silnik pralki Hoover.",
+     "Lotus Engineering uczestniczyło w projektowaniu C5."
+    ],
+    "e": [
+     [
+      1985,
+      "Sinclair zaprezentował C5 z akumulatorem kwasowo-ołowiowym i wspomaganiem elektrycznym do około 24 km/h."
+     ]
+    ]
+   },
+   "ZAGATO": {
+    "t": "Zagato to włoska marka nadwoziowa i projektowa założona przez Uga Zagata w Mediolanie w 1919 roku. Oprócz nadwozi sportowych stworzyła niewielki samochód akumulatorowo-elektryczny Zele, produkowany w latach 1974–1976. Marka kontynuuje działalność nadwoziową i projektową w atelier w Rho pod Mediolanem.",
+    "f": [
+     "Oznaczenia Zele 1000, 1500 i 2000 wyrażały moc silnika w watach, czyli 1, 1,5 i 2 kW.",
+     "W Stanach Zjednoczonych Zele sprzedawano pod nazwą Elcar."
+    ],
+    "e": [
+     [
+      1972,
+      "Zagato zaprezentowało mały elektryczny Zele na salonie samochodowym w Genewie."
+     ],
+     [
+      1974,
+      "Rozpoczęła się produkcja Zele z lekkim nadwoziem z laminatu szklanego."
+     ],
+     [
+      1976,
+      "Ówczesny przegląd techniczny opisuje Zele 2000 z akumulatorami kwasowo-ołowiowymi i napięciem 48 V."
      ]
     ]
    }
@@ -7958,6 +8346,103 @@
       "Des essais de tricycle à accumulateurs ont eu lieu rue de Valois à Paris en avril."
      ]
     ]
+   },
+   "VENTURI": {
+    "t": "Venturi fut créé en France en 1984 comme constructeur de voitures de sport. Gildo Pastor acquit l’entreprise en 2000 et déplaça son centre d’activité vers Monaco et la propulsion électrique. Son histoire électrique comprend voitures sportives, conversions utilitaires, records de vitesse et véhicule polaire à chenilles.",
+    "f": [
+     "Le concept solaire Astrolab de 2006 possédait deux sièges en tandem.",
+     "La version 2021 du véhicule à chenilles Antarctica utilisait deux moteurs électriques de 60 kW chacun."
+    ],
+    "e": [
+     [
+      2004,
+      "Venturi présenta la Fétish électrique à deux places."
+     ],
+     [
+      2006,
+      "Le concept Astrolab associa propulsion à batterie et cellules solaires."
+     ],
+     [
+      2016,
+      "Venturi et Ohio State University établirent avec VBB-3 un record de vitesse électrique d’environ 549,4 km/h."
+     ],
+     [
+      2021,
+      "Le véhicule électrique Antarctica arriva à la station Princess Elisabeth en Antarctique."
+     ]
+    ]
+   },
+   "DAVIDSON": {
+    "t": "Davidson désigne les expériences électriques historiques de Robert Davidson, à Aberdeen, plutôt qu’un constructeur automobile établi produisant en série. Dans les années trente et quarante du dix-neuvième siècle, il associait des piles galvaniques à des moteurs électriques de sa conception. Sa locomotive Galvani fut essayée sur la voie ferrée entre Édimbourg et Glasgow en 1842.",
+    "f": [
+     "Galvani emportait sa propre alimentation électrique sous forme de piles primaires au zinc.",
+     "Le Grampian Transport Museum a présenté une réplique fonctionnelle du moteur à réluctance de Davidson."
+    ],
+    "e": [
+     [
+      1837,
+      "Davidson développait des moteurs électriques pour de premières expériences de propulsion électrique."
+     ],
+     [
+      1839,
+      "Il présenta à Aberdeen un véhicule électrique capable de transporter une personne."
+     ],
+     [
+      1842,
+      "La locomotive Galvani effectua un essai ferroviaire à environ 6,4 km/h."
+     ]
+    ]
+   },
+   "STUDEBAKER": {
+    "t": "Studebaker est issu d’un fabricant de voitures hippomobiles établi à South Bend en 1852. Il entra dans la production automobile avec des véhicules électriques en 1902 et proposa aussi des voitures à essence à partir de 1904. Sa période électrique prit fin au début de la décennie suivante, tandis que la production automobile se poursuivit jusqu’en 1966.",
+    "f": [
+     "Un runabout électrique de 1902 figure dans l’histoire de l’entreprise publiée en 1918 et numérisée par Smithsonian Libraries.",
+     "Le Studebaker National Museum conserve un coupé électrique de 1911."
+    ],
+    "e": [
+     [
+      1902,
+      "Studebaker commença la production automobile avec des véhicules électriques, dont un petit runabout."
+     ],
+     [
+      1911,
+      "Un coupé électrique conservé représente les dernières années de la période électrique de la marque."
+     ]
+    ]
+   },
+   "SINCLAIR": {
+    "t": "Clive Sinclair créa Sinclair Vehicles en 1983 pour développer des transports électriques légers. Son C5 était un tricycle monoplace à pédales et assistance électrique, et non une voiture particulière. La production chez Hoover, à Merthyr Tydfil, commença et se termina en 1985.",
+    "f": [
+     "Le moteur Polymotor était destiné au C5 ; ce n’était pas un moteur de lave-linge Hoover réutilisé.",
+     "Lotus Engineering participa à la conception du C5."
+    ],
+    "e": [
+     [
+      1985,
+      "Sinclair présenta le C5 avec une batterie au plomb et une assistance électrique jusqu’à environ 24 km/h."
+     ]
+    ]
+   },
+   "ZAGATO": {
+    "t": "Zagato est une marque italienne de carrosserie et de design fondée par Ugo Zagato à Milan en 1919. Outre ses carrosseries sportives, elle créa la petite voiture électrique à batterie Zele, fabriquée en 1974–1976. La marque poursuit ses activités de carrosserie et de design dans son atelier de Rho, près de Milan.",
+    "f": [
+     "Les désignations Zele 1000, 1500 et 2000 exprimaient la puissance du moteur en watts, soit 1, 1,5 et 2 kW.",
+     "La Zele fut vendue aux États-Unis sous le nom Elcar."
+    ],
+    "e": [
+     [
+      1972,
+      "Zagato présenta la petite Zele électrique au salon automobile de Genève."
+     ],
+     [
+      1974,
+      "La production de la Zele à carrosserie légère en fibre de verre commença."
+     ],
+     [
+      1976,
+      "Une étude technique de l’époque décrit la Zele 2000 avec des batteries au plomb et une tension de 48 V."
+     ]
+    ]
    }
   },
   "es": {
@@ -9549,6 +10034,103 @@
       "En abril tuvieron lugar pruebas de triciclo con acumuladores en la rue de Valois de París."
      ]
     ]
+   },
+   "VENTURI": {
+    "t": "Venturi se estableció en Francia en 1984 como fabricante de coches deportivos. Gildo Pastor adquirió la empresa en 2000 y desplazó su centro de actividad a Mónaco y a la propulsión eléctrica. Su historia eléctrica abarca deportivos, conversiones comerciales, récords de velocidad y un vehículo polar de orugas.",
+    "f": [
+     "El concepto solar Astrolab de 2006 tenía dos asientos dispuestos en tándem.",
+     "La versión 2021 del Antarctica de orugas utilizaba dos motores eléctricos de 60 kW cada uno."
+    ],
+    "e": [
+     [
+      2004,
+      "Venturi presentó el Fétish eléctrico de dos plazas."
+     ],
+     [
+      2006,
+      "El concepto Astrolab combinó la propulsión de batería con células solares."
+     ],
+     [
+      2016,
+      "Venturi y Ohio State University lograron con VBB-3 un récord eléctrico de velocidad de aproximadamente 549,4 km/h."
+     ],
+     [
+      2021,
+      "El Antarctica eléctrico llegó a la estación Princess Elisabeth de la Antártida."
+     ]
+    ]
+   },
+   "DAVIDSON": {
+    "t": "Davidson designa los experimentos eléctricos históricos de Robert Davidson, de Aberdeen, y no un fabricante consolidado de automóviles en serie. Durante los años treinta y cuarenta del siglo diecinueve combinó pilas galvánicas con motores eléctricos de diseño propio. Su locomotora Galvani fue probada en el ferrocarril entre Edimburgo y Glasgow en 1842.",
+    "f": [
+     "Galvani transportaba su propia fuente de electricidad mediante pilas primarias de zinc.",
+     "El Grampian Transport Museum presentó una réplica funcional del motor de reluctancia de Davidson."
+    ],
+    "e": [
+     [
+      1837,
+      "Davidson desarrollaba motores eléctricos para los primeros experimentos de propulsión eléctrica."
+     ],
+     [
+      1839,
+      "Demostró en Aberdeen un vehículo eléctrico capaz de transportar a una persona."
+     ],
+     [
+      1842,
+      "La locomotora Galvani realizó una prueba ferroviaria a aproximadamente 6,4 km/h."
+     ]
+    ]
+   },
+   "STUDEBAKER": {
+    "t": "Studebaker surgió de un fabricante de carruajes establecido en South Bend en 1852. Inició la producción de automóviles con vehículos eléctricos en 1902 y también ofrecía coches de gasolina desde 1904. Su etapa eléctrica terminó a comienzos de la década siguiente, mientras que la producción de automóviles continuó hasta 1966.",
+    "f": [
+     "Un runabout eléctrico de 1902 aparece en la historia de la empresa publicada en 1918 y digitalizada por Smithsonian Libraries.",
+     "El Studebaker National Museum conserva un cupé eléctrico de 1911."
+    ],
+    "e": [
+     [
+      1902,
+      "Studebaker inició la producción de automóviles con vehículos eléctricos, incluido un pequeño runabout."
+     ],
+     [
+      1911,
+      "Un cupé eléctrico conservado representa los últimos años de la etapa eléctrica de la marca."
+     ]
+    ]
+   },
+   "SINCLAIR": {
+    "t": "Clive Sinclair fundó Sinclair Vehicles en 1983 para desarrollar transporte eléctrico ligero. Su C5 era un triciclo monoplaza con pedales y asistencia eléctrica, no un turismo. La producción en Hoover, en Merthyr Tydfil, comenzó y terminó en 1985.",
+    "f": [
+     "El motor Polymotor estaba destinado al C5; no era un motor reutilizado de una lavadora Hoover.",
+     "Lotus Engineering participó en el diseño del C5."
+    ],
+    "e": [
+     [
+      1985,
+      "Sinclair presentó el C5 con batería de plomo-ácido y asistencia eléctrica hasta aproximadamente 24 km/h."
+     ]
+    ]
+   },
+   "ZAGATO": {
+    "t": "Zagato es una marca italiana de carrocería y diseño fundada por Ugo Zagato en Milán en 1919. Además de carrocerías deportivas, creó el pequeño automóvil eléctrico de batería Zele, fabricado en 1974–1976. La marca continúa sus actividades de carrocería y diseño desde su atelier de Rho, cerca de Milán.",
+    "f": [
+     "Las denominaciones Zele 1000, 1500 y 2000 expresaban la potencia del motor en vatios, equivalentes a 1, 1,5 y 2 kW.",
+     "El Zele se vendió en Estados Unidos con el nombre Elcar."
+    ],
+    "e": [
+     [
+      1972,
+      "Zagato presentó el pequeño Zele eléctrico en el salón del automóvil de Ginebra."
+     ],
+     [
+      1974,
+      "Comenzó la producción del Zele con su ligera carrocería de fibra de vidrio."
+     ],
+     [
+      1976,
+      "Un estudio técnico de la época describe el Zele 2000 con baterías de plomo-ácido y una tensión de 48 V."
+     ]
+    ]
    }
   },
   "it": {
@@ -11138,6 +11720,103 @@
      [
       1881,
       "In aprile si svolsero prove di triciclo ad accumulatori nella rue de Valois a Parigi."
+     ]
+    ]
+   },
+   "VENTURI": {
+    "t": "Venturi nacque in Francia nel 1984 come costruttore di automobili sportive. Gildo Pastor acquisì l’impresa nel 2000 e spostò il centro delle attività a Monaco e verso la propulsione elettrica. La sua storia elettrica comprende sportive, conversioni utilitarie, record di velocità e un veicolo polare cingolato.",
+    "f": [
+     "Il concept solare Astrolab del 2006 aveva due sedili disposti in tandem.",
+     "La versione 2021 del cingolato Antarctica utilizzava due motori elettrici, ciascuno da 60 kW."
+    ],
+    "e": [
+     [
+      2004,
+      "Venturi presentò la Fétish elettrica a due posti."
+     ],
+     [
+      2006,
+      "Il concept Astrolab combinò propulsione a batteria e celle solari."
+     ],
+     [
+      2016,
+      "Venturi e Ohio State University ottennero con VBB-3 un record di velocità elettrico di circa 549,4 km/h."
+     ],
+     [
+      2021,
+      "L’Antarctica elettrica raggiunse la stazione Princess Elisabeth in Antartide."
+     ]
+    ]
+   },
+   "DAVIDSON": {
+    "t": "Davidson indica gli esperimenti elettrici storici di Robert Davidson di Aberdeen, anziché un costruttore affermato di automobili di serie. Negli anni trenta e quaranta del diciannovesimo secolo combinava pile galvaniche e motori elettrici di propria progettazione. La sua locomotiva Galvani fu collaudata sulla ferrovia tra Edimburgo e Glasgow nel 1842.",
+    "f": [
+     "Galvani trasportava la propria alimentazione elettrica sotto forma di pile primarie allo zinco.",
+     "Il Grampian Transport Museum ha presentato una replica funzionante del motore a riluttanza di Davidson."
+    ],
+    "e": [
+     [
+      1837,
+      "Davidson sviluppava motori elettrici per i primi esperimenti di propulsione elettrica."
+     ],
+     [
+      1839,
+      "Ad Aberdeen dimostrò un veicolo elettrico capace di trasportare una persona."
+     ],
+     [
+      1842,
+      "La locomotiva Galvani affrontò una prova ferroviaria a circa 6,4 km/h."
+     ]
+    ]
+   },
+   "STUDEBAKER": {
+    "t": "Studebaker nacque da un produttore di carrozze fondato a South Bend nel 1852. Entrò nella produzione automobilistica con veicoli elettrici nel 1902 e offrì anche automobili a benzina dal 1904. Il periodo elettrico terminò all’inizio del decennio successivo, mentre la produzione automobilistica proseguì fino al 1966.",
+    "f": [
+     "Un runabout elettrico del 1902 compare nella storia aziendale pubblicata nel 1918 e digitalizzata dalle Smithsonian Libraries.",
+     "Lo Studebaker National Museum conserva una coupé elettrica del 1911."
+    ],
+    "e": [
+     [
+      1902,
+      "Studebaker avviò la produzione automobilistica con veicoli elettrici, compreso un piccolo runabout."
+     ],
+     [
+      1911,
+      "Una coupé elettrica conservata rappresenta gli ultimi anni del periodo elettrico della marca."
+     ]
+    ]
+   },
+   "SINCLAIR": {
+    "t": "Clive Sinclair fondò Sinclair Vehicles nel 1983 per sviluppare il trasporto elettrico leggero. Il suo C5 era un triciclo monoposto con pedali e assistenza elettrica, non un’automobile per passeggeri. La produzione presso Hoover a Merthyr Tydfil iniziò e terminò nel 1985.",
+    "f": [
+     "Il motore Polymotor era destinato al C5; non era un motore di lavatrice Hoover riutilizzato.",
+     "Lotus Engineering contribuì alla progettazione del C5."
+    ],
+    "e": [
+     [
+      1985,
+      "Sinclair presentò il C5 con batteria al piombo e assistenza elettrica fino a circa 24 km/h."
+     ]
+    ]
+   },
+   "ZAGATO": {
+    "t": "Zagato è una marca italiana di carrozzeria e design fondata da Ugo Zagato a Milano nel 1919. Accanto alle carrozzerie sportive realizzò la piccola automobile elettrica a batteria Zele, prodotta nel 1974–1976. La marca prosegue le attività di carrozzeria e design nel proprio atelier di Rho, vicino a Milano.",
+    "f": [
+     "Le denominazioni Zele 1000, 1500 e 2000 esprimevano la potenza del motore in watt, equivalenti a 1, 1,5 e 2 kW.",
+     "Negli Stati Uniti la Zele fu venduta con il nome Elcar."
+    ],
+    "e": [
+     [
+      1972,
+      "Zagato presentò la piccola Zele elettrica al salone automobilistico di Ginevra."
+     ],
+     [
+      1974,
+      "Iniziò la produzione della Zele con la sua leggera carrozzeria in vetroresina."
+     ],
+     [
+      1976,
+      "Un’indagine tecnica dell’epoca descrive la Zele 2000 con batterie al piombo e tensione di 48 V."
      ]
     ]
    }
@@ -12956,6 +13635,129 @@
      "https://cnum.cnam.fr/pgi/redir.php?ident=12DE87&onglet=c"
     ]
    }
+  ],
+  "VENTURI": [
+   {
+    "n": "Fétish",
+    "v": "Manufacturer retrospective specification; model year unspecified",
+    "mk": "MC",
+    "kw": 180,
+    "kwh": 45,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://www.venturi.com/en/concept-car/fetish/"
+    ]
+   },
+   {
+    "n": "Astrolab",
+    "v": "2006 solar-assisted battery electric concept",
+    "mk": "MC",
+    "kw": null,
+    "kwh": 7,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://www.venturi.com/en/concept-car/astrolab/"
+    ]
+   },
+   {
+    "n": "Citroën Berlingo First / Peugeot Partner Origin",
+    "v": "Powered by Venturi; historical electric conversion",
+    "mk": "FR",
+    "kw": null,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://www.media.stellantis.com/em-en/psa-archive/press/venturi-automobiles-in-partnership-with-psa-peugeot-citroen-pre-selected-in-international-ev-tender",
+     "https://public.servicebox.peugeot.com/AP/secours/PDF/EN_SN_Safety_procedures_Partner_Origin_Electric_Venturi_damaged_en_GB.pdf"
+    ]
+   },
+   {
+    "n": "Antarctica",
+    "v": "2021 tracked polar vehicle; two 60 kW motors",
+    "mk": "MC",
+    "kw": null,
+    "kwh": 52.6,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://www.venturi.com/wp-content/uploads/2021/12/Antarctica-Press-Kit.pdf"
+    ]
+   }
+  ],
+  "DAVIDSON": [],
+  "STUDEBAKER": [
+   {
+    "n": "Electric Runabout",
+    "v": "1902; historical battery electric car",
+    "mk": "US",
+    "kw": null,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://www.sil.si.edu/ondisplay/Studebaker/cf/studebaker_moreviews.cfm?book_id=SIL-028-095"
+    ]
+   },
+   {
+    "n": "Electric Coupe",
+    "v": "1911; museum-preserved battery electric car",
+    "mk": "US",
+    "kw": null,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://studebakermuseum.org/exhibition/charged-electric-vehicles/"
+    ]
+   }
+  ],
+  "SINCLAIR": [],
+  "ZAGATO": [
+   {
+    "n": "Zele 1000",
+    "v": "1974–1976; 1 kW period motor rating",
+    "mk": "IT",
+    "kw": null,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://www.technischesmuseum.at/tmw-zine/zagato_zele"
+    ]
+   },
+   {
+    "n": "Zele 2000 / Elcar",
+    "v": "1975–1976; 2 kW period motor rating; 48 V lead-acid",
+    "mk": "IT",
+    "kw": null,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://www.technischesmuseum.at/tmw-zine/zagato_zele",
+     "https://www.lanemotormuseum.org/collection/cars/item/elcar-1975/",
+     "https://ntrs.nasa.gov/api/citations/19780011045/downloads/19780011045.pdf"
+    ]
+   }
   ]
  },
  "src": {
@@ -13385,6 +14187,36 @@
    "https://cnum.cnam.fr/pgi/redir.php?ident=4KY28.17&onglet=c",
    "https://www.ville-descartes.fr/medias/Espace%20Mus%C3%A9al/FLYER_ESPACE_MUSEAL_2026_VDEF_compressed_page-0001__1_.pdf#page=2",
    "https://www.ville-descartes.fr/medias/2019Pdfs/FLASH-INFO-N%C2%B059_1erSem2019.pdf#page=8"
+  ],
+  "VENTURI": [
+   "https://www.venturi.com/wp-content/uploads/2023/09/Venturi-Group-Media-Kit.pdf",
+   "https://www.venturi.com/en/concept-car/fetish/",
+   "https://www.venturi.com/en/news/venturi-20-years-of-innovation/",
+   "https://research.osu.edu/buckeye-bullet",
+   "https://www.venturi.com/en/mission-international-polar-foundation-2/"
+  ],
+  "DAVIDSON": [
+   "https://www.gtm.org.uk/collections-exhibitions/past-exhibitions/robert-davidson",
+   "https://www.eti.kit.edu/english/1376.php",
+   "https://committees.aberdeencity.gov.uk/documents/g2522/Public%20reports%20pack%2011th-Sep-2012%2014.00%20Enterprise%20Strategic%20Planning%20and%20Infrastructure%20Committe.pdf?T=10"
+  ],
+  "STUDEBAKER": [
+   "https://studebakermuseum.org/archives-and-education/the-studebaker-history/",
+   "https://www.sil.si.edu/ondisplay/studebaker/mileposts.htm",
+   "https://studebakermuseum.org/exhibition/charged-electric-vehicles/"
+  ],
+  "SINCLAIR": [
+   "https://collection.sciencemuseumgroup.org.uk/objects/co8406154/sinclair-c5-electric-vehicle",
+   "https://nationalmotormuseum.org.uk/collections/vehicles/sinclair-c5/",
+   "https://www.legislation.gov.uk/uksi/1983/1168/made",
+   "https://replay.bfi.org.uk/video/7/d22040c1-2dbd-5f1c-8d40-9caef9e15de4",
+   "https://www.sinclairql.net/downloads/1985-01-10_Sinclair_C5_launch_press_kit-SQPP.pdf"
+  ],
+  "ZAGATO": [
+   "https://www.zagato.it/",
+   "https://www.technischesmuseum.at/tmw-zine/zagato_zele",
+   "https://www.lanemotormuseum.org/collection/cars/item/elcar-1975/",
+   "https://www.zagato.it/en/contacts/"
   ]
  },
  "ev_src": {
@@ -14224,6 +15056,64 @@
    [
     "https://cnum.cnam.fr/pgi/redir.php?ident=12DE87&onglet=c"
    ]
+  ],
+  "VENTURI": [
+   [
+    "https://www.venturi.com/en/concept-car/fetish/"
+   ],
+   [
+    "https://www.venturi.com/en/concept-car/astrolab/"
+   ],
+   [
+    "https://research.osu.edu/buckeye-bullet",
+    "https://www.fia.com/sites/default/files/auto17.pdf",
+    "https://engineering.osu.edu/sites/default/files/uploads/BuckeyeEngineering/be-14_autumn2016.pdf"
+   ],
+   [
+    "https://www.venturi.com/en/mission-international-polar-foundation-2/",
+    "https://www.venturi.com/wp-content/uploads/2021/12/Antarctica-Press-Kit.pdf"
+   ]
+  ],
+  "DAVIDSON": [
+   [
+    "https://www.eti.kit.edu/english/1376.php",
+    "https://research.unipd.it/bitstream/11577/3340486/1/TramElettrici.pdf"
+   ],
+   [
+    "https://www.gtm.org.uk/collections-exhibitions/past-exhibitions/robert-davidson"
+   ],
+   [
+    "https://www.eti.kit.edu/english/1376.php",
+    "https://research.unipd.it/bitstream/11577/3340486/1/TramElettrici.pdf",
+    "https://committees.aberdeencity.gov.uk/documents/g2522/Public%20reports%20pack%2011th-Sep-2012%2014.00%20Enterprise%20Strategic%20Planning%20and%20Infrastructure%20Committe.pdf?T=10"
+   ]
+  ],
+  "STUDEBAKER": [
+   [
+    "https://studebakermuseum.org/archives-and-education/the-studebaker-history/",
+    "https://www.sil.si.edu/ondisplay/Studebaker/cf/studebaker_moreviews.cfm?book_id=SIL-028-095"
+   ],
+   [
+    "https://studebakermuseum.org/exhibition/charged-electric-vehicles/"
+   ]
+  ],
+  "SINCLAIR": [
+   [
+    "https://collection.sciencemuseumgroup.org.uk/objects/co8406154/sinclair-c5-electric-vehicle",
+    "https://nationalmotormuseum.org.uk/collections/vehicles/sinclair-c5/",
+    "https://www.sinclairql.net/downloads/1985-01-10_Sinclair_C5_launch_press_kit-SQPP.pdf"
+   ]
+  ],
+  "ZAGATO": [
+   [
+    "https://www.technischesmuseum.at/tmw-zine/zagato_zele"
+   ],
+   [
+    "https://www.technischesmuseum.at/tmw-zine/zagato_zele"
+   ],
+   [
+    "https://ntrs.nasa.gov/api/citations/19780011045/downloads/19780011045.pdf"
+   ]
   ]
  },
  "ev_chem": {
@@ -14581,6 +15471,29 @@
   ],
   "TROUVÉ": [
    null
+  ],
+  "VENTURI": [
+   "Li-ion",
+   null,
+   "Li-ion",
+   null
+  ],
+  "DAVIDSON": [
+   null,
+   null,
+   null
+  ],
+  "STUDEBAKER": [
+   null,
+   null
+  ],
+  "SINCLAIR": [
+   "Pb"
+  ],
+  "ZAGATO": [
+   null,
+   null,
+   "Pb"
   ]
  },
  "page": {
@@ -14597,7 +15510,7 @@
    "desc": "{b} v Autopedii FutureOfCars.eu: historie značky, elektromobily v její historii, vybrané modely s bateriemi a podíl na evropském trhu elektromobilů.",
    "allH1": "Značky aut a jejich elektromobily",
    "allTitle": "Značky aut a elektromobily | Autopedie FutureOfCars.eu",
-   "allLead": "81 automobilových značek: historie, elektromobily v jejich historii, modely s bateriemi a podíl na evropském trhu.",
+   "allLead": "86 automobilových značek: historie, elektromobily v jejich historii, modely s bateriemi a podíl na evropském trhu.",
    "histH": "Úplná historie",
    "histMeta": "{n} {ch} · asi {m} min čtení",
    "histEn": "Úplná historie je zatím jen v angličtině.",
@@ -14626,7 +15539,7 @@
    "desc": "{b} in the FutureOfCars.eu Autopedia: brand history, electric cars in its history, selected models with batteries and share of the European EV market.",
    "allH1": "Car brands and their electric cars",
    "allTitle": "Car brands and electric cars | FutureOfCars.eu Autopedia",
-   "allLead": "81 car brands: history, electric cars in their history, models with batteries and share of the European market.",
+   "allLead": "86 car brands: history, electric cars in their history, models with batteries and share of the European market.",
    "histH": "Full history",
    "histMeta": "{n} {ch} · about {m} min read",
    "histEn": "",
@@ -14655,7 +15568,7 @@
    "desc": "{b} in der Autopedia von FutureOfCars.eu: Markengeschichte, Elektroautos in ihrer Geschichte, ausgewählte Modelle mit Batterien und Anteil am europäischen E-Auto-Markt.",
    "allH1": "Automarken und ihre Elektroautos",
    "allTitle": "Automarken und Elektroautos | Autopedia FutureOfCars.eu",
-   "allLead": "81 Automarken: Geschichte, Elektroautos in ihrer Geschichte, Modelle mit Batterien und Anteil am europäischen Markt.",
+   "allLead": "86 Automarken: Geschichte, Elektroautos in ihrer Geschichte, Modelle mit Batterien und Anteil am europäischen Markt.",
    "histH": "Vollständige Geschichte",
    "histMeta": "{n} {ch} · etwa {m} Min. Lesezeit",
    "histEn": "Die vollständige Geschichte gibt es vorerst nur auf Englisch.",
@@ -14684,7 +15597,7 @@
    "desc": "{b} w Autopedii FutureOfCars.eu: historia marki, samochody elektryczne w jej historii, wybrane modele z bateriami i udział w europejskim rynku elektryków.",
    "allH1": "Marki samochodów i ich elektryki",
    "allTitle": "Marki samochodów i elektryki | Autopedia FutureOfCars.eu",
-   "allLead": "81 marek samochodów: historia, elektryki w ich historii, modele z bateriami i udział w rynku europejskim.",
+   "allLead": "86 marek samochodów: historia, elektryki w ich historii, modele z bateriami i udział w rynku europejskim.",
    "histH": "Pełna historia",
    "histMeta": "{n} {ch} · ok. {m} min czytania",
    "histEn": "Pełna historia jest na razie dostępna tylko po angielsku.",
@@ -14713,7 +15626,7 @@
    "desc": "{b} dans l’Autopédie de FutureOfCars.eu : histoire de la marque, voitures électriques dans son histoire, modèles choisis avec batteries et part du marché européen des VE.",
    "allH1": "Marques automobiles et leurs voitures électriques",
    "allTitle": "Marques automobiles et voitures électriques | Autopédie FutureOfCars.eu",
-   "allLead": "81 marques automobiles : histoire, voitures électriques dans leur histoire, modèles avec batteries et part du marché européen.",
+   "allLead": "86 marques automobiles : histoire, voitures électriques dans leur histoire, modèles avec batteries et part du marché européen.",
    "histH": "Histoire complète",
    "histMeta": "{n} {ch} · environ {m} min de lecture",
    "histEn": "L’histoire complète n’existe pour l’instant qu’en anglais.",
@@ -14742,7 +15655,7 @@
    "desc": "{b} en la Autopedia de FutureOfCars.eu: historia de la marca, eléctricos en su historia, modelos seleccionados con baterías y cuota del mercado europeo de eléctricos.",
    "allH1": "Marcas de coches y sus eléctricos",
    "allTitle": "Marcas de coches y eléctricos | Autopedia FutureOfCars.eu",
-   "allLead": "81 marcas de coches: historia, eléctricos en su historia, modelos con baterías y cuota del mercado europeo.",
+   "allLead": "86 marcas de coches: historia, eléctricos en su historia, modelos con baterías y cuota del mercado europeo.",
    "histH": "Historia completa",
    "histMeta": "{n} {ch} · unos {m} min de lectura",
    "histEn": "Por ahora la historia completa solo está en inglés.",
@@ -14771,7 +15684,7 @@
    "desc": "{b} nell’Autopedia di FutureOfCars.eu: storia del marchio, auto elettriche nella sua storia, modelli scelti con batterie e quota del mercato europeo delle elettriche.",
    "allH1": "Marchi auto e le loro elettriche",
    "allTitle": "Marchi auto ed elettriche | Autopedia FutureOfCars.eu",
-   "allLead": "81 marchi auto: storia, elettriche nella loro storia, modelli con batterie e quota del mercato europeo.",
+   "allLead": "86 marchi auto: storia, elettriche nella loro storia, modelli con batterie e quota del mercato europeo.",
    "histH": "Storia completa",
    "histMeta": "{n} {ch} · circa {m} min di lettura",
    "histEn": "Per ora la storia completa è disponibile solo in inglese.",
@@ -15057,6 +15970,24 @@
   "TROUVÉ": {
    "c": "C",
    "y": "1881"
+  },
+  "VENTURI": {
+   "c": "C"
+  },
+  "DAVIDSON": {
+   "c": "C",
+   "y": "1837–1842"
+  },
+  "STUDEBAKER": {
+   "c": "C",
+   "y": "1902–1966"
+  },
+  "SINCLAIR": {
+   "c": "C",
+   "y": "1983–1985"
+  },
+  "ZAGATO": {
+   "c": "C"
   }
  }
 }
