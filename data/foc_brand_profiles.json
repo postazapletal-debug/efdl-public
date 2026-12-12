@@ -1477,6 +1477,35 @@
       "Osobní Tama při březnové vládní zkoušce dosáhla dojezdu 96 km podle dobové metodiky."
      ]
     ]
+   },
+   "DAIHATSU": {
+    "t": "Daihatsu vzniklo v Japonsku roku 1907 jako výrobce motorů Hatsudoki Seizo. Společnost sídlí v Ikedě a od roku 2016 je plně vlastněna Toyotou. Její elektrická historie sahá od výzkumu v roce 1965 a Fellow Van EV po dnešní bateriové užitkové vozy.",
+    "f": [
+     "Firemní přehled uvádí prodej Fellow Van EV už v září 1969, dávno před nynější řadou e-Hijet.",
+     "Rocky e-SMART HYBRID je sériový hybrid se spalovacím generátorem, zatímco e-SMART ELECTRIC označuje bateriový pohon."
+    ],
+    "e": [
+     [
+      1965,
+      "Daihatsu zahájilo výzkum a vývoj elektrických vozů."
+     ],
+     [
+      1969,
+      "Začal prodej elektrického Fellow Van EV."
+     ],
+     [
+      1970,
+      "Daihatsu dodalo elektrická vozidla pro světovou výstavu v Ósace."
+     ],
+     [
+      1979,
+      "Začal zkušební provoz automatizované správy pronájmu elektromobilů Daihatsu Pleat System."
+     ],
+     [
+      2026,
+      "Byly uvedeny bateriové e-Hijet Cargo a e-Atrai s akumulátorem LFP 36,6 kWh."
+     ]
+    ]
    }
   },
   "en": {
@@ -2949,6 +2978,35 @@
      [
       1948,
       "The passenger Tama achieved a range of 96 km in a government test in March using the period methodology."
+     ]
+    ]
+   },
+   "DAIHATSU": {
+    "t": "Daihatsu was established in Japan in 1907 as the engine manufacturer Hatsudoki Seizo. The company is headquartered in Ikeda and has been wholly owned by Toyota since 2016. Its electric history extends from research in 1965 and Fellow Van EV to today’s battery-electric commercial vehicles.",
+    "f": [
+     "The corporate chronology records sales of Fellow Van EV as early as September 1969, long before today’s e-Hijet range.",
+     "Rocky e-SMART HYBRID is a series hybrid with a combustion-powered generator, whereas e-SMART ELECTRIC denotes battery-electric propulsion."
+    ],
+    "e": [
+     [
+      1965,
+      "Daihatsu began research and development of electric vehicles."
+     ],
+     [
+      1969,
+      "Sales began of the electric Fellow Van EV."
+     ],
+     [
+      1970,
+      "Daihatsu supplied electric vehicles for the Osaka world exposition."
+     ],
+     [
+      1979,
+      "Trial operation began of the Daihatsu Pleat System for automated electric-vehicle rental management."
+     ],
+     [
+      2026,
+      "Battery-electric e-Hijet Cargo and e-Atrai were introduced with a 36.6 kWh LFP battery."
      ]
     ]
    }
@@ -4425,6 +4483,35 @@
       "Der Personenkraftwagen Tama erreichte bei einem behördlichen Test im März nach der damaligen Methodik eine Reichweite von 96 km."
      ]
     ]
+   },
+   "DAIHATSU": {
+    "t": "Daihatsu wurde 1907 in Japan als Motorenhersteller Hatsudoki Seizo gegründet. Das Unternehmen hat seinen Sitz in Ikeda und befindet sich seit 2016 vollständig im Eigentum von Toyota. Seine elektrische Geschichte reicht von der Forschung im Jahr 1965 und dem Fellow Van EV bis zu den heutigen batterieelektrischen Nutzfahrzeugen.",
+    "f": [
+     "Die Unternehmenschronologie verzeichnet den Verkauf des Fellow Van EV bereits im September 1969, lange vor der heutigen Baureihe e-Hijet.",
+     "Der Rocky e-SMART HYBRID ist ein serieller Hybrid mit verbrennungsmotorischem Generator, während e-SMART ELECTRIC den Batterieantrieb bezeichnet."
+    ],
+    "e": [
+     [
+      1965,
+      "Daihatsu begann mit der Forschung und Entwicklung von Elektrofahrzeugen."
+     ],
+     [
+      1969,
+      "Der Verkauf des elektrischen Fellow Van EV begann."
+     ],
+     [
+      1970,
+      "Daihatsu lieferte Elektrofahrzeuge für die Weltausstellung in Osaka."
+     ],
+     [
+      1979,
+      "Der Probebetrieb des Daihatsu Pleat System zur automatisierten Verwaltung der Elektroauto-Vermietung begann."
+     ],
+     [
+      2026,
+      "Die batterieelektrischen Modelle e-Hijet Cargo und e-Atrai wurden mit einer 36,6-kWh-LFP-Batterie eingeführt."
+     ]
+    ]
    }
   },
   "pl": {
@@ -5897,6 +5984,35 @@
      [
       1948,
       "Osobowy model Tama osiągnął zasięg 96 km podczas próby rządowej w marcu według ówczesnej metodyki."
+     ]
+    ]
+   },
+   "DAIHATSU": {
+    "t": "Daihatsu powstało w Japonii w 1907 roku jako producent silników Hatsudoki Seizo. Spółka ma siedzibę w Ikedzie i od 2016 roku należy w całości do Toyoty. Jej elektryczna historia sięga od badań w 1965 roku oraz modelu Fellow Van EV po dzisiejsze bateryjne pojazdy użytkowe.",
+    "f": [
+     "Chronologia korporacyjna odnotowuje sprzedaż modelu Fellow Van EV już we wrześniu 1969 roku, na długo przed dzisiejszą gamą e-Hijet.",
+     "Rocky e-SMART HYBRID jest hybrydą szeregową z generatorem spalinowym, natomiast e-SMART ELECTRIC oznacza napęd bateryjny."
+    ],
+    "e": [
+     [
+      1965,
+      "Daihatsu rozpoczęło badania i rozwój pojazdów elektrycznych."
+     ],
+     [
+      1969,
+      "Rozpoczęła się sprzedaż elektrycznego modelu Fellow Van EV."
+     ],
+     [
+      1970,
+      "Daihatsu dostarczyło pojazdy elektryczne na wystawę światową w Osace."
+     ],
+     [
+      1979,
+      "Rozpoczęła się próbna eksploatacja systemu Daihatsu Pleat System do zautomatyzowanego zarządzania wynajmem pojazdów elektrycznych."
+     ],
+     [
+      2026,
+      "Wprowadzono bateryjne modele e-Hijet Cargo i e-Atrai z akumulatorem LFP o pojemności 36,6 kWh."
      ]
     ]
    }
@@ -7373,6 +7489,35 @@
       "La Tama particulière a atteint une autonomie de 96 km lors d’un essai gouvernemental en mars selon la méthode de l’époque."
      ]
     ]
+   },
+   "DAIHATSU": {
+    "t": "Daihatsu a été fondée au Japon en 1907 en tant que motoriste Hatsudoki Seizo. L’entreprise a son siège à Ikeda et est détenue à 100 % par Toyota depuis 2016. Son histoire électrique s’étend des recherches de 1965 et du Fellow Van EV aux véhicules utilitaires électriques à batterie actuels.",
+    "f": [
+     "La chronologie d’entreprise consigne les ventes du Fellow Van EV dès septembre 1969, bien avant l’actuelle gamme e-Hijet.",
+     "Le Rocky e-SMART HYBRID est un hybride série doté d’un générateur thermique, tandis qu’e-SMART ELECTRIC désigne la propulsion électrique à batterie."
+    ],
+    "e": [
+     [
+      1965,
+      "Daihatsu a lancé la recherche et le développement de véhicules électriques."
+     ],
+     [
+      1969,
+      "Les ventes du Fellow Van EV électrique ont débuté."
+     ],
+     [
+      1970,
+      "Daihatsu a fourni des véhicules électriques pour l’Exposition universelle d’Osaka."
+     ],
+     [
+      1979,
+      "L’exploitation expérimentale du Daihatsu Pleat System pour la gestion automatisée de la location de véhicules électriques a débuté."
+     ],
+     [
+      2026,
+      "Les modèles électriques à batterie e-Hijet Cargo et e-Atrai ont été lancés avec une batterie LFP de 36,6 kWh."
+     ]
+    ]
    }
   },
   "es": {
@@ -8847,6 +8992,35 @@
       "El turismo Tama logró una autonomía de 96 km en una prueba gubernamental en marzo según la metodología de la época."
      ]
     ]
+   },
+   "DAIHATSU": {
+    "t": "Daihatsu se fundó en Japón en 1907 como el fabricante de motores Hatsudoki Seizo. La empresa tiene su sede en Ikeda y es propiedad al cien por cien de Toyota desde 2016. Su historia eléctrica abarca desde la investigación en 1965 y el Fellow Van EV hasta los actuales vehículos comerciales eléctricos de batería.",
+    "f": [
+     "La cronología corporativa registra ventas del Fellow Van EV ya en septiembre de 1969, mucho antes de la actual gama e-Hijet.",
+     "El Rocky e-SMART HYBRID es un híbrido en serie con generador de combustión, mientras que e-SMART ELECTRIC designa la propulsión eléctrica de batería."
+    ],
+    "e": [
+     [
+      1965,
+      "Daihatsu inició la investigación y el desarrollo de vehículos eléctricos."
+     ],
+     [
+      1969,
+      "Comenzaron las ventas del Fellow Van EV eléctrico."
+     ],
+     [
+      1970,
+      "Daihatsu suministró vehículos eléctricos para la Exposición Universal de Osaka."
+     ],
+     [
+      1979,
+      "Comenzó la operación de prueba del Daihatsu Pleat System para la gestión automatizada del alquiler de vehículos eléctricos."
+     ],
+     [
+      2026,
+      "Se introdujeron los modelos eléctricos de batería e-Hijet Cargo y e-Atrai con una batería LFP de 36,6 kWh."
+     ]
+    ]
    }
   },
   "it": {
@@ -10319,6 +10493,35 @@
      [
       1948,
       "La Tama passeggeri raggiunse un’autonomia di 96 km in una prova governativa a marzo secondo la metodologia dell’epoca."
+     ]
+    ]
+   },
+   "DAIHATSU": {
+    "t": "Daihatsu fu fondata in Giappone nel 1907 come costruttore di motori Hatsudoki Seizo. L’azienda ha sede a Ikeda ed è interamente controllata da Toyota dal 2016. La sua storia elettrica spazia dalle ricerche del 1965 e dal Fellow Van EV agli odierni veicoli commerciali elettrici a batteria.",
+    "f": [
+     "La cronologia aziendale registra le vendite del Fellow Van EV già nel settembre 1969, molto prima dell’odierna gamma e-Hijet.",
+     "La Rocky e-SMART HYBRID è un’ibrida in serie con generatore a combustione, mentre e-SMART ELECTRIC indica la trazione elettrica a batteria."
+    ],
+    "e": [
+     [
+      1965,
+      "Daihatsu avviò la ricerca e lo sviluppo di veicoli elettrici."
+     ],
+     [
+      1969,
+      "Iniziarono le vendite del Fellow Van EV elettrico."
+     ],
+     [
+      1970,
+      "Daihatsu fornì veicoli elettrici per l’Esposizione universale di Osaka."
+     ],
+     [
+      1979,
+      "Iniziò l’esercizio sperimentale del Daihatsu Pleat System per la gestione automatizzata del noleggio di veicoli elettrici."
+     ],
+     [
+      2026,
+      "Furonointrodotti i modelli elettrici a batteria e-Hijet Cargo ed e-Atrai con batteria LFP da 36,6 kWh."
      ]
     ]
    }
@@ -12001,6 +12204,52 @@
      "https://www.nissan-global.com/EN/TECHNICALREVIEW/PDF/NISSAN_TECHINICAL_REVIEW_90_En_ALL.pdf#page=16"
     ]
    }
+  ],
+  "DAIHATSU": [
+   {
+    "n": "Fellow Van EV",
+    "v": "Japan market introduction (1969)",
+    "mk": "JP",
+    "kw": null,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://www.daihatsu.com/company/history/products_1907.html"
+    ]
+   },
+   {
+    "n": "e-Hijet Cargo",
+    "v": "4-seater, 2WD, Japan launch specification (2026)",
+    "mk": "JP",
+    "kw": 47,
+    "kwh": 36.6,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://www.daihatsu.com/jp/news/2026/20260202-1.html",
+     "https://www.daihatsu.co.jp/lineup/e-hijetcargo_e-atrai/pdf/specifications.pdf"
+    ]
+   },
+   {
+    "n": "e-Atrai",
+    "v": "RS, 2WD, Japan launch specification (2026)",
+    "mk": "JP",
+    "kw": 47,
+    "kwh": 36.6,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://www.daihatsu.com/jp/news/2026/20260202-1.html",
+     "https://www.daihatsu.co.jp/lineup/e-hijetcargo_e-atrai/pdf/specifications.pdf"
+    ]
+   }
   ]
  },
  "src": {
@@ -12378,6 +12627,14 @@
    "https://www.nissan-global.com/EN/HERITAGE_COLLECTION/tama_electric.html",
    "https://www.nissan-global.com/EN/HERITAGE_COLLECTION/short_story/en_p32-01.html",
    "https://www.nissan-global.com/EN/HERITAGE_COLLECTION/short_story/en_p33-01.html?pubDate=20250524"
+  ],
+  "DAIHATSU": [
+   "https://www.daihatsu.com/company/company_profile.html",
+   "https://www.daihatsu.com/company/history/main_2015.html",
+   "https://www.daihatsu.com/company/history/main_1907.html",
+   "https://www.daihatsu.com/company/history/products_1907.html",
+   "https://www.daihatsu.com/news/2021/20211101-2.html",
+   "https://www.daihatsu.com/jp/news/2026/20260202-1.html"
   ]
  },
  "ev_src": {
@@ -13153,6 +13410,23 @@
    [
     "https://www.nissan-global.com/EN/HERITAGE_COLLECTION/short_story/en_p32-01.html"
    ]
+  ],
+  "DAIHATSU": [
+   [
+    "https://www.daihatsu.com/company/history/main_1907.html"
+   ],
+   [
+    "https://www.daihatsu.com/company/history/products_1907.html"
+   ],
+   [
+    "https://www.daihatsu.com/company/history/main_1907.html"
+   ],
+   [
+    "https://www.daihatsu.com/company/history/main_1975.html"
+   ],
+   [
+    "https://www.daihatsu.com/jp/news/2026/20260202-1.html"
+   ]
   ]
  },
  "ev_chem": {
@@ -13482,6 +13756,13 @@
   "TAMA": [
    "Pb",
    "Pb"
+  ],
+  "DAIHATSU": [
+   null,
+   null,
+   null,
+   null,
+   "LFP"
   ]
  },
  "page": {
@@ -13498,7 +13779,7 @@
    "desc": "{b} v Autopedii FutureOfCars.eu: historie značky, elektromobily v její historii, vybrané modely s bateriemi a podíl na evropském trhu elektromobilů.",
    "allH1": "Značky aut a jejich elektromobily",
    "allTitle": "Značky aut a elektromobily | Autopedie FutureOfCars.eu",
-   "allLead": "76 automobilových značek: historie, elektromobily v jejich historii, modely s bateriemi a podíl na evropském trhu.",
+   "allLead": "77 automobilových značek: historie, elektromobily v jejich historii, modely s bateriemi a podíl na evropském trhu.",
    "histH": "Úplná historie",
    "histMeta": "{n} {ch} · asi {m} min čtení",
    "histEn": "Úplná historie je zatím jen v angličtině.",
@@ -13526,7 +13807,7 @@
    "desc": "{b} in the FutureOfCars.eu Autopedia: brand history, electric cars in its history, selected models with batteries and share of the European EV market.",
    "allH1": "Car brands and their electric cars",
    "allTitle": "Car brands and electric cars | FutureOfCars.eu Autopedia",
-   "allLead": "76 car brands: history, electric cars in their history, models with batteries and share of the European market.",
+   "allLead": "77 car brands: history, electric cars in their history, models with batteries and share of the European market.",
    "histH": "Full history",
    "histMeta": "{n} {ch} · about {m} min read",
    "histEn": "",
@@ -13554,7 +13835,7 @@
    "desc": "{b} in der Autopedia von FutureOfCars.eu: Markengeschichte, Elektroautos in ihrer Geschichte, ausgewählte Modelle mit Batterien und Anteil am europäischen E-Auto-Markt.",
    "allH1": "Automarken und ihre Elektroautos",
    "allTitle": "Automarken und Elektroautos | Autopedia FutureOfCars.eu",
-   "allLead": "76 Automarken: Geschichte, Elektroautos in ihrer Geschichte, Modelle mit Batterien und Anteil am europäischen Markt.",
+   "allLead": "77 Automarken: Geschichte, Elektroautos in ihrer Geschichte, Modelle mit Batterien und Anteil am europäischen Markt.",
    "histH": "Vollständige Geschichte",
    "histMeta": "{n} {ch} · etwa {m} Min. Lesezeit",
    "histEn": "Die vollständige Geschichte gibt es vorerst nur auf Englisch.",
@@ -13582,7 +13863,7 @@
    "desc": "{b} w Autopedii FutureOfCars.eu: historia marki, samochody elektryczne w jej historii, wybrane modele z bateriami i udział w europejskim rynku elektryków.",
    "allH1": "Marki samochodów i ich elektryki",
    "allTitle": "Marki samochodów i elektryki | Autopedia FutureOfCars.eu",
-   "allLead": "76 marek samochodów: historia, elektryki w ich historii, modele z bateriami i udział w rynku europejskim.",
+   "allLead": "77 marek samochodów: historia, elektryki w ich historii, modele z bateriami i udział w rynku europejskim.",
    "histH": "Pełna historia",
    "histMeta": "{n} {ch} · ok. {m} min czytania",
    "histEn": "Pełna historia jest na razie dostępna tylko po angielsku.",
@@ -13610,7 +13891,7 @@
    "desc": "{b} dans l’Autopédie de FutureOfCars.eu : histoire de la marque, voitures électriques dans son histoire, modèles choisis avec batteries et part du marché européen des VE.",
    "allH1": "Marques automobiles et leurs voitures électriques",
    "allTitle": "Marques automobiles et voitures électriques | Autopédie FutureOfCars.eu",
-   "allLead": "76 marques automobiles : histoire, voitures électriques dans leur histoire, modèles avec batteries et part du marché européen.",
+   "allLead": "77 marques automobiles : histoire, voitures électriques dans leur histoire, modèles avec batteries et part du marché européen.",
    "histH": "Histoire complète",
    "histMeta": "{n} {ch} · environ {m} min de lecture",
    "histEn": "L’histoire complète n’existe pour l’instant qu’en anglais.",
@@ -13638,7 +13919,7 @@
    "desc": "{b} en la Autopedia de FutureOfCars.eu: historia de la marca, eléctricos en su historia, modelos seleccionados con baterías y cuota del mercado europeo de eléctricos.",
    "allH1": "Marcas de coches y sus eléctricos",
    "allTitle": "Marcas de coches y eléctricos | Autopedia FutureOfCars.eu",
-   "allLead": "76 marcas de coches: historia, eléctricos en su historia, modelos con baterías y cuota del mercado europeo.",
+   "allLead": "77 marcas de coches: historia, eléctricos en su historia, modelos con baterías y cuota del mercado europeo.",
    "histH": "Historia completa",
    "histMeta": "{n} {ch} · unos {m} min de lectura",
    "histEn": "Por ahora la historia completa solo está en inglés.",
@@ -13666,7 +13947,7 @@
    "desc": "{b} nell’Autopedia di FutureOfCars.eu: storia del marchio, auto elettriche nella sua storia, modelli scelti con batterie e quota del mercato europeo delle elettriche.",
    "allH1": "Marchi auto e le loro elettriche",
    "allTitle": "Marchi auto ed elettriche | Autopedia FutureOfCars.eu",
-   "allLead": "76 marchi auto: storia, elettriche nella loro storia, modelli con batterie e quota del mercato europeo.",
+   "allLead": "77 marchi auto: storia, elettriche nella loro storia, modelli con batterie e quota del mercato europeo.",
    "histH": "Storia completa",
    "histMeta": "{n} {ch} · circa {m} min di lettura",
    "histEn": "Per ora la storia completa è disponibile solo in inglese.",
@@ -13933,6 +14214,9 @@
   "TAMA": {
    "c": "C",
    "y": "1947–1952"
+  },
+  "DAIHATSU": {
+   "c": "B"
   }
  }
 }
