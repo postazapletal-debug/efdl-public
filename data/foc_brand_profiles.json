@@ -14610,7 +14610,8 @@
    "fB": "Vedlejší značky",
    "fC": "Kuriozity",
    "shown": "Zobrazeno {x} z {n}",
-   "none": "Vyberte aspoň jednu skupinu značek."
+   "none": "Vyberte aspoň jednu skupinu značek.",
+   "wltpQ": "co to je"
   },
   "en": {
    "dir": "brands",
@@ -14638,7 +14639,8 @@
    "fB": "Other brands",
    "fC": "Curiosities",
    "shown": "Showing {x} of {n}",
-   "none": "Select at least one group of brands."
+   "none": "Select at least one group of brands.",
+   "wltpQ": "what is it"
   },
   "de": {
    "dir": "marken",
@@ -14666,7 +14668,8 @@
    "fB": "Weitere Marken",
    "fC": "Kuriositäten",
    "shown": "{x} von {n} angezeigt",
-   "none": "Wählen Sie mindestens eine Markengruppe."
+   "none": "Wählen Sie mindestens eine Markengruppe.",
+   "wltpQ": "was ist das"
   },
   "pl": {
    "dir": "marki",
@@ -14694,7 +14697,8 @@
    "fB": "Pozostałe marki",
    "fC": "Ciekawostki",
    "shown": "Wyświetlono {x} z {n}",
-   "none": "Wybierz co najmniej jedną grupę marek."
+   "none": "Wybierz co najmniej jedną grupę marek.",
+   "wltpQ": "co to jest"
   },
   "fr": {
    "dir": "marques",
@@ -14722,7 +14726,8 @@
    "fB": "Autres marques",
    "fC": "Curiosités",
    "shown": "{x} sur {n} affichées",
-   "none": "Sélectionnez au moins un groupe de marques."
+   "none": "Sélectionnez au moins un groupe de marques.",
+   "wltpQ": "qu'est-ce que c'est"
   },
   "es": {
    "dir": "marcas",
@@ -14750,7 +14755,8 @@
    "fB": "Otras marcas",
    "fC": "Curiosidades",
    "shown": "Mostrando {x} de {n}",
-   "none": "Seleccione al menos un grupo de marcas."
+   "none": "Seleccione al menos un grupo de marcas.",
+   "wltpQ": "qué es"
   },
   "it": {
    "dir": "marchi",
@@ -14778,7 +14784,8 @@
    "fB": "Altri marchi",
    "fC": "Curiosità",
    "shown": "Visualizzati {x} di {n}",
-   "none": "Seleziona almeno un gruppo di marchi."
+   "none": "Seleziona almeno un gruppo di marchi.",
+   "wltpQ": "cos'è"
   }
  },
  "cat": {
