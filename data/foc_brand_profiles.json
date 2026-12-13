@@ -1691,6 +1691,101 @@
       "Dobový technický přehled popisuje Zele 2000 s olověnými akumulátory a napětím 48 V."
      ]
     ]
+   },
+   "CHEVROLET": {
+    "t": "Chevrolet založili Louis Chevrolet a William C. Durant roku 1911. Dnes je americkou značkou skupiny General Motors, jejíž centrála sídlí v Detroitu. Elektrickou historii tvoří prototypy Electrovair, užitkové S-10 Electric, Volt s prodlouženým dojezdem a novější bateriové modely, jejichž současnou americkou nabídku nelze ztotožnit s evropskou.",
+    "f": [
+     "Electrovair I a II používaly stříbro-zinkové baterie, nikoli lithium-iontové články dnešních elektromobilů.",
+     "Původní Bolt EV a evropský Opel Ampera-e byly příbuzné bateriové vozy, zatímco Opel Ampera bez přípony e navazoval na Volt s prodlouženým dojezdem."
+    ],
+    "e": [
+     [
+      1964,
+      "Vznikl Electrovair I, bateriový experiment odvozený od Chevroletu Corvair."
+     ],
+     [
+      1997,
+      "Elektrický pick-up S-10 vstoupil do flotilového programu."
+     ],
+     [
+      2010,
+      "Chevrolet uvedl Volt modelového roku 2011 s elektrickým pohonem a prodlouženým dojezdem."
+     ],
+     [
+      2013,
+      "Program bateriových vozů doplnil Spark EV."
+     ],
+     [
+      2016,
+      "Začaly první zákaznické dodávky bateriového Boltu EV."
+     ],
+     [
+      2021,
+      "Svolávací akce původního Boltu byla rozšířena kvůli riziku požáru trakční baterie."
+     ],
+     [
+      2025,
+      "Chevrolet oznámil návrat Boltu pro modelový rok 2027 s baterií LFP a dodávkami plánovanými na rok 2026."
+     ]
+    ]
+   },
+   "RIVIAN": {
+    "t": "Rivian založil Robert J. Scaringe roku 2009 jako amerického výrobce elektrických vozidel. Samostatná veřejně obchodovaná společnost sídlí v kalifornském Irvine a s Volkswagen Group spolupracuje prostřednictvím společného technologického podniku. Její bateriové portfolio zahrnuje pick-upy, SUV a dodávky, přičemž evropský provoz dodávek neznamená zahájený evropský maloobchodní prodej osobních modelů.",
+    "f": [
+     "První dodávky R1T a R1S proběhly v různých měsících roku 2021: v září a v prosinci.",
+     "Druhá generace R1 používá u paketu Standard chemii LFP, zatímco pakety Large a Max mají chemii NCA."
+    ],
+    "e": [
+     [
+      2021,
+      "Rivian zahájil dodávky bateriových modelů R1T a R1S."
+     ],
+     [
+      2023,
+      "Amazon oznámil nasazení elektrických dodávek Rivian v Německu."
+     ],
+     [
+      2024,
+      "Představeny byly R2 a R3 na nové středně velké platformě."
+     ],
+     [
+      2024,
+      "Začal fungovat společný podnik Rivianu a Volkswagen Group pro elektrickou architekturu a software."
+     ],
+     [
+      2026,
+      "Ve druhém čtvrtletí začaly dodávky sériového R2."
+     ]
+    ]
+   },
+   "CADILLAC": {
+    "t": "Cadillac vznikl roku 1902 v Detroitu a jeho počátky jsou spojeny s Henrym Lelandem. Dnes je značkou skupiny General Motors s provozním sídlem značky ve Warrenu v Michiganu. Od elektrického startéru u spalovacích vozů přešel přes ELR s prodlouženým dojezdem a CT6 Plug-In k bateriovým modelům včetně evropského LYRIQu.",
+    "f": [
+     "Elektrický startér zavedený roku 1912 nestvořil elektromobil: spouštěl spalovací motor.",
+     "Evropský LYRIQ AWD modelového roku 2024 má výslovně uvedenou lithium-iontovou chemii NCMA, nikoli LFP."
+    ],
+    "e": [
+     [
+      2013,
+      "Cadillac zahájil expedici ELR modelového roku 2014 s elektrickým pohonem a prodloužením dojezdu spalovacím motorem."
+     ],
+     [
+      2016,
+      "Oznámen byl americký prodej CT6 Plug-In modelového roku 2017 na následující jaro."
+     ],
+     [
+      2022,
+      "Ve Spring Hillu začala sériová výroba bateriového LYRIQu."
+     ],
+     [
+      2023,
+      "Ve Švýcarsku a Švédsku se otevřely objednávky elektrického LYRIQu pro dodávky v roce 2024."
+     ],
+     [
+      2024,
+      "LYRIQ vstoupil do oficiální francouzské nabídky."
+     ]
+    ]
    }
   },
   "en": {
@@ -3377,6 +3472,101 @@
      [
       1976,
       "A contemporary technical survey describes the Zele 2000 with lead-acid batteries and a voltage of 48 V."
+     ]
+    ]
+   },
+   "CHEVROLET": {
+    "t": "Louis Chevrolet and William C. Durant founded Chevrolet in 1911. It is now an American General Motors brand, with the parent company headquartered in Detroit. Its electric history encompasses Electrovair prototypes, the commercial S-10 Electric, the extended-range Volt and newer battery-electric models whose current American offering must not be equated with the European one.",
+    "f": [
+     "Electrovair I and II used silver-zinc batteries rather than the lithium-ion cells of present-day electric cars.",
+     "The original Bolt EV and European Opel Ampera-e were related battery-electric cars, whereas the Opel Ampera without the e suffix followed the extended-range Volt."
+    ],
+    "e": [
+     [
+      1964,
+      "Electrovair I was created as a battery-electric experiment derived from the Chevrolet Corvair."
+     ],
+     [
+      1997,
+      "The electric S-10 pickup entered a fleet programme."
+     ],
+     [
+      2010,
+      "Chevrolet introduced the 2011-model-year Volt with electric propulsion and extended range."
+     ],
+     [
+      2013,
+      "Spark EV joined the battery-electric programme."
+     ],
+     [
+      2016,
+      "The first customer deliveries of the battery-electric Bolt EV began."
+     ],
+     [
+      2021,
+      "The original Bolt recall was expanded because of traction-battery fire risk."
+     ],
+     [
+      2025,
+      "Chevrolet announced the Bolt’s return for the 2027 model year with an LFP battery and deliveries planned for 2026."
+     ]
+    ]
+   },
+   "RIVIAN": {
+    "t": "Robert J. Scaringe founded Rivian in 2009 as an American electric-vehicle manufacturer. The independent publicly traded company is headquartered in Irvine, California, and cooperates with Volkswagen Group through a joint technology venture. Its battery-electric portfolio includes pickups, SUVs and vans, while European van operation does not mean European retail sales of its passenger models have begun.",
+    "f": [
+     "The first R1T and R1S deliveries occurred in different months of 2021: September and December.",
+     "The second-generation R1 uses LFP chemistry for the Standard pack, while Large and Max packs use NCA chemistry."
+    ],
+    "e": [
+     [
+      2021,
+      "Rivian began deliveries of the battery-electric R1T and R1S."
+     ],
+     [
+      2023,
+      "Amazon announced deployment of Rivian electric vans in Germany."
+     ],
+     [
+      2024,
+      "R2 and R3 were unveiled on a new midsize platform."
+     ],
+     [
+      2024,
+      "Rivian and Volkswagen Group’s joint venture for electrical architecture and software began operating."
+     ],
+     [
+      2026,
+      "Deliveries of the production R2 began in the second quarter."
+     ]
+    ]
+   },
+   "CADILLAC": {
+    "t": "Cadillac was established in Detroit in 1902, with its origins associated with Henry Leland. It is now a General Motors brand with its operational brand headquarters in Warren, Michigan. From electric starting in combustion cars it progressed through the extended-range ELR and CT6 Plug-In to battery-electric models including the European LYRIQ.",
+    "f": [
+     "The electric starter introduced in 1912 did not create an electric car: it started a combustion engine.",
+     "The European 2024-model-year LYRIQ AWD explicitly specifies lithium-ion NCMA chemistry rather than LFP."
+    ],
+    "e": [
+     [
+      2013,
+      "Cadillac began shipping the 2014-model-year ELR with electric propulsion and combustion-engine range extension."
+     ],
+     [
+      2016,
+      "US sales of the 2017-model-year CT6 Plug-In were announced for the following spring."
+     ],
+     [
+      2022,
+      "Series production of the battery-electric LYRIQ began in Spring Hill."
+     ],
+     [
+      2023,
+      "Electric LYRIQ orders opened in Switzerland and Sweden for deliveries in 2024."
+     ],
+     [
+      2024,
+      "LYRIQ entered the official French offering."
      ]
     ]
    }
@@ -5067,6 +5257,101 @@
       "Eine zeitgenössische technische Übersicht beschreibt den Zele 2000 mit Bleiakkumulatoren und einer Spannung von 48 V."
      ]
     ]
+   },
+   "CHEVROLET": {
+    "t": "Louis Chevrolet und William C. Durant gründeten Chevrolet im Jahr 1911. Heute ist sie eine amerikanische Marke der General Motors Group mit Hauptsitz der Muttergesellschaft in Detroit. Ihre Elektrogeschichte umfasst die Prototypen Electrovair, den gewerblichen S-10 Electric, den Volt mit Reichweitenverlängerer sowie neuere Batteriemodelle, deren aktuelles US-Angebot nicht mit dem europäischen gleichgesetzt werden darf.",
+    "f": [
+     "Electrovair I und II verwendeten Silber-Zink-Batterien und keine Lithium-Ionen-Zellen heutiger Elektroautos.",
+     "Der ursprüngliche Bolt EV und der europäische Opel Ampera-e waren verwandte Batterieautos, während der Opel Ampera ohne den Zusatz e an den Volt mit Reichweitenverlängerer anknüpfte."
+    ],
+    "e": [
+     [
+      1964,
+      "Der Electrovair I entstand als batterieelektrisches Versuchsfahrzeug auf Basis des Chevrolet Corvair."
+     ],
+     [
+      1997,
+      "Der elektrische Pick-up S-10 trat in ein Flottenprogramm ein."
+     ],
+     [
+      2010,
+      "Chevrolet führte den Volt des Modelljahres 2011 mit Elektroantrieb und Reichweitenverlängerung ein."
+     ],
+     [
+      2013,
+      "Der Spark EV ergänzte das Batterieprogramm."
+     ],
+     [
+      2016,
+      "Die ersten Kundenauslieferungen des batterieelektrischen Bolt EV begannen."
+     ],
+     [
+      2021,
+      "Die Rückrufaktion des ursprünglichen Bolt wurde wegen Brandgefahr der Traktionsbatterie ausgeweitet."
+     ],
+     [
+      2025,
+      "Chevrolet kündigte die Rückkehr des Bolt für das Modelljahr 2027 mit LFP-Batterie und für 2026 geplanten Auslieferungen an."
+     ]
+    ]
+   },
+   "RIVIAN": {
+    "t": "Robert J. Scaringe gründete Rivian im Jahr 2009 als amerikanischen Hersteller von Elektrofahrzeugen. Das eigenständige börsennotierte Unternehmen hat seinen Sitz im kalifornischen Irvine und arbeitet mit der Volkswagen Group über ein gemeinsames Technologieunternehmen zusammen. Sein Batterieportfolio umfasst Pick-ups, SUV und Lieferwagen, wobei der europäische Einsatz von Lieferwagen nicht den Beginn des europäischen Einzelhandelsverkaufs von Pkw-Modellen bedeutet.",
+    "f": [
+     "Die ersten Auslieferungen von R1T und R1S erfolgten in verschiedenen Monaten des Jahres 2021: im September und im Dezember.",
+     "Die zweite Generation des R1 verwendet beim Paket Standard die Chemie LFP, während die Pakete Large und Max die Chemie NCA nutzen."
+    ],
+    "e": [
+     [
+      2021,
+      "Rivian begann mit den Auslieferungen der batterieelektrischen Modelle R1T und R1S."
+     ],
+     [
+      2023,
+      "Amazon kündigte den Einsatz elektrischer Rivian-Lieferwagen in Deutschland an."
+     ],
+     [
+      2024,
+      "R2 und R3 wurden auf einer neuen mittelgroßen Plattform vorgestellt."
+     ],
+     [
+      2024,
+      "Das Gemeinschaftsunternehmen von Rivian und Volkswagen Group für elektrische Architektur und Software nahm den Betrieb auf."
+     ],
+     [
+      2026,
+      "Im zweiten Quartal begannen die Auslieferungen des Serien-R2."
+     ]
+    ]
+   },
+   "CADILLAC": {
+    "t": "Cadillac entstand 1902 in Detroit, und seine Anfänge sind mit Henry Leland verbunden. Heute ist es eine Marke der General Motors Group mit operativem Markenhauptsitz in Warren, Michigan. Vom elektrischen Anlasser bei Verbrennungsfahrzeugen ging die Marke über den ELR mit Reichweitenverlängerer und den CT6 Plug-In zu batterieelektrischen Modellen einschließlich des europäischen LYRIQ über.",
+    "f": [
+     "Der 1912 eingeführte elektrische Anlasser schuf kein Elektroauto: Er startete einen Verbrennungsmotor.",
+     "Der europäische LYRIQ AWD des Modelljahres 2024 hat ausdrücklich die Lithium-Ionen-Chemie NCMA und nicht LFP angegeben."
+    ],
+    "e": [
+     [
+      2013,
+      "Cadillac begann mit der Auslieferung des ELR des Modelljahres 2014 mit Elektroantrieb und Reichweitenverlängerung durch einen Verbrennungsmotor."
+     ],
+     [
+      2016,
+      "Der US-Verkauf des CT6 Plug-In des Modelljahres 2017 für das folgende Frühjahr wurde angekündigt."
+     ],
+     [
+      2022,
+      "In Spring Hill begann die Serienfertigung des batterieelektrischen LYRIQ."
+     ],
+     [
+      2023,
+      "In der Schweiz und in Schweden öffneten die Bestellungen für den elektrischen LYRIQ zur Auslieferung im Jahr 2024."
+     ],
+     [
+      2024,
+      "Der LYRIQ trat in das offizielle französische Angebot ein."
+     ]
+    ]
    }
   },
   "pl": {
@@ -6753,6 +7038,101 @@
      [
       1976,
       "Ówczesny przegląd techniczny opisuje Zele 2000 z akumulatorami kwasowo-ołowiowymi i napięciem 48 V."
+     ]
+    ]
+   },
+   "CHEVROLET": {
+    "t": "Louis Chevrolet i William C. Durant założyli Chevroleta w 1911 roku. Dziś jest to amerykańska marka grupy General Motors, której centrala mieści się w Detroit. Jego historia elektryczna obejmuje prototypy Electrovair, użytkowy S-10 Electric, Volta z przedłużaczem zasięgu oraz nowsze modele bateryjne, których obecnej oferty amerykańskiej nie można utożsamiać z europejską.",
+    "f": [
+     "Electrovair I i II wykorzystywały baterie srebrowo-cynkowe, a nie ogniwa litowo-jonowe dzisiejszych samochodów elektrycznych.",
+     "Pierwotny Bolt EV i europejski Opel Ampera-e były pokrewnymi autami bateryjnymi, podczas gdy Opel Ampera bez przyrostka e nawiązywał do Volta z przedłużaczem zasięgu."
+    ],
+    "e": [
+     [
+      1964,
+      "Powstał Electrovair I, eksperyment bateryjny wywodzący się z Chevroleta Corvair."
+     ],
+     [
+      1997,
+      "Elektryczny pick-up S-10 wszedł do programu flotowego."
+     ],
+     [
+      2010,
+      "Chevrolet wprowadził Volta na rok modelowy 2011 z napędem elektrycznym i przedłużonym zasięgiem."
+     ],
+     [
+      2013,
+      "Program pojazdów bateryjnych uzupełnił Spark EV."
+     ],
+     [
+      2016,
+      "Rozpoczęły się pierwsze dostawy bateryjnego Bolta EV dla klientów."
+     ],
+     [
+      2021,
+      "Akcję przywoławczą pierwotnego Bolta rozszerzono z powodu ryzyka pożaru akumulatora trakcyjnego."
+     ],
+     [
+      2025,
+      "Chevrolet ogłosił powrót Bolta na rok modelowy 2027 z akumulatorem LFP i dostawami planowanymi na 2026 rok."
+     ]
+    ]
+   },
+   "RIVIAN": {
+    "t": "Robert J. Scaringe założył Riviana w 2009 roku jako amerykańskiego producenta pojazdów elektrycznych. Samodzielna spółka giełdowa ma siedzibę w kalifornijskim Irvine i współpracuje z Volkswagen Group poprzez wspólne przedsięwzięcie technologiczne. Jej oferta bateryjna obejmuje pick-upy, SUV-y i samochody dostawcze, przy czym europejska eksploatacja furgonów nie oznacza rozpoczętej europejskiej sprzedaży detalicznej modeli osobowych.",
+    "f": [
+     "Pierwsze dostawy R1T i R1S odbyły się w różnych miesiącach 2021 roku: we wrześniu i w grudniu.",
+     "Druga generacja R1 wykorzystuje w pakiecie Standard chemię LFP, podczas gdy pakiety Large i Max mają chemię NCA."
+    ],
+    "e": [
+     [
+      2021,
+      "Rivian rozpoczął dostawy bateryjnych modeli R1T i R1S."
+     ],
+     [
+      2023,
+      "Amazon ogłosił wdrożenie elektrycznych samochodów dostawczych Rivian w Niemczech."
+     ],
+     [
+      2024,
+      "Zaprezentowano modele R2 i R3 na nowej platformie średniej wielkości."
+     ],
+     [
+      2024,
+      "Rozpoczęło działalność wspólne przedsięwzięcie Riviana i Volkswagen Group w zakresie architektury elektrycznej i oprogramowania."
+     ],
+     [
+      2026,
+      "W drugim kwartale rozpoczęły się dostawy seryjnego R2."
+     ]
+    ]
+   },
+   "CADILLAC": {
+    "t": "Cadillac powstał w 1902 roku w Detroit, a jego początki związane są z Henrym Lelandem. Dziś jest marką grupy General Motors z siedzibą operacyjną marki w Warren w stanie Michigan. Od elektrycznego rozrusznika w autach spalinowych przeszedł przez ELR z przedłużonym zasięgiem i CT6 Plug-In do modeli bateryjnych, w tym europejskiego LYRIQa.",
+    "f": [
+     "Elektryczny rozrusznik wprowadzony w 1912 roku nie stworzył samochodu elektrycznego: uruchamiał silnik spalinowy.",
+     "Europejski LYRIQ AWD z roku modelowego 2024 ma wyraźnie wskazaną chemię litowo-jonową NCMA, a nie LFP."
+    ],
+    "e": [
+     [
+      2013,
+      "Cadillac rozpoczął wysyłkę ELR na rok modelowy 2014 z napędem elektrycznym i przedłużeniem zasięgu silnikiem spalinowym."
+     ],
+     [
+      2016,
+      "Ogłoszono amerykańską sprzedaż CT6 Plug-In na rok modelowy 2017 na kolejną wiosnę."
+     ],
+     [
+      2022,
+      "W Spring Hill rozpoczęła się seryjna produkcja bateryjnego LYRIQa."
+     ],
+     [
+      2023,
+      "W Szwajcarii i Szwecji otwarto zamówienia na elektrycznego LYRIQa z dostawami w 2024 roku."
+     ],
+     [
+      2024,
+      "LYRIQ wszedł do oficjalnej oferty we Francji."
      ]
     ]
    }
@@ -8443,6 +8823,101 @@
       "Une étude technique de l’époque décrit la Zele 2000 avec des batteries au plomb et une tension de 48 V."
      ]
     ]
+   },
+   "CHEVROLET": {
+    "t": "Louis Chevrolet et William C. Durant ont fondé Chevrolet en 1911. C’est aujourd’hui une marque américaine du groupe General Motors, dont le siège social est à Detroit. Son histoire électrique comprend les prototypes Electrovair, l’utilitaire S-10 Electric, la Volt à autonomie prolongée et de plus récents modèles électriques à batterie dont l’offre américaine actuelle ne peut être assimilée à l’offre européenne.",
+    "f": [
+     "Les Electrovair I et II utilisaient des batteries argent-zinc plutôt que les cellules lithium-ion des voitures électriques actuelles.",
+     "La Bolt EV d’origine et l’Opel Ampera-e européenne étaient des voitures à batterie apparentées, tandis que l’Opel Ampera sans le suffixe e prolongeait la Volt à autonomie prolongée."
+    ],
+    "e": [
+     [
+      1964,
+      "Création de l’Electrovair I, expérimentation électrique à batterie dérivée de la Chevrolet Corvair."
+     ],
+     [
+      1997,
+      "Le pick-up électrique S-10 est entré dans un programme de flotte."
+     ],
+     [
+      2010,
+      "Chevrolet a lancé la Volt de l’année-modèle 2011 à propulsion électrique et autonomie prolongée."
+     ],
+     [
+      2013,
+      "La Spark EV a rejoint le programme de véhicules à batterie."
+     ],
+     [
+      2016,
+      "Début des premières livraisons clients de la Bolt EV électrique à batterie."
+     ],
+     [
+      2021,
+      "Le rappel de la Bolt d’origine a été élargi en raison d’un risque d’incendie de la batterie de traction."
+     ],
+     [
+      2025,
+      "Chevrolet a annoncé le retour de la Bolt pour l’année-modèle 2027 avec une batterie LFP et des livraisons prévues en 2026."
+     ]
+    ]
+   },
+   "RIVIAN": {
+    "t": "Robert J. Scaringe a fondé Rivian en 2009 en tant que constructeur américain de véhicules électriques. La société indépendante cotée en bourse a son siège à Irvine, en Californie, et coopère avec Volkswagen Group par l’intermédiaire d’une coentreprise technologique. Son portefeuille électrique à batterie comprend des pick-up, des SUV et des fourgons, l’exploitation européenne de fourgons ne signifiant pas le démarrage de la vente au détail européenne de ses modèles particuliers.",
+    "f": [
+     "Les premières livraisons des R1T et R1S ont eu lieu à des mois différents en 2021 : en septembre et en décembre.",
+     "La deuxième génération du R1 utilise la chimie LFP pour le pack Standard, tandis que les packs Large et Max utilisent la chimie NCA."
+    ],
+    "e": [
+     [
+      2021,
+      "Rivian a débuté les livraisons des modèles électriques à batterie R1T et R1S."
+     ],
+     [
+      2023,
+      "Amazon a annoncé le déploiement de fourgons électriques Rivian en Allemagne."
+     ],
+     [
+      2024,
+      "Les R2 et R3 ont été présentés sur une nouvelle plateforme de taille moyenne."
+     ],
+     [
+      2024,
+      "La coentreprise de Rivian et Volkswagen Group dédiée à l’architecture électrique et aux logiciels est entrée en activité."
+     ],
+     [
+      2026,
+      "Les livraisons du R2 de série ont commencé au deuxième trimestre."
+     ]
+    ]
+   },
+   "CADILLAC": {
+    "t": "Cadillac a vu le jour en 1902 à Detroit et ses débuts sont liés à Henry Leland. C’est aujourd’hui une marque du groupe General Motors, avec son siège opérationnel à Warren, dans le Michigan. Du démarreur électrique sur les voitures thermiques, elle est passée par l’ELR à autonomie prolongée et la CT6 Plug-In jusqu’aux modèles électriques à batterie, dont le LYRIQ européen.",
+    "f": [
+     "Le démarreur électrique introduit en 1912 n’a pas créé une voiture électrique : il lançait un moteur thermique.",
+     "Le LYRIQ AWD européen de l’année-modèle 2024 indique explicitement une chimie lithium-ion NCMA et non LFP."
+    ],
+    "e": [
+     [
+      2013,
+      "Cadillac a débuté les expéditions de l’ELR de l’année-modèle 2014 à propulsion électrique et prolongation d’autonomie par moteur thermique."
+     ],
+     [
+      2016,
+      "La commercialisation américaine de la CT6 Plug-In de l’année-modèle 2017 a été annoncée pour le printemps suivant."
+     ],
+     [
+      2022,
+      "La production en série du LYRIQ électrique à batterie a débuté à Spring Hill."
+     ],
+     [
+      2023,
+      "Les commandes du LYRIQ électrique ont ouvert en Suisse et en Suède pour des livraisons en 2024."
+     ],
+     [
+      2024,
+      "Le LYRIQ a intégré l’offre officielle française."
+     ]
+    ]
    }
   },
   "es": {
@@ -10131,6 +10606,101 @@
       "Un estudio técnico de la época describe el Zele 2000 con baterías de plomo-ácido y una tensión de 48 V."
      ]
     ]
+   },
+   "CHEVROLET": {
+    "t": "Louis Chevrolet y William C. Durant fundaron Chevrolet en 1911. Hoy es una marca estadounidense del grupo General Motors, con sede matriz en Detroit. Su historia eléctrica abarca los prototipos Electrovair, el comercial S-10 Electric, el Volt de autonomía extendida y modelos eléctricos de batería más recientes cuya oferta estadounidense actual no debe equipararse con la europea.",
+    "f": [
+     "Los Electrovair I y II empleaban baterías de plata-zinc en lugar de las celdas de iones de litio de los coches eléctricos actuales.",
+     "El Bolt EV original y el Opel Ampera-e europeo eran automóviles eléctricos de batería emparentados, mientras que el Opel Ampera sin el sufijo e seguía al Volt de autonomía extendida."
+    ],
+    "e": [
+     [
+      1964,
+      "Se creó el Electrovair I como experimento eléctrico de batería derivado del Chevrolet Corvair."
+     ],
+     [
+      1997,
+      "La pick-up eléctrica S-10 entró en un programa de flotas."
+     ],
+     [
+      2010,
+      "Chevrolet introdujo el Volt del año modelo 2011 con propulsión eléctrica y autonomía extendida."
+     ],
+     [
+      2013,
+      "El Spark EV se incorporó al programa eléctrico de batería."
+     ],
+     [
+      2016,
+      "Comenzaron las primeras entregas a clientes del Bolt EV eléctrico de batería."
+     ],
+     [
+      2021,
+      "La llamada a revisión del Bolt original se amplió debido al riesgo de incendio de la batería de tracción."
+     ],
+     [
+      2025,
+      "Chevrolet anunció el regreso del Bolt para el año modelo 2027 con batería LFP y entregas previstas en 2026."
+     ]
+    ]
+   },
+   "RIVIAN": {
+    "t": "Robert J. Scaringe fundó Rivian en 2009 como fabricante estadounidense de vehículos eléctricos. La empresa independiente que cotiza en bolsa tiene su sede en Irvine, California, y coopera con Volkswagen Group mediante una empresa conjunta tecnológica. Su cartera eléctrica de batería incluye pick-ups, SUV y furgonetas, sin que la operación europea de furgonetas signifique el inicio de la venta minorista europea de sus modelos de pasajeros.",
+    "f": [
+     "Las primeras entregas de R1T y R1S tuvieron lugar en distintos meses de 2021: en septiembre y en diciembre.",
+     "La segunda generación del R1 utiliza química LFP en el paquete Standard, mientras que los paquetes Large y Max emplean química NCA."
+    ],
+    "e": [
+     [
+      2021,
+      "Rivian comenzó las entregas de los modelos eléctricos de batería R1T y R1S."
+     ],
+     [
+      2023,
+      "Amazon anunció el despliegue de furgonetas eléctricas Rivian en Alemania."
+     ],
+     [
+      2024,
+      "Se presentaron los R2 y R3 sobre una nueva plataforma de tamaño medio."
+     ],
+     [
+      2024,
+      "Comenzó a operar la empresa conjunta de Rivian y Volkswagen Group para arquitectura eléctrica y software."
+     ],
+     [
+      2026,
+      "En el segundo trimestre comenzaron las entregas del R2 de producción."
+     ]
+    ]
+   },
+   "CADILLAC": {
+    "t": "Cadillac nació en 1902 en Detroit y sus comienzos están vinculados a Henry Leland. Hoy es una marca del grupo General Motors con sede operativa en Warren, Michigan. Desde el motor de arranque eléctrico en automóviles de combustión avanzó a través del ELR de autonomía extendida y el CT6 Plug-In hacia modelos eléctricos de batería, incluido el LYRIQ europeo.",
+    "f": [
+     "El motor de arranque eléctrico introducido en 1912 no creó un coche eléctrico: ponía en marcha un motor de combustión.",
+     "El LYRIQ AWD europeo del año modelo 2024 especifica explícitamente química de iones de litio NCMA y no LFP."
+    ],
+    "e": [
+     [
+      2013,
+      "Cadillac inició el envío del ELR del año modelo 2014 con propulsión eléctrica y extensión de autonomía mediante motor de combustión."
+     ],
+     [
+      2016,
+      "Se anunció la venta estadounidense del CT6 Plug-In del año modelo 2017 para la primavera siguiente."
+     ],
+     [
+      2022,
+      "Comenzó en Spring Hill la producción en serie del LYRIQ eléctrico de batería."
+     ],
+     [
+      2023,
+      "Se abrieron en Suiza y Suecia los pedidos del LYRIQ eléctrico para entregas en 2024."
+     ],
+     [
+      2024,
+      "El LYRIQ entró en la oferta oficial francesa."
+     ]
+    ]
    }
   },
   "it": {
@@ -11817,6 +12387,101 @@
      [
       1976,
       "Un’indagine tecnica dell’epoca descrive la Zele 2000 con batterie al piombo e tensione di 48 V."
+     ]
+    ]
+   },
+   "CHEVROLET": {
+    "t": "Louis Chevrolet e William C. Durant fondarono Chevrolet nel 1911. Oggi è un marchio americano del gruppo General Motors, con sede centrale a Detroit. La sua storia elettrica comprende i prototipi Electrovair, il commerciale S-10 Electric, la Volt ad autonomia estesa e modelli elettrici a batteria più recenti la cui attuale offerta americana non va equiparata a quella europea.",
+    "f": [
+     "Electrovair I e II utilizzavano batterie argento-zinco anziché le celle agli ioni di litio delle odierne auto elettriche.",
+     "La Bolt EV originaria e la Opel Ampera-e europea erano vetture elettriche a batteria imparentate, mentre la Opel Ampera priva del suffisso e seguiva la Volt ad autonomia estesa."
+    ],
+    "e": [
+     [
+      1964,
+      "Nacque la Electrovair I come esperimento elettrico a batteria derivato dalla Chevrolet Corvair."
+     ],
+     [
+      1997,
+      "Il pick-up elettrico S-10 entrò in un programma per flotte."
+     ],
+     [
+      2010,
+      "Chevrolet introdusse la Volt dell’anno modello 2011 con propulsione elettrica e autonomia estesa."
+     ],
+     [
+      2013,
+      "La Spark EV si aggiunse al programma elettrico a batteria."
+     ],
+     [
+      2016,
+      "Iniziarono le prime consegne ai clienti della Bolt EV elettrica a batteria."
+     ],
+     [
+      2021,
+      "Il richiamo della Bolt originaria fu esteso per rischio di incendio della batteria di trazione."
+     ],
+     [
+      2025,
+      "Chevrolet annunciò il ritorno della Bolt per l’anno modello 2027 con batteria LFP e consegne previste nel 2026."
+     ]
+    ]
+   },
+   "RIVIAN": {
+    "t": "Robert J. Scaringe fondò Rivian nel 2009 come costruttore americano di veicoli elettrici. La società indipendente quotata in borsa ha sede a Irvine, in California, e collabora con Volkswagen Group tramite una joint venture tecnologica. Il suo portafoglio elettrico a batteria comprende pick-up, SUV e furgoni, mentre l’impiego europeo dei furgoni non implica l’avvio della vendita al dettaglio europea dei modelli passeggeri.",
+    "f": [
+     "Le prime consegne di R1T e R1S avvennero in mesi diversi del 2021: a settembre e a dicembre.",
+     "La seconda generazione di R1 utilizza la chimica LFP per il pacco Standard, mentre i pacchi Large e Max adottano la chimica NCA."
+    ],
+    "e": [
+     [
+      2021,
+      "Rivian avviò le consegne dei modelli elettrici a batteria R1T e R1S."
+     ],
+     [
+      2023,
+      "Amazon annunciò l’impiego di furgoni elettrici Rivian in Germania."
+     ],
+     [
+      2024,
+      "Furono presentati R2 e R3 su una nuova piattaforma di medie dimensioni."
+     ],
+     [
+      2024,
+      "Entrò in funzione la joint venture tra Rivian e Volkswagen Group per architettura elettrica e software."
+     ],
+     [
+      2026,
+      "Nel secondo trimestre iniziarono le consegne della R2 di serie."
+     ]
+    ]
+   },
+   "CADILLAC": {
+    "t": "Cadillac nacque nel 1902 a Detroit e i suoi esordi sono legati a Henry Leland. Oggi è un marchio del gruppo General Motors con sede operativa a Warren, nel Michigan. Dall’avviamento elettrico sulle auto a combustione è passato attraverso la ELR ad autonomia estesa e la CT6 Plug-In fino ai modelli elettrici a batteria, tra cui la LYRIQ europea.",
+    "f": [
+     "L’avviamento elettrico introdotto nel 1912 non creò un’auto elettrica: metteva in moto un motore a combustione.",
+     "La LYRIQ AWD europea dell’anno modello 2024 indica esplicitamente la chimica agli ioni di litio NCMA, non LFP."
+    ],
+    "e": [
+     [
+      2013,
+      "Cadillac avviò le spedizioni della ELR dell’anno modello 2014 con trazione elettrica ed estensione dell’autonomia tramite motore a combustione."
+     ],
+     [
+      2016,
+      "Fu annunciata la vendita statunitense della CT6 Plug-In dell’anno modello 2017 per la primavera successiva."
+     ],
+     [
+      2022,
+      "A Spring Hill iniziò la produzione di serie della LYRIQ elettrica a batteria."
+     ],
+     [
+      2023,
+      "In Svizzera e Svezia aprirono gli ordini della LYRIQ elettrica per consegne nel 2024."
+     ],
+     [
+      2024,
+      "La LYRIQ entrò nell’offerta ufficiale francese."
      ]
     ]
    }
@@ -13758,6 +14423,264 @@
      "https://ntrs.nasa.gov/api/citations/19780011045/downloads/19780011045.pdf"
     ]
    }
+  ],
+  "CHEVROLET": [
+   {
+    "n": "Volt",
+    "v": "2011 US model year; multi-mode extended-range electric vehicle",
+    "mk": "US",
+    "kw": 111,
+    "kwh": 16,
+    "kb": "",
+    "tech": "EREV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://www.energy.gov/sites/prod/files/2015/01/f19/battery2011volt0815.pdf",
+     "https://media.gm.com/dld/content/product/public/us/en/500m/home/_jcr_content/par/sectioncontainer_2/par/download_0/file.res/GM-FACTS-INNOVATION-MILESTONES.pdf"
+    ]
+   },
+   {
+    "n": "Bolt EV",
+    "v": "2017 US model year; original battery electric hatchback",
+    "mk": "US",
+    "kw": null,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://www.3blmedia.com/news/chevrolet-debuts-first-bolt-evs-customers"
+    ]
+   },
+   {
+    "n": "Equinox EV",
+    "v": "2025 Colombia specification; AWD battery electric SUV",
+    "mk": "CO",
+    "kw": null,
+    "kwh": 85,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://www.chevrolet.com.co/content/dam/chevrolet/south-america/colombia/espanol/index/technical-sheets/noviembre-25/electricos/ft-equinox-ev-2025.pdf"
+    ]
+   },
+   {
+    "n": "Blazer EV",
+    "v": "2025 US model year; battery electric SUV",
+    "mk": "US",
+    "kw": null,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://www.chevrolet.com/content/chevrolet/na/us/en/index/electric/previous-year/2025-blazer-ev.html"
+    ]
+   },
+   {
+    "n": "Silverado EV",
+    "v": "2026 US model year; battery electric pickup",
+    "mk": "US",
+    "kw": null,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://www.chevrolet.com/upcoming-vehicles/"
+    ]
+   },
+   {
+    "n": "Bolt",
+    "v": "2027 US model year; LFP battery; final specification added January 2026",
+    "mk": "US",
+    "kw": null,
+    "kwh": 65,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": 150,
+    "s": [
+     "https://news.chevrolet.com/newsroom.detail.html/Pages/news/us/en/2025/oct/1009-2027-Chevrolet-Bolt.html",
+     "https://news.chevrolet.com/newsroom.detail.html/Pages/topic/us/en/2026/mar/0309-how-chevrolet-made-the-2027-bolt-the-most-affordable-ev-in-america.html"
+    ]
+   }
+  ],
+  "RIVIAN": [
+   {
+    "n": "R1T",
+    "v": "2025 Gen 2 Dual Standard; LFP pack",
+    "mk": "US",
+    "kw": null,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://rivian.com/stories/meet-the-new-r1",
+     "https://rivian.com/stories/software-update-winter-performance-2026",
+     "https://www.energystar.gov/products/ev_chargers/electric-vehicles-and-hybrids/details/48423"
+    ]
+   },
+   {
+    "n": "R1S",
+    "v": "2025 Gen 2 Dual-Motor Max; NCA pack",
+    "mk": "US",
+    "kw": null,
+    "kwh": 140,
+    "kb": "u",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://rivian.com/stories/meet-the-new-r1",
+     "https://rivian.com/stories/software-update-winter-performance-2026",
+     "https://assets.ctfassets.net/2md5qhoeajym/uvzRCgBgwY0VnyQbfah5e/ecac5624c64a9d6f4028a66e5c03e18d/Gen2_R1S_Carbon_Footprint_Report.pdf"
+    ]
+   },
+   {
+    "n": "Commercial Van",
+    "v": "2025 fleet-sales programme; battery electric delivery van",
+    "mk": "US",
+    "kw": null,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://rivian.com/stories/electrify-fleet",
+     "https://www.sec.gov/Archives/edgar/data/1874178/000187417826000008/rivn-20251231.htm"
+    ]
+   },
+   {
+    "n": "R2",
+    "v": "2026 production launch; battery electric SUV",
+    "mk": "US",
+    "kw": null,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://rivian.com/stories/r2-start-of-production-spring-delivery-2026",
+     "https://www.sec.gov/Archives/edgar/data/1874178/000187417826000066/rivn-20260930.htm"
+    ]
+   },
+   {
+    "n": "R3 / R3X",
+    "v": "2024 unveiling; announced future battery electric crossover",
+    "mk": "US",
+    "kw": null,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://www.sec.gov/Archives/edgar/data/1874178/000187417824000016/ex-991r2reveal.htm",
+     "https://www.sec.gov/Archives/edgar/data/1874178/000187417826000066/rivn-20260930.htm"
+    ]
+   }
+  ],
+  "CADILLAC": [
+   {
+    "n": "ELR",
+    "v": "2014 model year; extended-range electric coupe",
+    "mk": "US",
+    "kw": null,
+    "kwh": null,
+    "kb": "",
+    "tech": "EREV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://www.3blmedia.com/news/cadillac-begins-shipping-elrs-dealerships",
+     "https://investor.gm.com/static-files/4a4210cc-3b13-4000-ac2a-65a8ccf2a81c"
+    ]
+   },
+   {
+    "n": "CT6 Plug-In",
+    "v": "2017 US model year; plug-in hybrid sedan",
+    "mk": "US",
+    "kw": null,
+    "kwh": 18.4,
+    "kb": "",
+    "tech": "PHEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://www.cadillac.com/content/dam/cadillac/na/us/english/index/downloads/vehiclebrochures/brochures/2017/2017-cad-ct6-plug-in-brochure.pdf",
+     "https://www.3blmedia.com/news/2017-cadillac-ct6-plug-hybrid-sale-spring-2017-offering-estimated-400-plus-miles-total-range"
+    ]
+   },
+   {
+    "n": "LYRIQ AWD",
+    "v": "2024 European specification; NCMA lithium-ion battery",
+    "mk": "CH",
+    "kw": 388,
+    "kwh": 102,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://news.cadillaceurope.com/content/dam/Media/images/EUR/Vehicles/Cadillac/LYRIQ/specs/231018_2024-CADILLAC-LYRIQ-SPECIFICATIONS-ENGLISH.pdf"
+    ]
+   },
+   {
+    "n": "OPTIQ",
+    "v": "2026 US model year; battery electric SUV",
+    "mk": "US",
+    "kw": null,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://news.cadillac.com/newsroom.detail.html/Pages/topic/us/en/2026/sep/0923-cadillac-evs-buy-now.html",
+     "https://www.cadillac.com/all-vehicles"
+    ]
+   },
+   {
+    "n": "VISTIQ",
+    "v": "2026 US model year; battery electric SUV",
+    "mk": "US",
+    "kw": null,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://news.cadillac.com/newsroom.detail.html/Pages/topic/us/en/2026/sep/0923-cadillac-evs-buy-now.html",
+     "https://www.cadillac.com/all-vehicles"
+    ]
+   },
+   {
+    "n": "Escalade IQ",
+    "v": "2026 US model year; battery electric SUV",
+    "mk": "US",
+    "kw": null,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://news.cadillac.com/newsroom.detail.html/Pages/topic/us/en/2026/sep/0923-cadillac-evs-buy-now.html",
+     "https://www.cadillac.com/electric"
+    ]
+   }
   ]
  },
  "src": {
@@ -14217,6 +15140,25 @@
    "https://www.technischesmuseum.at/tmw-zine/zagato_zele",
    "https://www.lanemotormuseum.org/collection/cars/item/elcar-1975/",
    "https://www.zagato.it/en/contacts/"
+  ],
+  "CHEVROLET": [
+   "https://www.gm.com/heritage",
+   "https://www.gm.com/heritage/durant",
+   "https://news.gm.com/home.detail.html/Pages/news/us/en/2026/jan/0112-General-Motors-new-home-Detroit.html",
+   "https://www.sec.gov/Archives/edgar/data/1467858/000146785813000148/ex99-112052013.htm",
+   "https://www.chevroleteurope.com/gb-en/about-us"
+  ],
+  "RIVIAN": [
+   "https://www.sec.gov/Archives/edgar/data/1874178/000187417822000021/rivian-2022proxystatement.htm",
+   "https://www.sec.gov/Archives/edgar/data/1874178/000187417826000066/rivn-20260930.htm",
+   "https://www.volkswagen-group.com/en/press-releases/faster-leaner-more-efficient-rivian-and-volkswagen-group-announce-the-launch-of-their-joint-venture-18828",
+   "https://rivian.com/en-GB/r2"
+  ],
+  "CADILLAC": [
+   "https://www.gm.com/content/dam/company/no_search/heritage-archive-docs/vehicle-information-kits/cadillac/1952_Cadillac_VVI.pdf",
+   "https://www.cityofwarren.org/wp-content/uploads/2019/03/2019_Newsbeat_Spring.pdf",
+   "https://news.gm.com/home.detail.html/Pages/news/us/en/2022/mar/0321-lyriq.html",
+   "https://news.cadillaceurope.com/en/cadillac/newsroom.detail.html/Pages/news/eur/en/cadillac/2024/05-13-shares-new-leasing-price-for-french-customers.html"
   ]
  },
  "ev_src": {
@@ -15114,6 +16056,73 @@
    [
     "https://ntrs.nasa.gov/api/citations/19780011045/downloads/19780011045.pdf"
    ]
+  ],
+  "CHEVROLET": [
+   [
+    "https://www.emic-bg.org/files/ev1.pdf"
+   ],
+   [
+    "https://www.emic-bg.org/files/ev1.pdf",
+    "https://avt.inl.gov/sites/default/files/pdf/reports/final.pdf"
+   ],
+   [
+    "https://www.energy.gov/sites/prod/files/2015/01/f19/battery2011volt0815.pdf",
+    "https://media.gm.com/dld/content/product/public/us/en/500m/home/_jcr_content/par/sectioncontainer_2/par/download_0/file.res/GM-FACTS-INNOVATION-MILESTONES.pdf"
+   ],
+   [
+    "https://www.3blmedia.com/news/spark-ev-electric-motor-manufacturing-begins-baltimore"
+   ],
+   [
+    "https://www.3blmedia.com/news/chevrolet-debuts-first-bolt-evs-customers"
+   ],
+   [
+    "https://www.nhtsa.gov/press-releases/recall-all-chevy-bolt-vehicles-fire-risk",
+    "https://static.nhtsa.gov/odi/rcl/2021/RCONL-21V650-9779.pdf"
+   ],
+   [
+    "https://news.chevrolet.com/newsroom.detail.html/Pages/news/us/en/2025/oct/1009-2027-Chevrolet-Bolt.html"
+   ]
+  ],
+  "RIVIAN": [
+   [
+    "https://www.sec.gov/Archives/edgar/data/1874178/000187417822000008/rivn-20211231.htm",
+    "https://rivian.com/stories/software-update-winter-performance-2026"
+   ],
+   [
+    "https://www.aboutamazon.eu/news/sustainability/amazon-rolls-out-first-electric-vans-from-rivian-in-europe",
+    "https://press.aboutamazon.com/de/2023/7/amazon-bringt-erste-elektrische-lieferfahrzeuge-von-rivian-nach-deutschland"
+   ],
+   [
+    "https://www.sec.gov/Archives/edgar/data/1874178/000187417824000016/ex-991r2reveal.htm"
+   ],
+   [
+    "https://www.volkswagen-group.com/en/press-releases/faster-leaner-more-efficient-rivian-and-volkswagen-group-announce-the-launch-of-their-joint-venture-18828",
+    "https://annualreport2024.volkswagen-group.com/notes/basis-of-presentation/key-events.html"
+   ],
+   [
+    "https://www.sec.gov/Archives/edgar/data/1874178/000187417826000066/rivn-20260930.htm",
+    "https://rivian.com/stories/r2-start-of-production-spring-delivery-2026"
+   ]
+  ],
+  "CADILLAC": [
+   [
+    "https://www.3blmedia.com/news/cadillac-begins-shipping-elrs-dealerships",
+    "https://investor.gm.com/static-files/4a4210cc-3b13-4000-ac2a-65a8ccf2a81c"
+   ],
+   [
+    "https://www.3blmedia.com/news/2017-cadillac-ct6-plug-hybrid-sale-spring-2017-offering-estimated-400-plus-miles-total-range",
+    "https://www.cadillac.com/content/dam/cadillac/na/us/english/index/downloads/vehiclebrochures/brochures/2017/2017-cad-ct6-plug-in-brochure.pdf"
+   ],
+   [
+    "https://news.gm.com/home.detail.html/Pages/news/us/en/2022/mar/0321-lyriq.html"
+   ],
+   [
+    "https://news.cadillaceurope.com/dld/content/Pages/news/eur/en/cadillac/2023/10-05-lyriq-charisma-elegance/_jcr_content/rightpar/sectioncontainer_1744823102/par/download/file.res/Media-Kit-Cadillac-LYRIQ_EN_10022023.pdf",
+    "https://news.cadillaceurope.com/dld/content/Pages/news/eur/sv/cadillac/2023/11-09-cadillac-tour-stockholm/_jcr_content/rightpar/sectioncontainer/par/download/file.res/231113_CadillacTour_Stockholm_Media_Kit_EN.pdf"
+   ],
+   [
+    "https://news.cadillaceurope.com/en/cadillac/newsroom.detail.html/Pages/news/eur/en/cadillac/2024/05-13-shares-new-leasing-price-for-french-customers.html"
+   ]
   ]
  },
  "ev_chem": {
@@ -15494,6 +16503,29 @@
    null,
    null,
    "Pb"
+  ],
+  "CHEVROLET": [
+   null,
+   "Pb",
+   "Li-ion",
+   null,
+   null,
+   null,
+   "LFP"
+  ],
+  "RIVIAN": [
+   "Li-ion",
+   null,
+   null,
+   null,
+   null
+  ],
+  "CADILLAC": [
+   null,
+   "Li-ion",
+   null,
+   null,
+   null
   ]
  },
  "page": {
@@ -15510,7 +16542,7 @@
    "desc": "{b} v Autopedii FutureOfCars.eu: historie značky, elektromobily v její historii, vybrané modely s bateriemi a podíl na evropském trhu elektromobilů.",
    "allH1": "Značky aut a jejich elektromobily",
    "allTitle": "Značky aut a elektromobily | Autopedie FutureOfCars.eu",
-   "allLead": "86 automobilových značek: historie, elektromobily v jejich historii, modely s bateriemi a podíl na evropském trhu.",
+   "allLead": "89 automobilových značek: historie, elektromobily v jejich historii, modely s bateriemi a podíl na evropském trhu.",
    "histH": "Úplná historie",
    "histMeta": "{n} {ch} · asi {m} min čtení",
    "histEn": "Úplná historie je zatím jen v angličtině.",
@@ -15539,7 +16571,7 @@
    "desc": "{b} in the FutureOfCars.eu Autopedia: brand history, electric cars in its history, selected models with batteries and share of the European EV market.",
    "allH1": "Car brands and their electric cars",
    "allTitle": "Car brands and electric cars | FutureOfCars.eu Autopedia",
-   "allLead": "86 car brands: history, electric cars in their history, models with batteries and share of the European market.",
+   "allLead": "89 car brands: history, electric cars in their history, models with batteries and share of the European market.",
    "histH": "Full history",
    "histMeta": "{n} {ch} · about {m} min read",
    "histEn": "",
@@ -15568,7 +16600,7 @@
    "desc": "{b} in der Autopedia von FutureOfCars.eu: Markengeschichte, Elektroautos in ihrer Geschichte, ausgewählte Modelle mit Batterien und Anteil am europäischen E-Auto-Markt.",
    "allH1": "Automarken und ihre Elektroautos",
    "allTitle": "Automarken und Elektroautos | Autopedia FutureOfCars.eu",
-   "allLead": "86 Automarken: Geschichte, Elektroautos in ihrer Geschichte, Modelle mit Batterien und Anteil am europäischen Markt.",
+   "allLead": "89 Automarken: Geschichte, Elektroautos in ihrer Geschichte, Modelle mit Batterien und Anteil am europäischen Markt.",
    "histH": "Vollständige Geschichte",
    "histMeta": "{n} {ch} · etwa {m} Min. Lesezeit",
    "histEn": "Die vollständige Geschichte gibt es vorerst nur auf Englisch.",
@@ -15597,7 +16629,7 @@
    "desc": "{b} w Autopedii FutureOfCars.eu: historia marki, samochody elektryczne w jej historii, wybrane modele z bateriami i udział w europejskim rynku elektryków.",
    "allH1": "Marki samochodów i ich elektryki",
    "allTitle": "Marki samochodów i elektryki | Autopedia FutureOfCars.eu",
-   "allLead": "86 marek samochodów: historia, elektryki w ich historii, modele z bateriami i udział w rynku europejskim.",
+   "allLead": "89 marek samochodów: historia, elektryki w ich historii, modele z bateriami i udział w rynku europejskim.",
    "histH": "Pełna historia",
    "histMeta": "{n} {ch} · ok. {m} min czytania",
    "histEn": "Pełna historia jest na razie dostępna tylko po angielsku.",
@@ -15626,7 +16658,7 @@
    "desc": "{b} dans l’Autopédie de FutureOfCars.eu : histoire de la marque, voitures électriques dans son histoire, modèles choisis avec batteries et part du marché européen des VE.",
    "allH1": "Marques automobiles et leurs voitures électriques",
    "allTitle": "Marques automobiles et voitures électriques | Autopédie FutureOfCars.eu",
-   "allLead": "86 marques automobiles : histoire, voitures électriques dans leur histoire, modèles avec batteries et part du marché européen.",
+   "allLead": "89 marques automobiles : histoire, voitures électriques dans leur histoire, modèles avec batteries et part du marché européen.",
    "histH": "Histoire complète",
    "histMeta": "{n} {ch} · environ {m} min de lecture",
    "histEn": "L’histoire complète n’existe pour l’instant qu’en anglais.",
@@ -15655,7 +16687,7 @@
    "desc": "{b} en la Autopedia de FutureOfCars.eu: historia de la marca, eléctricos en su historia, modelos seleccionados con baterías y cuota del mercado europeo de eléctricos.",
    "allH1": "Marcas de coches y sus eléctricos",
    "allTitle": "Marcas de coches y eléctricos | Autopedia FutureOfCars.eu",
-   "allLead": "86 marcas de coches: historia, eléctricos en su historia, modelos con baterías y cuota del mercado europeo.",
+   "allLead": "89 marcas de coches: historia, eléctricos en su historia, modelos con baterías y cuota del mercado europeo.",
    "histH": "Historia completa",
    "histMeta": "{n} {ch} · unos {m} min de lectura",
    "histEn": "Por ahora la historia completa solo está en inglés.",
@@ -15684,7 +16716,7 @@
    "desc": "{b} nell’Autopedia di FutureOfCars.eu: storia del marchio, auto elettriche nella sua storia, modelli scelti con batterie e quota del mercato europeo delle elettriche.",
    "allH1": "Marchi auto e le loro elettriche",
    "allTitle": "Marchi auto ed elettriche | Autopedia FutureOfCars.eu",
-   "allLead": "86 marchi auto: storia, elettriche nella loro storia, modelli con batterie e quota del mercato europeo.",
+   "allLead": "89 marchi auto: storia, elettriche nella loro storia, modelli con batterie e quota del mercato europeo.",
    "histH": "Storia completa",
    "histMeta": "{n} {ch} · circa {m} min di lettura",
    "histEn": "Per ora la storia completa è disponibile solo in inglese.",
@@ -15988,6 +17020,15 @@
   },
   "ZAGATO": {
    "c": "C"
+  },
+  "CHEVROLET": {
+   "c": "B"
+  },
+  "RIVIAN": {
+   "c": "B"
+  },
+  "CADILLAC": {
+   "c": "B"
   }
  }
 }
