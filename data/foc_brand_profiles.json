@@ -1895,6 +1895,94 @@
       "Základní elektrický Work získal v prosinci evropské typové schválení KBA."
      ]
     ]
+   },
+   "NEXT.E.GO MOBILE": {
+    "t": "Next.e.GO Mobile navázalo v Aachenu na automobilový projekt, který Günther Schuh založil v roce 2015. Po převzetí majetku původní firmy v roce 2020 rozvíjelo malé bateriové vozy e.GO Life a e.wave X. Výrobní společnost i její burzovní mateřský podnik podaly v roce 2024 insolvenční návrhy.",
+    "f": [
+     "e.GO Life používal hliníkový prostorový rám s plastovým vnějším pláštěm.",
+     "Spojení s Athenou se dokončilo v říjnu 2023 a akcie se skutečně začaly obchodovat na Nasdaq."
+    ],
+    "e": [
+     [
+      2019,
+      "Odborný materiál VDI popsal přípravu sériové výroby elektrického e.GO Life v Aachenu."
+     ],
+     [
+      2021,
+      "Brožura e.GO Life Next uváděla elektromotor Bosch s výkonem 57 kW."
+     ],
+     [
+      2023,
+      "Prospekt představil elektrický e.wave X s hliníkovým rámem a polymerní karoserií."
+     ]
+    ]
+   },
+   "TILLING-STEVENS": {
+    "t": "Tilling-Stevens vyráběl v anglickém Maidstone autobusy a užitková vozidla s benzinoelektrickým přenosem výkonu. Systém spojoval spalovací motor, dynamo a trakční elektromotor bez trakční baterie. Pravidelná výroba tohoto pohonu skončila v roce 1929, zatímco továrna pracovala do roku 1975.",
+    "f": [
+     "Muzejní osobní vůz je Fiat soukromě přestavěný bývalým elektrotechnikem firmy H K Whitehornem v roce 1927.",
+     "Karoserie dochovaného autobusu TTA2 sloužila před záchranou jako zahradní přístřešek."
+    ],
+    "e": [
+     [
+      1911,
+      "V Londýně se v prosinci představil autobus s benzinoelektrickým systémem Tilling-Stevens."
+     ],
+     [
+      1913,
+      "Vznikl TTA2 pro Midland Red, jehož karoserii uchovává muzeum ve Wythallu."
+     ],
+     [
+      1927,
+      "H K Whitehorn přestavěl vlastní Fiat na benzinoelektrický pohon."
+     ]
+    ]
+   },
+   "SONO MOTORS": {
+    "t": "Sono Motors vzniklo v Mnichově v roce 2016 a vyvíjelo bateriový vůz Sion se solárními články v karoserii. Po ukončení automobilového programu v roce 2023 se zaměřilo na solární techniku pro jiná vozidla. Německá společnost oznámila v létě 2026 ukončení provozu a další insolvenci.",
+    "f": [
+     "Vývojový Sion z roku 2022 počítal s baterií LFP o kapacitě 54 kWh.",
+     "Sion měl využívat 456 solárních půlčlánků integrovaných do vnějších dílů karoserie."
+    ],
+    "e": [
+     [
+      2016,
+      "Sono Motors zahájilo vývoj solárního bateriového automobilu Sion."
+     ],
+     [
+      2022,
+      "Vývojová specifikace Sionu uváděla 120 kW a baterii LFP s kapacitou 54 kWh."
+     ],
+     [
+      2023,
+      "Společnost v únoru ukončila program osobního automobilu Sion."
+     ]
+    ]
+   },
+   "KYBURZ": {
+    "t": "Kyburz je švýcarský výrobce elektrických vozidel, jehož podnikání založil Martin Kyburz v roce 1991. Sídlí v Embrachu a od července 2026 patří do SIC Group. Vyrábí doručovací tříkolky DXP i sportovní eRod a rozvíjí další využití baterií.",
+    "f": [
+     "Program 2ndLife renovuje poštovní DXP a nahrazuje jejich žluté kryty bílými.",
+     "Otevřený eRod Fun má podle současného výrobce výkon 45 kW a baterii 21,9 kWh."
+    ],
+    "e": [
+     [
+      1994,
+      "Vznikly první elektrické vozy Classic pro seniory."
+     ],
+     [
+      2010,
+      "Švýcarská pošta začala přebírat elektrická doručovací vozidla Kyburz."
+     ],
+     [
+      2016,
+      "Na ženevském autosalonu se představil elektrický sportovní eRod."
+     ],
+     [
+      2018,
+      "eRod získal silniční schválení v Evropské unii."
+     ]
+    ]
    }
   },
   "en": {
@@ -3785,6 +3873,94 @@
      [
       2018,
       "The basic electric Work obtained European KBA type approval in December."
+     ]
+    ]
+   },
+   "NEXT.E.GO MOBILE": {
+    "t": "Next.e.GO Mobile continued the Aachen automotive project that Günther Schuh founded in 2015. After acquiring the original company’s assets in 2020, it developed the small battery-electric e.GO Life and e.wave X cars. Both the manufacturing company and its listed parent filed insolvency applications in 2024.",
+    "f": [
+     "The e.GO Life used an aluminium space frame with a plastic outer skin.",
+     "The Athena combination completed in October 2023, and the shares actually began trading on Nasdaq."
+    ],
+    "e": [
+     [
+      2019,
+      "A VDI technical publication described preparations for e.GO Life electric-car series production in Aachen."
+     ],
+     [
+      2021,
+      "The e.GO Life Next brochure specified a 57 kW Bosch motor."
+     ],
+     [
+      2023,
+      "The prospectus presented the electric e.wave X with an aluminium frame and polymer body."
+     ]
+    ]
+   },
+   "TILLING-STEVENS": {
+    "t": "Tilling-Stevens made buses and commercial vehicles with petrol-electric transmission in Maidstone, England. Its system combined a combustion engine, dynamo and traction motor without a traction battery. Regular production of this drivetrain ended in 1929, while the factory operated until 1975.",
+    "f": [
+     "The museum passenger car is a Fiat privately converted by former company electrical engineer H K Whitehorn in 1927.",
+     "The surviving TTA2 bus body served as a garden shed before its rescue."
+    ],
+    "e": [
+     [
+      1911,
+      "A bus with the Tilling-Stevens petrol-electric system appeared in London in December."
+     ],
+     [
+      1913,
+      "The TTA2 for Midland Red was built; its body survives at the Wythall museum."
+     ],
+     [
+      1927,
+      "H K Whitehorn converted his own Fiat to petrol-electric drive."
+     ]
+    ]
+   },
+   "SONO MOTORS": {
+    "t": "Sono Motors was established in Munich in 2016 and developed the battery-electric Sion with solar cells in its body. After ending the car programme in 2023, it focused on solar technology for other vehicles. The German company announced cessation of operations and further insolvency in summer 2026.",
+    "f": [
+     "The 2022 development Sion envisaged an LFP battery with a capacity of 54 kWh.",
+     "The Sion was to use 456 solar half-cells integrated into exterior body components."
+    ],
+    "e": [
+     [
+      2016,
+      "Sono Motors began developing the solar battery-electric Sion car."
+     ],
+     [
+      2022,
+      "The Sion development specification listed 120 kW and an LFP battery with a capacity of 54 kWh."
+     ],
+     [
+      2023,
+      "The company ended the Sion passenger-car programme in February."
+     ]
+    ]
+   },
+   "KYBURZ": {
+    "t": "Kyburz is a Swiss electric-vehicle manufacturer whose business was founded by Martin Kyburz in 1991. It is based in Embrach and has belonged to SIC Group since July 2026. It makes DXP delivery three-wheelers and the sporting eRod and develops further uses for batteries.",
+    "f": [
+     "The 2ndLife programme refurbishes postal DXPs and replaces their yellow panels with white ones.",
+     "According to its current manufacturer, the open eRod Fun delivers 45 kW and has a 21.9 kWh battery."
+    ],
+    "e": [
+     [
+      1994,
+      "The first electric Classic vehicles for senior citizens were built."
+     ],
+     [
+      2010,
+      "Swiss Post began taking delivery of Kyburz electric delivery vehicles."
+     ],
+     [
+      2016,
+      "The electric eRod sports car appeared at the Geneva motor show."
+     ],
+     [
+      2018,
+      "The eRod gained road approval in the European Union."
      ]
     ]
    }
@@ -5679,6 +5855,94 @@
       "Der elektrische Basis-Work erhielt im Dezember die europäische Typgenehmigung des KBA."
      ]
     ]
+   },
+   "NEXT.E.GO MOBILE": {
+    "t": "Next.e.GO Mobile führte in Aachen das Automobilprojekt fort, das Günther Schuh 2015 gründete. Nach der Übernahme der Vermögenswerte des ursprünglichen Unternehmens 2020 entwickelte es die kleinen Batterieautos e.GO Life und e.wave X. Sowohl die Fertigungsgesellschaft als auch die börsennotierte Muttergesellschaft stellten 2024 Insolvenzanträge.",
+    "f": [
+     "Der e.GO Life nutzte einen Aluminium-Spaceframe mit einer Außenhaut aus Kunststoff.",
+     "Der Zusammenschluss mit Athena kam im Oktober 2023 zustande, und die Aktien wurden tatsächlich an der Nasdaq gehandelt."
+    ],
+    "e": [
+     [
+      2019,
+      "Eine VDI-Fachpublikation beschrieb die Vorbereitungen für die Serienfertigung des elektrischen e.GO Life in Aachen."
+     ],
+     [
+      2021,
+      "Die Broschüre zum e.GO Life Next nannte einen Bosch-Elektromotor mit 57 kW."
+     ],
+     [
+      2023,
+      "Der Prospekt stellte den elektrischen e.wave X mit Aluminiumrahmen und Polymerkarosserie vor."
+     ]
+    ]
+   },
+   "TILLING-STEVENS": {
+    "t": "Tilling-Stevens baute im englischen Maidstone Omnibusse und Nutzfahrzeuge mit benzin-elektrischem Antrieb. Das System verband einen Verbrennungsmotor, eine Lichtmaschine und einen Fahrmotor ohne Traktionsbatterie. Die regelmäßige Fertigung dieses Antriebs endete 1929, während das Werk bis 1975 in Betrieb blieb.",
+    "f": [
+     "Der Museums-Pkw ist ein Fiat, den der frühere Elektroingenieur des Unternehmens H K Whitehorn 1927 privat umbaute.",
+     "Der Aufbau des erhaltenen TTA2-Omnibusses diente vor seiner Rettung als Gartenlaube."
+    ],
+    "e": [
+     [
+      1911,
+      "Im Dezember erschien in London ein Omnibus mit dem benzin-elektrischen System von Tilling-Stevens."
+     ],
+     [
+      1913,
+      "Der TTA2 für Midland Red entstand; sein Aufbau bleibt im Museum in Wythall erhalten."
+     ],
+     [
+      1927,
+      "H K Whitehorn baute seinen eigenen Fiat auf benzin-elektrischen Antrieb um."
+     ]
+    ]
+   },
+   "SONO MOTORS": {
+    "t": "Sono Motors entstand 2016 in München und entwickelte den Batterie-Elektrowagen Sion mit Solarzellen in der Karosserie. Nachdem das Unternehmen das Fahrzeugprogramm 2023 eingestellt hatte, konzentrierte es sich auf Solartechnik für andere Fahrzeuge. Im Sommer 2026 gab die deutsche Gesellschaft die Einstellung des Betriebs und eine erneute Insolvenz bekannt.",
+    "f": [
+     "Der Entwicklungs-Sion von 2022 sah eine LFP-Batterie mit 54 kWh Kapazität vor.",
+     "Der Sion sollte 456 Solar-Halbzellen nutzen, die in äußere Karosserieteile integriert sind."
+    ],
+    "e": [
+     [
+      2016,
+      "Sono Motors begann mit der Entwicklung des solarunterstützten Batterie-Elektrowagens Sion."
+     ],
+     [
+      2022,
+      "Die Entwicklungsspezifikation des Sion nannte 120 kW und eine LFP-Batterie mit 54 kWh Kapazität."
+     ],
+     [
+      2023,
+      "Im Februar stellte das Unternehmen das Pkw-Programm Sion ein."
+     ]
+    ]
+   },
+   "KYBURZ": {
+    "t": "Kyburz ist ein Schweizer Hersteller von Elektrofahrzeugen, dessen Geschäft Martin Kyburz 1991 gründete. Das Unternehmen hat seinen Sitz in Embrach und gehört seit Juli 2026 zur SIC Group. Es baut die Lieferdreiräder DXP sowie den sportlichen eRod und entwickelt weitere Anwendungen für Batterien.",
+    "f": [
+     "Das Programm 2ndLife überholt Post-DXP und ersetzt deren gelbe Verkleidungen durch weiße.",
+     "Der offene eRod Fun leistet laut dem heutigen Hersteller 45 kW und hat eine 21,9-kWh-Batterie."
+    ],
+    "e": [
+     [
+      1994,
+      "Die ersten elektrischen Classic-Fahrzeuge für Seniorinnen und Senioren entstanden."
+     ],
+     [
+      2010,
+      "Die Schweizerische Post begann mit der Übernahme elektrischer Lieferfahrzeuge von Kyburz."
+     ],
+     [
+      2016,
+      "Auf dem Genfer Autosalon zeigte sich der elektrische Sportwagen eRod."
+     ],
+     [
+      2018,
+      "Der eRod erhielt die Straßenzulassung in der Europäischen Union."
+     ]
+    ]
    }
   },
   "pl": {
@@ -7569,6 +7833,94 @@
      [
       2018,
       "Podstawowy elektryczny Work uzyskał w grudniu europejską homologację typu KBA."
+     ]
+    ]
+   },
+   "NEXT.E.GO MOBILE": {
+    "t": "Next.e.GO Mobile kontynuowało w Akwizgranie projekt samochodowy założony przez Günthera Schuha w 2015 roku. Po przejęciu majątku pierwotnej spółki w 2020 roku rozwijało małe samochody bateryjne e.GO Life oraz e.wave X. Zarówno spółka produkcyjna, jak i jej giełdowa spółka matka złożyły w 2024 roku wnioski upadłościowe.",
+    "f": [
+     "e.GO Life wykorzystywał aluminiową ramę przestrzenną z zewnętrznym poszyciem z tworzywa sztucznego.",
+     "Połączenie ze spółką Athena sfinalizowano w październiku 2023 roku, a akcje trafiły do obrotu na Nasdaq."
+    ],
+    "e": [
+     [
+      2019,
+      "Publikacja branżowa VDI opisała przygotowania do seryjnej produkcji elektrycznego e.GO Life w Akwizgranie."
+     ],
+     [
+      2021,
+      "Broszura e.GO Life Next podawała silnik elektryczny Bosch o mocy 57 kW."
+     ],
+     [
+      2023,
+      "Prospekt przedstawił elektryczny model e.wave X z aluminiową ramą i polimerowym nadwoziem."
+     ]
+    ]
+   },
+   "TILLING-STEVENS": {
+    "t": "Tilling-Stevens budował w angielskim Maidstone autobusy i pojazdy użytkowe z napędem spalinowo-elektrycznym. Układ łączył silnik spalinowy, prądnicę oraz silnik trakcyjny bez akumulatora trakcyjnego. Regularna produkcja tego napędu zakończyła się w 1929 roku, a fabryka działała do 1975 roku.",
+    "f": [
+     "Muzealny samochód osobowy to Fiat prywatnie przebudowany w 1927 roku przez dawnego inżyniera elektryka firmy, H K Whitehorna.",
+     "Nadwozie zachowanego autobusu TTA2 służyło przed uratowaniem jako altanka ogrodowa."
+    ],
+    "e": [
+     [
+      1911,
+      "W grudniu w Londynie pojawił się autobus z układem spalinowo-elektrycznym Tilling-Stevens."
+     ],
+     [
+      1913,
+      "Powstał TTA2 dla Midland Red, którego nadwozie przechowuje muzeum w Wythall."
+     ],
+     [
+      1927,
+      "H K Whitehorn przebudował własnego Fiata na napęd spalinowo-elektryczny."
+     ]
+    ]
+   },
+   "SONO MOTORS": {
+    "t": "Sono Motors powstało w Monachium w 2016 roku i rozwijało bateryjny model Sion z ogniwami słonecznymi w nadwoziu. Po zakończeniu programu samochodowego w 2023 roku skupiło się na technice solarnej dla innych pojazdów. Latem 2026 roku niemiecka spółka ogłosiła zaprzestanie działalności operacyjnej oraz kolejne postępowanie upadłościowe.",
+    "f": [
+     "Rozwojowy Sion z 2022 roku zakładał akumulator LFP o pojemności 54 kWh.",
+     "Sion miał wykorzystywać 456 połówek ogniw słonecznych wbudowanych w zewnętrzne elementy nadwozia."
+    ],
+    "e": [
+     [
+      2016,
+      "Sono Motors rozpoczęło prace nad solarnym samochodem bateryjnym Sion."
+     ],
+     [
+      2022,
+      "Specyfikacja rozwojowa Siona podawała 120 kW oraz akumulator LFP o pojemności 54 kWh."
+     ],
+     [
+      2023,
+      "W lutym spółka zakończyła program samochodu osobowego Sion."
+     ]
+    ]
+   },
+   "KYBURZ": {
+    "t": "Kyburz to szwajcarski producent pojazdów elektrycznych, którego działalność założył w 1991 roku Martin Kyburz. Firma ma siedzibę w Embrach i od lipca 2026 roku należy do SIC Group. Wytwarza trójkołowe pojazdy dostawcze DXP oraz sportowy model eRod i rozwija dalsze zastosowania akumulatorów.",
+    "f": [
+     "Program 2ndLife odnawia pocztowe DXP i zastępuje ich żółte poszycia białymi.",
+     "Otwarty eRod Fun osiąga według obecnego producenta 45 kW i ma akumulator 21,9 kWh."
+    ],
+    "e": [
+     [
+      1994,
+      "Powstały pierwsze elektryczne pojazdy Classic dla seniorów."
+     ],
+     [
+      2010,
+      "Poczta Szwajcarska zaczęła przejmować elektryczne pojazdy dostawcze Kyburz."
+     ],
+     [
+      2016,
+      "Na salonie samochodowym w Genewie pojawił się elektryczny samochód sportowy eRod."
+     ],
+     [
+      2018,
+      "eRod uzyskał dopuszczenie do ruchu w Unii Europejskiej."
      ]
     ]
    }
@@ -9463,6 +9815,94 @@
       "Le Work électrique de base a obtenu l’homologation européenne KBA en décembre."
      ]
     ]
+   },
+   "NEXT.E.GO MOBILE": {
+    "t": "Next.e.GO Mobile a poursuivi à Aix-la-Chapelle le projet automobile fondé par Günther Schuh en 2015. Après le rachat des actifs de l’entreprise initiale en 2020, elle a développé les petites voitures à batterie e.GO Life et e.wave X. La société de fabrication et sa maison mère cotée ont déposé une demande d’ouverture de procédure collective en 2024.",
+    "f": [
+     "L’e.GO Life utilisait un châssis spatial en aluminium avec une peau extérieure en plastique.",
+     "Le rapprochement avec Athena a abouti en octobre 2023 et les actions ont effectivement été cotées au Nasdaq."
+    ],
+    "e": [
+     [
+      2019,
+      "Une publication technique VDI a décrit les préparatifs de production en série de l’e.GO Life électrique à Aix-la-Chapelle."
+     ],
+     [
+      2021,
+      "La brochure de l’e.GO Life Next indiquait un moteur électrique Bosch de 57 kW."
+     ],
+     [
+      2023,
+      "Le prospectus a présenté l’e.wave X électrique dotée d’un cadre en aluminium et d’une carrosserie en polymère."
+     ]
+    ]
+   },
+   "TILLING-STEVENS": {
+    "t": "Tilling-Stevens a fabriqué à Maidstone, en Angleterre, des autobus et des véhicules utilitaires à transmission thermoélectrique. Le système associait un moteur thermique, une dynamo et un moteur de traction sans batterie de traction. La fabrication régulière de cette motorisation a pris fin en 1929, tandis que l’usine a fonctionné jusqu’en 1975.",
+    "f": [
+     "La voiture particulière du musée est une Fiat transformée à titre privé en 1927 par l’ancien ingénieur électricien de l’entreprise H K Whitehorn.",
+     "La caisse de l’autobus TTA2 conservé a servi d’abri de jardin avant son sauvetage."
+    ],
+    "e": [
+     [
+      1911,
+      "Un autobus doté du système thermoélectrique Tilling-Stevens est apparu à Londres en décembre."
+     ],
+     [
+      1913,
+      "Le TTA2 pour Midland Red a été construit ; sa caisse est conservée au musée de Wythall."
+     ],
+     [
+      1927,
+      "H K Whitehorn a converti sa propre Fiat à la propulsion thermoélectrique."
+     ]
+    ]
+   },
+   "SONO MOTORS": {
+    "t": "Sono Motors a vu le jour à Munich en 2016 et a développé la voiture à batterie Sion dotée de cellules solaires intégrées à la carrosserie. Après avoir mis fin au programme automobile en 2023, l’entreprise s’est recentrée sur la technologie solaire destinée à d’autres véhicules. À l’été 2026, la société allemande a annoncé l’arrêt de ses activités et une nouvelle procédure collective.",
+    "f": [
+     "La Sion de développement de 2022 prévoyait une batterie LFP d’une capacité de 54 kWh.",
+     "La Sion devait utiliser 456 demi-cellules solaires intégrées aux éléments extérieurs de carrosserie."
+    ],
+    "e": [
+     [
+      2016,
+      "Sono Motors a entrepris le développement de la voiture à batterie solaire Sion."
+     ],
+     [
+      2022,
+      "La spécification de développement de la Sion mentionnait 120 kW et une batterie LFP de 54 kWh."
+     ],
+     [
+      2023,
+      "En février, l’entreprise a mis fin au programme de voiture particulière Sion."
+     ]
+    ]
+   },
+   "KYBURZ": {
+    "t": "Kyburz est un constructeur suisse de véhicules électriques dont Martin Kyburz a fondé l’activité en 1991. L’entreprise est établie à Embrach et appartient au groupe SIC depuis juillet 2026. Elle fabrique les triporteurs de livraison DXP ainsi que la sportive eRod et développe de nouveaux usages pour les batteries.",
+    "f": [
+     "Le programme 2ndLife remet en état les DXP postaux et remplace leurs panneaux jaunes par des panneaux blancs.",
+     "Selon son constructeur actuel, l’eRod Fun décapotable développe 45 kW et dispose d’une batterie de 21,9 kWh."
+    ],
+    "e": [
+     [
+      1994,
+      "Les premiers véhicules électriques Classic destinés aux personnes âgées ont vu le jour."
+     ],
+     [
+      2010,
+      "La Poste suisse a commencé à réceptionner des véhicules de livraison électriques Kyburz."
+     ],
+     [
+      2016,
+      "La voiture de sport électrique eRod s’est présentée au Salon de Genève."
+     ],
+     [
+      2018,
+      "L’eRod a obtenu l’homologation routière dans l’Union européenne."
+     ]
+    ]
    }
   },
   "es": {
@@ -11355,6 +11795,94 @@
       "El Work eléctrico básico obtuvo en diciembre la homologación de tipo europea de la KBA."
      ]
     ]
+   },
+   "NEXT.E.GO MOBILE": {
+    "t": "Next.e.GO Mobile continuó en Aquisgrán el proyecto automovilístico que Günther Schuh fundó en 2015. Tras adquirir los activos de la empresa original en 2020, desarrolló los pequeños coches de batería e.GO Life y e.wave X. Tanto la sociedad fabril como su matriz cotizada presentaron solicitudes concursales en 2024.",
+    "f": [
+     "El e.GO Life empleaba un bastidor espacial de aluminio con recubrimiento exterior de plástico.",
+     "La fusión con Athena se cerró en octubre de 2023 y las acciones comenzaron a cotizar en el Nasdaq."
+    ],
+    "e": [
+     [
+      2019,
+      "Una publicación técnica de VDI describió los preparativos de producción en serie del e.GO Life eléctrico en Aquisgrán."
+     ],
+     [
+      2021,
+      "El folleto del e.GO Life Next indicaba un motor eléctrico Bosch de 57 kW."
+     ],
+     [
+      2023,
+      "El folleto presentó el e.wave X eléctrico con bastidor de aluminio y carrocería de polímero."
+     ]
+    ]
+   },
+   "TILLING-STEVENS": {
+    "t": "Tilling-Stevens fabricó en Maidstone, Inglaterra, autobuses y vehículos comerciales con transmisión termoeléctrica. El sistema combinaba un motor de combustión, una dinamo y un motor de tracción sin batería de tracción. La producción regular de este propulsor concluyó en 1929, mientras la fábrica funcionó hasta 1975.",
+    "f": [
+     "El turismo del museo es un Fiat transformado de forma privada en 1927 por el antiguo ingeniero electricista de la empresa H K Whitehorn.",
+     "La carrocería del autobús TTA2 conservado sirvió como cobertizo de jardín antes de ser rescatada."
+    ],
+    "e": [
+     [
+      1911,
+      "En diciembre apareció en Londres un autobús con el sistema termoeléctrico Tilling-Stevens."
+     ],
+     [
+      1913,
+      "Se construyó el TTA2 para Midland Red; su carrocería se conserva en el museo de Wythall."
+     ],
+     [
+      1927,
+      "H K Whitehorn convirtió su propio Fiat a propulsión termoeléctrica."
+     ]
+    ]
+   },
+   "SONO MOTORS": {
+    "t": "Sono Motors surgió en Múnich en 2016 y desarrolló el automóvil de batería Sion con celdas solares integradas en la carrocería. Tras poner fin al programa de automóviles en 2023, centró su actividad en tecnología solar para otros vehículos. En el verano de 2026 la compañía alemana anunció el cese de operaciones y un nuevo concurso.",
+    "f": [
+     "El Sion de desarrollo de 2022 preveía una batería LFP de 54 kWh de capacidad.",
+     "El Sion iba a emplear 456 medias celdas solares integradas en piezas exteriores de carrocería."
+    ],
+    "e": [
+     [
+      2016,
+      "Sono Motors inició el desarrollo del automóvil eléctrico de batería solar Sion."
+     ],
+     [
+      2022,
+      "La especificación de desarrollo del Sion indicaba 120 kW y una batería LFP de 54 kWh."
+     ],
+     [
+      2023,
+      "En febrero la empresa dio por concluido el programa del turismo Sion."
+     ]
+    ]
+   },
+   "KYBURZ": {
+    "t": "Kyburz es un fabricante suizo de vehículos eléctricos cuya actividad fundó Martin Kyburz en 1991. Tiene su sede en Embrach y pertenece a SIC Group desde julio de 2026. Construye triciclos de reparto DXP y el deportivo eRod, y desarrolla nuevos usos para las baterías.",
+    "f": [
+     "El programa 2ndLife reacondiciona los DXP postales y sustituye sus paneles amarillos por otros blancos.",
+     "El eRod Fun abierto entrega 45 kW y monta una batería de 21,9 kWh según el fabricante actual."
+    ],
+    "e": [
+     [
+      1994,
+      "Surgieron los primeros vehículos eléctricos Classic para personas mayores."
+     ],
+     [
+      2010,
+      "El Correo suizo comenzó a recibir vehículos eléctricos de reparto Kyburz."
+     ],
+     [
+      2016,
+      "El automóvil deportivo eléctrico eRod se presentó en el Salón de Ginebra."
+     ],
+     [
+      2018,
+      "El eRod obtuvo homologación para circular en la Unión Europea."
+     ]
+    ]
    }
   },
   "it": {
@@ -13245,6 +13773,94 @@
      [
       2018,
       "A dicembre il Work elettrico base ottenne l’omologazione europea KBA."
+     ]
+    ]
+   },
+   "NEXT.E.GO MOBILE": {
+    "t": "Next.e.GO Mobile ha proseguito ad Aquisgrana il progetto automobilistico fondato da Günther Schuh nel 2015. Dopo l’acquisizione dei beni della società originaria nel 2020, ha sviluppato le piccole auto a batteria e.GO Life ed e.wave X. Sia la società produttiva sia la capogruppo quotata hanno presentato istanza concorsuale nel 2024.",
+    "f": [
+     "La e.GO Life impiegava un telaio spaziale in alluminio con rivestimento esterno in plastica.",
+     "L’aggregazione con Athena si è perfezionata nell’ottobre 2023 e le azioni hanno iniziato le negoziazioni sul Nasdaq."
+    ],
+    "e": [
+     [
+      2019,
+      "Una pubblicazione tecnica VDI ha descritto i preparativi per la produzione in serie della e.GO Life elettrica ad Aquisgrana."
+     ],
+     [
+      2021,
+      "L’opuscolo della e.GO Life Next indicava un motore elettrico Bosch da 57 kW."
+     ],
+     [
+      2023,
+      "Il prospetto ha presentato la e.wave X elettrica con telaio in alluminio e carrozzeria in polimero."
+     ]
+    ]
+   },
+   "TILLING-STEVENS": {
+    "t": "Tilling-Stevens costruì a Maidstone, in Inghilterra, autobus e veicoli commerciali con trasmissione termoelettrica. Il sistema univa motore a combustione, dinamo e motore di trazione senza batteria di trazione. La produzione regolare di tale propulsione cessò nel 1929, mentre lo stabilimento rimase attivo fino al 1975.",
+    "f": [
+     "L’autovettura del museo è una Fiat modificata privatamente nel 1927 dall’ex ingegnere elettricista aziendale H K Whitehorn.",
+     "La carrozzeria dell’autobus TTA2 superstite servì da capanno da giardino prima del recupero."
+    ],
+    "e": [
+     [
+      1911,
+      "A Londra in dicembre comparve un autobus con il sistema termoelettrico Tilling-Stevens."
+     ],
+     [
+      1913,
+      "Nacque il TTA2 per Midland Red; la sua carrozzeria è conservata al museo di Wythall."
+     ],
+     [
+      1927,
+      "H K Whitehorn convertì la propria Fiat alla trazione termoelettrica."
+     ]
+    ]
+   },
+   "SONO MOTORS": {
+    "t": "Sono Motors nacque a Monaco nel 2016 e sviluppò l’auto a batteria Sion con celle solari nella carrozzeria. Dopo aver concluso il programma automobilistico nel 2023, si concentrò sulla tecnologia solare per altri veicoli. Nell’estate 2026 la società tedesca annunciò la cessazione delle attività e una nuova procedura concorsuale.",
+    "f": [
+     "La Sion di sviluppo del 2022 prevedeva una batteria LFP da 54 kWh di capacità.",
+     "La Sion avrebbe dovuto impiegare 456 mezze celle solari integrate nelle parti esterne della carrozzeria."
+    ],
+    "e": [
+     [
+      2016,
+      "Sono Motors avviò lo sviluppo dell’automobile a batteria solare Sion."
+     ],
+     [
+      2022,
+      "La specifica di sviluppo della Sion indicava 120 kW e una batteria LFP da 54 kWh."
+     ],
+     [
+      2023,
+      "A febbraio l’azienda interruppe il programma dell’autovettura Sion."
+     ]
+    ]
+   },
+   "KYBURZ": {
+    "t": "Kyburz è un costruttore svizzero di veicoli elettrici la cui attività fu avviata da Martin Kyburz nel 1991. Ha sede a Embrach e appartiene a SIC Group dal luglio 2026. Realizza tricicli da consegna DXP e la sportiva eRod e sviluppa ulteriori impieghi per le batterie.",
+    "f": [
+     "Il programma 2ndLife ricondiziona i DXP postali e sostituisce i pannelli gialli con pannelli bianchi.",
+     "La eRod Fun aperta eroga 45 kW e monta una batteria da 21,9 kWh secondo l’attuale costruttore."
+    ],
+    "e": [
+     [
+      1994,
+      "Nacquero i primi veicoli elettrici Classic destinati agli anziani."
+     ],
+     [
+      2010,
+      "La Posta svizzera iniziò a ritirare veicoli elettrici da consegna Kyburz."
+     ],
+     [
+      2016,
+      "Al Salone di Ginevra si presentò la sportiva elettrica eRod."
+     ],
+     [
+      2018,
+      "La eRod ottenne l’omologazione stradale nell’Unione europea."
      ]
     ]
    }
@@ -15599,6 +16215,71 @@
      "https://group.dhl.com/en/media-relations/press-releases/2018/streetscooter-receives-approval-for-large-series-production.html"
     ]
    }
+  ],
+  "NEXT.E.GO MOBILE": [
+   {
+    "n": "e.GO Life Next",
+    "v": "September 2021 manufacturer brochure",
+    "mk": "DE",
+    "kw": 57,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://egowebsitestorage.blob.core.windows.net/strapi/assets/e_go_life_next_produktbroschuere_21_09_eng_3abbb4304e.pdf"
+    ]
+   }
+  ],
+  "TILLING-STEVENS": [],
+  "SONO MOTORS": [
+   {
+    "n": "Sion",
+    "v": "2022 development specification; cancelled passenger-car programme",
+    "mk": "DE",
+    "kw": 120,
+    "kwh": 54,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://sonomotors.com/site/assets/files/7272/220411_sono_company_info_jzim_v3_en_docx.pdf",
+     "https://ir.sonomotors.com/static-files/ff238e97-2f17-4740-b6e8-9df3db0712d3",
+     "https://sonomotors.com/site/assets/files/1621/sonomotors_informationssheet_sion_1.pdf"
+    ]
+   }
+  ],
+  "KYBURZ": [
+   {
+    "n": "eRod Fun",
+    "v": "manufacturer website, December 2026",
+    "mk": "CH",
+    "kw": 45,
+    "kwh": 21.9,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://kyburz-switzerland.ch/en/erod"
+    ]
+   },
+   {
+    "n": "DXP",
+    "v": "June 2026 brochure; electric three-wheeler",
+    "mk": "CH",
+    "kw": null,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://kyburz-switzerland.ch/library/DXP_Prospekt_DE_260605_web_af1f.pdf"
+    ]
+   }
   ]
  },
  "src": {
@@ -16133,6 +16814,51 @@
    "https://group.dhl.com/en/media-relations/press-releases/2022/deutsche-post-dhl-group-sells-streetscooter-production-rights-to-odin-automotive.html",
    "https://www.streetscooter.com/en/",
    "https://www.streetscooter.com/en/legal-notice/"
+  ],
+  "NEXT.E.GO MOBILE": [
+   "https://data.fir.de/download/udz/udz2_2021.pdf",
+   "https://demofabrik-aachen.rwth-campus.com/wp-content/uploads/sites/14/2015/06/Presseinformation-Success-Story-eGO-Life.pdf",
+   "https://www.vdi.de/fileadmin/pages/vdi_de/redakteure/vor_ort/bv/aachener-bv/dateien/TEC4U/Tec4u_2019_5._2pdf.pdf",
+   "https://wzl.rwth-aachen.de/cms/www_files/WZL-Jahresbericht-2016-Web.pdf",
+   "https://egowebsitestorage.blob.core.windows.net/strapi/assets/e_go_life_next_produktbroschuere_21_09_eng_3abbb4304e.pdf",
+   "https://www.pwc.de/en/branchen-und-markte/tombstones/deal-announcement-08-20-automotive.html",
+   "https://www.oppenhoff.eu/en/news/detail/oppenhoff-advises-nd-industrial-investments-on-the-acquisition-of-a-majority-shareholding-in-the-electric-car-manufacturer-ego-mobile/",
+   "https://www.sec.gov/Archives/edgar/data/1942808/000121390023097110/f424b31223_nextego.htm",
+   "https://www.sec.gov/Archives/edgar/data/1869141/000101376223005147/ea186788ex99-1_athena.htm",
+   "https://www.sec.gov/Archives/edgar/data/1942808/000121390024020867/ea020137801ex99-1_nextego.htm",
+   "https://www.sec.gov/Archives/edgar/data/1942808/000121390024029046/ea020314001ex99-1_next.htm"
+  ],
+  "TILLING-STEVENS": [
+   "https://collection.sciencemuseumgroup.org.uk/objects/co25090/8-hp-petrol-electric-car",
+   "https://historicengland.org.uk/listing/the-list/list-entry/1492056",
+   "https://www.wythall.org.uk/1st/tilling-stevens-o-9926",
+   "https://busarchive.org.uk/newsletter/BA-News-23-December-2023.pdf",
+   "https://historicengland.org.uk/listing/the-list/list-entry/1408072",
+   "https://museum.maidstone.gov.uk/blog/maidstone-and-its-industrial-past-part-5/"
+  ],
+  "SONO MOTORS": [
+   "https://website.sonomotors.com/site/assets/files/5082/sono_motors_biographies.pdf",
+   "https://www.sec.gov/Archives/edgar/data/1840416/000117184323007699/sev20221231_20f.htm",
+   "https://www.sec.gov/Archives/edgar/data/1840416/000117184326005852/f424b5_090126.htm",
+   "https://sonomotors.com/site/assets/files/7272/220411_sono_company_info_jzim_v3_en_docx.pdf",
+   "https://ir.sonomotors.com/static-files/ff238e97-2f17-4740-b6e8-9df3db0712d3",
+   "https://sonomotors.com/site/assets/files/1621/sonomotors_informationssheet_sion_1.pdf",
+   "https://ir.sonomotors.com/news-releases/news-release-details/sono-motors-commits-focus-exclusively-solar-tech-company-and-has/",
+   "https://ir.sonomotors.com/news-releases/news-release-details/breakthrough-sono-motors-gmbhs-insolvency-plan-confirmed-court",
+   "https://ir.sonomotors.com/static-files/d675f55e-2a71-41a8-b7df-f589ab1fe568",
+   "https://www.sec.gov/Archives/edgar/data/2083142/000117184326005204/s4a_072426.htm",
+   "https://sono-solar.com/sono-motors-gmbh-opens-insolvency-proceedings/"
+  ],
+  "KYBURZ": [
+   "https://kyburz-switzerland.ch/en/history",
+   "https://kyburz-switzerland.ch/library/DXP_Prospekt_DE_260605_web_af1f.pdf",
+   "https://www.empa.ch/web/s604/second-life-batteries",
+   "https://kyburz-switzerland.ch/en/erod",
+   "https://kyburz-switzerland.ch/en/MultiLife",
+   "https://kyburz-switzerland.ch/en/dxp",
+   "https://kyburz-switzerland.ch/en/battery-recycling",
+   "https://kyburz-switzerland.ch/en/portrait",
+   "https://www.post.ch/-/media/post/ueber-uns/dokumente/archiv-berichterstattung/geschaeftsbericht/gb-2016.pdf?hash=16E1A977C38EB30EEC4A9093C97CF307&sc_lang=en"
   ]
  },
  "ev_src": {
@@ -17162,6 +17888,60 @@
    [
     "https://group.dhl.com/en/media-relations/press-releases/2018/streetscooter-receives-approval-for-large-series-production.html"
    ]
+  ],
+  "NEXT.E.GO MOBILE": [
+   [
+    "https://www.vdi.de/fileadmin/pages/vdi_de/redakteure/vor_ort/bv/aachener-bv/dateien/TEC4U/Tec4u_2019_5._2pdf.pdf"
+   ],
+   [
+    "https://egowebsitestorage.blob.core.windows.net/strapi/assets/e_go_life_next_produktbroschuere_21_09_eng_3abbb4304e.pdf"
+   ],
+   [
+    "https://www.sec.gov/Archives/edgar/data/1942808/000121390023097110/f424b31223_nextego.htm"
+   ]
+  ],
+  "TILLING-STEVENS": [
+   [
+    "https://collection.sciencemuseumgroup.org.uk/objects/co25090/8-hp-petrol-electric-car"
+   ],
+   [
+    "https://www.wythall.org.uk/1st/tilling-stevens-o-9926",
+    "https://busarchive.org.uk/newsletter/BA-News-23-December-2023.pdf"
+   ],
+   [
+    "https://collection.sciencemuseumgroup.org.uk/objects/co25090/8-hp-petrol-electric-car"
+   ]
+  ],
+  "SONO MOTORS": [
+   [
+    "https://website.sonomotors.com/site/assets/files/5082/sono_motors_biographies.pdf",
+    "https://www.sec.gov/Archives/edgar/data/1840416/000117184323007699/sev20221231_20f.htm"
+   ],
+   [
+    "https://sonomotors.com/site/assets/files/7272/220411_sono_company_info_jzim_v3_en_docx.pdf",
+    "https://ir.sonomotors.com/static-files/ff238e97-2f17-4740-b6e8-9df3db0712d3",
+    "https://sonomotors.com/site/assets/files/1621/sonomotors_informationssheet_sion_1.pdf"
+   ],
+   [
+    "https://ir.sonomotors.com/news-releases/news-release-details/sono-motors-commits-focus-exclusively-solar-tech-company-and-has/",
+    "https://www.sec.gov/Archives/edgar/data/1840416/000117184323007699/sev20221231_20f.htm"
+   ]
+  ],
+  "KYBURZ": [
+   [
+    "https://kyburz-switzerland.ch/en/history"
+   ],
+   [
+    "https://kyburz-switzerland.ch/en/history",
+    "https://www.empa.ch/web/s604/second-life-batteries",
+    "https://www.post.ch/-/media/post/ueber-uns/dokumente/archiv-berichterstattung/geschaeftsbericht/gb-2016.pdf?hash=16E1A977C38EB30EEC4A9093C97CF307&sc_lang=en"
+   ],
+   [
+    "https://kyburz-switzerland.ch/en/history"
+   ],
+   [
+    "https://kyburz-switzerland.ch/en/history"
+   ]
   ]
  },
  "ev_chem": {
@@ -17591,6 +18371,27 @@
    null,
    "Li-ion",
    null
+  ],
+  "NEXT.E.GO MOBILE": [
+   null,
+   "Li-ion",
+   null
+  ],
+  "TILLING-STEVENS": [
+   null,
+   null,
+   null
+  ],
+  "SONO MOTORS": [
+   null,
+   "LFP",
+   null
+  ],
+  "KYBURZ": [
+   null,
+   null,
+   null,
+   null
   ]
  },
  "page": {
@@ -17607,7 +18408,7 @@
    "desc": "{b} v Autopedii FutureOfCars.eu: historie značky, elektromobily v její historii, vybrané modely s bateriemi a podíl na evropském trhu elektromobilů.",
    "allH1": "Značky aut a jejich elektromobily",
    "allTitle": "Značky aut a elektromobily | Autopedie FutureOfCars.eu",
-   "allLead": "94 automobilových značek: historie, elektromobily v jejich historii, modely s bateriemi a podíl na evropském trhu.",
+   "allLead": "98 automobilových značek: historie, elektromobily v jejich historii, modely s bateriemi a podíl na evropském trhu.",
    "histH": "Úplná historie",
    "histMeta": "{n} {ch} · asi {m} min čtení",
    "histEn": "Úplná historie je zatím jen v angličtině.",
@@ -17636,7 +18437,7 @@
    "desc": "{b} in the FutureOfCars.eu Autopedia: brand history, electric cars in its history, selected models with batteries and share of the European EV market.",
    "allH1": "Car brands and their electric cars",
    "allTitle": "Car brands and electric cars | FutureOfCars.eu Autopedia",
-   "allLead": "94 car brands: history, electric cars in their history, models with batteries and share of the European market.",
+   "allLead": "98 car brands: history, electric cars in their history, models with batteries and share of the European market.",
    "histH": "Full history",
    "histMeta": "{n} {ch} · about {m} min read",
    "histEn": "",
@@ -17665,7 +18466,7 @@
    "desc": "{b} in der Autopedia von FutureOfCars.eu: Markengeschichte, Elektroautos in ihrer Geschichte, ausgewählte Modelle mit Batterien und Anteil am europäischen E-Auto-Markt.",
    "allH1": "Automarken und ihre Elektroautos",
    "allTitle": "Automarken und Elektroautos | Autopedia FutureOfCars.eu",
-   "allLead": "94 Automarken: Geschichte, Elektroautos in ihrer Geschichte, Modelle mit Batterien und Anteil am europäischen Markt.",
+   "allLead": "98 Automarken: Geschichte, Elektroautos in ihrer Geschichte, Modelle mit Batterien und Anteil am europäischen Markt.",
    "histH": "Vollständige Geschichte",
    "histMeta": "{n} {ch} · etwa {m} Min. Lesezeit",
    "histEn": "Die vollständige Geschichte gibt es vorerst nur auf Englisch.",
@@ -17694,7 +18495,7 @@
    "desc": "{b} w Autopedii FutureOfCars.eu: historia marki, samochody elektryczne w jej historii, wybrane modele z bateriami i udział w europejskim rynku elektryków.",
    "allH1": "Marki samochodów i ich elektryki",
    "allTitle": "Marki samochodów i elektryki | Autopedia FutureOfCars.eu",
-   "allLead": "94 marek samochodów: historia, elektryki w ich historii, modele z bateriami i udział w rynku europejskim.",
+   "allLead": "98 marek samochodów: historia, elektryki w ich historii, modele z bateriami i udział w rynku europejskim.",
    "histH": "Pełna historia",
    "histMeta": "{n} {ch} · ok. {m} min czytania",
    "histEn": "Pełna historia jest na razie dostępna tylko po angielsku.",
@@ -17723,7 +18524,7 @@
    "desc": "{b} dans l’Autopédie de FutureOfCars.eu : histoire de la marque, voitures électriques dans son histoire, modèles choisis avec batteries et part du marché européen des VE.",
    "allH1": "Marques automobiles et leurs voitures électriques",
    "allTitle": "Marques automobiles et voitures électriques | Autopédie FutureOfCars.eu",
-   "allLead": "94 marques automobiles : histoire, voitures électriques dans leur histoire, modèles avec batteries et part du marché européen.",
+   "allLead": "98 marques automobiles : histoire, voitures électriques dans leur histoire, modèles avec batteries et part du marché européen.",
    "histH": "Histoire complète",
    "histMeta": "{n} {ch} · environ {m} min de lecture",
    "histEn": "L’histoire complète n’existe pour l’instant qu’en anglais.",
@@ -17752,7 +18553,7 @@
    "desc": "{b} en la Autopedia de FutureOfCars.eu: historia de la marca, eléctricos en su historia, modelos seleccionados con baterías y cuota del mercado europeo de eléctricos.",
    "allH1": "Marcas de coches y sus eléctricos",
    "allTitle": "Marcas de coches y eléctricos | Autopedia FutureOfCars.eu",
-   "allLead": "94 marcas de coches: historia, eléctricos en su historia, modelos con baterías y cuota del mercado europeo.",
+   "allLead": "98 marcas de coches: historia, eléctricos en su historia, modelos con baterías y cuota del mercado europeo.",
    "histH": "Historia completa",
    "histMeta": "{n} {ch} · unos {m} min de lectura",
    "histEn": "Por ahora la historia completa solo está en inglés.",
@@ -17781,7 +18582,7 @@
    "desc": "{b} nell’Autopedia di FutureOfCars.eu: storia del marchio, auto elettriche nella sua storia, modelli scelti con batterie e quota del mercato europeo delle elettriche.",
    "allH1": "Marchi auto e le loro elettriche",
    "allTitle": "Marchi auto ed elettriche | Autopedia FutureOfCars.eu",
-   "allLead": "94 marchi auto: storia, elettriche nella loro storia, modelli con batterie e quota del mercato europeo.",
+   "allLead": "98 marchi auto: storia, elettriche nella loro storia, modelli con batterie e quota del mercato europeo.",
    "histH": "Storia completa",
    "histMeta": "{n} {ch} · circa {m} min di lettura",
    "histEn": "Per ora la storia completa è disponibile solo in inglese.",
@@ -18114,6 +18915,21 @@
   "STREETSCOOTER": {
    "c": "C",
    "y": "2010–2022"
+  },
+  "NEXT.E.GO MOBILE": {
+   "c": "C",
+   "y": "2015–2024"
+  },
+  "TILLING-STEVENS": {
+   "c": "C",
+   "y": "1906–1975"
+  },
+  "SONO MOTORS": {
+   "c": "C",
+   "y": "2016–2026"
+  },
+  "KYBURZ": {
+   "c": "C"
   }
  }
 }
