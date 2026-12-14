@@ -1983,6 +1983,86 @@
       "eRod získal silniční schválení v Evropské unii."
      ]
     ]
+   },
+   "BYTON": {
+    "t": "Byton byla čínská značka elektrických automobilů, kterou skupina Future Mobility Corporation představila v roce 2017. Projekt zahájený v roce 2016 propojoval Nanjing, Mnichov a Santa Claru. Po přerušení provozu a neúspěšné restrukturalizaci následovalo od roku 2023 insolvenční řízení čínských výrobních společností.",
+    "f": [
+     "Pojízdná studie z CES 2018 měla hlavní displej o rozměrech 125 × 25 cm.",
+     "M-Byte počítal s bateriemi 72 nebo 95 kWh a s pohonem zadních či všech kol."
+    ],
+    "e": [
+     [
+      2018,
+      "Na CES se představil pojízdný elektrický koncept SUV Byton."
+     ],
+     [
+      2018,
+      "V Šanghaji debutoval elektrický koncept sedanu K-Byte."
+     ],
+     [
+      2019,
+      "Na IAA Byton představil připravované výrobní provedení elektrického M-Byte."
+     ]
+    ]
+   },
+   "CODA": {
+    "t": "CODA byla kalifornská značka bateriových automobilů, jejíž holding vznikl v roce 2009. Elektrický sedan dokončovala v Benicii a zákazníkům jej začala dodávat v roce 2012. Po vstupu do Chapter 11 v roce 2013 část technologií přešla do podniku CODA Energy.",
+    "f": [
+     "Sériový sedan používal baterii LFP, což přímo uvádí dokumentace zkoušky NHTSA.",
+     "Konečná montáž probíhala v Benicii a výrobním partnerem automobilového základu byl čínský Hafei."
+    ],
+    "e": [
+     [
+      2009,
+      "CODA a UQM dohodly dodávky elektrických pohonných soustav pro výrobního partnera Hafei."
+     ],
+     [
+      2012,
+      "Začala konečná montáž a zákaznické dodávky elektrického sedanu CODA."
+     ],
+     [
+      2013,
+      "Servisní aktualizace upravily řízení baterie a rekuperačního brzdění sedanu."
+     ]
+    ]
+   },
+   "LORDSTOWN": {
+    "t": "Lordstown Motors byla americká automobilka založená Stevem Burnsem v roce 2019. V Ohiu připravovala a vyráběla elektrický pickup Endurance s motory v nábojích kol. Po vstupu do Chapter 11 v roce 2023 ukončila výrobu a po restrukturalizaci pokračovala jako Nu Ride.",
+    "f": [
+     "Endurance používal čtyři elektromotory umístěné přímo v nábojích kol.",
+     "Při prodeji závodu Foxconnu si Lordstown ponechal zařízení pro sestavování nábojových motorů a bateriových modulů."
+    ],
+    "e": [
+     [
+      2022,
+      "Začala výroba a následně zákaznické dodávky bateriového pickupu Endurance."
+     ],
+     [
+      2023,
+      "Svolávací akce Endurance řešila vysokonapěťové kabely mezi měniči a nábojovými motory."
+     ]
+    ]
+   },
+   "CANOO": {
+    "t": "Canoo byl americký vývojář a výrobce bateriových automobilů založený v roce 2017. Modulární platformu používal pro osobní, doručovací i zvláštní vozidla. V lednu 2025 ukončil provoz a podal návrh na likvidaci podle Chapter 7.",
+    "f": [
+     "Vozidla pro NASA měla přepravovat astronauty Artemis v přetlakových skafandrech Orion.",
+     "Pravostranné LDV 190 pro americkou poštu využívalo elektronicky ovládané řízení."
+    ],
+    "e": [
+     [
+      2022,
+      "Canoo předalo Light Tactical Vehicle americké armádě k analýze a předvádění."
+     ],
+     [
+      2023,
+      "NASA převzala elektrická vozidla pro pozemní přepravu posádek Artemis."
+     ],
+     [
+      2024,
+      "Canoo oznámilo objednávku pravostranných elektrických LDV 190 pro americkou poštu."
+     ]
+    ]
    }
   },
   "en": {
@@ -3961,6 +4041,86 @@
      [
       2018,
       "The eRod gained road approval in the European Union."
+     ]
+    ]
+   },
+   "BYTON": {
+    "t": "Byton was a Chinese electric-car brand introduced by Future Mobility Corporation in 2017. The project, begun in 2016, linked Nanjing, Munich and Santa Clara. Suspension of operations and unsuccessful restructuring were followed by insolvency proceedings involving the Chinese manufacturing companies from 2023.",
+    "f": [
+     "The drivable CES 2018 concept had a main display measuring 125 × 25 cm.",
+     "The M-Byte envisaged 72 or 95 kWh batteries and rear-wheel or all-wheel drive."
+    ],
+    "e": [
+     [
+      2018,
+      "A drivable electric Byton SUV concept appeared at CES."
+     ],
+     [
+      2018,
+      "The electric K-Byte saloon concept made its debut in Shanghai."
+     ],
+     [
+      2019,
+      "Byton presented the intended electric M-Byte production version at IAA."
+     ]
+    ]
+   },
+   "CODA": {
+    "t": "CODA was a California battery-electric car marque whose holding company was established in 2009. It completed its electric saloon in Benicia and began customer deliveries in 2012. Following its Chapter 11 filing in 2013, some technologies passed to CODA Energy.",
+    "f": [
+     "The production saloon used an LFP battery, explicitly identified in NHTSA test documentation.",
+     "Final assembly took place in Benicia, with China’s Hafei manufacturing the underlying vehicle."
+    ],
+    "e": [
+     [
+      2009,
+      "CODA and UQM agreed supplies of electric propulsion systems for manufacturing partner Hafei."
+     ],
+     [
+      2012,
+      "Final assembly and customer deliveries of the electric CODA saloon began."
+     ],
+     [
+      2013,
+      "Service updates modified the saloon’s battery control and regenerative braking."
+     ]
+    ]
+   },
+   "LORDSTOWN": {
+    "t": "Lordstown Motors was a US vehicle manufacturer founded by Steve Burns in 2019. It developed and manufactured the electric Endurance pickup with in-wheel hub motors in Ohio. Following its Chapter 11 filing in 2023, it ceased production and continued as Nu Ride after restructuring.",
+    "f": [
+     "The Endurance used four electric motors mounted directly in the wheel hubs.",
+     "When selling its plant to Foxconn, Lordstown retained hub-motor and battery-module assembly equipment."
+    ],
+    "e": [
+     [
+      2022,
+      "Production and subsequent customer deliveries of the battery-electric Endurance pickup began."
+     ],
+     [
+      2023,
+      "An Endurance recall addressed high-voltage cables between the inverters and hub motors."
+     ]
+    ]
+   },
+   "CANOO": {
+    "t": "Canoo was a US battery-electric vehicle developer and manufacturer founded in 2017. It used a modular platform for passenger, delivery and specialist vehicles. In January 2025 it ceased operations and filed for Chapter 7 liquidation.",
+    "f": [
+     "The NASA vehicles were intended to carry Artemis astronauts wearing Orion pressure suits.",
+     "The right-hand-drive LDV 190 for the US Postal Service used electronically controlled steering."
+    ],
+    "e": [
+     [
+      2022,
+      "Canoo delivered a Light Tactical Vehicle to the US Army for analysis and demonstration."
+     ],
+     [
+      2023,
+      "NASA received electric vehicles for ground transportation of Artemis crews."
+     ],
+     [
+      2024,
+      "Canoo announced an order for right-hand-drive electric LDV 190s for the US Postal Service."
      ]
     ]
    }
@@ -5943,6 +6103,86 @@
       "Der eRod erhielt die Straßenzulassung in der Europäischen Union."
      ]
     ]
+   },
+   "BYTON": {
+    "t": "Byton war eine chinesische Elektroautomarke, die Future Mobility Corporation 2017 vorstellte. Das 2016 begonnene Projekt verknüpfte Nanjing, München und Santa Clara. Auf die Einstellung des Betriebs und eine gescheiterte Restrukturierung folgten ab 2023 Insolvenzverfahren der chinesischen Fertigungsgesellschaften.",
+    "f": [
+     "Die fahrbereite Studie von der CES 2018 hatte ein Hauptdisplay mit den Maßen 125 × 25 cm.",
+     "Für den M-Byte waren Batterien mit 72 oder 95 kWh sowie Hinterrad- oder Allradantrieb vorgesehen."
+    ],
+    "e": [
+     [
+      2018,
+      "Auf der CES erschien ein fahrbereites elektrisches SUV-Konzept von Byton."
+     ],
+     [
+      2018,
+      "In Shanghai debütierte die elektrische Limousinenstudie K-Byte."
+     ],
+     [
+      2019,
+      "Auf der IAA präsentierte Byton die vorgesehene Serienausführung des elektrischen M-Byte."
+     ]
+    ]
+   },
+   "CODA": {
+    "t": "CODA war eine kalifornische Marke für Batterie-Elektroautos, deren Holdinggesellschaft 2009 gegründet wurde. Ihre elektrische Limousine stellte sie in Benicia fertig und begann 2012 mit den Auslieferungen an Kunden. Nach dem Antrag auf Gläubigerschutz nach Chapter 11 im Jahr 2013 ging ein Teil der Technologien an CODA Energy über.",
+    "f": [
+     "Die Serienlimousine nutzte eine LFP-Batterie, wie aus den Prüfungsunterlagen der NHTSA hervorgeht.",
+     "Die Endmontage erfolgte in Benicia, während das chinesische Unternehmen Hafei die Fahrzeugbasis fertigte."
+    ],
+    "e": [
+     [
+      2009,
+      "CODA und UQM vereinbarten die Lieferung elektrischer Antriebssysteme für den Fertigungspartner Hafei."
+     ],
+     [
+      2012,
+      "Die Endmontage und die Kundenauslieferungen der elektrischen CODA-Limousine begannen."
+     ],
+     [
+      2013,
+      "Service-Updates passten Batteriesteuerung und Rekuperationsbremsen der Limousine an."
+     ]
+    ]
+   },
+   "LORDSTOWN": {
+    "t": "Lordstown Motors war ein US-amerikanischer Fahrzeughersteller, der 2019 von Steve Burns gegründet wurde. In Ohio entwickelte und fertigte das Unternehmen den elektrischen Pickup Endurance mit Radnabenmotoren. Nach dem Antrag auf Gläubigerschutz nach Chapter 11 im Jahr 2023 stellte es die Produktion ein und firmierte nach der Restrukturierung als Nu Ride weiter.",
+    "f": [
+     "Der Endurance nutzte vier Elektromotoren, die direkt in den Radnaben untergebracht waren.",
+     "Beim Verkauf seines Werks an Foxconn behielt Lordstown Anlagen für die Montage von Radnabenmotoren und Batteriemodulen."
+    ],
+    "e": [
+     [
+      2022,
+      "Die Produktion und anschließend die Kundenauslieferungen des Batterie-Pickups Endurance begannen."
+     ],
+     [
+      2023,
+      "Ein Rückruf des Endurance betraf Hochvoltkabel zwischen Wechselrichtern und Radnabenmotoren."
+     ]
+    ]
+   },
+   "CANOO": {
+    "t": "Canoo war ein US-amerikanischer Entwickler und Hersteller von Batterie-Elektrofahrzeugen, der 2017 gegründet wurde. Das Unternehmen nutzte eine modulare Plattform für Personen-, Liefer- und Spezialfahrzeuge. Im Januar 2025 stellte es den Betrieb ein und beantragte die Liquidation nach Chapter 7.",
+    "f": [
+     "Die Fahrzeuge für die NASA waren für den Transport von Artemis-Astronauten in Orion-Druckanzügen bestimmt.",
+     "Der rechtsgelenkte LDV 190 für die US-Post nutzte eine elektronisch gesteuerte Lenkung."
+    ],
+    "e": [
+     [
+      2022,
+      "Canoo übergab ein Light Tactical Vehicle zur Erprobung und Vorführung an die US-Armee."
+     ],
+     [
+      2023,
+      "Die NASA übernahm Elektrofahrzeuge für den Bodentransport von Artemis-Besatzungen."
+     ],
+     [
+      2024,
+      "Canoo gab eine Bestellung rechtsgelenkter elektrischer LDV 190 für die US-Post bekannt."
+     ]
+    ]
    }
   },
   "pl": {
@@ -7921,6 +8161,86 @@
      [
       2018,
       "eRod uzyskał dopuszczenie do ruchu w Unii Europejskiej."
+     ]
+    ]
+   },
+   "BYTON": {
+    "t": "Byton była chińską marką samochodów elektrycznych wprowadzoną przez Future Mobility Corporation w 2017 roku. Projekt rozpoczęty w 2016 roku łączył Nankin, Monachium i Santa Clarę. Po zawieszeniu działalności i nieudanej restrukturyzacji od 2023 roku toczyły się postępowania upadłościowe chińskich spółek produkcyjnych.",
+    "f": [
+     "Jeżdżący koncept z targów CES 2018 miał główny wyświetlacz o wymiarach 125 × 25 cm.",
+     "M-Byte przewidywał akumulatory o pojemności 72 lub 95 kWh oraz napęd na tylne lub wszystkie koła."
+    ],
+    "e": [
+     [
+      2018,
+      "Na targach CES zaprezentowano jeżdżący elektryczny koncept SUV-a Byton."
+     ],
+     [
+      2018,
+      "W Szanghaju zadebiutował elektryczny koncept sedana K-Byte."
+     ],
+     [
+      2019,
+      "Na targach IAA Byton przedstawił planowaną wersję produkcyjną elektrycznego M-Byte."
+     ]
+    ]
+   },
+   "CODA": {
+    "t": "CODA była kalifornijską marką samochodów bateryjnych, której spółka holdingowa powstała w 2009 roku. Elektrycznego sedana kończyła w Benicii i zaczęła dostarczać go klientom w 2012 roku. Po wejściu w procedurę Chapter 11 w 2013 roku część technologii przeszła do przedsiębiorstwa CODA Energy.",
+    "f": [
+     "Seryjny sedan wykorzystywał akumulator LFP, co potwierdza dokumentacja badania NHTSA.",
+     "Montaż końcowy odbywał się w Benicii, a bazę samochodu wytwarzał chiński partner Hafei."
+    ],
+    "e": [
+     [
+      2009,
+      "CODA i UQM uzgodniły dostawy elektrycznych układów napędowych dla partnera produkcyjnego Hafei."
+     ],
+     [
+      2012,
+      "Rozpoczęły się montaż końcowy i dostawy elektrycznego sedana CODA do klientów."
+     ],
+     [
+      2013,
+      "Aktualizacje serwisowe zmodyfikowały sterowanie akumulatorem i hamowaniem rekuperacyjnym sedana."
+     ]
+    ]
+   },
+   "LORDSTOWN": {
+    "t": "Lordstown Motors było amerykańskim producentem samochodów założonym przez Steve’a Burnsa w 2019 roku. W stanie Ohio opracowywało i wytwarzało elektrycznego pick-upa Endurance z silnikami w piastach kół. Po złożeniu wniosku o ochronę na podstawie Chapter 11 w 2023 roku zakończyło produkcję, a po restrukturyzacji kontynuowało działalność jako Nu Ride.",
+    "f": [
+     "Endurance wykorzystywał cztery silniki elektryczne zamontowane bezpośrednio w piastach kół.",
+     "Przy sprzedaży fabryki Foxconnowi Lordstown zachował urządzenia do montażu silników w piastach oraz modułów akumulatorowych."
+    ],
+    "e": [
+     [
+      2022,
+      "Rozpoczęły się produkcja, a następnie dostawy bateryjnego pick-upa Endurance do klientów."
+     ],
+     [
+      2023,
+      "Akcja przywoławcza modelu Endurance dotyczyła przewodów wysokiego napięcia między falownikami a silnikami w piastach kół."
+     ]
+    ]
+   },
+   "CANOO": {
+    "t": "Canoo był amerykańskim konstruktorem i producentem samochodów bateryjnych założonym w 2017 roku. Wykorzystywał modułową platformę do budowy pojazdów osobowych, dostawczych i specjalnych. W styczniu 2025 roku zakończył działalność i złożył wniosek o likwidację zgodnie z Chapter 7.",
+    "f": [
+     "Pojazdy dla NASA były przeznaczone do przewozu astronautów programu Artemis w skafandrach ciśnieniowych Orion.",
+     "Prawostronny model LDV 190 dla amerykańskiej poczty wykorzystywał elektronicznie sterowany układ kierowniczy."
+    ],
+    "e": [
+     [
+      2022,
+      "Canoo przekazało pojazd Light Tactical Vehicle armii amerykańskiej do analiz i pokazów."
+     ],
+     [
+      2023,
+      "NASA odebrała pojazdy elektryczne do transportu naziemnego załóg programu Artemis."
+     ],
+     [
+      2024,
+      "Canoo ogłosiło zamówienie na prawostronne elektryczne pojazdy LDV 190 dla amerykańskiej poczty."
      ]
     ]
    }
@@ -9903,6 +10223,86 @@
       "L’eRod a obtenu l’homologation routière dans l’Union européenne."
      ]
     ]
+   },
+   "BYTON": {
+    "t": "Byton était une marque chinoise de voitures électriques lancée par Future Mobility Corporation en 2017. Le projet, amorcé en 2016, reliait Nankin, Munich et Santa Clara. La suspension des activités et l’échec de la restructuration ont été suivis à partir de 2023 par des procédures collectives visant les sociétés industrielles chinoises.",
+    "f": [
+     "Le concept roulant du CES 2018 disposait d’un écran principal mesurant 125 × 25 cm.",
+     "Le M-Byte prévoyait des batteries de 72 ou 95 kWh ainsi que la propulsion arrière ou la transmission intégrale."
+    ],
+    "e": [
+     [
+      2018,
+      "Un concept SUV électrique roulant de Byton a été présenté au CES."
+     ],
+     [
+      2018,
+      "Le concept de berline électrique K-Byte a fait ses débuts à Shanghai."
+     ],
+     [
+      2019,
+      "Au salon IAA, Byton a présenté la version de série envisagée du M-Byte électrique."
+     ]
+    ]
+   },
+   "CODA": {
+    "t": "CODA était une marque californienne de voitures électriques à batterie dont la société holding a été créée en 2009. Elle achevait l’assemblage de sa berline électrique à Benicia et a commencé les livraisons aux clients en 2012. Après son placement sous Chapter 11 en 2013, une partie des technologies a été reprise par CODA Energy.",
+    "f": [
+     "La berline de série utilisait une batterie LFP, explicitement mentionnée dans la documentation d’essai de la NHTSA.",
+     "L’assemblage final avait lieu à Benicia, le partenaire chinois Hafei fabriquant la base du véhicule."
+    ],
+    "e": [
+     [
+      2009,
+      "CODA et UQM ont conclu un accord pour la fourniture de systèmes de propulsion électrique destinés au partenaire industriel Hafei."
+     ],
+     [
+      2012,
+      "L’assemblage final et les livraisons aux clients de la berline électrique CODA ont débuté."
+     ],
+     [
+      2013,
+      "Des mises à jour après-vente ont modifié la gestion de la batterie et le freinage récupératif de la berline."
+     ]
+    ]
+   },
+   "LORDSTOWN": {
+    "t": "Lordstown Motors était un constructeur automobile américain fondé par Steve Burns en 2019. Dans l’Ohio, il a conçu et produit le pick-up électrique Endurance équipé de moteurs-roues. Après son placement sous Chapter 11 en 2023, l’entreprise a cessé la production et poursuivi ses activités sous le nom de Nu Ride après restructuration.",
+    "f": [
+     "L’Endurance utilisait quatre moteurs électriques logés directement dans les moyeux des roues.",
+     "Lors de la vente de son usine à Foxconn, Lordstown a conservé les équipements d’assemblage des moteurs-roues et des modules de batteries."
+    ],
+    "e": [
+     [
+      2022,
+      "La production puis les livraisons aux clients du pick-up électrique à batterie Endurance ont débuté."
+     ],
+     [
+      2023,
+      "Un rappel de l’Endurance a porté sur les câbles haute tension reliant les onduleurs aux moteurs-roues."
+     ]
+    ]
+   },
+   "CANOO": {
+    "t": "Canoo était un concepteur et constructeur américain de véhicules électriques à batterie fondé en 2017. Il utilisait une plateforme modulaire pour des véhicules particuliers, utilitaires et spécialisés. En janvier 2025, l’entreprise a cessé ses activités et déposé une demande de liquidation au titre du Chapter 7.",
+    "f": [
+     "Les véhicules destinés à la NASA devaient transporter les astronautes Artemis équipés des combinaisons pressurisées Orion.",
+     "Le LDV 190 à conduite à droite destiné à l’US Postal Service utilisait une direction à commande électronique."
+    ],
+    "e": [
+     [
+      2022,
+      "Canoo a livré un Light Tactical Vehicle à l’armée américaine à des fins d’analyse et de démonstration."
+     ],
+     [
+      2023,
+      "La NASA a réceptionné des véhicules électriques pour le transport au sol des équipages Artemis."
+     ],
+     [
+      2024,
+      "Canoo a annoncé une commande de fourgons électriques LDV 190 à conduite à droite pour l’US Postal Service."
+     ]
+    ]
    }
   },
   "es": {
@@ -11883,6 +12283,86 @@
       "El eRod obtuvo homologación para circular en la Unión Europea."
      ]
     ]
+   },
+   "BYTON": {
+    "t": "Byton fue una marca china de automóviles eléctricos presentada por Future Mobility Corporation en 2017. El proyecto, iniciado en 2016, conectaba Nankín, Múnich y Santa Clara. Tras la suspensión de operaciones y una reestructuración fallida, a partir de 2023 se abrieron procedimientos concursales contra las sociedades fabriles chinas.",
+    "f": [
+     "El prototipo funcional del CES 2018 contaba con una pantalla principal de 125 × 25 cm.",
+     "El M-Byte preveía baterías de 72 o 95 kWh y propulsión trasera o tracción total."
+    ],
+    "e": [
+     [
+      2018,
+      "En el CES se presentó un concepto SUV eléctrico funcional de Byton."
+     ],
+     [
+      2018,
+      "En Shanghái debutó el concepto de berlina eléctrica K-Byte."
+     ],
+     [
+      2019,
+      "En el salón IAA Byton presentó la versión de producción prevista del M-Byte eléctrico."
+     ]
+    ]
+   },
+   "CODA": {
+    "t": "CODA fue una marca californiana de automóviles eléctricos de batería cuya sociedad holding se constituyó en 2009. Completaba el montaje de su berlina eléctrica en Benicia y comenzó las entregas a clientes en 2012. Tras acogerse al Chapter 11 en 2013, parte de sus tecnologías pasó a CODA Energy.",
+    "f": [
+     "La berlina de serie empleaba una batería LFP, identificada explícitamente en la documentación de ensayo de la NHTSA.",
+     "El montaje final se realizaba en Benicia y el socio chino Hafei fabricaba la base del vehículo."
+    ],
+    "e": [
+     [
+      2009,
+      "CODA y UQM acordaron el suministro de sistemas de propulsión eléctrica para el socio fabril Hafei."
+     ],
+     [
+      2012,
+      "Comenzaron el montaje final y las entregas a clientes de la berlina eléctrica CODA."
+     ],
+     [
+      2013,
+      "Actualizaciones de servicio modificaron el control de batería y la frenada regenerativa de la berlina."
+     ]
+    ]
+   },
+   "LORDSTOWN": {
+    "t": "Lordstown Motors fue un fabricante estadounidense de vehículos fundado por Steve Burns en 2019. En Ohio desarrolló y produjo la pick-up eléctrica Endurance con motores en los bujes de rueda. Tras acogerse al Chapter 11 en 2023, cesó la producción y continuó como Nu Ride después de su reestructuración.",
+    "f": [
+     "La Endurance empleaba cuatro motores eléctricos montados directamente en los bujes de las ruedas.",
+     "Al vender su planta a Foxconn, Lordstown conservó el equipo de ensamblaje de motores de buje y módulos de baterías."
+    ],
+    "e": [
+     [
+      2022,
+      "Comenzaron la producción y posteriores entregas a clientes de la pick-up eléctrica de batería Endurance."
+     ],
+     [
+      2023,
+      "Una llamada a revisión de la Endurance abordó los cables de alta tensión entre los inversores y los motores de buje."
+     ]
+    ]
+   },
+   "CANOO": {
+    "t": "Canoo fue un desarrollador y fabricante estadounidense de vehículos eléctricos de batería fundado en 2017. Utilizaba una plataforma modular para vehículos de pasajeros, reparto y usos especiales. En enero de 2025 cesó sus operaciones y solicitó la liquidación bajo el Chapter 7.",
+    "f": [
+     "Los vehículos para la NASA estaban destinados a trasladar a los astronautas de Artemis con trajes presurizados Orion.",
+     "El LDV 190 con volante a la derecha para el Servicio Postal de EE. UU. empleaba dirección controlada electrónicamente."
+    ],
+    "e": [
+     [
+      2022,
+      "Canoo entregó un Light Tactical Vehicle al Ejército de EE. UU. para análisis y demostración."
+     ],
+     [
+      2023,
+      "La NASA recibió vehículos eléctricos para el transporte terrestre de las tripulaciones Artemis."
+     ],
+     [
+      2024,
+      "Canoo anunció un pedido de furgonetas eléctricas LDV 190 con volante a la derecha para el Servicio Postal de EE. UU."
+     ]
+    ]
    }
   },
   "it": {
@@ -13861,6 +14341,86 @@
      [
       2018,
       "La eRod ottenne l’omologazione stradale nell’Unione europea."
+     ]
+    ]
+   },
+   "BYTON": {
+    "t": "Byton era un marchio cinese di auto elettriche lanciato da Future Mobility Corporation nel 2017. Il progetto, avviato nel 2016, collegava Nanchino, Monaco e Santa Clara. Alla sospensione delle attività e al fallimento della ristrutturazione seguirono dal 2023 procedure concorsuali per le società produttive cinesi.",
+    "f": [
+     "La concept marciante del CES 2018 montava uno schermo principale da 125 × 25 cm.",
+     "La M-Byte prevedeva batterie da 72 o 95 kWh e trazione posteriore o integrale."
+    ],
+    "e": [
+     [
+      2018,
+      "Al CES fu presentato un concept SUV elettrico marciante di Byton."
+     ],
+     [
+      2018,
+      "A Shanghai debuttò la concept di berlina elettrica K-Byte."
+     ],
+     [
+      2019,
+      "Al salone IAA Byton presentò la prevista versione di serie della M-Byte elettrica."
+     ]
+    ]
+   },
+   "CODA": {
+    "t": "CODA era un marchio californiano di auto elettriche a batteria la cui holding nacque nel 2009. Completava l’assemblaggio della berlina elettrica a Benicia e avviò le consegne ai clienti nel 2012. Dopo l’istanza di Chapter 11 nel 2013, parte delle tecnologie passò a CODA Energy.",
+    "f": [
+     "La berlina di serie utilizzava una batteria LFP, indicata esplicitamente nella documentazione di prova della NHTSA.",
+     "L’assemblaggio finale si svolgeva a Benicia, mentre il partner cinese Hafei produceva la base del veicolo."
+    ],
+    "e": [
+     [
+      2009,
+      "CODA e UQM concordarono la fornitura di sistemi di propulsione elettrica per il partner produttivo Hafei."
+     ],
+     [
+      2012,
+      "Iniziarono l’assemblaggio finale e le consegne ai clienti della berlina elettrica CODA."
+     ],
+     [
+      2013,
+      "Aggiornamenti di assistenza modificarono la gestione della batteria e la frenata rigenerativa della berlina."
+     ]
+    ]
+   },
+   "LORDSTOWN": {
+    "t": "Lordstown Motors era un costruttore automobilistico statunitense fondato da Steve Burns nel 2019. In Ohio sviluppò e produsse il pick-up elettrico Endurance con motori nei mozzi ruota. Dopo l’istanza di Chapter 11 nel 2023, cessò la produzione proseguendo come Nu Ride dopo la ristrutturazione.",
+    "f": [
+     "L’Endurance utilizzava quattro motori elettrici montati direttamente nei mozzi delle ruote.",
+     "Nella vendita dello stabilimento a Foxconn, Lordstown mantenne le attrezzature per l’assemblaggio dei motori nei mozzi e dei moduli batteria."
+    ],
+    "e": [
+     [
+      2022,
+      "Iniziarono la produzione e le successive consegne ai clienti del pick-up elettrico a batteria Endurance."
+     ],
+     [
+      2023,
+      "Un richiamo dell’Endurance riguardò i cavi ad alta tensione tra gli inverter e i motori nei mozzi."
+     ]
+    ]
+   },
+   "CANOO": {
+    "t": "Canoo era uno sviluppatore e costruttore americano di veicoli elettrici a batteria fondato nel 2017. Impiegava una piattaforma modulare per veicoli passeggeri, da consegna e speciali. Nel gennaio 2025 cessò l’attività e presentò istanza di liquidazione secondo il Chapter 7.",
+    "f": [
+     "I veicoli per la NASA erano destinati al trasporto degli astronauti Artemis con tute pressurizzate Orion.",
+     "Il furgone LDV 190 con guida a destra per il servizio postale statunitense utilizzava sterzo a controllo elettronico."
+    ],
+    "e": [
+     [
+      2022,
+      "Canoo consegnò un Light Tactical Vehicle all’esercito statunitense per analisi e dimostrazioni."
+     ],
+     [
+      2023,
+      "La NASA ricevette veicoli elettrici per il trasporto a terra degli equipaggi Artemis."
+     ],
+     [
+      2024,
+      "Canoo annunciò un ordine di furgoni elettrici LDV 190 con guida a destra per lo US Postal Service."
      ]
     ]
    }
@@ -16280,6 +16840,104 @@
      "https://kyburz-switzerland.ch/library/DXP_Prospekt_DE_260605_web_af1f.pdf"
     ]
    }
+  ],
+  "BYTON": [
+   {
+    "n": "M-Byte",
+    "v": "2019 proposed 72 kWh rear-wheel-drive specification",
+    "mk": "CN",
+    "kw": 200,
+    "kwh": 72,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://www.prnewswire.com/news-releases/byton-unveils-m-byte-its-first-premium-smart-electric-suv-300914917.html",
+     "https://news.cision.com/byton-press/r/byton-starts-pre-production-and-sets-the-course-for-sales-and-after-sales-in-europe,c2941965"
+    ]
+   },
+   {
+    "n": "M-Byte",
+    "v": "2019 proposed 95 kWh all-wheel-drive specification",
+    "mk": "CN",
+    "kw": 300,
+    "kwh": 95,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": 150,
+    "s": [
+     "https://www.prnewswire.com/news-releases/byton-unveils-m-byte-its-first-premium-smart-electric-suv-300914917.html",
+     "https://news.cision.com/byton-press/r/byton-starts-pre-production-and-sets-the-course-for-sales-and-after-sales-in-europe,c2941965"
+    ]
+   }
+  ],
+  "CODA": [
+   {
+    "n": "CODA sedan",
+    "v": "2012 model year; 31 kWh production version",
+    "mk": "US",
+    "kw": 100,
+    "kwh": 31,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://www.prnewswire.com/news-releases/coda-automotive-drives-its-first-all-electric-2012-coda-off-the-production-line-142403285.html",
+     "https://static.nhtsa.gov/odi/ctr/2012/TRTR-642736-2012-001.pdf",
+     "https://www.fueleconomy.gov/FEG/pdfs/guides/FEG2012.pdf",
+     "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=32277"
+    ]
+   }
+  ],
+  "LORDSTOWN": [
+   {
+    "n": "Endurance",
+    "v": "28 February 2022 investor presentation; announced specification",
+    "mk": "US",
+    "kw": null,
+    "kwh": 109,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": 150,
+    "s": [
+     "https://investor.lordstownmotors.com/static-files/d4373cd3-06cb-4e3d-8111-3f6f5549528b"
+    ]
+   }
+  ],
+  "CANOO": [
+   {
+    "n": "Crew Transportation Vehicle",
+    "v": "2023 NASA Artemis delivery",
+    "mk": "US",
+    "kw": null,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://www.nasa.gov/centers-and-facilities/kennedy/new-fleet-of-vehicles-for-nasas-artemis-crews-arrives-at-kennedy/"
+    ]
+   },
+   {
+    "n": "Lifestyle Delivery Vehicle 190",
+    "v": "2024 USPS right-hand-drive version",
+    "mk": "US",
+    "kw": null,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://www.globenewswire.com/news-release/2024/01/24/2814988/0/en/Canoo-Reaches-Agreement-with-U-S-Postal-Service-for-Purchase-of-Electric-Vehicles.html",
+     "https://www.globenewswire.com/news-release/2025/01/18/3011752/0/en/canoo-inc-announces-chapter-7-bankruptcy-filing.html"
+    ]
+   }
   ]
  },
  "src": {
@@ -16859,6 +17517,69 @@
    "https://kyburz-switzerland.ch/en/battery-recycling",
    "https://kyburz-switzerland.ch/en/portrait",
    "https://www.post.ch/-/media/post/ueber-uns/dokumente/archiv-berichterstattung/geschaeftsbericht/gb-2016.pdf?hash=16E1A977C38EB30EEC4A9093C97CF307&sc_lang=en"
+  ],
+  "BYTON": [
+   "https://www.hkexnews.hk/listedco/listconews/sehk/2018/0430/ltn201804301141.pdf",
+   "https://www.prnewswire.com/news-releases/byton-opens-north-american-headquarters-300565531.html",
+   "https://www.press.bmwgroup.com/netherlands/article/detail/T0182902NL/eerste-bmw-i8-afgeleverd-debuut-bmw-laserlicht?language=nl",
+   "https://global.nissannews.com/en/releases/141106-02-e?downloadUrl=%2Fen%2Freleases%2Frelease-bd21bcbc3763604cc1282770dd83b22b%2Fdownload&la=1",
+   "https://www.prnewswire.com/news-releases/byton-electric-intelligent-suv-makes-global-debut-at-ces-300578714.html",
+   "https://www.prnewswire.com/news-releases/byton-k-byte-concept-vehicle-makes-global-premiere-ahead-of-ces-asia-300664671.html",
+   "https://www.prnewswire.com/news-releases/byton-gears-up-for-the-2019-production-launch-of-m-byte-at-ces-las-vegas-300772287.html",
+   "https://www.prnewswire.com/news-releases/byton-unveils-m-byte-its-first-premium-smart-electric-suv-300914917.html",
+   "https://news.cision.com/byton-press/r/byton-starts-pre-production-and-sets-the-course-for-sales-and-after-sales-in-europe,c2941965",
+   "https://www.prnewswire.com/news-releases/byton-announces-plans-for-round-c-funding-ahead-of-factory-completion-300847170.html",
+   "https://static.cninfo.com.cn/finalpage/2022-03-25/1212667997.PDF",
+   "https://static.cninfo.com.cn/finalpage/2022-05-14/1213354924.PDF",
+   "https://www1.hkexnews.hk/listedco/listconews/sehk/2023/0427/2023042701147.pdf",
+   "https://pccz.court.gov.cn/pcajxxw/pcgg/ggxq?id=3A4C0E566C6BA0747402CB87E229148C",
+   "https://pccz.court.gov.cn/pcajxxw/pcgg/ggxq?id=779252099F438F9960CDEC201F209E3B",
+   "https://www.foxconn.com/s3/reports/shareholders-meetings/2021/Annual%20Report.pdf"
+  ],
+  "CODA": [
+   "https://www.sec.gov/Archives/edgar/data/1500781/000150078110000002/xslFormDX01/primary_doc.xml",
+   "https://www.sec.gov/Archives/edgar/data/315449/000104746909009127/a2195049z424b2.htm",
+   "https://www.prnewswire.com/news-releases/coda-automotive-battery-joint-venture-secures-394-million-of-committed-capital-for-expansion-89501007.html",
+   "https://www.prnewswire.com/news-releases/coda-holdings-acquires-battery-management-systems-leader-energycs-129841808.html",
+   "https://www.prnewswire.com/news-releases/coda-automotive-drives-its-first-all-electric-2012-coda-off-the-production-line-142403285.html",
+   "https://www.prnewswire.com/news-releases/coda-automotive-dealers-sell-first-all-electric-vehicles-143002475.html",
+   "https://static.nhtsa.gov/odi/ctr/2012/TRTR-642736-2012-001.pdf",
+   "https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=32277",
+   "https://www.fueleconomy.gov/FEG/pdfs/guides/FEG2012.pdf",
+   "https://static.nhtsa.gov/odi/tsbs/2013/SB-10051870-2856.pdf",
+   "https://www.prnewswire.com/news-releases/coda-holdings-inc-to-restructure-business-around-energy-storage-205518181.html",
+   "https://www.prnewswire.com/news-releases/coda-energy-takes-the-next-step-in-grid-storage-212918221.html",
+   "https://www.sec.gov/Archives/edgar/data/315449/000031544918000008/c449-20171231x10k.htm"
+  ],
+  "LORDSTOWN": [
+   "https://www.sec.gov/files/litigation/admin/2024/33-11274.pdf",
+   "https://www.sec.gov/Archives/edgar/data/1759546/000110465920124501/tm2035569-1_s1.htm",
+   "https://www.sec.gov/Archives/edgar/data/1759546/000110465920119287/tm2034197d2_ex10-16.htm",
+   "https://www.sec.gov/Archives/edgar/data/1759546/000110465923044145/tm2311215d2_ars.pdf",
+   "https://investor.lordstownmotors.com/static-files/62eb634d-b151-4b6a-8230-9f848d454e45",
+   "https://investor.lordstownmotors.com/static-files/d4373cd3-06cb-4e3d-8111-3f6f5549528b",
+   "https://static.nhtsa.gov/odi/rcl/2023/RCAK-23V114-2626.pdf",
+   "https://static.nhtsa.gov/odi/rcl/2023/RCONL-23V114-7454.pdf",
+   "https://investor.lordstownmotors.com/node/8456/pdf",
+   "https://www.sec.gov/Archives/edgar/data/1759546/000110465923076003/tm2320016d1_8k.htm",
+   "https://investor.lordstownmotors.com/static-files/d958df54-eba1-45fd-8aad-8f0546031769",
+   "https://www.sec.gov/Archives/edgar/data/1759546/000155837024002081/R7.htm",
+   "https://www.sec.gov/newsroom/press-releases/2024-29",
+   "https://www.sec.gov/Archives/edgar/data/1759546/000110465924034627/tm248893d1_ex99-1.htm"
+  ],
+  "CANOO": [
+   "https://www.sec.gov/files/litigation/admin/2023/33-11217.pdf",
+   "https://www.sec.gov/Archives/edgar/data/1750153/000121390021020847/ea139270-424b3_canooinc.htm",
+   "https://www.sec.gov/Archives/edgar/data/1750153/000121390022038925/ea162764ex99-1_canooinc.htm",
+   "https://www.sec.gov/files/litigation/complaints/2023/comp25802.pdf",
+   "https://www.prnewswire.com/news-releases/mission-accomplished-canoo-delivers-light-tactical-vehicle-to-army-for-analysis--demonstration-301690984.html",
+   "https://www.nasa.gov/centers-and-facilities/kennedy/new-fleet-of-vehicles-for-nasas-artemis-crews-arrives-at-kennedy/",
+   "https://www.globenewswire.com/news-release/2024/01/24/2814988/0/en/Canoo-Reaches-Agreement-with-U-S-Postal-Service-for-Purchase-of-Electric-Vehicles.html",
+   "https://www.globenewswire.com/news-release/2025/01/18/3011752/0/en/canoo-inc-announces-chapter-7-bankruptcy-filing.html",
+   "https://www.prnewswire.com/news-releases/canoo-secures-oklahoma-city-manufacturing-facility-301792877.html",
+   "https://www.prnewswire.com/news-releases/canoo-finalizes-incentive-package-with-oklahoma-cherokee-nation-301899676.html",
+   "https://www.sec.gov/Archives/edgar/data/1750153/000162828025001918/goev-20250117.htm",
+   "https://www.ded.uscourts.gov/sites/ded/files/opinions/25-461.pdf"
   ]
  },
  "ev_src": {
@@ -17942,6 +18663,50 @@
    [
     "https://kyburz-switzerland.ch/en/history"
    ]
+  ],
+  "BYTON": [
+   [
+    "https://www.prnewswire.com/news-releases/byton-electric-intelligent-suv-makes-global-debut-at-ces-300578714.html"
+   ],
+   [
+    "https://www.prnewswire.com/news-releases/byton-k-byte-concept-vehicle-makes-global-premiere-ahead-of-ces-asia-300664671.html"
+   ],
+   [
+    "https://www.prnewswire.com/news-releases/byton-unveils-m-byte-its-first-premium-smart-electric-suv-300914917.html"
+   ]
+  ],
+  "CODA": [
+   [
+    "https://www.sec.gov/Archives/edgar/data/315449/000104746909009127/a2195049z424b2.htm"
+   ],
+   [
+    "https://www.prnewswire.com/news-releases/coda-automotive-drives-its-first-all-electric-2012-coda-off-the-production-line-142403285.html",
+    "https://www.prnewswire.com/news-releases/coda-automotive-dealers-sell-first-all-electric-vehicles-143002475.html",
+    "https://static.nhtsa.gov/odi/ctr/2012/TRTR-642736-2012-001.pdf"
+   ],
+   [
+    "https://static.nhtsa.gov/odi/tsbs/2013/SB-10051870-2856.pdf"
+   ]
+  ],
+  "LORDSTOWN": [
+   [
+    "https://www.sec.gov/Archives/edgar/data/1759546/000110465923044145/tm2311215d2_ars.pdf"
+   ],
+   [
+    "https://static.nhtsa.gov/odi/rcl/2023/RCAK-23V114-2626.pdf",
+    "https://static.nhtsa.gov/odi/rcl/2023/RCONL-23V114-7454.pdf"
+   ]
+  ],
+  "CANOO": [
+   [
+    "https://www.prnewswire.com/news-releases/mission-accomplished-canoo-delivers-light-tactical-vehicle-to-army-for-analysis--demonstration-301690984.html"
+   ],
+   [
+    "https://www.nasa.gov/centers-and-facilities/kennedy/new-fleet-of-vehicles-for-nasas-artemis-crews-arrives-at-kennedy/"
+   ],
+   [
+    "https://www.globenewswire.com/news-release/2024/01/24/2814988/0/en/Canoo-Reaches-Agreement-with-U-S-Postal-Service-for-Purchase-of-Electric-Vehicles.html"
+   ]
   ]
  },
  "ev_chem": {
@@ -18392,6 +19157,25 @@
    null,
    null,
    null
+  ],
+  "BYTON": [
+   null,
+   null,
+   null
+  ],
+  "CODA": [
+   null,
+   "LFP",
+   null
+  ],
+  "LORDSTOWN": [
+   "Li-ion",
+   null
+  ],
+  "CANOO": [
+   null,
+   null,
+   null
   ]
  },
  "page": {
@@ -18408,7 +19192,7 @@
    "desc": "{b} v Autopedii FutureOfCars.eu: historie značky, elektromobily v její historii, vybrané modely s bateriemi a podíl na evropském trhu elektromobilů.",
    "allH1": "Značky aut a jejich elektromobily",
    "allTitle": "Značky aut a elektromobily | Autopedie FutureOfCars.eu",
-   "allLead": "98 automobilových značek: historie, elektromobily v jejich historii, modely s bateriemi a podíl na evropském trhu.",
+   "allLead": "102 automobilových značek: historie, elektromobily v jejich historii, modely s bateriemi a podíl na evropském trhu.",
    "histH": "Úplná historie",
    "histMeta": "{n} {ch} · asi {m} min čtení",
    "histEn": "Úplná historie je zatím jen v angličtině.",
@@ -18437,7 +19221,7 @@
    "desc": "{b} in the FutureOfCars.eu Autopedia: brand history, electric cars in its history, selected models with batteries and share of the European EV market.",
    "allH1": "Car brands and their electric cars",
    "allTitle": "Car brands and electric cars | FutureOfCars.eu Autopedia",
-   "allLead": "98 car brands: history, electric cars in their history, models with batteries and share of the European market.",
+   "allLead": "102 car brands: history, electric cars in their history, models with batteries and share of the European market.",
    "histH": "Full history",
    "histMeta": "{n} {ch} · about {m} min read",
    "histEn": "",
@@ -18466,7 +19250,7 @@
    "desc": "{b} in der Autopedia von FutureOfCars.eu: Markengeschichte, Elektroautos in ihrer Geschichte, ausgewählte Modelle mit Batterien und Anteil am europäischen E-Auto-Markt.",
    "allH1": "Automarken und ihre Elektroautos",
    "allTitle": "Automarken und Elektroautos | Autopedia FutureOfCars.eu",
-   "allLead": "98 Automarken: Geschichte, Elektroautos in ihrer Geschichte, Modelle mit Batterien und Anteil am europäischen Markt.",
+   "allLead": "102 Automarken: Geschichte, Elektroautos in ihrer Geschichte, Modelle mit Batterien und Anteil am europäischen Markt.",
    "histH": "Vollständige Geschichte",
    "histMeta": "{n} {ch} · etwa {m} Min. Lesezeit",
    "histEn": "Die vollständige Geschichte gibt es vorerst nur auf Englisch.",
@@ -18495,7 +19279,7 @@
    "desc": "{b} w Autopedii FutureOfCars.eu: historia marki, samochody elektryczne w jej historii, wybrane modele z bateriami i udział w europejskim rynku elektryków.",
    "allH1": "Marki samochodów i ich elektryki",
    "allTitle": "Marki samochodów i elektryki | Autopedia FutureOfCars.eu",
-   "allLead": "98 marek samochodów: historia, elektryki w ich historii, modele z bateriami i udział w rynku europejskim.",
+   "allLead": "102 marek samochodów: historia, elektryki w ich historii, modele z bateriami i udział w rynku europejskim.",
    "histH": "Pełna historia",
    "histMeta": "{n} {ch} · ok. {m} min czytania",
    "histEn": "Pełna historia jest na razie dostępna tylko po angielsku.",
@@ -18524,7 +19308,7 @@
    "desc": "{b} dans l’Autopédie de FutureOfCars.eu : histoire de la marque, voitures électriques dans son histoire, modèles choisis avec batteries et part du marché européen des VE.",
    "allH1": "Marques automobiles et leurs voitures électriques",
    "allTitle": "Marques automobiles et voitures électriques | Autopédie FutureOfCars.eu",
-   "allLead": "98 marques automobiles : histoire, voitures électriques dans leur histoire, modèles avec batteries et part du marché européen.",
+   "allLead": "102 marques automobiles : histoire, voitures électriques dans leur histoire, modèles avec batteries et part du marché européen.",
    "histH": "Histoire complète",
    "histMeta": "{n} {ch} · environ {m} min de lecture",
    "histEn": "L’histoire complète n’existe pour l’instant qu’en anglais.",
@@ -18553,7 +19337,7 @@
    "desc": "{b} en la Autopedia de FutureOfCars.eu: historia de la marca, eléctricos en su historia, modelos seleccionados con baterías y cuota del mercado europeo de eléctricos.",
    "allH1": "Marcas de coches y sus eléctricos",
    "allTitle": "Marcas de coches y eléctricos | Autopedia FutureOfCars.eu",
-   "allLead": "98 marcas de coches: historia, eléctricos en su historia, modelos con baterías y cuota del mercado europeo.",
+   "allLead": "102 marcas de coches: historia, eléctricos en su historia, modelos con baterías y cuota del mercado europeo.",
    "histH": "Historia completa",
    "histMeta": "{n} {ch} · unos {m} min de lectura",
    "histEn": "Por ahora la historia completa solo está en inglés.",
@@ -18582,7 +19366,7 @@
    "desc": "{b} nell’Autopedia di FutureOfCars.eu: storia del marchio, auto elettriche nella sua storia, modelli scelti con batterie e quota del mercato europeo delle elettriche.",
    "allH1": "Marchi auto e le loro elettriche",
    "allTitle": "Marchi auto ed elettriche | Autopedia FutureOfCars.eu",
-   "allLead": "98 marchi auto: storia, elettriche nella loro storia, modelli con batterie e quota del mercato europeo.",
+   "allLead": "102 marchi auto: storia, elettriche nella loro storia, modelli con batterie e quota del mercato europeo.",
    "histH": "Storia completa",
    "histMeta": "{n} {ch} · circa {m} min di lettura",
    "histEn": "Per ora la storia completa è disponibile solo in inglese.",
@@ -18930,6 +19714,22 @@
   },
   "KYBURZ": {
    "c": "C"
+  },
+  "BYTON": {
+   "c": "C",
+   "y": "2016–2023"
+  },
+  "CODA": {
+   "c": "C",
+   "y": "2009–2013"
+  },
+  "LORDSTOWN": {
+   "c": "C",
+   "y": "2018–2023"
+  },
+  "CANOO": {
+   "c": "C",
+   "y": "2017–2025"
   }
  }
 }
