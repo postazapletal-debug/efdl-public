@@ -19203,7 +19203,7 @@
    ],
    "fA": "Hlavní značky",
    "fB": "Vedlejší značky",
-   "fC": "Kuriozity",
+   "fC": "Ostatní a historické",
    "shown": "Zobrazeno {x} z {n}",
    "none": "Vyberte aspoň jednu skupinu značek.",
    "wltpQ": "co to je"
@@ -19232,7 +19232,7 @@
    ],
    "fA": "Main brands",
    "fB": "Other brands",
-   "fC": "Curiosities",
+   "fC": "Other & historic",
    "shown": "Showing {x} of {n}",
    "none": "Select at least one group of brands.",
    "wltpQ": "what is it"
@@ -19261,7 +19261,7 @@
    ],
    "fA": "Hauptmarken",
    "fB": "Weitere Marken",
-   "fC": "Kuriositäten",
+   "fC": "Weitere und historische",
    "shown": "{x} von {n} angezeigt",
    "none": "Wählen Sie mindestens eine Markengruppe.",
    "wltpQ": "was ist das"
@@ -19290,7 +19290,7 @@
    ],
    "fA": "Główne marki",
    "fB": "Pozostałe marki",
-   "fC": "Ciekawostki",
+   "fC": "Pozostałe i historyczne",
    "shown": "Wyświetlono {x} z {n}",
    "none": "Wybierz co najmniej jedną grupę marek.",
    "wltpQ": "co to jest"
@@ -19319,7 +19319,7 @@
    ],
    "fA": "Marques principales",
    "fB": "Autres marques",
-   "fC": "Curiosités",
+   "fC": "Autres et historiques",
    "shown": "{x} sur {n} affichées",
    "none": "Sélectionnez au moins un groupe de marques.",
    "wltpQ": "qu'est-ce que c'est"
@@ -19348,7 +19348,7 @@
    ],
    "fA": "Marcas principales",
    "fB": "Otras marcas",
-   "fC": "Curiosidades",
+   "fC": "Otras e históricas",
    "shown": "Mostrando {x} de {n}",
    "none": "Seleccione al menos un grupo de marcas.",
    "wltpQ": "qué es"
@@ -19377,7 +19377,7 @@
    ],
    "fA": "Marchi principali",
    "fB": "Altri marchi",
-   "fC": "Curiosità",
+   "fC": "Altre e storiche",
    "shown": "Visualizzati {x} di {n}",
    "none": "Seleziona almeno un gruppo di marchi.",
    "wltpQ": "cos'è"
