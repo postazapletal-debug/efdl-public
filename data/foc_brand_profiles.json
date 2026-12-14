@@ -1786,6 +1786,115 @@
       "LYRIQ vstoupil do oficiální francouzské nabídky."
      ]
     ]
+   },
+   "MILBURN": {
+    "t": "Milburn vyráběl v Toledu elektrické osobní automobily od roku 1914. Automobilový program skončil v roce 1923, kdy General Motors koupilo původní tovární nemovitosti. Vozy Light Electric používaly bateriový pohon a výrobce nabízel také rychlou výměnu akumulátorových sad.",
+    "f": [
+     "Milburn nabízel baterie na válečcích, které usnadňovaly vyjmutí a výměnu celé sady.",
+     "Dochovaný Milburn z roku 1917 má elektromotor General Electric a třináct šestivoltových baterií."
+    ],
+    "e": [
+     [
+      1914,
+      "Milburn představil elektrický osobní automobil."
+     ],
+     [
+      1917,
+      "Dochovaný Light Electric dokládá pohon s elektromotorem General Electric."
+     ]
+    ]
+   },
+   "ELECTRIC VEHICLE COMPANY": {
+    "t": "Electric Vehicle Company vznikla v roce 1897 z iniciativy Isaaca Rice a rozvíjela výrobu i provoz elektrických automobilů. Podnik s newyorským obchodním zázemím se v roce 1907 dostal do nucené správy. Jeho příběh zahrnuje elektrické taxíky navazující na Electrobat i automobilovou výrobu Columbia.",
+    "f": [
+     "U Columbie Victoria z roku 1901 seděl šofér za krytým prostorem pro cestující.",
+     "Provozní model taxislužby zahrnoval depa pro výměnu baterií a opravy."
+    ],
+    "e": [
+     [
+      1894,
+      "Morris a Salom postavili ve Filadelfii elektrický Electrobat."
+     ],
+     [
+      1897,
+      "Electric Carriage and Wagon Company zahájila v New Yorku elektrickou taxislužbu."
+     ],
+     [
+      1901,
+      "Katalog Electric Vehicle Company nabízel elektrické automobily Columbia."
+     ]
+    ]
+   },
+   "SOLECTRIA": {
+    "t": "Solectria Corporation založili v roce 1989 James a Anita Wordenovi. Americký podnik působil v Massachusetts a v roce 2005 jej převzala společnost Azure Dynamics. K jeho elektromobilům patřily přestavbový Force, kompozitní Sunrise a užitkový CitiVan.",
+    "f": [
+     "Závodní Force RS používal v roce 1994 experimentální nikl-metalhydridovou baterii.",
+     "Sunrise měl kompozitní karoserii a místo pro čtyři dospělé."
+    ],
+    "e": [
+     [
+      1991,
+      "Solectria dodala první výrobní Force, elektrickou přestavbu Geo Metro."
+     ],
+     [
+      1994,
+      "Force RS absolvoval American Tour de Sol s experimentální baterií NiMH."
+     ],
+     [
+      1996,
+      "Sunrise se účastnil American Tour de Sol s nikl-metalhydridovou sadou Ovonic."
+     ],
+     [
+      1998,
+      "USPS zahájila zkoušky elektrického CitiVanu na Manhattanu."
+     ]
+    ]
+   },
+   "AMC": {
+    "t": "American Motors Corporation vznikla v roce 1954 spojením společností Nash-Kelvinator a Hudson. Podnik s ústředím v americkém Michiganu převzal v roce 1987 Chrysler. Elektrickou historii tvoří koncepty Amitron a Electron i poštovní Electruck vyráběný dceřinou společností AM General.",
+    "f": [
+     "Amitron počítal s lithiovými články s fluoridem nikelnatým pro uchování energie a nikl-kadmiovou částí pro akceleraci.",
+     "DJ-5E Electruck při technických zkouškách používal průmyslovou baterii s napětím 54 V."
+    ],
+    "e": [
+     [
+      1967,
+      "AMC představila elektrický koncept Amitron vyvíjený s Gulton Industries."
+     ],
+     [
+      1975,
+      "Pošta zařadila elektrické DJ-5E Electruck do služby v Evansville."
+     ],
+     [
+      1977,
+      "Elektrický koncept se v programu Concept 80 objevil pod jménem Electron."
+     ]
+    ]
+   },
+   "STREETSCOOTER": {
+    "t": "StreetScooter vznikl v roce 2010 z iniciativy profesorů RWTH Aachen. Německou firmu v Aachenu vlastní skupina DHL. Vyráběla elektrické dodávky Work a dnes poskytuje technické služby a spravuje elektrické flotily.",
+    "f": [
+     "Work XL se od října 2018 vyráběl u Fordu v Kolíně nad Rýnem na podvozku Transitu.",
+     "StreetScooter GmbH pokračuje v rámci DHL jako poskytovatel technických a provozních služeb."
+    ],
+    "e": [
+     [
+      2011,
+      "Na IAA ve Frankfurtu se představil elektrický osobní prototyp Compact A12."
+     ],
+     [
+      2018,
+      "V květnu přibyl výrobní závod v Dürenu."
+     ],
+     [
+      2018,
+      "Ford v říjnu zahájil sériovou výrobu bateriového Work XL."
+     ],
+     [
+      2018,
+      "Základní elektrický Work získal v prosinci evropské typové schválení KBA."
+     ]
+    ]
    }
   },
   "en": {
@@ -3567,6 +3676,115 @@
      [
       2024,
       "LYRIQ entered the official French offering."
+     ]
+    ]
+   },
+   "MILBURN": {
+    "t": "Milburn made electric passenger cars in Toledo from 1914. Its car programme ended in 1923, when General Motors bought the original factory property. Light Electric cars used battery propulsion, and the manufacturer also offered rapid exchange of battery packs.",
+    "f": [
+     "Milburn offered batteries on rollers to simplify removal and exchange of the complete pack.",
+     "A surviving Milburn from 1917 has a General Electric motor and thirteen six-volt batteries."
+    ],
+    "e": [
+     [
+      1914,
+      "Milburn introduced an electric passenger car."
+     ],
+     [
+      1917,
+      "A surviving Light Electric documents propulsion using a General Electric motor."
+     ]
+    ]
+   },
+   "ELECTRIC VEHICLE COMPANY": {
+    "t": "Isaac Rice established the Electric Vehicle Company in 1897 to develop electric-car manufacture and operation. The business, with its commercial base in New York, entered receivership in 1907. Its history includes electric taxis derived from the Electrobat and Columbia automobile production.",
+    "f": [
+     "The chauffeur of a Columbia Victoria from 1901 sat behind the covered passenger compartment.",
+     "The taxi-service operating model included depots for battery exchange and repairs."
+    ],
+    "e": [
+     [
+      1894,
+      "Morris and Salom built the electric Electrobat in Philadelphia."
+     ],
+     [
+      1897,
+      "The Electric Carriage and Wagon Company began an electric taxi service in New York."
+     ],
+     [
+      1901,
+      "An Electric Vehicle Company catalogue offered Columbia electric cars."
+     ]
+    ]
+   },
+   "SOLECTRIA": {
+    "t": "James and Anita Worden founded Solectria Corporation in 1989. The American business operated in Massachusetts and was acquired by Azure Dynamics in 2005. Its electric vehicles included the converted Force, composite-bodied Sunrise and commercial CitiVan.",
+    "f": [
+     "The racing Force RS used an experimental nickel–metal hydride battery in 1994.",
+     "The Sunrise had a composite body and accommodation for four adults."
+    ],
+    "e": [
+     [
+      1991,
+      "Solectria delivered the first production Force, an electric Geo Metro conversion."
+     ],
+     [
+      1994,
+      "The Force RS completed the American Tour de Sol with an experimental NiMH battery."
+     ],
+     [
+      1996,
+      "The Sunrise took part in the American Tour de Sol with an Ovonic nickel–metal hydride pack."
+     ],
+     [
+      1998,
+      "USPS began testing the electric CitiVan in Manhattan."
+     ]
+    ]
+   },
+   "AMC": {
+    "t": "American Motors Corporation was formed in 1954 by combining Nash-Kelvinator and Hudson. Chrysler acquired the Michigan-based business in 1987. Its electric history includes the Amitron and Electron concepts and the postal Electruck made by its AM General subsidiary.",
+    "f": [
+     "The Amitron envisaged lithium–nickel fluoride cells for energy storage and a nickel–cadmium section for acceleration.",
+     "The DJ-5E Electruck used a 54 V industrial battery during technical testing."
+    ],
+    "e": [
+     [
+      1967,
+      "AMC presented the electric Amitron concept developed with Gulton Industries."
+     ],
+     [
+      1975,
+      "The Postal Service placed electric DJ-5E Electrucks in service in Evansville."
+     ],
+     [
+      1977,
+      "The electric concept appeared as the Electron in the Concept 80 programme."
+     ]
+    ]
+   },
+   "STREETSCOOTER": {
+    "t": "StreetScooter originated in 2010 through an initiative by RWTH Aachen professors. The German company in Aachen belongs to DHL Group. It built Work electric vans and now provides engineering services and manages electric fleets.",
+    "f": [
+     "From October 2018, Ford built the Work XL in Cologne on a Transit chassis.",
+     "StreetScooter GmbH continues within DHL as a provider of engineering and operational services."
+    ],
+    "e": [
+     [
+      2011,
+      "The electric Compact A12 passenger-car prototype appeared at the Frankfurt IAA."
+     ],
+     [
+      2018,
+      "A manufacturing plant opened in Düren in May."
+     ],
+     [
+      2018,
+      "Ford began series production of the battery-electric Work XL in October."
+     ],
+     [
+      2018,
+      "The basic electric Work obtained European KBA type approval in December."
      ]
     ]
    }
@@ -5352,6 +5570,115 @@
       "Der LYRIQ trat in das offizielle französische Angebot ein."
      ]
     ]
+   },
+   "MILBURN": {
+    "t": "Milburn baute ab 1914 in Toledo elektrische Personenkraftwagen. Das Automobilprogramm endete 1923, als General Motors das ursprüngliche Fabrikgrundstück kaufte. Die Light-Electric-Wagen nutzten Batterieantrieb, und der Hersteller bot zudem einen schnellen Wechsel der Batteriepakete an.",
+    "f": [
+     "Milburn bot Batterien auf Rollen an, um Ausbau und Tausch des gesamten Pakets zu erleichtern.",
+     "Ein erhaltener Milburn von 1917 besitzt einen Elektromotor von General Electric und dreizehn Sechs-Volt-Batterien."
+    ],
+    "e": [
+     [
+      1914,
+      "Milburn stellte einen elektrischen Personenkraftwagen vor."
+     ],
+     [
+      1917,
+      "Ein erhaltener Light Electric belegt den Antrieb mit einem Elektromotor von General Electric."
+     ]
+    ]
+   },
+   "ELECTRIC VEHICLE COMPANY": {
+    "t": "Isaac Rice gründete 1897 die Electric Vehicle Company, um Fertigung und Betrieb von Elektrofahrzeugen auszubauen. Das in New York verankerte Unternehmen geriet 1907 in Zwangsverwaltung. Seine Geschichte umfasst Elektrotaxis in Nachfolge des Electrobat sowie den Automobilbau von Columbia.",
+    "f": [
+     "Bei einer Columbia Victoria von 1901 saß der Chauffeur hinter dem geschlossenen Fahrgastraum.",
+     "Das Betriebsmodell des Taxidienstes umfasste Depots für Batteriewechsel und Instandsetzung."
+    ],
+    "e": [
+     [
+      1894,
+      "Morris und Salom bauten in Philadelphia den elektrischen Electrobat."
+     ],
+     [
+      1897,
+      "Die Electric Carriage and Wagon Company nahm in New York einen Elektrotaxidienst auf."
+     ],
+     [
+      1901,
+      "Ein Katalog der Electric Vehicle Company bot elektrische Columbia-Automobile an."
+     ]
+    ]
+   },
+   "SOLECTRIA": {
+    "t": "James und Anita Worden gründeten die Solectria Corporation 1989. Das US-Unternehmen arbeitete in Massachusetts und wurde 2005 von Azure Dynamics übernommen. Zu seinen Elektrofahrzeugen gehörten der umgebaute Force, der Verbundwerkstoff-Sunrise und der Nutzwagen CitiVan.",
+    "f": [
+     "Der Renn-Force RS nutzte 1994 eine experimentelle Nickel-Metallhydrid-Batterie.",
+     "Der Sunrise hatte eine Karosserie aus Verbundwerkstoff und Platz für vier Erwachsene."
+    ],
+    "e": [
+     [
+      1991,
+      "Solectria lieferte den ersten Serien-Force aus, einen elektrischen Umbau des Geo Metro."
+     ],
+     [
+      1994,
+      "Der Force RS absolvierte die American Tour de Sol mit einer experimentellen NiMH-Batterie."
+     ],
+     [
+      1996,
+      "Der Sunrise nahm mit einem Nickel-Metallhydrid-Paket von Ovonic an der American Tour de Sol teil."
+     ],
+     [
+      1998,
+      "Die USPS begann in Manhattan mit Erprobungen des elektrischen CitiVan."
+     ]
+    ]
+   },
+   "AMC": {
+    "t": "Die American Motors Corporation entstand 1954 durch den Zusammenschluss von Nash-Kelvinator und Hudson. Das in Michigan ansässige Unternehmen übernahm 1987 Chrysler. Zu seiner Elektrogeschichte gehören die Konzepte Amitron und Electron sowie der Post-Electruck seiner Tochtergesellschaft AM General.",
+    "f": [
+     "Der Amitron sah Lithium-Nickel-Fluorid-Zellen für die Energiespeicherung und einen Nickel-Cadmium-Teil für die Beschleunigung vor.",
+     "Der DJ-5E Electruck nutzte bei technischen Prüfungen eine Industriebatterie mit 54 V."
+    ],
+    "e": [
+     [
+      1967,
+      "AMC stellte das Elektrokonzept Amitron vor, das zusammen mit Gulton Industries entwickelt wurde."
+     ],
+     [
+      1975,
+      "Die Post nahm elektrische DJ-5E Electruck in Evansville in Betrieb."
+     ],
+     [
+      1977,
+      "Das Elektrokonzept erschien im Programm Concept 80 unter dem Namen Electron."
+     ]
+    ]
+   },
+   "STREETSCOOTER": {
+    "t": "StreetScooter entstand 2010 aus einer Initiative von Professoren der RWTH Aachen. Das deutsche Unternehmen in Aachen gehört zur DHL Group. Es baute elektrische Lieferwagen der Reihe Work und bietet heute Ingenieurdienstleistungen sowie das Management elektrischer Flotten an.",
+    "f": [
+     "Den Work XL fertigte Ford ab Oktober 2018 in Köln auf einem Transit-Fahrgestell.",
+     "Die StreetScooter GmbH besteht innerhalb von DHL als Anbieter technischer und betrieblicher Dienstleistungen weiter."
+    ],
+    "e": [
+     [
+      2011,
+      "Auf der IAA in Frankfurt zeigte sich der elektrische Pkw-Prototyp Compact A12."
+     ],
+     [
+      2018,
+      "Im Mai kam ein Produktionswerk in Düren hinzu."
+     ],
+     [
+      2018,
+      "Ford begann im Oktober mit der Serienfertigung des Batterie-Work XL."
+     ],
+     [
+      2018,
+      "Der elektrische Basis-Work erhielt im Dezember die europäische Typgenehmigung des KBA."
+     ]
+    ]
    }
   },
   "pl": {
@@ -7133,6 +7460,115 @@
      [
       2024,
       "LYRIQ wszedł do oficjalnej oferty we Francji."
+     ]
+    ]
+   },
+   "MILBURN": {
+    "t": "Milburn produkował w Toledo elektryczne samochody osobowe od 1914 roku. Program samochodowy zakończył się w 1923 roku, gdy General Motors kupiło pierwotne nieruchomości fabryczne. Modele Light Electric miały napęd bateryjny, a producent oferował również szybką wymianę zestawów akumulatorów.",
+    "f": [
+     "Milburn oferował akumulatory na rolkach, ułatwiające wyjęcie i wymianę całego zestawu.",
+     "Zachowany Milburn z 1917 roku ma silnik elektryczny General Electric oraz trzynaście akumulatorów sześciowoltowych."
+    ],
+    "e": [
+     [
+      1914,
+      "Milburn zaprezentował elektryczny samochód osobowy."
+     ],
+     [
+      1917,
+      "Zachowany Light Electric dokumentuje napęd z silnikiem elektrycznym General Electric."
+     ]
+    ]
+   },
+   "ELECTRIC VEHICLE COMPANY": {
+    "t": "Isaac Rice założył Electric Vehicle Company w 1897 roku, aby rozwijać produkcję i eksploatację samochodów elektrycznych. Przedsiębiorstwo oparte handlowo na Nowym Jorku w 1907 roku trafiło pod zarząd komisaryczny. Jego historia obejmuje elektryczne taksówki wywodzące się z Electrobata oraz produkcję samochodów Columbia.",
+    "f": [
+     "W Columbii Victoria z 1901 roku szofer siedział za zadaszonym przedziałem pasażerskim.",
+     "Model działania taksówek obejmował zajezdnie do wymiany akumulatorów i napraw."
+    ],
+    "e": [
+     [
+      1894,
+      "Morris i Salom zbudowali w Filadelfii elektryczny pojazd Electrobat."
+     ],
+     [
+      1897,
+      "Electric Carriage and Wagon Company uruchomiła w Nowym Jorku elektryczne taksówki."
+     ],
+     [
+      1901,
+      "Katalog Electric Vehicle Company oferował samochody elektryczne Columbia."
+     ]
+    ]
+   },
+   "SOLECTRIA": {
+    "t": "James i Anita Worden założyli Solectria Corporation w 1989 roku. Amerykańskie przedsiębiorstwo działało w Massachusetts, a w 2005 roku przejęła je spółka Azure Dynamics. Do jego pojazdów elektrycznych należały przebudowywany Force, kompozytowy Sunrise oraz użytkowy CitiVan.",
+    "f": [
+     "Wyścigowy Force RS wykorzystywał w 1994 roku eksperymentalny akumulator niklowo-wodorkowy.",
+     "Sunrise miał nadwozie kompozytowe oraz miejsce dla czterech dorosłych osób."
+    ],
+    "e": [
+     [
+      1991,
+      "Solectria dostarczyła pierwszego produkcyjnego Force’a, elektryczną przebudowę Geo Metro."
+     ],
+     [
+      1994,
+      "Force RS ukończył American Tour de Sol z eksperymentalnym akumulatorem NiMH."
+     ],
+     [
+      1996,
+      "Sunrise wziął udział w American Tour de Sol z zestawem niklowo-wodorkowym Ovonic."
+     ],
+     [
+      1998,
+      "USPS rozpoczęło próby elektrycznego CitiVana na Manhattanie."
+     ]
+    ]
+   },
+   "AMC": {
+    "t": "American Motors Corporation powstała w 1954 roku z połączenia Nash-Kelvinator i Hudsona. Przedsiębiorstwo z siedzibą w Michigan przejął w 1987 roku Chrysler. Historię elektryczną tworzą koncepty Amitron i Electron oraz pocztowy Electruck wytwarzany przez spółkę zależną AM General.",
+    "f": [
+     "Amitron zakładał ogniwa litowo-niklowo-fluorkowe do magazynowania energii oraz część niklowo-kadmową do przyspieszania.",
+     "DJ-5E Electruck podczas badań technicznych korzystał z akumulatora przemysłowego o napięciu 54 V."
+    ],
+    "e": [
+     [
+      1967,
+      "AMC przedstawiło elektryczny koncept Amitron rozwijany z Gulton Industries."
+     ],
+     [
+      1975,
+      "Poczta wprowadziła elektryczne DJ-5E Electruck do służby w Evansville."
+     ],
+     [
+      1977,
+      "Elektryczny koncept pojawił się w programie Concept 80 pod nazwą Electron."
+     ]
+    ]
+   },
+   "STREETSCOOTER": {
+    "t": "StreetScooter powstał w 2010 roku z inicjatywy profesorów RWTH Aachen. Niemiecka firma w Akwizgranie należy do DHL Group. Wytwarzała elektryczne samochody dostawcze Work, a dziś świadczy usługi inżynieryjne i zarządza flotami elektrycznymi.",
+    "f": [
+     "Od października 2018 roku Ford wytwarzał Worka XL w Kolonii na podwoziu Transita.",
+     "StreetScooter GmbH działa w ramach DHL jako dostawca usług technicznych i operacyjnych."
+    ],
+    "e": [
+     [
+      2011,
+      "Na targach IAA we Frankfurcie pokazano elektryczny prototyp osobowy Compact A12."
+     ],
+     [
+      2018,
+      "W maju doszedł zakład produkcyjny w Düren."
+     ],
+     [
+      2018,
+      "W październiku Ford rozpoczął seryjną produkcję bateryjnego Worka XL."
+     ],
+     [
+      2018,
+      "Podstawowy elektryczny Work uzyskał w grudniu europejską homologację typu KBA."
      ]
     ]
    }
@@ -8918,6 +9354,115 @@
       "Le LYRIQ a intégré l’offre officielle française."
      ]
     ]
+   },
+   "MILBURN": {
+    "t": "Milburn a fabriqué des voitures particulières électriques à Toledo à partir de 1914. Son programme automobile a pris fin en 1923 lorsque General Motors a racheté les terrains d’origine de l’usine. Les Light Electric utilisaient la propulsion par batterie et le constructeur proposait également l’échange rapide des packs batteries.",
+    "f": [
+     "Milburn proposait des batteries montées sur galets pour faciliter la dépose et l’échange de l’ensemble.",
+     "Une Milburn conservée de 1917 possède un moteur électrique General Electric et treize batteries de six volts."
+    ],
+    "e": [
+     [
+      1914,
+      "Milburn a présenté une voiture particulière électrique."
+     ],
+     [
+      1917,
+      "Une Light Electric conservée atteste une propulsion par moteur électrique General Electric."
+     ]
+    ]
+   },
+   "ELECTRIC VEHICLE COMPANY": {
+    "t": "Isaac Rice a fondé l’Electric Vehicle Company en 1897 pour développer la fabrication et l’exploitation de véhicules électriques. L’entreprise, établie commercialement à New York, a été placée sous administration judiciaire en 1907. Son histoire inclut les taxis électriques issus de l’Electrobat et la fabrication automobile Columbia.",
+    "f": [
+     "Sur une Columbia Victoria de 1901, le chauffeur était installé derrière le compartiment couvert des passagers.",
+     "Le modèle d’exploitation du service de taxis comprenait des dépôts pour l’échange de batteries et les réparations."
+    ],
+    "e": [
+     [
+      1894,
+      "Morris et Salom ont construit l’Electrobat électrique à Philadelphie."
+     ],
+     [
+      1897,
+      "L’Electric Carriage and Wagon Company a lancé un service de taxis électriques à New York."
+     ],
+     [
+      1901,
+      "Un catalogue de l’Electric Vehicle Company proposait des automobiles électriques Columbia."
+     ]
+    ]
+   },
+   "SOLECTRIA": {
+    "t": "James et Anita Worden ont fondé Solectria Corporation en 1989. L’entreprise américaine opérait dans le Massachusetts et a été acquise par Azure Dynamics en 2005. Ses véhicules électriques comprenaient la Force convertie, la Sunrise en matériau composite et l’utilitaire CitiVan.",
+    "f": [
+     "La Force RS de course a utilisé une batterie nickel-hydrure métallique expérimentale en 1994.",
+     "La Sunrise disposait d’une carrosserie en composite et de places pour quatre adultes."
+    ],
+    "e": [
+     [
+      1991,
+      "Solectria a livré la première Force de série, une conversion électrique de Geo Metro."
+     ],
+     [
+      1994,
+      "La Force RS a achevé l’American Tour de Sol avec une batterie NiMH expérimentale."
+     ],
+     [
+      1996,
+      "La Sunrise a participé à l’American Tour de Sol avec un pack nickel-hydrure métallique Ovonic."
+     ],
+     [
+      1998,
+      "L’USPS a commencé à tester le CitiVan électrique à Manhattan."
+     ]
+    ]
+   },
+   "AMC": {
+    "t": "American Motors Corporation est née en 1954 de la fusion de Nash-Kelvinator et Hudson. L’entreprise basée dans le Michigan a été rachetée par Chrysler en 1987. Son histoire électrique comprend les concepts Amitron et Electron ainsi que l’Electruck postal produit par sa filiale AM General.",
+    "f": [
+     "L’Amitron prévoyait des cellules lithium–fluorure de nickel pour le stockage d’énergie et un volet nickel-cadmium pour l’accélération.",
+     "Le DJ-5E Electruck utilisait une batterie industrielle de 54 V lors des essais techniques."
+    ],
+    "e": [
+     [
+      1967,
+      "AMC a présenté le concept électrique Amitron développé avec Gulton Industries."
+     ],
+     [
+      1975,
+      "La Poste a mis en service des DJ-5E Electruck électriques à Evansville."
+     ],
+     [
+      1977,
+      "Le concept électrique est réapparu dans le programme Concept 80 sous le nom d’Electron."
+     ]
+    ]
+   },
+   "STREETSCOOTER": {
+    "t": "StreetScooter est née en 2010 à l’initiative de professeurs de la RWTH Aachen. L’entreprise allemande établie à Aix-la-Chapelle appartient au groupe DHL. Elle a construit des utilitaires électriques Work et fournit aujourd’hui des services d’ingénierie tout en gérant des flottes électriques.",
+    "f": [
+     "À partir d’octobre 2018, Ford a assemblé le Work XL à Cologne sur un châssis Transit.",
+     "StreetScooter GmbH se maintient au sein de DHL comme prestataire de services techniques et opérationnels."
+    ],
+    "e": [
+     [
+      2011,
+      "Le prototype particulier électrique Compact A12 s’est montré au salon IAA de Francfort."
+     ],
+     [
+      2018,
+      "Un site de fabrication a ouvert à Düren en mai."
+     ],
+     [
+      2018,
+      "Ford a démarré la production de série du Work XL électrique à batterie en octobre."
+     ],
+     [
+      2018,
+      "Le Work électrique de base a obtenu l’homologation européenne KBA en décembre."
+     ]
+    ]
    }
   },
   "es": {
@@ -10701,6 +11246,115 @@
       "El LYRIQ entró en la oferta oficial francesa."
      ]
     ]
+   },
+   "MILBURN": {
+    "t": "Milburn fabricó automóviles eléctricos de pasajeros en Toledo desde 1914. Su programa automovilístico terminó en 1923, cuando General Motors compró los terrenos originales de la fábrica. Los Light Electric empleaban propulsión por batería y el fabricante ofrecía además el cambio rápido de paquetes de baterías.",
+    "f": [
+     "Milburn ofrecía baterías sobre rodillos para facilitar extraer y cambiar el paquete completo.",
+     "Un Milburn conservado de 1917 cuenta con un motor eléctrico General Electric y trece baterías de seis voltios."
+    ],
+    "e": [
+     [
+      1914,
+      "Milburn presentó un automóvil eléctrico de pasajeros."
+     ],
+     [
+      1917,
+      "Un Light Electric conservado documenta propulsión con motor eléctrico General Electric."
+     ]
+    ]
+   },
+   "ELECTRIC VEHICLE COMPANY": {
+    "t": "Isaac Rice fundó Electric Vehicle Company en 1897 para impulsar la fabricación y el funcionamiento de vehículos eléctricos. La compañía, con base comercial en Nueva York, entró en administración judicial en 1907. Su historia incluye taxis eléctricos derivados del Electrobat y la fabricación automovilística Columbia.",
+    "f": [
+     "En un Columbia Victoria de 1901 el conductor iba sentado detrás del compartimento cubierto de pasajeros.",
+     "El modelo operativo del servicio de taxis incluía depósitos para cambio de baterías y reparaciones."
+    ],
+    "e": [
+     [
+      1894,
+      "Morris y Salom construyeron el Electrobat eléctrico en Filadelfia."
+     ],
+     [
+      1897,
+      "Electric Carriage and Wagon Company inició un servicio de taxis eléctricos en Nueva York."
+     ],
+     [
+      1901,
+      "Un catálogo de Electric Vehicle Company ofrecía automóviles eléctricos Columbia."
+     ]
+    ]
+   },
+   "SOLECTRIA": {
+    "t": "James y Anita Worden fundaron Solectria Corporation en 1989. La empresa estadounidense operó en Massachusetts y en 2005 fue adquirida por Azure Dynamics. Entre sus vehículos eléctricos figuraron el Force convertido, el Sunrise de material compuesto y el comercial CitiVan.",
+    "f": [
+     "El Force RS de competición empleó en 1994 una batería experimental de hidruro metálico de níquel.",
+     "El Sunrise contaba con carrocería de material compuesto y capacidad para cuatro adultos."
+    ],
+    "e": [
+     [
+      1991,
+      "Solectria entregó el primer Force de producción, una conversión eléctrica del Geo Metro."
+     ],
+     [
+      1994,
+      "El Force RS completó el American Tour de Sol con una batería NiMH experimental."
+     ],
+     [
+      1996,
+      "El Sunrise participó en el American Tour de Sol con un paquete de hidruro metálico de níquel Ovonic."
+     ],
+     [
+      1998,
+      "USPS inició pruebas del CitiVan eléctrico en Manhattan."
+     ]
+    ]
+   },
+   "AMC": {
+    "t": "American Motors Corporation nació en 1954 de la unión de Nash-Kelvinator y Hudson. Chrysler adquirió la compañía con sede en Míchigan en 1987. Su historia eléctrica incluye los conceptos Amitron y Electron, además del Electruck postal fabricado por su filial AM General.",
+    "f": [
+     "El Amitron preveía celdas de litio y fluoruro de níquel para almacenar energía y una parte de níquel-cadmio para acelerar.",
+     "El DJ-5E Electruck empleó una batería industrial de 54 V durante las pruebas técnicas."
+    ],
+    "e": [
+     [
+      1967,
+      "AMC presentó el concepto eléctrico Amitron desarrollado junto con Gulton Industries."
+     ],
+     [
+      1975,
+      "El servicio postal puso en servicio DJ-5E Electruck eléctricos en Evansville."
+     ],
+     [
+      1977,
+      "El concepto eléctrico apareció en el programa Concept 80 bajo el nombre de Electron."
+     ]
+    ]
+   },
+   "STREETSCOOTER": {
+    "t": "StreetScooter nació en 2010 por iniciativa de profesores de la RWTH Aachen. La empresa alemana con sede en Aquisgrán pertenece a DHL Group. Fabricó furgonetas eléctricas Work y hoy presta servicios de ingeniería y gestiona flotas eléctricas.",
+    "f": [
+     "Desde octubre de 2018 Ford fabricó el Work XL en Colonia sobre un bastidor Transit.",
+     "StreetScooter GmbH continúa dentro de DHL como proveedor de servicios técnicos y operativos."
+    ],
+    "e": [
+     [
+      2011,
+      "El prototipo eléctrico de turismo Compact A12 se mostró en el IAA de Fráncfort."
+     ],
+     [
+      2018,
+      "En mayo se sumó una planta de producción en Düren."
+     ],
+     [
+      2018,
+      "Ford inició en octubre la producción en serie del Work XL de batería."
+     ],
+     [
+      2018,
+      "El Work eléctrico básico obtuvo en diciembre la homologación de tipo europea de la KBA."
+     ]
+    ]
    }
   },
   "it": {
@@ -12482,6 +13136,115 @@
      [
       2024,
       "La LYRIQ entrò nell’offerta ufficiale francese."
+     ]
+    ]
+   },
+   "MILBURN": {
+    "t": "Milburn costruì autovetture elettriche a Toledo dal 1914. Il programma automobilistico terminò nel 1923, quando General Motors acquistò i terreni originari dello stabilimento. Le Light Electric adottavano trazione a batteria e il costruttore offriva anche il rapido scambio dei pacchi batteria.",
+    "f": [
+     "Milburn proponeva batterie su rulli per agevolare estrazione e sostituzione dell’intero pacco.",
+     "Una Milburn superstite del 1917 monta un motore elettrico General Electric e tredici batterie da sei volt."
+    ],
+    "e": [
+     [
+      1914,
+      "Milburn presentò un’autovettura elettrica."
+     ],
+     [
+      1917,
+      "Una Light Electric superstite documenta la trazione con motore elettrico General Electric."
+     ]
+    ]
+   },
+   "ELECTRIC VEHICLE COMPANY": {
+    "t": "Isaac Rice fondò la Electric Vehicle Company nel 1897 per sviluppare produzione ed esercizio di veicoli elettrici. L’impresa, con base commerciale a New York, entrò in amministrazione controllata nel 1907. La sua storia comprende taxi elettrici derivati dall’Electrobat e la produzione automobilistica Columbia.",
+    "f": [
+     "Su una Columbia Victoria del 1901 l’autista sedeva dietro lo scomparto coperto per i passeggeri.",
+     "Il modello operativo del servizio taxi prevedeva depositi per il cambio batterie e le riparazioni."
+    ],
+    "e": [
+     [
+      1894,
+      "Morris e Salom costruirono a Filadelfia l’Electrobat elettrico."
+     ],
+     [
+      1897,
+      "La Electric Carriage and Wagon Company avviò a New York un servizio di taxi elettrici."
+     ],
+     [
+      1901,
+      "Un catalogo della Electric Vehicle Company proponeva automobili elettriche Columbia."
+     ]
+    ]
+   },
+   "SOLECTRIA": {
+    "t": "James e Anita Worden fondarono la Solectria Corporation nel 1989. L’impresa americana operò nel Massachusetts e nel 2005 fu acquisita da Azure Dynamics. Tra i suoi veicoli elettrici figuravano la Force trasformata, la Sunrise in composito e il commerciale CitiVan.",
+    "f": [
+     "La Force RS da corsa impiegò nel 1994 una batteria sperimentale al nichel-metallo idruro.",
+     "La Sunrise aveva carrozzeria in composito e spazio per quattro adulti."
+    ],
+    "e": [
+     [
+      1991,
+      "Solectria consegnò la prima Force di produzione, una conversione elettrica di Geo Metro."
+     ],
+     [
+      1994,
+      "La Force RS completò l’American Tour de Sol con una batteria NiMH sperimentale."
+     ],
+     [
+      1996,
+      "La Sunrise partecipò all’American Tour de Sol con un pacco al nichel-metallo idruro Ovonic."
+     ],
+     [
+      1998,
+      "USPS avviò le prove della CitiVan elettrica a Manhattan."
+     ]
+    ]
+   },
+   "AMC": {
+    "t": "American Motors Corporation nacque nel 1954 dalla fusione tra Nash-Kelvinator e Hudson. L’azienda con sede in Michigan fu acquisita da Chrysler nel 1987. La storia elettrica comprende le concept Amitron ed Electron nonché l’Electruck postale realizzato dalla controllata AM General.",
+    "f": [
+     "L’Amitron prevedeva celle al litio–fluoruro di nichel per accumulare energia e una sezione al nichel-cadmio per l’accelerazione.",
+     "Il DJ-5E Electruck utilizzò una batteria industriale da 54 V durante le prove tecniche."
+    ],
+    "e": [
+     [
+      1967,
+      "AMC presentò la concept elettrica Amitron sviluppata con Gulton Industries."
+     ],
+     [
+      1975,
+      "Le poste avviarono in servizio a Evansville i DJ-5E Electruck elettrici."
+     ],
+     [
+      1977,
+      "La concept elettrica comparve nel programma Concept 80 con il nome di Electron."
+     ]
+    ]
+   },
+   "STREETSCOOTER": {
+    "t": "StreetScooter nacque nel 2010 per iniziativa di docenti della RWTH Aachen. L’azienda tedesca di Aquisgrana appartiene a DHL Group. Ha costruito furgoni elettrici Work e oggi offre servizi ingegneristici e gestisce flotte elettriche.",
+    "f": [
+     "Dall’ottobre 2018 Ford produsse il Work XL a Colonia su un telaio Transit.",
+     "StreetScooter GmbH prosegue nell’ambito di DHL come fornitore di servizi tecnici e operativi."
+    ],
+    "e": [
+     [
+      2011,
+      "All’IAA di Francoforte si mostrò il prototipo elettrico passeggeri Compact A12."
+     ],
+     [
+      2018,
+      "A maggio si aggiunse uno stabilimento produttivo a Düren."
+     ],
+     [
+      2018,
+      "A ottobre Ford avviò la produzione di serie del Work XL a batteria."
+     ],
+     [
+      2018,
+      "A dicembre il Work elettrico base ottenne l’omologazione europea KBA."
      ]
     ]
    }
@@ -14681,6 +15444,161 @@
      "https://www.cadillac.com/electric"
     ]
    }
+  ],
+  "MILBURN": [
+   {
+    "n": "Milburn Light Electric",
+    "v": "1917 museum vehicle",
+    "mk": "US",
+    "kw": null,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://heritagemuseumsandgardens.org/hmg/1917-milburn-light-electric/"
+    ]
+   }
+  ],
+  "ELECTRIC VEHICLE COMPANY": [
+   {
+    "n": "Electric hansom cab",
+    "v": "1897 service vehicle",
+    "mk": "US",
+    "kw": null,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://autohistory.org/wp-content/uploads/2022/11/SAHJ315.pdf",
+     "https://api.drum.lib.umd.edu/server/api/core/bitstreams/ea4d4b6b-05b5-4d52-8508-69d38874600b/content"
+    ]
+   },
+   {
+    "n": "Columbia Victoria",
+    "v": "1901 museum vehicle",
+    "mk": "US",
+    "kw": null,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://www.thehenryford.org/collections/explore/artifact/286101"
+    ]
+   }
+  ],
+  "SOLECTRIA": [
+   {
+    "n": "Force RS",
+    "v": "1994 American Tour de Sol; experimental NiMH",
+    "mk": "US",
+    "kw": null,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://news.mit.edu/1994/solar-0629"
+    ]
+   },
+   {
+    "n": "Sunrise",
+    "v": "1996 American Tour de Sol; Ovonic NiMH",
+    "mk": "US",
+    "kw": null,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://www.energy.gov/sites/default/files/2015/05/f22/vehicle_energy_storage_r_and_d_linkages.pdf",
+     "https://www.detroithistorical.org/learn/online-research/collection/photo/print-photographic-12373"
+    ]
+   },
+   {
+    "n": "CitiVan",
+    "v": "1998 USPS Manhattan trial",
+    "mk": "US",
+    "kw": null,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://about.usps.com/who-we-are/postal-history/electric-vehicles.pdf"
+    ]
+   }
+  ],
+  "AMC": [
+   {
+    "n": "Amitron",
+    "v": "1967 electric concept; proposed drivetrain",
+    "mk": "US",
+    "kw": null,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://www.govinfo.gov/content/pkg/CHRG-94shrg68367/pdf/CHRG-94shrg68367.pdf",
+     "https://digitize.gp.lib.mi.us/history/newspapers/grossePointeNews/year_ranges/1960s/1968/pdf/1968-01-18.pdf",
+     "https://tfpl.sfo2.digitaloceanspaces.com/Newspapers/Times-News_TF251/PDF/1967_12_12.pdf"
+    ]
+   },
+   {
+    "n": "DJ-5E Electruck",
+    "v": "1977 NASA test vehicle; continuous motor rating",
+    "mk": "US",
+    "kw": 14.9,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://ntrs.nasa.gov/api/citations/19780009990/downloads/19780009990.pdf"
+    ]
+   }
+  ],
+  "STREETSCOOTER": [
+   {
+    "n": "Work",
+    "v": "2018 KBA-approved model",
+    "mk": "DE",
+    "kw": null,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://group.dhl.com/en/media-relations/press-releases/2018/streetscooter-receives-approval-for-large-series-production.html"
+    ]
+   },
+   {
+    "n": "Work XL",
+    "v": "2018 Ford-built range; lithium-ion battery",
+    "mk": "DE",
+    "kw": null,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://media.ford.com/content/dam/fordmedia/Europe/de/2018/00_Roadshow2018/A%20Texte/Statement%20-%20Ford%20Brand%20Experience%20Tour%20November2018.pdf",
+     "https://group.dhl.com/en/media-relations/press-releases/2018/streetscooter-receives-approval-for-large-series-production.html"
+    ]
+   }
   ]
  },
  "src": {
@@ -15159,6 +16077,62 @@
    "https://www.cityofwarren.org/wp-content/uploads/2019/03/2019_Newsbeat_Spring.pdf",
    "https://news.gm.com/home.detail.html/Pages/news/us/en/2022/mar/0321-lyriq.html",
    "https://news.cadillaceurope.com/en/cadillac/newsroom.detail.html/Pages/news/eur/en/cadillac/2024/05-13-shares-new-leasing-price-for-french-customers.html"
+  ],
+  "MILBURN": [
+   "https://www.utoledo.edu/library/virtualexhibitions/wtx/timeline.html",
+   "https://www.utoledo.edu/library/virtualexhibitions/wtx/media/wtxcat.pdf",
+   "https://heritagemuseumsandgardens.org/hmg/1917-milburn-light-electric/",
+   "https://www.thehenryford.org/collections/explore/artifact/174290",
+   "https://www.thehenryford.org/collections/explore/artifact/36061",
+   "https://www.utoledo.edu/library/virtualexhibitions/wtx/excase7_1.html"
+  ],
+  "ELECTRIC VEHICLE COMPANY": [
+   "https://autohistory.org/wp-content/uploads/2022/11/SAHJ315.pdf",
+   "https://api.drum.lib.umd.edu/server/api/core/bitstreams/ea4d4b6b-05b5-4d52-8508-69d38874600b/content",
+   "https://fraser.stlouisfed.org/files/docs/publications/cfc/cfc_18991021.pdf",
+   "https://www.thehenryford.org/collections/explore/artifact/286101",
+   "https://www.thehenryford.org/collections/explore/artifact/364383",
+   "https://www.iese.edu/media/research/pdfs/ST-0488-E.pdf",
+   "https://fraser.stlouisfed.org/files/docs/publications/cfc/cfc_19090424_supplement.pdf",
+   "https://thebhc.org/sites/default/files/beh/BEHprint/v026n2/p0304-p0310.pdf",
+   "https://fraser.stlouisfed.org/files/docs/publications/cfc/cfc_19090619.pdf"
+  ],
+  "SOLECTRIA": [
+   "https://www.solectria.com/site/assets/files/1469/solectria_solarpro_april-may2014_andrew_james_worden_interview.pdf",
+   "https://news.mit.edu/1998/b20main-0401",
+   "https://www.govinfo.gov/content/pkg/GOVPUB-Y1_2-dc1f25e0599dc9d41b59ce9421031a96/html/GOVPUB-Y1_2-dc1f25e0599dc9d41b59ce9421031a96.htm",
+   "https://www.govinfo.gov/content/pkg/FR-1994-07-18/html/94-17370.htm",
+   "https://news.mit.edu/1994/solar-0629",
+   "https://avt.inl.gov/sites/default/files/pdf/reports/final.pdf",
+   "https://saemobilus.sae.org/papers/electric-vehicle-cockpit-lightweight-components-development-980436",
+   "https://www.energy.gov/sites/default/files/2015/05/f22/vehicle_energy_storage_r_and_d_linkages.pdf",
+   "https://www.detroithistorical.org/learn/online-research/collection/photo/print-photographic-12373",
+   "https://about.usps.com/who-we-are/postal-history/electric-vehicles.pdf",
+   "https://www.sec.gov/Archives/edgar/vprr/0800/08001519.pdf",
+   "https://www.solectria.com/about-us/company/"
+  ],
+  "AMC": [
+   "https://www.detroithistorical.org/learn/online-research/collection/archive/book-american-motors-family-album",
+   "https://www.govinfo.gov/content/pkg/CHRG-94shrg68367/pdf/CHRG-94shrg68367.pdf",
+   "https://digitize.gp.lib.mi.us/history/newspapers/grossePointeNews/year_ranges/1960s/1968/pdf/1968-01-18.pdf",
+   "https://about.usps.com/who-we-are/postal-history/electric-vehicles.pdf",
+   "https://ntrs.nasa.gov/api/citations/19780009990/downloads/19780009990.pdf",
+   "https://www.amgeneral.com/who-we-are/heritage/",
+   "https://www.youtube.com/watch?v=DeV9GXncAzs",
+   "https://www.media.stellantis.com/uk-en/jeep/press/all-new-jeep-cherokee-no-compromises-it-s-the-complete-car-press-pack",
+   "https://tile.loc.gov/storage-services/master/pnp/habshaer/mi/mi0700/mi0773/data/mi0773data.pdf",
+   "https://tfpl.sfo2.digitaloceanspaces.com/Newspapers/Times-News_TF251/PDF/1967_12_12.pdf"
+  ],
+  "STREETSCOOTER": [
+   "https://wzl.rwth-aachen.de/cms/www_files/WZL-Jahresbericht-2016-Web.pdf",
+   "https://publications.rwth-aachen.de/record/709867/files/709867.pdf",
+   "https://group.dhl.com/en/media-relations/press-releases/2018/streetscooter-receives-approval-for-large-series-production.html",
+   "https://media.ford.com/content/dam/fordmedia/Europe/de/2018/00_Roadshow2018/A%20Texte/Statement%20-%20Ford%20Brand%20Experience%20Tour%20November2018.pdf",
+   "https://group.dhl.com/content/dam/deutschepostdhl/en/media-center/responsibility/dpdhl-corporate-responsibility-report-2018.pdf",
+   "https://reporting-hub.group.dhl.com/ecomaXL/files/DPDHL-2020-Annual-Report.pdf",
+   "https://group.dhl.com/en/media-relations/press-releases/2022/deutsche-post-dhl-group-sells-streetscooter-production-rights-to-odin-automotive.html",
+   "https://www.streetscooter.com/en/",
+   "https://www.streetscooter.com/en/legal-notice/"
   ]
  },
  "ev_src": {
@@ -16123,6 +17097,71 @@
    [
     "https://news.cadillaceurope.com/en/cadillac/newsroom.detail.html/Pages/news/eur/en/cadillac/2024/05-13-shares-new-leasing-price-for-french-customers.html"
    ]
+  ],
+  "MILBURN": [
+   [
+    "https://www.utoledo.edu/library/virtualexhibitions/wtx/timeline.html",
+    "https://www.utoledo.edu/library/virtualexhibitions/wtx/media/wtxcat.pdf"
+   ],
+   [
+    "https://heritagemuseumsandgardens.org/hmg/1917-milburn-light-electric/"
+   ]
+  ],
+  "ELECTRIC VEHICLE COMPANY": [
+   [
+    "https://autohistory.org/wp-content/uploads/2022/11/SAHJ315.pdf"
+   ],
+   [
+    "https://autohistory.org/wp-content/uploads/2022/11/SAHJ315.pdf",
+    "https://api.drum.lib.umd.edu/server/api/core/bitstreams/ea4d4b6b-05b5-4d52-8508-69d38874600b/content"
+   ],
+   [
+    "https://www.thehenryford.org/collections/explore/artifact/364383"
+   ]
+  ],
+  "SOLECTRIA": [
+   [
+    "https://www.govinfo.gov/content/pkg/GOVPUB-Y1_2-dc1f25e0599dc9d41b59ce9421031a96/html/GOVPUB-Y1_2-dc1f25e0599dc9d41b59ce9421031a96.htm"
+   ],
+   [
+    "https://news.mit.edu/1994/solar-0629"
+   ],
+   [
+    "https://www.energy.gov/sites/default/files/2015/05/f22/vehicle_energy_storage_r_and_d_linkages.pdf",
+    "https://www.detroithistorical.org/learn/online-research/collection/photo/print-photographic-12373"
+   ],
+   [
+    "https://about.usps.com/who-we-are/postal-history/electric-vehicles.pdf"
+   ]
+  ],
+  "AMC": [
+   [
+    "https://www.govinfo.gov/content/pkg/CHRG-94shrg68367/pdf/CHRG-94shrg68367.pdf",
+    "https://digitize.gp.lib.mi.us/history/newspapers/grossePointeNews/year_ranges/1960s/1968/pdf/1968-01-18.pdf",
+    "https://tfpl.sfo2.digitaloceanspaces.com/Newspapers/Times-News_TF251/PDF/1967_12_12.pdf"
+   ],
+   [
+    "https://about.usps.com/who-we-are/postal-history/electric-vehicles.pdf",
+    "https://ntrs.nasa.gov/api/citations/19780009990/downloads/19780009990.pdf"
+   ],
+   [
+    "https://www.youtube.com/watch?v=DeV9GXncAzs"
+   ]
+  ],
+  "STREETSCOOTER": [
+   [
+    "https://publications.rwth-aachen.de/record/709867/files/709867.pdf"
+   ],
+   [
+    "https://group.dhl.com/en/media-relations/press-releases/2018/streetscooter-receives-approval-for-large-series-production.html"
+   ],
+   [
+    "https://media.ford.com/content/dam/fordmedia/Europe/de/2018/00_Roadshow2018/A%20Texte/Statement%20-%20Ford%20Brand%20Experience%20Tour%20November2018.pdf",
+    "https://group.dhl.com/en/media-relations/press-releases/2018/streetscooter-receives-approval-for-large-series-production.html"
+   ],
+   [
+    "https://group.dhl.com/en/media-relations/press-releases/2018/streetscooter-receives-approval-for-large-series-production.html"
+   ]
   ]
  },
  "ev_chem": {
@@ -16526,6 +17565,32 @@
    null,
    null,
    null
+  ],
+  "MILBURN": [
+   null,
+   null
+  ],
+  "ELECTRIC VEHICLE COMPANY": [
+   null,
+   null,
+   null
+  ],
+  "SOLECTRIA": [
+   null,
+   "NiMH",
+   "NiMH",
+   null
+  ],
+  "AMC": [
+   "NiCd",
+   null,
+   null
+  ],
+  "STREETSCOOTER": [
+   null,
+   null,
+   "Li-ion",
+   null
   ]
  },
  "page": {
@@ -16542,7 +17607,7 @@
    "desc": "{b} v Autopedii FutureOfCars.eu: historie značky, elektromobily v její historii, vybrané modely s bateriemi a podíl na evropském trhu elektromobilů.",
    "allH1": "Značky aut a jejich elektromobily",
    "allTitle": "Značky aut a elektromobily | Autopedie FutureOfCars.eu",
-   "allLead": "89 automobilových značek: historie, elektromobily v jejich historii, modely s bateriemi a podíl na evropském trhu.",
+   "allLead": "94 automobilových značek: historie, elektromobily v jejich historii, modely s bateriemi a podíl na evropském trhu.",
    "histH": "Úplná historie",
    "histMeta": "{n} {ch} · asi {m} min čtení",
    "histEn": "Úplná historie je zatím jen v angličtině.",
@@ -16571,7 +17636,7 @@
    "desc": "{b} in the FutureOfCars.eu Autopedia: brand history, electric cars in its history, selected models with batteries and share of the European EV market.",
    "allH1": "Car brands and their electric cars",
    "allTitle": "Car brands and electric cars | FutureOfCars.eu Autopedia",
-   "allLead": "89 car brands: history, electric cars in their history, models with batteries and share of the European market.",
+   "allLead": "94 car brands: history, electric cars in their history, models with batteries and share of the European market.",
    "histH": "Full history",
    "histMeta": "{n} {ch} · about {m} min read",
    "histEn": "",
@@ -16600,7 +17665,7 @@
    "desc": "{b} in der Autopedia von FutureOfCars.eu: Markengeschichte, Elektroautos in ihrer Geschichte, ausgewählte Modelle mit Batterien und Anteil am europäischen E-Auto-Markt.",
    "allH1": "Automarken und ihre Elektroautos",
    "allTitle": "Automarken und Elektroautos | Autopedia FutureOfCars.eu",
-   "allLead": "89 Automarken: Geschichte, Elektroautos in ihrer Geschichte, Modelle mit Batterien und Anteil am europäischen Markt.",
+   "allLead": "94 Automarken: Geschichte, Elektroautos in ihrer Geschichte, Modelle mit Batterien und Anteil am europäischen Markt.",
    "histH": "Vollständige Geschichte",
    "histMeta": "{n} {ch} · etwa {m} Min. Lesezeit",
    "histEn": "Die vollständige Geschichte gibt es vorerst nur auf Englisch.",
@@ -16629,7 +17694,7 @@
    "desc": "{b} w Autopedii FutureOfCars.eu: historia marki, samochody elektryczne w jej historii, wybrane modele z bateriami i udział w europejskim rynku elektryków.",
    "allH1": "Marki samochodów i ich elektryki",
    "allTitle": "Marki samochodów i elektryki | Autopedia FutureOfCars.eu",
-   "allLead": "89 marek samochodów: historia, elektryki w ich historii, modele z bateriami i udział w rynku europejskim.",
+   "allLead": "94 marek samochodów: historia, elektryki w ich historii, modele z bateriami i udział w rynku europejskim.",
    "histH": "Pełna historia",
    "histMeta": "{n} {ch} · ok. {m} min czytania",
    "histEn": "Pełna historia jest na razie dostępna tylko po angielsku.",
@@ -16658,7 +17723,7 @@
    "desc": "{b} dans l’Autopédie de FutureOfCars.eu : histoire de la marque, voitures électriques dans son histoire, modèles choisis avec batteries et part du marché européen des VE.",
    "allH1": "Marques automobiles et leurs voitures électriques",
    "allTitle": "Marques automobiles et voitures électriques | Autopédie FutureOfCars.eu",
-   "allLead": "89 marques automobiles : histoire, voitures électriques dans leur histoire, modèles avec batteries et part du marché européen.",
+   "allLead": "94 marques automobiles : histoire, voitures électriques dans leur histoire, modèles avec batteries et part du marché européen.",
    "histH": "Histoire complète",
    "histMeta": "{n} {ch} · environ {m} min de lecture",
    "histEn": "L’histoire complète n’existe pour l’instant qu’en anglais.",
@@ -16687,7 +17752,7 @@
    "desc": "{b} en la Autopedia de FutureOfCars.eu: historia de la marca, eléctricos en su historia, modelos seleccionados con baterías y cuota del mercado europeo de eléctricos.",
    "allH1": "Marcas de coches y sus eléctricos",
    "allTitle": "Marcas de coches y eléctricos | Autopedia FutureOfCars.eu",
-   "allLead": "89 marcas de coches: historia, eléctricos en su historia, modelos con baterías y cuota del mercado europeo.",
+   "allLead": "94 marcas de coches: historia, eléctricos en su historia, modelos con baterías y cuota del mercado europeo.",
    "histH": "Historia completa",
    "histMeta": "{n} {ch} · unos {m} min de lectura",
    "histEn": "Por ahora la historia completa solo está en inglés.",
@@ -16716,7 +17781,7 @@
    "desc": "{b} nell’Autopedia di FutureOfCars.eu: storia del marchio, auto elettriche nella sua storia, modelli scelti con batterie e quota del mercato europeo delle elettriche.",
    "allH1": "Marchi auto e le loro elettriche",
    "allTitle": "Marchi auto ed elettriche | Autopedia FutureOfCars.eu",
-   "allLead": "89 marchi auto: storia, elettriche nella loro storia, modelli con batterie e quota del mercato europeo.",
+   "allLead": "94 marchi auto: storia, elettriche nella loro storia, modelli con batterie e quota del mercato europeo.",
    "histH": "Storia completa",
    "histMeta": "{n} {ch} · circa {m} min di lettura",
    "histEn": "Per ora la storia completa è disponibile solo in inglese.",
@@ -17029,6 +18094,26 @@
   },
   "CADILLAC": {
    "c": "B"
+  },
+  "MILBURN": {
+   "c": "C",
+   "y": "1914–1923"
+  },
+  "ELECTRIC VEHICLE COMPANY": {
+   "c": "C",
+   "y": "1897–1907"
+  },
+  "SOLECTRIA": {
+   "c": "C",
+   "y": "1989–2005"
+  },
+  "AMC": {
+   "c": "C",
+   "y": "1954–1987"
+  },
+  "STREETSCOOTER": {
+   "c": "C",
+   "y": "2010–2022"
   }
  }
 }
