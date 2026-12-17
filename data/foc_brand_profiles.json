@@ -2063,6 +2063,167 @@
       "Canoo oznámilo objednávku pravostranných elektrických LDV 190 pro americkou poštu."
      ]
     ]
+   },
+   "MASERATI": {
+    "t": "Bratři Maseratiové založili značku v Boloni v roce 1914. Dnes patří Stellantisu a sídlí v Modeně. Bateriová řada Folgore zahrnuje GranTurismo, GranCabrio a SUV Grecale.",
+    "f": [
+     "Trojzubec navrhl Mario Maserati podle Neptunovy fontány v Boloni.",
+     "GranTurismo Folgore používá jeden elektromotor vpředu a dva vzadu, takže může samostatně řídit hnací sílu každého zadního kola."
+    ],
+    "e": [
+     [
+      2020,
+      "Maserati představilo program bateriových automobilů Folgore."
+     ],
+     [
+      2023,
+      "GranTurismo Folgore vstoupilo do elektrického silničního programu značky."
+     ],
+     [
+      2023,
+      "Maserati MSG Racing zahájilo soutěžení ve Formuli E."
+     ],
+     [
+      2023,
+      "V Šanghaji se představilo Grecale Folgore."
+     ],
+     [
+      2024,
+      "V Rimini mělo premiéru GranCabrio Folgore."
+     ],
+     [
+      2026,
+      "Prosincový plán rozšířil budoucí program o hybridní a elektrické pohony s prodlužovačem dojezdu."
+     ]
+    ]
+   },
+   "ABARTH": {
+    "t": "Carlo Abarth založil se Guidem Scagliarinim společnost Abarth & C. v roce 1949. Značka dnes patří Stellantisu a má zázemí v Turíně. Evropský bateriový program tvoří sportovní 500e a 600e.",
+    "f": [
+     "Štír ve znaku odkazuje na astrologické znamení Carla Abartha.",
+     "Sound Generator v elektrické 500e přehrává upravovaný zvuk inspirovaný spalovacím motorem a řidič jej může vypnout."
+    ],
+    "e": [
+     [
+      2022,
+      "Abarth představil bateriovou 500e."
+     ],
+     [
+      2023,
+      "Evropská nabídka 500e se rozšířila o hatchback a cabrio ve výbavě Turismo."
+     ],
+     [
+      2024,
+      "Představil se elektrický 600e s předním pohonem a diferenciálem Torsen."
+     ]
+    ]
+   },
+   "GEELY": {
+    "t": "Geely založil Li Shufu v roce 1986 a automobilová výroba začala v devadesátých letech. Značka má zázemí v Chang-čou a patří do programu kotované Geely Automobile Holdings pod kontrolou skupiny Geely Holding. V Evropě nabízí bateriové E5 či EX5 a dobíjecí Starray EM-i.",
+    "f": [
+     "Geely začínalo součástmi pro lednice a před automobily vyrábělo motocykly.",
+     "Jméno EX5 EM-i označuje na některých trzích dobíjecí hybrid, zatímco EX5 bez tohoto dodatku je bateriový elektromobil."
+    ],
+    "e": [
+     [
+      2018,
+      "Nabídka Geely zahrnovala bateriové Emgrand EV450 a GSe."
+     ],
+     [
+      2019,
+      "V Singapuru se představila bateriová řada Geometry se sedanem A."
+     ],
+     [
+      2020,
+      "Skupina zveřejnila elektrickou architekturu SEA."
+     ],
+     [
+      2023,
+      "Rodina Galaxy zahrnula dobíjecí hybridní a bateriový program."
+     ],
+     [
+      2024,
+      "Geely představilo baterii Short Blade s chemií LFP a globální EX5."
+     ],
+     [
+      2025,
+      "Bateriové EX5 vstoupilo do Polska a Británie."
+     ],
+     [
+      2026,
+      "E5 a Starray EM-i rozšířily přítomnost značky v západní Evropě."
+     ]
+    ]
+   },
+   "LUCID": {
+    "t": "Lucid vznikl z vývojové společnosti Atieva založené v roce 2007. Veřejně obchodovanou Lucid Group se sídlem v kalifornském Newarku ovládá saúdský fond PIF prostřednictvím společnosti Ayar. Bateriové Air a Gravity doplňuje vývoj elektrických technologií pro jiné výrobce.",
+    "f": [
+     "Před výrobou vlastních automobilů dodávala Atieva bateriové systémy pro elektrická vozidla a později pro motorsport.",
+     "Air Touring pro rok 2025 používá architekturu 700+ V, zatímco Grand Touring má 900+ V."
+    ],
+    "e": [
+     [
+      2016,
+      "Lucid představil elektrický sedan Air."
+     ],
+     [
+      2018,
+      "Atieva zahájila dodávky závodních bateriových systémů umožňujících celý závod bez výměny vozu."
+     ],
+     [
+      2021,
+      "Začaly zákaznické dodávky Airu."
+     ],
+     [
+      2022,
+      "První Airy dostali zákazníci v Německu a Nizozemsku."
+     ],
+     [
+      2023,
+      "Otevřela se saúdská montáž AMP-2 a začala technologická spolupráce s Aston Martinem."
+     ],
+     [
+      2024,
+      "V Arizoně začala sériová výroba Gravity."
+     ],
+     [
+      2026,
+      "Lucid představil projekty Cosmos a Earth na platformě Midsize."
+     ]
+    ]
+   },
+   "MICROLINO": {
+    "t": "Microlino je elektrický projekt rodiny Ouboterů, veřejně představený v roce 2016. Zázemí má ve švýcarském Küsnachtu a patří do rodinného programu Micro. Standardní verze a Spiaggina jsou bateriové čtyřkolky L7e, pomalejší Lite spadá do L6e.",
+    "f": [
+     "Přední dveře umožňují nastupovat přímo před vozidlem a kabina má dvě místa vedle sebe.",
+     "Výrobce zveřejňuje dojezd Microlina podle motocyklového zkušebního cyklu WMTC."
+    ],
+    "e": [
+     [
+      2016,
+      "Na ženevském autosalonu se představil bateriový prototyp Microlino."
+     ],
+     [
+      2018,
+      "První generace získala evropské typové schválení."
+     ],
+     [
+      2021,
+      "Vznikl první prototyp Microlina 2.0 se samonosnou karoserií."
+     ],
+     [
+      2022,
+      "V Turíně začala sériová výroba."
+     ],
+     [
+      2024,
+      "V Ženevě se představilo sériové Lite kategorie L6e."
+     ],
+     [
+      2025,
+      "Nabídku rozšířila otevřená Spiaggina."
+     ]
+    ]
    }
   },
   "en": {
@@ -4121,6 +4282,167 @@
      [
       2024,
       "Canoo announced an order for right-hand-drive electric LDV 190s for the US Postal Service."
+     ]
+    ]
+   },
+   "MASERATI": {
+    "t": "The Maserati brothers established the brand in Bologna in 1914. It now belongs to Stellantis and is based in Modena. Its Folgore battery-electric family comprises the GranTurismo, GranCabrio and Grecale SUV.",
+    "f": [
+     "Mario Maserati designed the Trident after the Fountain of Neptune in Bologna.",
+     "The GranTurismo Folgore uses one electric motor at the front and two at the rear, allowing independent control of driving force at each rear wheel."
+    ],
+    "e": [
+     [
+      2020,
+      "Maserati presented its Folgore battery-electric programme."
+     ],
+     [
+      2023,
+      "The GranTurismo Folgore joined the brand’s electric road-car programme."
+     ],
+     [
+      2023,
+      "Maserati MSG Racing began competing in Formula E."
+     ],
+     [
+      2023,
+      "The Grecale Folgore appeared in Shanghai."
+     ],
+     [
+      2024,
+      "The GranCabrio Folgore premiered in Rimini."
+     ],
+     [
+      2026,
+      "The December plan expanded the future programme to include hybrid and range-extended electric powertrains."
+     ]
+    ]
+   },
+   "ABARTH": {
+    "t": "Carlo Abarth established Abarth & C. with Guido Scagliarini in 1949. The brand now belongs to Stellantis and has its base in Turin. Its European battery-electric programme comprises the sporting 500e and 600e.",
+    "f": [
+     "The Scorpion emblem refers to Carlo Abarth’s astrological sign.",
+     "The electric 500e’s Sound Generator plays a varying combustion-engine-inspired sound and can be switched off by the driver."
+    ],
+    "e": [
+     [
+      2022,
+      "Abarth presented the battery-electric 500e."
+     ],
+     [
+      2023,
+      "The European 500e range expanded with Turismo hatchback and cabrio versions."
+     ],
+     [
+      2024,
+      "The electric 600e appeared with front-wheel drive and a Torsen differential."
+     ]
+    ]
+   },
+   "GEELY": {
+    "t": "Li Shufu founded Geely in 1986, and car manufacturing began in the nineties. Based in Hangzhou, the brand operates within listed Geely Automobile Holdings under the control of Geely Holding. Its European offering includes the battery-electric E5 or EX5 and Starray EM-i plug-in hybrid.",
+    "f": [
+     "Geely began with refrigerator components and manufactured motorcycles before cars.",
+     "The EX5 EM-i name denotes a plug-in hybrid in some markets, whereas the EX5 without that suffix is battery-electric."
+    ],
+    "e": [
+     [
+      2018,
+      "Geely’s offering included the battery-electric Emgrand EV450 and GSe."
+     ],
+     [
+      2019,
+      "The Geometry battery-electric family appeared in Singapore with the A saloon."
+     ],
+     [
+      2020,
+      "The group announced the SEA electric architecture."
+     ],
+     [
+      2023,
+      "The Galaxy family included plug-in hybrid and battery-electric programmes."
+     ],
+     [
+      2024,
+      "Geely presented the LFP Short Blade battery and global EX5."
+     ],
+     [
+      2025,
+      "The battery-electric EX5 entered Poland and Britain."
+     ],
+     [
+      2026,
+      "The E5 and Starray EM-i expanded the brand’s presence in Western Europe."
+     ]
+    ]
+   },
+   "LUCID": {
+    "t": "Lucid developed from Atieva, an engineering company founded in 2007. Saudi Arabia’s PIF controls publicly traded Lucid Group, headquartered in Newark, California, through Ayar. The battery-electric Air and Gravity are complemented by electric-technology development for other manufacturers.",
+    "f": [
+     "Before manufacturing its own cars, Atieva supplied battery systems for electric vehicles and subsequently motorsport.",
+     "The 2025 Air Touring uses a 700+ V architecture, while the Grand Touring has 900+ V."
+    ],
+    "e": [
+     [
+      2016,
+      "Lucid presented the electric Air saloon."
+     ],
+     [
+      2018,
+      "Atieva began supplying racing battery systems enabling an entire race without changing cars."
+     ],
+     [
+      2021,
+      "Air customer deliveries began."
+     ],
+     [
+      2022,
+      "Customers in Germany and the Netherlands received the first European Airs."
+     ],
+     [
+      2023,
+      "Saudi AMP-2 assembly opened and the Aston Martin technology collaboration began."
+     ],
+     [
+      2024,
+      "Series production of the Gravity began in Arizona."
+     ],
+     [
+      2026,
+      "Lucid presented the Cosmos and Earth projects on its Midsize platform."
+     ]
+    ]
+   },
+   "MICROLINO": {
+    "t": "Microlino is the Ouboter family’s electric-vehicle project, publicly presented in 2016. Based in Küsnacht, Switzerland, it forms part of the family’s Micro programme. The standard version and Spiaggina are L7e battery-electric quadricycles, while the slower Lite falls within L6e.",
+    "f": [
+     "The front door allows entry directly ahead of the vehicle, and the cabin has two side-by-side seats.",
+     "The manufacturer publishes Microlino range figures using the WMTC motorcycle test cycle."
+    ],
+    "e": [
+     [
+      2016,
+      "The Microlino battery-electric prototype appeared at the Geneva motor show."
+     ],
+     [
+      2018,
+      "The first generation received European type approval."
+     ],
+     [
+      2021,
+      "The first Microlino 2.0 prototype received a self-supporting body."
+     ],
+     [
+      2022,
+      "Series production began in Turin."
+     ],
+     [
+      2024,
+      "The production L6e Lite appeared in Geneva."
+     ],
+     [
+      2025,
+      "The open Spiaggina joined the offering."
      ]
     ]
    }
@@ -6183,6 +6505,167 @@
       "Canoo gab eine Bestellung rechtsgelenkter elektrischer LDV 190 für die US-Post bekannt."
      ]
     ]
+   },
+   "MASERATI": {
+    "t": "Die Brüder Maserati gründeten die Marke 1914 in Bologna. Heute gehört sie zu Stellantis und hat ihren Sitz in Modena. Die batterieelektrische Modellfamilie Folgore umfasst GranTurismo, GranCabrio und das SUV Grecale.",
+    "f": [
+     "Mario Maserati entwarf den Dreizack nach dem Neptunbrunnen in Bologna.",
+     "Der GranTurismo Folgore nutzt vorn einen Elektromotor und hinten zwei, sodass die Steuerung die Antriebskraft an jedem Hinterrad unabhängig regeln kann."
+    ],
+    "e": [
+     [
+      2020,
+      "Maserati stellte sein batterieelektrisches Programm Folgore vor."
+     ],
+     [
+      2023,
+      "Der GranTurismo Folgore ergänzte das elektrische Straßenprogramm der Marke."
+     ],
+     [
+      2023,
+      "Maserati MSG Racing trat in der Formel E an."
+     ],
+     [
+      2023,
+      "Der Grecale Folgore zeigte sich in Shanghai."
+     ],
+     [
+      2024,
+      "Das GranCabrio Folgore feierte in Rimini Premiere."
+     ],
+     [
+      2026,
+      "Der Dezember-Plan erweiterte das künftige Programm um Hybrid- und Elektroantriebe mit Reichweitenverlängerer."
+     ]
+    ]
+   },
+   "ABARTH": {
+    "t": "Carlo Abarth gründete 1949 gemeinsam mit Guido Scagliarini Abarth & C. Heute gehört die Marke zu Stellantis und hat ihren Sitz in Turin. Das europäische Batterieprogramm umfasst die sportlichen Modelle 500e und 600e.",
+    "f": [
+     "Der Skorpion im Emblem greift das Sternzeichen von Carlo Abarth auf.",
+     "Der Sound Generator im elektrischen 500e erzeugt einen variablen Klang nach dem Vorbild eines Verbrennungsmotors und lässt sich abschalten."
+    ],
+    "e": [
+     [
+      2022,
+      "Abarth stellte den batterieelektrischen 500e vor."
+     ],
+     [
+      2023,
+      "Das europäische Angebot des 500e wuchs um Hatchback und Cabrio in der Ausführung Turismo."
+     ],
+     [
+      2024,
+      "Der elektrische 600e erschien mit Frontantrieb und Torsen-Differenzial."
+     ]
+    ]
+   },
+   "GEELY": {
+    "t": "Li Shufu gründete Geely 1986, der Automobilbau begann in den neunziger Jahren. Mit Sitz in Hangzhou gehört die Marke zum Programm der börsennotierten Geely Automobile Holdings unter Kontrolle von Geely Holding. In Europa umfasst das Angebot die Elektroautos E5 beziehungsweise EX5 und den Plug-in-Hybrid Starray EM-i.",
+    "f": [
+     "Geely begann mit Bauteilen für Kühlschränke und fertigte vor den Autos Motorräder.",
+     "Der Name EX5 EM-i bezeichnet auf einigen Märkten einen Plug-in-Hybrid, während der EX5 ohne Zusatz ein Batterie-Elektroauto ist."
+    ],
+    "e": [
+     [
+      2018,
+      "Geelys Angebot umfasste die Elektroautos Emgrand EV450 und GSe."
+     ],
+     [
+      2019,
+      "In Singapur erschien die Elektro-Familie Geometry mit der Limousine A."
+     ],
+     [
+      2020,
+      "Der Konzern gab die Elektroarchitektur SEA bekannt."
+     ],
+     [
+      2023,
+      "Die Familie Galaxy schloss Plug-in-Hybrid- und Elektroprogramme ein."
+     ],
+     [
+      2024,
+      "Geely stellte die LFP-Batterie Short Blade und den globalen EX5 vor."
+     ],
+     [
+      2025,
+      "Der Elektro-EX5 startete in Polen und Großbritannien."
+     ],
+     [
+      2026,
+      "E5 und Starray EM-i bauten die Präsenz der Marke in Westeuropa aus."
+     ]
+    ]
+   },
+   "LUCID": {
+    "t": "Lucid ging aus Atieva hervor, einem 2007 gegründeten Entwicklungsunternehmen. Den börsennotierten Lucid Group mit Sitz im kalifornischen Newark steuert Saudi-Arabiens PIF über Ayar. Die batterieelektrischen Modelle Air und Gravity ergänzt die Entwicklung elektrischer Technik für andere Hersteller.",
+    "f": [
+     "Vor der Fertigung eigener Autos lieferte Atieva Batteriesysteme für Elektrofahrzeuge und später für den Motorsport.",
+     "Der Air Touring des Modelljahrs 2025 nutzt eine Architektur mit über 700 V, während der Grand Touring über 900 V einsetzt."
+    ],
+    "e": [
+     [
+      2016,
+      "Lucid stellte die elektrische Limousine Air vor."
+     ],
+     [
+      2018,
+      "Atieva begann mit der Lieferung von Rennbatterien für ein ganzes Rennen ohne Fahrzeugwechsel."
+     ],
+     [
+      2021,
+      "Die Kundenauslieferungen des Air starteten."
+     ],
+     [
+      2022,
+      "Kunden in Deutschland und den Niederlanden erhielten die ersten europäischen Air."
+     ],
+     [
+      2023,
+      "Die saudi-arabische Montage AMP-2 öffnete, und die Technikkooperation mit Aston Martin begann."
+     ],
+     [
+      2024,
+      "In Arizona startete die Serienfertigung des Gravity."
+     ],
+     [
+      2026,
+      "Lucid stellte die Projekte Cosmos und Earth auf der Midsize-Plattform vor."
+     ]
+    ]
+   },
+   "MICROLINO": {
+    "t": "Microlino ist das Elektrofahrzeugprojekt der Familie Ouboter, das 2016 erstmals öffentlich gezeigt wurde. Es hat seinen Sitz im schweizerischen Küsnacht und gehört zum Familienprogramm Micro. Standardausführung und Spiaggina sind leichte Elektro-Vierradfahrzeuge der Klasse L7e, das langsamere Lite fällt unter L6e.",
+    "f": [
+     "Die Fronttür erlaubt den Einstieg direkt vor dem Fahrzeug, die Kabine bietet zwei Plätze nebeneinander.",
+     "Der Hersteller veröffentlicht Reichweitenangaben für das Microlino nach dem Motorrad-Prüfzyklus WMTC."
+    ],
+    "e": [
+     [
+      2016,
+      "Auf dem Genfer Autosalon erschien der elektrische Prototyp Microlino."
+     ],
+     [
+      2018,
+      "Die erste Generation erhielt die europäische Typgenehmigung."
+     ],
+     [
+      2021,
+      "Der erste Prototyp des Microlino 2.0 erhielt eine selbsttragende Karosserie."
+     ],
+     [
+      2022,
+      "In Turin begann die Serienfertigung."
+     ],
+     [
+      2024,
+      "In Genf erschien das Serienmodell Lite der Klasse L6e."
+     ],
+     [
+      2025,
+      "Die offene Spiaggina ergänzte das Angebot."
+     ]
+    ]
    }
   },
   "pl": {
@@ -8241,6 +8724,167 @@
      [
       2024,
       "Canoo ogłosiło zamówienie na prawostronne elektryczne pojazdy LDV 190 dla amerykańskiej poczty."
+     ]
+    ]
+   },
+   "MASERATI": {
+    "t": "Bracia Maserati założyli markę w Bolonii w 1914 roku. Dziś należy ona do Stellantisu, a jej siedziba mieści się w Modenie. Rodzina elektrycznych modeli Folgore obejmuje GranTurismo, GranCabrio oraz SUV Grecale.",
+    "f": [
+     "Mario Maserati zaprojektował trójząb na wzór Fontanny Neptuna w Bolonii.",
+     "GranTurismo Folgore ma jeden silnik elektryczny z przodu i dwa z tyłu, dzięki czemu siłę napędową każdego tylnego koła można sterować niezależnie."
+    ],
+    "e": [
+     [
+      2020,
+      "Maserati przedstawiło elektryczny program Folgore."
+     ],
+     [
+      2023,
+      "GranTurismo Folgore dołączyło do programu elektrycznych samochodów drogowych marki."
+     ],
+     [
+      2023,
+      "Maserati MSG Racing rozpoczęło starty w Formule E."
+     ],
+     [
+      2023,
+      "Grecale Folgore zadebiutowało w Szanghaju."
+     ],
+     [
+      2024,
+      "GranCabrio Folgore miało premierę w Rimini."
+     ],
+     [
+      2026,
+      "Grudniowy plan rozszerzył przyszły program o napęd hybrydowy i elektryczny z przedłużaczem zasięgu."
+     ]
+    ]
+   },
+   "ABARTH": {
+    "t": "Carlo Abarth założył w 1949 roku spółkę Abarth & C. razem z Guidem Scagliarinim. Dziś marka należy do Stellantisu i ma siedzibę w Turynie. Europejska gama bateryjna obejmuje sportowe modele 500e i 600e.",
+    "f": [
+     "Skorpion w logo nawiązuje do znaku zodiaku Carla Abartha.",
+     "Sound Generator w elektrycznym 500e odtwarza zmienny dźwięk inspirowany silnikiem spalinowym i kierowca może go wyłączyć."
+    ],
+    "e": [
+     [
+      2022,
+      "Abarth zaprezentował bateryjny model 500e."
+     ],
+     [
+      2023,
+      "Europejską ofertę 500e poszerzyły hatchback i cabrio w odmianie Turismo."
+     ],
+     [
+      2024,
+      "Pojawił się elektryczny 600e z napędem na przednie koła i mechanizmem różnicowym Torsen."
+     ]
+    ]
+   },
+   "GEELY": {
+    "t": "Li Shufu założył Geely w 1986 roku, a produkcja samochodów zaczęła się w latach dziewięćdziesiątych. Marka ma zaplecze w Hangzhou i działa w ramach notowanej spółki Geely Automobile Holdings, kontrolowanej przez Geely Holding. W Europie oferuje elektryczne E5 lub EX5 oraz hybrydę plug-in Starray EM-i.",
+    "f": [
+     "Geely zaczynało od części do lodówek, a przed samochodami produkowało motocykle.",
+     "Nazwa EX5 EM-i oznacza na części rynków hybrydę plug-in, podczas gdy EX5 bez tego dopisku jest samochodem bateryjnym."
+    ],
+    "e": [
+     [
+      2018,
+      "W ofercie Geely znalazły się elektryczne modele Emgrand EV450 i GSe."
+     ],
+     [
+      2019,
+      "W Singapuru zadebiutowała rodzina elektryczna Geometry z sedanem A."
+     ],
+     [
+      2020,
+      "Grupa ogłosiła architekturę elektryczną SEA."
+     ],
+     [
+      2023,
+      "Rodzina Galaxy objęła programy hybrydowe plug-in i bateryjne."
+     ],
+     [
+      2024,
+      "Geely zaprezentowało akumulator LFP Short Blade oraz globalny model EX5."
+     ],
+     [
+      2025,
+      "Bateryjny EX5 wszedł do Polski i Wielkiej Brytanii."
+     ],
+     [
+      2026,
+      "E5 i Starray EM-i poszerzyły obecność marki w Europie Zachodniej."
+     ]
+    ]
+   },
+   "LUCID": {
+    "t": "Lucid wyrósł ze spółki inżynieryjnej Atieva, założonej w 2007 roku. Notowanym na giełdzie Lucid Group z siedzibą w Newark w Kalifornii kieruje saudyjski PIF poprzez Ayar. Bateryjne modele Air i Gravity uzupełnia rozwój technologii elektrycznych dla innych producentów.",
+    "f": [
+     "Zanim Atieva zaczęła produkować własne samochody, dostarczała systemy akumulatorowe dla aut elektrycznych, a później także dla motorsportu.",
+     "Air Touring na rok modelowy 2025 wykorzystuje architekturę ponad 700 V, podczas gdy Grand Touring ma instalację ponad 900 V."
+    ],
+    "e": [
+     [
+      2016,
+      "Lucid zaprezentował elektrycznego sedana Air."
+     ],
+     [
+      2018,
+      "Atieva rozpoczęła dostawy akumulatorów wyścigowych pozwalających przejechać cały wyścig bez zmiany samochodu."
+     ],
+     [
+      2021,
+      "Ruszyły dostawy modelu Air do klientów."
+     ],
+     [
+      2022,
+      "Klienci w Niemczech i Holandii odebrali pierwsze europejskie egzemplarze Air."
+     ],
+     [
+      2023,
+      "Otwarto saudyjski zakład montażowy AMP-2 i rozpoczęto współpracę technologiczną z Aston Martinem."
+     ],
+     [
+      2024,
+      "W Arizonie ruszyła produkcja seryjna modelu Gravity."
+     ],
+     [
+      2026,
+      "Lucid przedstawił projekty Cosmos i Earth na platformie Midsize."
+     ]
+    ]
+   },
+   "MICROLINO": {
+    "t": "Microlino to projekt pojazdu elektrycznego rodziny Ouboterów, po raz pierwszy publicznie pokazany w 2016 roku. Ma zaplecze w szwajcarskim Küsnacht i należy do rodzinnego programu Micro. Wersja standardowa oraz Spiaggina to bateryjne czterokołowce L7e, a wolniejszy Lite zalicza się do L6e.",
+    "f": [
+     "Przednie drzwi pozwalają wsiadać bezpośrednio od przodu pojazdu, a kabina ma dwa miejsca obok siebie.",
+     "Producent podaje zasięgi Microlina według motocyklowego cyklu testowego WMTC."
+    ],
+    "e": [
+     [
+      2016,
+      "Na salonie samochodowym w Genewie pojawił się bateryjny prototyp Microlino."
+     ],
+     [
+      2018,
+      "Pierwsza generacja uzyskała europejską homologację typu."
+     ],
+     [
+      2021,
+      "Pierwszy prototyp Microlina 2.0 otrzymał samonośne nadwozie."
+     ],
+     [
+      2022,
+      "W Turynie rozpoczęła się produkcja seryjna."
+     ],
+     [
+      2024,
+      "W Genewie zadebiutowało seryjne Lite kategorii L6e."
+     ],
+     [
+      2025,
+      "Ofertę uzupełniła otwarta Spiaggina."
      ]
     ]
    }
@@ -10303,6 +10947,167 @@
       "Canoo a annoncé une commande de fourgons électriques LDV 190 à conduite à droite pour l’US Postal Service."
      ]
     ]
+   },
+   "MASERATI": {
+    "t": "Les frères Maserati ont fondé la marque à Bologne en 1914. Elle appartient aujourd’hui à Stellantis et son siège se trouve à Modène. Sa famille électrique Folgore comprend la GranTurismo, la GranCabrio et le SUV Grecale.",
+    "f": [
+     "Mario Maserati a dessiné le Trident d’après la fontaine de Neptune à Bologne.",
+     "La GranTurismo Folgore possède un moteur électrique à l’avant et deux à l’arrière, ce qui permet de piloter séparément la force motrice de chaque roue arrière."
+    ],
+    "e": [
+     [
+      2020,
+      "Maserati a présenté son programme électrique Folgore."
+     ],
+     [
+      2023,
+      "La GranTurismo Folgore a rejoint le programme de voitures routières électriques de la marque."
+     ],
+     [
+      2023,
+      "Maserati MSG Racing a commencé à courir en Formule E."
+     ],
+     [
+      2023,
+      "Le Grecale Folgore a été dévoilé à Shanghai."
+     ],
+     [
+      2024,
+      "La GranCabrio Folgore a été présentée en première à Rimini."
+     ],
+     [
+      2026,
+      "Le plan de décembre a élargi le programme futur aux motorisations hybrides et électriques à prolongateur d’autonomie."
+     ]
+    ]
+   },
+   "ABARTH": {
+    "t": "Carlo Abarth a fondé Abarth & C. avec Guido Scagliarini en 1949. La marque appartient aujourd’hui à Stellantis et a sa base à Turin. Son programme électrique européen comprend les sportives 500e et 600e.",
+    "f": [
+     "L’emblème du scorpion renvoie au signe astrologique de Carlo Abarth.",
+     "Le Sound Generator de la 500e électrique diffuse un son variable inspiré d’un moteur thermique, que le conducteur peut couper."
+    ],
+    "e": [
+     [
+      2022,
+      "Abarth a présenté la 500e électrique."
+     ],
+     [
+      2023,
+      "La gamme européenne de la 500e s’est élargie avec les versions Turismo berline et cabriolet."
+     ],
+     [
+      2024,
+      "La 600e électrique est apparue avec la traction avant et un différentiel Torsen."
+     ]
+    ]
+   },
+   "GEELY": {
+    "t": "Li Shufu a fondé Geely en 1986 et la production automobile a commencé dans les années 1990. Basée à Hangzhou, la marque fait partie de Geely Automobile Holdings, société cotée contrôlée par Geely Holding. En Europe, elle propose l’E5 ou EX5 électrique et l’hybride rechargeable Starray EM-i.",
+    "f": [
+     "Geely a commencé par des composants de réfrigérateurs et a fabriqué des motos avant les voitures.",
+     "Sur certains marchés, le nom EX5 EM-i désigne un hybride rechargeable, alors que l’EX5 sans ce suffixe est électrique."
+    ],
+    "e": [
+     [
+      2018,
+      "L’offre de Geely comprenait les modèles électriques Emgrand EV450 et GSe."
+     ],
+     [
+      2019,
+      "La famille électrique Geometry est apparue à Singapour avec la berline A."
+     ],
+     [
+      2020,
+      "Le groupe a annoncé l’architecture électrique SEA."
+     ],
+     [
+      2023,
+      "La famille Galaxy comprenait des programmes hybrides rechargeables et électriques."
+     ],
+     [
+      2024,
+      "Geely a présenté la batterie LFP Short Blade et l’EX5 mondial."
+     ],
+     [
+      2025,
+      "L’EX5 électrique est arrivé en Pologne et au Royaume-Uni."
+     ],
+     [
+      2026,
+      "L’E5 et le Starray EM-i ont étendu la présence de la marque en Europe occidentale."
+     ]
+    ]
+   },
+   "LUCID": {
+    "t": "Lucid est issue d’Atieva, société d’ingénierie fondée en 2007. Le groupe coté Lucid Group, dont le siège est à Newark en Californie, est contrôlé par le PIF saoudien via Ayar. Les modèles électriques à batterie Air et Gravity s’accompagnent du développement de technologies électriques pour d’autres constructeurs.",
+    "f": [
+     "Avant de fabriquer ses propres voitures, Atieva fournissait des systèmes de batteries pour véhicules électriques puis pour le sport automobile.",
+     "L’Air Touring millésime 2025 utilise une architecture de plus de 700 V, tandis que la Grand Touring dépasse 900 V."
+    ],
+    "e": [
+     [
+      2016,
+      "Lucid a présenté la berline électrique Air."
+     ],
+     [
+      2018,
+      "Atieva a commencé à fournir des batteries de course permettant de disputer une épreuve entière sans changer de voiture."
+     ],
+     [
+      2021,
+      "Les livraisons clients de l’Air ont débuté."
+     ],
+     [
+      2022,
+      "Des clients en Allemagne et aux Pays-Bas ont reçu les premières Air européennes."
+     ],
+     [
+      2023,
+      "L’assemblage saoudien AMP-2 a ouvert et la collaboration technologique avec Aston Martin a démarré."
+     ],
+     [
+      2024,
+      "La production de série du Gravity a commencé en Arizona."
+     ],
+     [
+      2026,
+      "Lucid a présenté les projets Cosmos et Earth sur sa plateforme Midsize."
+     ]
+    ]
+   },
+   "MICROLINO": {
+    "t": "Microlino est le projet de véhicule électrique de la famille Ouboter, présenté publiquement en 2016. Basé à Küsnacht, en Suisse, il fait partie du programme Micro de la famille. La version standard et la Spiaggina sont des quadricycles électriques L7e, tandis que la Lite, plus lente, relève de la catégorie L6e.",
+    "f": [
+     "La porte avant permet d’entrer directement par l’avant du véhicule, et l’habitacle compte deux sièges côte à côte.",
+     "Le constructeur publie les autonomies de la Microlino selon le cycle d’essai WMTC des motos."
+    ],
+    "e": [
+     [
+      2016,
+      "Le prototype électrique Microlino est apparu au Salon de Genève."
+     ],
+     [
+      2018,
+      "La première génération a obtenu la réception par type européenne."
+     ],
+     [
+      2021,
+      "Le premier prototype de la Microlino 2.0 a reçu une carrosserie autoportante."
+     ],
+     [
+      2022,
+      "La production en série a commencé à Turin."
+     ],
+     [
+      2024,
+      "La Lite L6e de série est apparue à Genève."
+     ],
+     [
+      2025,
+      "La Spiaggina ouverte a rejoint l’offre."
+     ]
+    ]
    }
   },
   "es": {
@@ -12363,6 +13168,167 @@
       "Canoo anunció un pedido de furgonetas eléctricas LDV 190 con volante a la derecha para el Servicio Postal de EE. UU."
      ]
     ]
+   },
+   "MASERATI": {
+    "t": "Los hermanos Maserati fundaron la marca en Bolonia en 1914. Hoy pertenece a Stellantis y tiene su sede en Módena. Su familia eléctrica Folgore incluye el GranTurismo, el GranCabrio y el SUV Grecale.",
+    "f": [
+     "Mario Maserati diseñó el Tridente inspirándose en la Fuente de Neptuno de Bolonia.",
+     "El GranTurismo Folgore lleva un motor eléctrico delante y dos detrás, lo que permite controlar por separado la fuerza motriz de cada rueda trasera."
+    ],
+    "e": [
+     [
+      2020,
+      "Maserati presentó su programa eléctrico Folgore."
+     ],
+     [
+      2023,
+      "El GranTurismo Folgore se incorporó al programa de coches eléctricos de calle de la marca."
+     ],
+     [
+      2023,
+      "Maserati MSG Racing empezó a competir en la Fórmula E."
+     ],
+     [
+      2023,
+      "El Grecale Folgore se presentó en Shanghái."
+     ],
+     [
+      2024,
+      "El GranCabrio Folgore se estrenó en Rímini."
+     ],
+     [
+      2026,
+      "El plan de diciembre amplió el programa futuro con motorizaciones híbridas y eléctricas con extensor de autonomía."
+     ]
+    ]
+   },
+   "ABARTH": {
+    "t": "Carlo Abarth fundó Abarth & C. con Guido Scagliarini en 1949. Hoy la marca pertenece a Stellantis y tiene su base en Turín. Su programa eléctrico europeo incluye los deportivos 500e y 600e.",
+    "f": [
+     "El emblema del escorpión alude al signo zodiacal de Carlo Abarth.",
+     "El Sound Generator del 500e eléctrico reproduce un sonido variable inspirado en un motor de combustión, y el conductor puede desactivarlo."
+    ],
+    "e": [
+     [
+      2022,
+      "Abarth presentó el 500e eléctrico."
+     ],
+     [
+      2023,
+      "La gama europea del 500e se amplió con las versiones Turismo hatchback y cabrio."
+     ],
+     [
+      2024,
+      "Llegó el 600e eléctrico con tracción delantera y diferencial Torsen."
+     ]
+    ]
+   },
+   "GEELY": {
+    "t": "Li Shufu fundó Geely en 1986 y la fabricación de coches empezó en los años noventa. Con sede en Hangzhou, la marca forma parte de Geely Automobile Holdings, empresa cotizada bajo el control de Geely Holding. En Europa ofrece el E5 o EX5 eléctrico y el híbrido enchufable Starray EM-i.",
+    "f": [
+     "Geely empezó con componentes para frigoríficos y fabricó motocicletas antes que coches.",
+     "En algunos mercados el nombre EX5 EM-i designa un híbrido enchufable, mientras que el EX5 sin ese sufijo es eléctrico."
+    ],
+    "e": [
+     [
+      2018,
+      "La oferta de Geely incluía los eléctricos Emgrand EV450 y GSe."
+     ],
+     [
+      2019,
+      "La familia eléctrica Geometry apareció en Singapur con la berlina A."
+     ],
+     [
+      2020,
+      "El grupo anunció la arquitectura eléctrica SEA."
+     ],
+     [
+      2023,
+      "La familia Galaxy incluía programas híbridos enchufables y eléctricos."
+     ],
+     [
+      2024,
+      "Geely presentó la batería LFP Short Blade y el EX5 global."
+     ],
+     [
+      2025,
+      "El EX5 eléctrico llegó a Polonia y al Reino Unido."
+     ],
+     [
+      2026,
+      "El E5 y el Starray EM-i ampliaron la presencia de la marca en Europa occidental."
+     ]
+    ]
+   },
+   "LUCID": {
+    "t": "Lucid surgió de Atieva, empresa de ingeniería fundada en 2007. El grupo cotizado Lucid Group, con sede en Newark, California, está controlado por el PIF saudí a través de Ayar. Los modelos eléctricos de batería Air y Gravity se complementan con el desarrollo de tecnología eléctrica para otros fabricantes.",
+    "f": [
+     "Antes de fabricar sus propios coches, Atieva suministraba sistemas de baterías para vehículos eléctricos y luego para competición.",
+     "El Air Touring del año modelo 2025 emplea una arquitectura de más de 700 V, mientras que el Grand Touring supera los 900 V."
+    ],
+    "e": [
+     [
+      2016,
+      "Lucid presentó la berlina eléctrica Air."
+     ],
+     [
+      2018,
+      "Atieva comenzó a suministrar baterías de competición que permitían completar una carrera entera sin cambiar de coche."
+     ],
+     [
+      2021,
+      "Comenzaron las entregas a clientes del Air."
+     ],
+     [
+      2022,
+      "Clientes en Alemania y Países Bajos recibieron los primeros Air europeos."
+     ],
+     [
+      2023,
+      "Abrió el montaje saudí AMP-2 y comenzó la colaboración tecnológica con Aston Martin."
+     ],
+     [
+      2024,
+      "Inició la producción en serie del Gravity en Arizona."
+     ],
+     [
+      2026,
+      "Lucid presentó los proyectos Cosmos y Earth sobre su plataforma Midsize."
+     ]
+    ]
+   },
+   "MICROLINO": {
+    "t": "Microlino es el proyecto de vehículo eléctrico de la familia Ouboter, presentado públicamente en 2016. Con sede en Küsnacht (Suiza), forma parte del programa Micro de la familia. La versión estándar y la Spiaggina son cuadriciclos eléctricos L7e, mientras que la Lite, más lenta, pertenece a la categoría L6e.",
+    "f": [
+     "La puerta frontal permite entrar directamente por delante del vehículo, y el habitáculo tiene dos asientos uno junto al otro.",
+     "El fabricante publica las autonomías del Microlino según el ciclo de ensayo WMTC para motocicletas."
+    ],
+    "e": [
+     [
+      2016,
+      "El prototipo eléctrico Microlino apareció en el Salón de Ginebra."
+     ],
+     [
+      2018,
+      "La primera generación obtuvo la homologación de tipo europea."
+     ],
+     [
+      2021,
+      "El primer prototipo del Microlino 2.0 recibió una carrocería autoportante."
+     ],
+     [
+      2022,
+      "La producción en serie comenzó en Turín."
+     ],
+     [
+      2024,
+      "El Lite L6e de serie apareció en Ginebra."
+     ],
+     [
+      2025,
+      "El Spiaggina abierto se sumó a la oferta."
+     ]
+    ]
    }
   },
   "it": {
@@ -14421,6 +15387,167 @@
      [
       2024,
       "Canoo annunciò un ordine di furgoni elettrici LDV 190 con guida a destra per lo US Postal Service."
+     ]
+    ]
+   },
+   "MASERATI": {
+    "t": "I fratelli Maserati fondarono il marchio a Bologna nel 1914. Oggi appartiene a Stellantis e ha sede a Modena. La sua famiglia elettrica Folgore comprende GranTurismo, GranCabrio e il SUV Grecale.",
+    "f": [
+     "Mario Maserati disegnò il Tridente ispirandosi alla Fontana del Nettuno di Bologna.",
+     "La GranTurismo Folgore ha un motore elettrico anteriore e due posteriori, così la forza motrice di ciascuna ruota posteriore si può gestire in modo indipendente."
+    ],
+    "e": [
+     [
+      2020,
+      "Maserati presentò il programma elettrico Folgore."
+     ],
+     [
+      2023,
+      "La GranTurismo Folgore entrò nel programma di auto stradali elettriche del marchio."
+     ],
+     [
+      2023,
+      "Maserati MSG Racing iniziò a gareggiare in Formula E."
+     ],
+     [
+      2023,
+      "Il Grecale Folgore debuttò a Shanghai."
+     ],
+     [
+      2024,
+      "La GranCabrio Folgore debuttò a Rimini."
+     ],
+     [
+      2026,
+      "Il piano di dicembre ha esteso il programma futuro alle motorizzazioni ibride ed elettriche con range extender."
+     ]
+    ]
+   },
+   "ABARTH": {
+    "t": "Carlo Abarth fondò la Abarth & C. con Guido Scagliarini nel 1949. Oggi il marchio appartiene a Stellantis e ha sede a Torino. Il suo programma elettrico europeo comprende le sportive 500e e 600e.",
+    "f": [
+     "Lo scorpione dello stemma richiama il segno zodiacale di Carlo Abarth.",
+     "Il Sound Generator della 500e elettrica riproduce un suono variabile ispirato al motore a combustione e il conducente può disattivarlo."
+    ],
+    "e": [
+     [
+      2022,
+      "Abarth presentò la 500e elettrica."
+     ],
+     [
+      2023,
+      "La gamma europea della 500e si ampliò con le versioni Turismo berlina e cabrio."
+     ],
+     [
+      2024,
+      "Arrivò la 600e elettrica con trazione anteriore e differenziale Torsen."
+     ]
+    ]
+   },
+   "GEELY": {
+    "t": "Li Shufu fondò Geely nel 1986 e la produzione di automobili iniziò negli anni Novanta. Con sede a Hangzhou, il marchio fa parte di Geely Automobile Holdings, società quotata controllata da Geely Holding. In Europa offre la E5 o EX5 elettrica e l’ibrida plug-in Starray EM-i.",
+    "f": [
+     "Geely iniziò con componenti per frigoriferi e produsse motociclette prima delle automobili.",
+     "In alcuni mercati il nome EX5 EM-i indica un’ibrida plug-in, mentre la EX5 senza questo suffisso è elettrica."
+    ],
+    "e": [
+     [
+      2018,
+      "L’offerta Geely comprendeva le elettriche Emgrand EV450 e GSe."
+     ],
+     [
+      2019,
+      "La famiglia elettrica Geometry debuttò a Singapore con la berlina A."
+     ],
+     [
+      2020,
+      "Il gruppo annunciò l’architettura elettrica SEA."
+     ],
+     [
+      2023,
+      "La famiglia Galaxy comprendeva programmi ibridi plug-in ed elettrici."
+     ],
+     [
+      2024,
+      "Geely presentò la batteria LFP Short Blade e la EX5 globale."
+     ],
+     [
+      2025,
+      "La EX5 elettrica arrivò in Polonia e nel Regno Unito."
+     ],
+     [
+      2026,
+      "La E5 e la Starray EM-i ampliarono la presenza del marchio nell’Europa occidentale."
+     ]
+    ]
+   },
+   "LUCID": {
+    "t": "Lucid è nata da Atieva, società di ingegneria fondata nel 2007. Il gruppo quotato Lucid Group, con sede a Newark in California, è controllato dal PIF saudita tramite Ayar. Ai modelli elettrici a batteria Air e Gravity si affianca lo sviluppo di tecnologie elettriche per altri costruttori.",
+    "f": [
+     "Prima di costruire proprie automobili, Atieva forniva sistemi di batterie per veicoli elettrici e poi per il motorsport.",
+     "La Air Touring per l’anno modello 2025 impiega un’architettura oltre 700 V, mentre la Grand Touring supera i 900 V."
+    ],
+    "e": [
+     [
+      2016,
+      "Lucid ha presentato la berlina elettrica Air."
+     ],
+     [
+      2018,
+      "Atieva ha avviato la fornitura di batterie da gara per completare un’intera corsa senza cambiare vettura."
+     ],
+     [
+      2021,
+      "Sono iniziate le consegne ai clienti della Air."
+     ],
+     [
+      2022,
+      "Clienti in Germania e Paesi Bassi hanno ricevuto le prime Air europee."
+     ],
+     [
+      2023,
+      "Ha aperto l’assemblaggio saudita AMP-2 ed è iniziata la collaborazione tecnologica con Aston Martin."
+     ],
+     [
+      2024,
+      "In Arizona è partita la produzione di serie della Gravity."
+     ],
+     [
+      2026,
+      "Lucid ha presentato i progetti Cosmos e Earth sulla piattaforma Midsize."
+     ]
+    ]
+   },
+   "MICROLINO": {
+    "t": "Microlino è il progetto di veicolo elettrico della famiglia Ouboter, presentato pubblicamente nel 2016. Ha sede a Küsnacht, in Svizzera, e fa parte del programma familiare Micro. Versione standard e Spiaggina sono quadricicli elettrici a batteria L7e, mentre la più lenta Lite rientra in L6e.",
+    "f": [
+     "La portiera anteriore consente di accedere direttamente davanti al veicolo e l’abitacolo ha due posti affiancati.",
+     "Il costruttore diffonde i dati di autonomia della Microlino secondo il ciclo motociclistico WMTC."
+    ],
+    "e": [
+     [
+      2016,
+      "Al Salone di Ginevra è comparso il prototipo elettrico a batteria Microlino."
+     ],
+     [
+      2018,
+      "La prima generazione ha ottenuto l’omologazione europea."
+     ],
+     [
+      2021,
+      "Il primo prototipo della Microlino 2.0 ha adottato una scocca portante."
+     ],
+     [
+      2022,
+      "A Torino è iniziata la produzione di serie."
+     ],
+     [
+      2024,
+      "A Ginevra ha esordito la Lite di serie nella categoria L6e."
+     ],
+     [
+      2025,
+      "L’offerta si è ampliata con la Spiaggina aperta."
      ]
     ]
    }
@@ -16938,6 +18065,187 @@
      "https://www.globenewswire.com/news-release/2025/01/18/3011752/0/en/canoo-inc-announces-chapter-7-bankruptcy-filing.html"
     ]
    }
+  ],
+  "MASERATI": [
+   {
+    "n": "GranTurismo Folgore",
+    "v": "EU launch specification 2023",
+    "mk": "EU",
+    "kw": 560,
+    "kwh": 83,
+    "kb": "u",
+    "tech": "BEV",
+    "r": 450,
+    "dc": 270,
+    "s": [
+     "https://www.media.stellantis.com/em-en/maserati/press/new-maserati-granturismo-2"
+    ]
+   },
+   {
+    "n": "GranCabrio Folgore",
+    "v": "EU specification June 2024",
+    "mk": "EU",
+    "kw": 560,
+    "kwh": 83,
+    "kb": "u",
+    "tech": "BEV",
+    "r": 447,
+    "dc": 270,
+    "s": [
+     "https://www.media.stellantis.com/us-en/maserati/press/new-maserati-grancabrio-folgore-press-kit-june-2024"
+    ]
+   },
+   {
+    "n": "Grecale Folgore",
+    "v": "EU presentation specification April 2023",
+    "mk": "EU",
+    "kw": 410,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": 150,
+    "s": [
+     "https://www.media.stellantis.com/em-en/maserati/press/grecale-folgore-shanghai-auto-show-2023"
+    ]
+   }
+  ],
+  "ABARTH": [
+   {
+    "n": "500e",
+    "v": "Hatchback, Netherlands May 2023",
+    "mk": "NL",
+    "kw": 114,
+    "kwh": 37.8,
+    "kb": "u",
+    "tech": "BEV",
+    "r": 265,
+    "dc": 85,
+    "s": [
+     "https://www.media.stellantis.com/uploads/nl/attachment/prijslijstabarth500eper1mei2023-6459f694134bb.pdf"
+    ]
+   },
+   {
+    "n": "600e",
+    "v": "Turismo, EU October 2024, performance tyres",
+    "mk": "EU",
+    "kw": 175,
+    "kwh": 51,
+    "kb": "u",
+    "tech": "BEV",
+    "r": 322,
+    "dc": 100,
+    "s": [
+     "https://www.media.stellantis.com/uploads/it/model-document/abarth600e_technicalsheet-6720bb5f92145.pdf"
+    ]
+   }
+  ],
+  "GEELY": [
+   {
+    "n": "EX5",
+    "v": "Pro, Poland specification 13 January 2026",
+    "mk": "PL",
+    "kw": 160,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": 430,
+    "dc": 100,
+    "s": [
+     "https://www.geelyauto.pl/wp-content/uploads/2025/12/GEELY_EX5_-cennik_2026.pdf"
+    ]
+   },
+   {
+    "n": "EX5 EM-i / Starray EM-i",
+    "v": "Australia launch September 2025",
+    "mk": "AU",
+    "kw": null,
+    "kwh": null,
+    "kb": "",
+    "tech": "PHEV",
+    "r": 83,
+    "dc": null,
+    "s": [
+     "https://www.geely.com/en/news/2025/geely-auto-launch-geely-ex5-em-i"
+    ]
+   }
+  ],
+  "LUCID": [
+   {
+    "n": "Air",
+    "v": "Touring, Europe MY2025, longest-range wheel configuration",
+    "mk": "EU",
+    "kw": 462,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": 794,
+    "dc": 250,
+    "s": [
+     "https://lucidmotors.com/media/document/touring-eu-tech-specs-my25.pdf"
+    ]
+   },
+   {
+    "n": "Gravity",
+    "v": "Grand Touring, European launch September 2025",
+    "mk": "EU",
+    "kw": 617,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": 748,
+    "dc": 400,
+    "s": [
+     "https://ir.lucidmotors.com/news-releases/news-release-details/lucids-new-all-electric-suv-iaa-mobility-munich-adventure-has",
+     "https://ir.lucidmotors.com/news-releases/news-release-details/lucid-gravity-combining-450-miles-epa-range-400-kw-fast-charging"
+    ]
+   }
+  ],
+  "MICROLINO": [
+   {
+    "n": "Microlino",
+    "v": "L7e Medium Range, Italian official specification accessed December 2026",
+    "mk": "IT",
+    "kw": 12.4,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://microlino-car.com/en-it/microlino",
+     "https://microlino-car.com/en-uk/was-ist-die-reichweite-des-microlino"
+    ]
+   },
+   {
+    "n": "Microlino Lite",
+    "v": "L6e, European production version 2024",
+    "mk": "EU",
+    "kw": null,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://microlino-car.com/en-uk/microlino-lite"
+    ]
+   },
+   {
+    "n": "Microlino Spiaggina",
+    "v": "L7e, European launch 2025",
+    "mk": "EU",
+    "kw": 12.5,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://microlino-car.com/en-it/microlino-spiaggina",
+     "https://microlino-car.com/en-pt/new-microlino-models-for-the-summer"
+    ]
+   }
   ]
  },
  "src": {
@@ -17580,6 +18888,38 @@
    "https://www.prnewswire.com/news-releases/canoo-finalizes-incentive-package-with-oklahoma-cherokee-nation-301899676.html",
    "https://www.sec.gov/Archives/edgar/data/1750153/000162828025001918/goev-20250117.htm",
    "https://www.ded.uscourts.gov/sites/ded/files/opinions/25-461.pdf"
+  ],
+  "MASERATI": [
+   "https://www.maserati.com/global/en/brand/stories-of-audacity/maserati-111-anniversary",
+   "https://www.stellantis.com/content/dam/stellantis-corporate/investors/financial-reports/Stellantis-NV-20251231-Annual-Report.pdf",
+   "https://www.media.stellantis.com/em-en/maserati/press/maserati-folgore-day-the-trident-turns-the-spotlight-on-the-brands-new-electric-era",
+   "https://www.media.stellantis.com/em-en/maserati/press/new-maserati-granturismo-2"
+  ],
+  "ABARTH": [
+   "https://www.stellantisheritage.com/en-uk/heritage/news/abarth-75-anniversary",
+   "https://www.media.stellantis.com/it-it/abarth/press/70-anni-di-storia-e-di-successi-buon-compleanno-abarth",
+   "https://www.stellantis.com/content/dam/stellantis-corporate/investors/financial-reports/Stellantis-NV-20251231-Annual-Report.pdf",
+   "https://www.media.stellantis.com/em-en/abarth/press/the-new-abarth-500e-electrifies-europe",
+   "https://www.media.stellantis.com/uk-en/abarth/press/the-roar-of-the-new-abarth-500e-designed-by-the-stellantis-sound-design-studio-more-than-6-000-hours-to-recreate-the-perfect-sound"
+  ],
+  "GEELY": [
+   "https://global.geely.com/brand",
+   "https://www.geelyauto.com.hk/wp-content/uploads/2026/04/e00175_2025-annual-report.pdf",
+   "https://geelyauto.com.hk/company-brief/",
+   "https://www.geely.com/en/news/2026/geely-e5-starray-em-i-debut-five-european-countries"
+  ],
+  "LUCID": [
+   "https://ir.lucidmotors.com/static-files/e84f1f4e-4624-4cdb-b5ea-54d2f9fbf064",
+   "https://ir.lucidmotors.com/static-files/31a41322-d761-4eaa-85aa-7f8509e6658a",
+   "https://ir.lucidmotors.com/news-releases/news-release-details/lucid-begins-deliveries-lucid-air-dream-edition-customers-europe",
+   "https://ir.lucidmotors.com/news-releases/news-release-details/lucids-new-all-electric-suv-iaa-mobility-munich-adventure-has"
+  ],
+  "MICROLINO": [
+   "https://microlino-car.com/en-uk/our-journey",
+   "https://www.micro-mobility.com/en/experience-micro",
+   "https://www.micro-mobility.com/en/sustainability/governance/family-driven",
+   "https://microlino-car.com/en-uk/impressum",
+   "https://microlino-car.com/en-it/microlino"
   ]
  },
  "ev_src": {
@@ -18707,6 +20047,113 @@
    [
     "https://www.globenewswire.com/news-release/2024/01/24/2814988/0/en/Canoo-Reaches-Agreement-with-U-S-Postal-Service-for-Purchase-of-Electric-Vehicles.html"
    ]
+  ],
+  "MASERATI": [
+   [
+    "https://www.media.stellantis.com/us-en/maserati/press/2021-results-and-electrification-plan"
+   ],
+   [
+    "https://www.media.stellantis.com/us-en/maserati/press/2021-results-and-electrification-plan",
+    "https://www.media.stellantis.com/em-en/maserati/press/new-maserati-granturismo-2"
+   ],
+   [
+    "https://www.media.stellantis.com/us-en/maserati-corse/press/maserati-msg-racing-team-ready-to-debut-in-mexico-at-the-abb-fia-formula-e-world-championship-the-tridents-return-to-the-track-is-100-electric"
+   ],
+   [
+    "https://www.media.stellantis.com/em-en/maserati/press/grecale-folgore-shanghai-auto-show-2023"
+   ],
+   [
+    "https://www.media.stellantis.com/em-en/maserati/press/maserati-folgore-day-the-trident-turns-the-spotlight-on-the-brands-new-electric-era",
+    "https://www.media.stellantis.com/us-en/maserati/press/new-maserati-grancabrio-folgore-press-kit-june-2024"
+   ],
+   [
+    "https://www.maserati.com/global/en/brand/stories-of-audacity/new-maserati-strategic-plan"
+   ]
+  ],
+  "ABARTH": [
+   [
+    "https://www.media.stellantis.com/it-it/abarth/press/more-abarth-than-ever-abarth-diventa-elettrica-e-ancora-piu-globale"
+   ],
+   [
+    "https://www.media.stellantis.com/em-en/abarth/press/abarth-s-new-era-continues-the-scorpion-family-is-expanding-with-the-new-all-electric-abarth-500e-line-up"
+   ],
+   [
+    "https://www.media.stellantis.com/em-en/abarth/press/the-new-abarth-600e-the-most-powerful-abarth-ever-tested-on-the-racetrack-and-ready-for-daily-driving-fun",
+    "https://www.media.stellantis.com/uploads/it/model-document/abarth600e_technicalsheet-6720bb5f92145.pdf"
+   ]
+  ],
+  "GEELY": [
+   [
+    "https://global.geely.com/en/news/2019/geely-holding-announces-results-2018"
+   ],
+   [
+    "https://global.geely.com/-/media/project/web-portal/2022/pdf-1030/2019_corporate_social_responsibility_report.pdf"
+   ],
+   [
+    "https://www.geely.com/-/media/project/web-portal/2022/pdf-1030/2020.pdf"
+   ],
+   [
+    "https://global.geely.com/-/media/project/web-portal/2023/esg/geely-esg-report-2022.pdf"
+   ],
+   [
+    "https://newsroom.geely.com/geely-auto-unveils-new-short-blade-ev-battery-technology",
+    "https://www.geely.com/en/news/2024/geely-auto-unveils-ex5"
+   ],
+   [
+    "https://newsroom.geely.com/geely-auto-launch-geely-ex5-poland",
+    "https://newsroom.geely.com/geely-debuts-ex5-uk"
+   ],
+   [
+    "https://www.geely.com/en/news/2026/geely-e5-starray-em-i-debut-five-european-countries"
+   ]
+  ],
+  "LUCID": [
+   [
+    "https://ir.lucidmotors.com/static-files/67d7546a-12b8-4cfb-80e7-68c8034d9895"
+   ],
+   [
+    "https://lucidmotors.com/media/document/Lucid-Group-Inc-2023-Sustainability-Report.pdf"
+   ],
+   [
+    "https://ir.lucidmotors.com/static-files/e84f1f4e-4624-4cdb-b5ea-54d2f9fbf064"
+   ],
+   [
+    "https://ir.lucidmotors.com/news-releases/news-release-details/lucid-begins-deliveries-lucid-air-dream-edition-customers-europe"
+   ],
+   [
+    "https://ir.lucidmotors.com/news-releases/news-release-details/lucid-group-makes-history-saudi-arabia-it-opens-countrys-first",
+    "https://ir.lucidmotors.com/node/8931/ixbrl-viewer"
+   ],
+   [
+    "https://ir.lucidmotors.com/static-files/e84f1f4e-4624-4cdb-b5ea-54d2f9fbf064"
+   ],
+   [
+    "https://ir.lucidmotors.com/news-releases/news-release-details/lucid-details-upcoming-midsize-platform-and-announces-new"
+   ]
+  ],
+  "MICROLINO": [
+   [
+    "https://microlino-car.com/en-uk/our-journey",
+    "https://www.yumpu.com/en/document/view/59897082/microlino-2018"
+   ],
+   [
+    "https://microlino-car.com/en-uk/our-journey"
+   ],
+   [
+    "https://microlino-car.com/en-ch/first-microlino-2.0-prototype"
+   ],
+   [
+    "https://microlino-car.com/en-uk/our-journey",
+    "https://microlino-car.com/en-ch/configurator-start-recap-launch-event-1"
+   ],
+   [
+    "https://microlino-car.com/en-uk/our-journey",
+    "https://microlino-car.com/en-uk/microlino-lite"
+   ],
+   [
+    "https://microlino-car.com/en-it/microlino-spiaggina",
+    "https://microlino-car.com/en-pt/new-microlino-models-for-the-summer"
+   ]
   ]
  },
  "ev_chem": {
@@ -19176,6 +20623,45 @@
    null,
    null,
    null
+  ],
+  "MASERATI": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "ABARTH": [
+   "Li-ion",
+   "Li-ion",
+   "Li-ion"
+  ],
+  "GEELY": [
+   null,
+   null,
+   null,
+   null,
+   "LFP",
+   "LFP",
+   null
+  ],
+  "LUCID": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   "Li-ion",
+   null
+  ],
+  "MICROLINO": [
+   null,
+   null,
+   null,
+   "Li-ion",
+   null,
+   "Li-ion"
   ]
  },
  "page": {
@@ -19192,7 +20678,7 @@
    "desc": "{b} v Autopedii FutureOfCars.eu: historie značky, elektromobily v její historii, vybrané modely s bateriemi a podíl na evropském trhu elektromobilů.",
    "allH1": "Značky aut a jejich elektromobily",
    "allTitle": "Značky aut a elektromobily | Autopedie FutureOfCars.eu",
-   "allLead": "102 automobilových značek: historie, elektromobily v jejich historii, modely s bateriemi a podíl na evropském trhu.",
+   "allLead": "107 automobilových značek: historie, elektromobily v jejich historii, modely s bateriemi a podíl na evropském trhu.",
    "histH": "Úplná historie",
    "histMeta": "{n} {ch} · asi {m} min čtení",
    "histEn": "Úplná historie je zatím jen v angličtině.",
@@ -19221,7 +20707,7 @@
    "desc": "{b} in the FutureOfCars.eu Autopedia: brand history, electric cars in its history, selected models with batteries and share of the European EV market.",
    "allH1": "Car brands and their electric cars",
    "allTitle": "Car brands and electric cars | FutureOfCars.eu Autopedia",
-   "allLead": "102 car brands: history, electric cars in their history, models with batteries and share of the European market.",
+   "allLead": "107 car brands: history, electric cars in their history, models with batteries and share of the European market.",
    "histH": "Full history",
    "histMeta": "{n} {ch} · about {m} min read",
    "histEn": "",
@@ -19250,7 +20736,7 @@
    "desc": "{b} in der Autopedia von FutureOfCars.eu: Markengeschichte, Elektroautos in ihrer Geschichte, ausgewählte Modelle mit Batterien und Anteil am europäischen E-Auto-Markt.",
    "allH1": "Automarken und ihre Elektroautos",
    "allTitle": "Automarken und Elektroautos | Autopedia FutureOfCars.eu",
-   "allLead": "102 Automarken: Geschichte, Elektroautos in ihrer Geschichte, Modelle mit Batterien und Anteil am europäischen Markt.",
+   "allLead": "107 Automarken: Geschichte, Elektroautos in ihrer Geschichte, Modelle mit Batterien und Anteil am europäischen Markt.",
    "histH": "Vollständige Geschichte",
    "histMeta": "{n} {ch} · etwa {m} Min. Lesezeit",
    "histEn": "Die vollständige Geschichte gibt es vorerst nur auf Englisch.",
@@ -19279,7 +20765,7 @@
    "desc": "{b} w Autopedii FutureOfCars.eu: historia marki, samochody elektryczne w jej historii, wybrane modele z bateriami i udział w europejskim rynku elektryków.",
    "allH1": "Marki samochodów i ich elektryki",
    "allTitle": "Marki samochodów i elektryki | Autopedia FutureOfCars.eu",
-   "allLead": "102 marek samochodów: historia, elektryki w ich historii, modele z bateriami i udział w rynku europejskim.",
+   "allLead": "107 marek samochodów: historia, elektryki w ich historii, modele z bateriami i udział w rynku europejskim.",
    "histH": "Pełna historia",
    "histMeta": "{n} {ch} · ok. {m} min czytania",
    "histEn": "Pełna historia jest na razie dostępna tylko po angielsku.",
@@ -19308,7 +20794,7 @@
    "desc": "{b} dans l’Autopédie de FutureOfCars.eu : histoire de la marque, voitures électriques dans son histoire, modèles choisis avec batteries et part du marché européen des VE.",
    "allH1": "Marques automobiles et leurs voitures électriques",
    "allTitle": "Marques automobiles et voitures électriques | Autopédie FutureOfCars.eu",
-   "allLead": "102 marques automobiles : histoire, voitures électriques dans leur histoire, modèles avec batteries et part du marché européen.",
+   "allLead": "107 marques automobiles : histoire, voitures électriques dans leur histoire, modèles avec batteries et part du marché européen.",
    "histH": "Histoire complète",
    "histMeta": "{n} {ch} · environ {m} min de lecture",
    "histEn": "L’histoire complète n’existe pour l’instant qu’en anglais.",
@@ -19337,7 +20823,7 @@
    "desc": "{b} en la Autopedia de FutureOfCars.eu: historia de la marca, eléctricos en su historia, modelos seleccionados con baterías y cuota del mercado europeo de eléctricos.",
    "allH1": "Marcas de coches y sus eléctricos",
    "allTitle": "Marcas de coches y eléctricos | Autopedia FutureOfCars.eu",
-   "allLead": "102 marcas de coches: historia, eléctricos en su historia, modelos con baterías y cuota del mercado europeo.",
+   "allLead": "107 marcas de coches: historia, eléctricos en su historia, modelos con baterías y cuota del mercado europeo.",
    "histH": "Historia completa",
    "histMeta": "{n} {ch} · unos {m} min de lectura",
    "histEn": "Por ahora la historia completa solo está en inglés.",
@@ -19366,7 +20852,7 @@
    "desc": "{b} nell’Autopedia di FutureOfCars.eu: storia del marchio, auto elettriche nella sua storia, modelli scelti con batterie e quota del mercato europeo delle elettriche.",
    "allH1": "Marchi auto e le loro elettriche",
    "allTitle": "Marchi auto ed elettriche | Autopedia FutureOfCars.eu",
-   "allLead": "102 marchi auto: storia, elettriche nella loro storia, modelli con batterie e quota del mercato europeo.",
+   "allLead": "107 marchi auto: storia, elettriche nella loro storia, modelli con batterie e quota del mercato europeo.",
    "histH": "Storia completa",
    "histMeta": "{n} {ch} · circa {m} min di lettura",
    "histEn": "Per ora la storia completa è disponibile solo in inglese.",
@@ -19730,6 +21216,21 @@
   "CANOO": {
    "c": "C",
    "y": "2017–2025"
+  },
+  "MASERATI": {
+   "c": "B"
+  },
+  "ABARTH": {
+   "c": "B"
+  },
+  "GEELY": {
+   "c": "B"
+  },
+  "LUCID": {
+   "c": "B"
+  },
+  "MICROLINO": {
+   "c": "B"
   }
  }
 }
