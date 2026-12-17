@@ -1,6 +1,12 @@
 /data/*
   Cache-Control: public, max-age=300, stale-while-revalidate=86400
   Access-Control-Allow-Origin: *
+/data/foc_texts*
+  ! Cache-Control
+  Cache-Control: public, max-age=0, must-revalidate
+/data/foc_brand*
+  ! Cache-Control
+  Cache-Control: public, max-age=0, must-revalidate
 /
   Cache-Control: public, max-age=0, must-revalidate
 /index.html
