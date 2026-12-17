@@ -2224,6 +2224,171 @@
       "Nabídku rozšířila otevřená Spiaggina."
      ]
     ]
+   },
+   "BENTLEY": {
+    "t": "Bentley je britská automobilová značka založená v roce 1919 a sídlící v Crewe. Patří do skupiny Volkswagen a vyrábí luxusní cestovní vozy a SUV. Její elektrická historie zahrnuje plug-in hybridy a bateriový model Torcal.",
+    "f": [
+     "Závodní Blower financovala Dorothy Pagetová a jeho kompresor vyvinul Amherst Villiers.",
+     "Prototyp R Type Continental nesl přezdívku Olga odvozenou od registrační značky."
+    ],
+    "e": [
+     [
+      2018,
+      "Bentayga Hybrid zahájila plug-in hybridní řadu Bentley."
+     ],
+     [
+      2021,
+      "Flying Spur Hybrid spojil motor V6 s elektrickým pohonem."
+     ],
+     [
+      2024,
+      "Continental GT Speed a GTC Speed přešly na plug-in hybridní pohon V8."
+     ],
+     [
+      2026,
+      "Torcal vstoupil do oficiální nabídky modelů jako první bateriový Bentley."
+     ]
+    ]
+   },
+   "ROLLS-ROYCE": {
+    "t": "Rolls-Royce je britská značka luxusních automobilů, jejíž počátky sahají do roku 1904. Dnešní automobilka patří skupině BMW a vyrábí v Goodwoodu. Po elektrických experimentech 102EX a 103EX uvedla v roce 2023 sériové kupé Spectre.",
+    "f": [
+     "Jméno Silver Ghost původně označovalo konkrétní exemplář modelu 40/50.",
+     "Experimentální Phantom 102EX zkoušel také bezkontaktní indukční nabíjení."
+    ],
+    "e": [
+     [
+      2011,
+      "Phantom Experimental Electric 102EX sloužil ke zkouškám bateriového pohonu."
+     ],
+     [
+      2016,
+      "Studie 103EX představila elektrickou a autonomní vizi značky."
+     ],
+     [
+      2021,
+      "Výrobce oznámil Spectre a tehdejší cíl čistě elektrické nabídky do roku 2030."
+     ],
+     [
+      2023,
+      "Začaly zákaznické dodávky sériového Spectre."
+     ],
+     [
+      2025,
+      "Přibylo výkonnější Black Badge Spectre."
+     ],
+     [
+      2026,
+      "Spectre Series II přineslo upravený pohon a delší dojezd."
+     ]
+    ]
+   },
+   "LAMBORGHINI": {
+    "t": "Lamborghini je italská automobilová značka založená Ferrucciem Lamborghinim v roce 1963. Sídlí v Sant’Agatě Bolognese a prostřednictvím Audi patří do skupiny Volkswagen. Její elektrická historie zahrnuje výzkumné studie a sériové plug-in hybridy Revuelto, Urus SE a Temerario.",
+    "f": [
+     "Asterion spojil desetiválec se třemi elektrickými stroji a bateriemi ve středovém tunelu.",
+     "Lamborghini a MIT v roce 2019 oznámily společnou patentovou přihlášku materiálu pro superkondenzátory."
+    ],
+    "e": [
+     [
+      2014,
+      "Asterion předvedl plug-in hybridní pohon v pařížském konceptu."
+     ],
+     [
+      2017,
+      "Terzo Millennio spojilo elektrickou vizi s materiálovým výzkumem MIT."
+     ],
+     [
+      2021,
+      "Direzione Cor Tauri stanovilo program hybridizace nabídky."
+     ],
+     [
+      2023,
+      "Revuelto uvedlo plug-in hybridní pohon do sériové dvanáctiválcové řady."
+     ],
+     [
+      2023,
+      "Lanzador představil koncept bateriového vozu se sedadly 2+2."
+     ],
+     [
+      2024,
+      "Urus SE rozšířil plug-in hybridní nabídku mezi SUV."
+     ],
+     [
+      2024,
+      "Temerario doplnilo plug-in hybridní řadu s motorem V8."
+     ]
+    ]
+   },
+   "RIMAC": {
+    "t": "Rimac je chorvatská značka elektrických sportovních automobilů založená Matem Rimacem v roce 2009. Její vývoj vyšel z elektrické přestavby BMW a pokračoval modely Concept_One a Nevera. Automobily zastřešuje Bugatti Rimac, zatímco Rimac Technology dodává elektrickou techniku jiným výrobcům.",
+    "f": [
+     "Jméno Nevera pochází z označení prudké bouře na Jadranu.",
+     "Baterie základní Nevery obsahuje 6 960 válcových článků formátu 21700."
+    ],
+    "e": [
+     [
+      2007,
+      "Mate Rimac zahájil elektrickou přestavbu svého BMW E30."
+     ],
+     [
+      2011,
+      "Na frankfurtském autosalonu se ukázal Concept_One."
+     ],
+     [
+      2016,
+      "Ženeva hostila představení sériového Concept_One."
+     ],
+     [
+      2018,
+      "C_Two představilo novou generaci elektrického sportovního vozu."
+     ],
+     [
+      2021,
+      "Sériové provedení C_Two dostalo jméno Nevera."
+     ],
+     [
+      2024,
+      "Nevera R rozvinula čtyřmotorovou koncepci se zaměřením na zatáčky."
+     ],
+     [
+      2024,
+      "Rimac Technology oznámila spolupráci s BMW Group na bateriových sestavách."
+     ]
+    ]
+   },
+   "MAXUS": {
+    "t": "Maxus je čínská automobilová značka skupiny SAIC, která navazuje na konstrukční dědictví britského LDV. Vedle dodávek a pick-upů nabízí osobní MPV. Její evropská elektrická historie zahrnuje EV80, řadu eDELIVER, T90 EV a MIFA 9.",
+    "f": [
+     "Evropský eDELIVER 3 používá obchodní jméno odlišné od čínského označení EV30.",
+     "Vůz EV80 převzala britská Royal Mail při přehlídce v Birminghamu."
+    ],
+    "e": [
+     [
+      2015,
+      "EV80 rozšířila nabídku o bateriovou elektrickou dodávku."
+     ],
+     [
+      2016,
+      "Baterie EV80 získala evropské schválení podle R100."
+     ],
+     [
+      2020,
+      "Elektrický eDELIVER 3 se představil evropským zákazníkům."
+     ],
+     [
+      2022,
+      "Elektrický eDELIVER 9 byl součástí evropské prezentace na IAA Transportation."
+     ],
+     [
+      2022,
+      "T90 EV se představil v evropském programu jako elektrický pick-up N1."
+     ],
+     [
+      2022,
+      "Osobní MIFA 9 vstoupila do evropské objednávkové nabídky jako elektrické MPV M1."
+     ]
+    ]
    }
   },
   "en": {
@@ -4443,6 +4608,171 @@
      [
       2025,
       "The open Spiaggina joined the offering."
+     ]
+    ]
+   },
+   "BENTLEY": {
+    "t": "Bentley is a British car marque founded in 1919 and based in Crewe. It belongs to the Volkswagen Group and builds luxury touring cars and SUVs. Its electric history encompasses plug-in hybrids and the battery-electric Torcal.",
+    "f": [
+     "Dorothy Paget financed the racing Blower, and Amherst Villiers developed its supercharger.",
+     "The R Type Continental prototype was nicknamed Olga after its registration number."
+    ],
+    "e": [
+     [
+      2018,
+      "The Bentayga Hybrid opened Bentley’s plug-in hybrid range."
+     ],
+     [
+      2021,
+      "The Flying Spur Hybrid combined a V6 engine with electric propulsion."
+     ],
+     [
+      2024,
+      "The Continental GT Speed and GTC Speed adopted V8 plug-in hybrid powertrains."
+     ],
+     [
+      2026,
+      "Torcal joined the official model offering as the first battery-electric Bentley."
+     ]
+    ]
+   },
+   "ROLLS-ROYCE": {
+    "t": "Rolls-Royce is a British luxury car marque with origins in 1904. Today’s car company belongs to the BMW Group and manufactures at Goodwood. Following the electric 102EX and 103EX experiments, it introduced the production Spectre coupé in 2023.",
+    "f": [
+     "Silver Ghost originally named one particular example of the 40/50 model.",
+     "The experimental 102EX Phantom also tested contactless inductive charging."
+    ],
+    "e": [
+     [
+      2011,
+      "Phantom Experimental Electric 102EX served as a battery-electric test bed."
+     ],
+     [
+      2016,
+      "The 103EX study presented an electric and autonomous vision for the marque."
+     ],
+     [
+      2021,
+      "The manufacturer announced Spectre and its then target of a wholly electric range by 2030."
+     ],
+     [
+      2023,
+      "Customer deliveries of the production Spectre began."
+     ],
+     [
+      2025,
+      "The more powerful Black Badge Spectre joined the range."
+     ],
+     [
+      2026,
+      "Spectre Series II introduced a revised powertrain and increased range."
+     ]
+    ]
+   },
+   "LAMBORGHINI": {
+    "t": "Lamborghini is an Italian car marque founded by Ferruccio Lamborghini in 1963. It is based at Sant’Agata Bolognese and belongs to the Volkswagen Group through Audi. Its electric history encompasses research studies and the production Revuelto, Urus SE and Temerario plug-in hybrids.",
+    "f": [
+     "Asterion combined a V10 with three electric machines and batteries in the central tunnel.",
+     "In 2019, Lamborghini and MIT announced a joint patent application for a supercapacitor material."
+    ],
+    "e": [
+     [
+      2014,
+      "Asterion demonstrated a plug-in hybrid powertrain in a Paris concept car."
+     ],
+     [
+      2017,
+      "Terzo Millennio linked an electric vision with MIT materials research."
+     ],
+     [
+      2021,
+      "Direzione Cor Tauri set out the range hybridisation programme."
+     ],
+     [
+      2023,
+      "Revuelto brought plug-in hybrid propulsion to the production V12 line."
+     ],
+     [
+      2023,
+      "Lanzador presented a battery-electric concept with 2+2 seating."
+     ],
+     [
+      2024,
+      "Urus SE expanded the plug-in hybrid offering into SUVs."
+     ],
+     [
+      2024,
+      "Temerario completed the plug-in hybrid range with a V8 engine."
+     ]
+    ]
+   },
+   "RIMAC": {
+    "t": "Rimac is a Croatian electric sports car marque founded by Mate Rimac in 2009. Its development began with an electric BMW conversion and continued through Concept_One and Nevera. Bugatti Rimac houses the car business, while Rimac Technology supplies electric technology to other manufacturers.",
+    "f": [
+     "The name Nevera comes from the term for a sudden Adriatic storm.",
+     "The standard Nevera’s battery contains 6,960 cylindrical cells in the 21700 format."
+    ],
+    "e": [
+     [
+      2007,
+      "Mate Rimac began converting his BMW E30 to electric propulsion."
+     ],
+     [
+      2011,
+      "Concept_One appeared at the Frankfurt Motor Show."
+     ],
+     [
+      2016,
+      "Geneva hosted the production Concept_One unveiling."
+     ],
+     [
+      2018,
+      "C_Two presented a new generation of electric sports car."
+     ],
+     [
+      2021,
+      "The production C_Two received the name Nevera."
+     ],
+     [
+      2024,
+      "Nevera R developed the four-motor concept with an emphasis on cornering."
+     ],
+     [
+      2024,
+      "Rimac Technology announced collaboration with BMW Group on battery assemblies."
+     ]
+    ]
+   },
+   "MAXUS": {
+    "t": "Maxus is a Chinese SAIC marque drawing on the engineering heritage of Britain’s LDV. It offers passenger MPVs alongside vans and pick-ups. Its European electric history encompasses EV80, the eDELIVER range, T90 EV and MIFA 9.",
+    "f": [
+     "The European eDELIVER 3 uses a commercial name different from its Chinese EV30 designation.",
+     "Britain’s Royal Mail received an EV80 at the Birmingham exhibition."
+    ],
+    "e": [
+     [
+      2015,
+      "EV80 added a battery-electric van to the range."
+     ],
+     [
+      2016,
+      "The EV80 battery obtained European approval under R100."
+     ],
+     [
+      2020,
+      "The electric eDELIVER 3 was presented to European customers."
+     ],
+     [
+      2022,
+      "The electric eDELIVER 9 formed part of the European display at IAA Transportation."
+     ],
+     [
+      2022,
+      "T90 EV appeared in the European programme as an N1 electric pick-up."
+     ],
+     [
+      2022,
+      "The passenger MIFA 9 entered the European order offering as an M1 electric MPV."
      ]
     ]
    }
@@ -6666,6 +6996,171 @@
       "Die offene Spiaggina ergänzte das Angebot."
      ]
     ]
+   },
+   "BENTLEY": {
+    "t": "Bentley ist eine britische Automobilmarke, gegründet 1919 mit Sitz in Crewe. Sie gehört zum Volkswagen-Konzern und baut Luxus-Reisewagen und SUV. Ihre Elektrogeschichte umfasst Plug-in-Hybride und den batterieelektrischen Torcal.",
+    "f": [
+     "Dorothy Paget finanzierte den Renn-Blower, und Amherst Villiers entwickelte dessen Kompressor.",
+     "Der Prototyp des R Type Continental trug wegen seines Kennzeichens den Spitznamen Olga."
+    ],
+    "e": [
+     [
+      2018,
+      "Der Bentayga Hybrid eröffnete Bentleys Plug-in-Hybrid-Angebot."
+     ],
+     [
+      2021,
+      "Der Flying Spur Hybrid verband einen V6-Motor mit Elektroantrieb."
+     ],
+     [
+      2024,
+      "Continental GT Speed und GTC Speed übernahmen V8-Plug-in-Hybrid-Antriebe."
+     ],
+     [
+      2026,
+      "Torcal ergänzte das offizielle Modellprogramm als erstes batterieelektrisches Bentley."
+     ]
+    ]
+   },
+   "ROLLS-ROYCE": {
+    "t": "Rolls-Royce ist eine britische Luxusautomobilmarke mit Ursprüngen im Jahr 1904. Das heutige Automobilunternehmen gehört zur BMW Group und fertigt in Goodwood. Nach den Elektro-Versuchsträgern 102EX und 103EX brachte es 2023 das Serien-Coupé Spectre auf den Markt.",
+    "f": [
+     "Der Name Silver Ghost bezeichnete ursprünglich ein bestimmtes Exemplar des Modells 40/50.",
+     "Der Versuchsträger Phantom 102EX erprobte auch berührungsloses induktives Laden."
+    ],
+    "e": [
+     [
+      2011,
+      "Der Phantom Experimental Electric 102EX diente als Versuchsträger für Batterieantrieb."
+     ],
+     [
+      2016,
+      "Die Studie 103EX zeigte eine elektrische und autonome Zukunftsvision der Marke."
+     ],
+     [
+      2021,
+      "Der Hersteller kündigte Spectre und sein damaliges Ziel eines rein elektrischen Programms bis 2030 an."
+     ],
+     [
+      2023,
+      "Die Kundenauslieferungen des Serien-Spectre begannen."
+     ],
+     [
+      2025,
+      "Der leistungsstärkere Black Badge Spectre ergänzte das Angebot."
+     ],
+     [
+      2026,
+      "Spectre Series II brachte einen überarbeiteten Antrieb und größere Reichweite."
+     ]
+    ]
+   },
+   "LAMBORGHINI": {
+    "t": "Lamborghini ist eine italienische Automobilmarke, gegründet 1963 von Ferruccio Lamborghini. Sie hat ihren Sitz in Sant’Agata Bolognese und gehört über Audi zum Volkswagen-Konzern. Ihre Elektrogeschichte umfasst Forschungsstudien sowie die Serien-Plug-in-Hybride Revuelto, Urus SE und Temerario.",
+    "f": [
+     "Asterion verband einen V10 mit drei Elektromaschinen und Batterien im Mitteltunnel.",
+     "2019 gaben Lamborghini und MIT eine gemeinsame Patentanmeldung für ein Superkondensator-Material bekannt."
+    ],
+    "e": [
+     [
+      2014,
+      "Asterion zeigte in Paris einen Plug-in-Hybrid-Antrieb in einem Konzeptfahrzeug."
+     ],
+     [
+      2017,
+      "Terzo Millennio verknüpfte eine elektrische Vision mit Materialforschung des MIT."
+     ],
+     [
+      2021,
+      "Direzione Cor Tauri legte das Programm zur Hybridisierung der Modellreihen fest."
+     ],
+     [
+      2023,
+      "Revuelto brachte den Plug-in-Hybrid-Antrieb in die V12-Serienreihe."
+     ],
+     [
+      2023,
+      "Lanzador stellte eine batterieelektrische Studie mit 2+2-Sitzanordnung vor."
+     ],
+     [
+      2024,
+      "Urus SE erweiterte das Plug-in-Hybrid-Angebot auf SUV."
+     ],
+     [
+      2024,
+      "Temerario vervollständigte die Plug-in-Hybrid-Reihe mit einem V8-Motor."
+     ]
+    ]
+   },
+   "RIMAC": {
+    "t": "Rimac ist eine kroatische Marke für elektrische Sportwagen, gegründet 2009 von Mate Rimac. Die Entwicklung begann mit einem elektrischen BMW-Umbau und führte über Concept_One und Nevera. Bugatti Rimac bündelt das Fahrzeuggeschäft, während Rimac Technology Elektrotechnik an andere Hersteller liefert.",
+    "f": [
+     "Der Name Nevera stammt von der Bezeichnung für einen plötzlichen Sturm über der Adria.",
+     "Die Batterie des Basis-Nevera enthält 6 960 Rundzellen im Format 21700."
+    ],
+    "e": [
+     [
+      2007,
+      "Mate Rimac begann mit dem Elektroumbau seines BMW E30."
+     ],
+     [
+      2011,
+      "Concept_One zeigte sich auf der Internationalen Automobil-Ausstellung in Frankfurt."
+     ],
+     [
+      2016,
+      "Genf war Schauplatz der Enthüllung des Serien-Concept_One."
+     ],
+     [
+      2018,
+      "C_Two präsentierte eine neue Generation elektrischer Sportwagen."
+     ],
+     [
+      2021,
+      "Der Serien-C_Two erhielt den Namen Nevera."
+     ],
+     [
+      2024,
+      "Nevera R entwickelte das Viermotorenkonzept mit Schwerpunkt auf Kurvenverhalten."
+     ],
+     [
+      2024,
+      "Rimac Technology kündigte eine Zusammenarbeit mit der BMW Group bei Batteriepaketen an."
+     ]
+    ]
+   },
+   "MAXUS": {
+    "t": "Maxus ist eine chinesische Marke des SAIC-Konzerns, die an das technische Erbe der britischen LDV anknüpft. Neben Transportern und Pick-ups bietet sie Personen-MPV. Ihre europäische Elektrogeschichte umfasst EV80, die Reihe eDELIVER, T90 EV und MIFA 9.",
+    "f": [
+     "Der europäische eDELIVER 3 nutzt einen Handelsnamen, der von der chinesischen Bezeichnung EV30 abweicht.",
+     "Die britische Royal Mail übernahm bei einer Ausstellung in Birmingham einen EV80."
+    ],
+    "e": [
+     [
+      2015,
+      "EV80 ergänzte das Angebot um einen batterieelektrischen Transporter."
+     ],
+     [
+      2016,
+      "Die Batterie des EV80 erhielt die europäische Zulassung nach R100."
+     ],
+     [
+      2020,
+      "Der elektrische eDELIVER 3 wurde europäischen Kunden vorgestellt."
+     ],
+     [
+      2022,
+      "Der elektrische eDELIVER 9 gehörte zum europäischen Auftritt auf der IAA Transportation."
+     ],
+     [
+      2022,
+      "T90 EV erschien im europäischen Programm als elektrischer Pick-up der Klasse N1."
+     ],
+     [
+      2022,
+      "Der Personen-MPV MIFA 9 ging als elektrischer MPV der Klasse M1 ins europäische Bestellprogramm."
+     ]
+    ]
    }
   },
   "pl": {
@@ -8885,6 +9380,171 @@
      [
       2025,
       "Ofertę uzupełniła otwarta Spiaggina."
+     ]
+    ]
+   },
+   "BENTLEY": {
+    "t": "Bentley to brytyjska marka samochodów założona w 1919 roku, z siedzibą w Crewe. Należy do Grupy Volkswagen i produkuje luksusowe samochody turystyczne oraz SUV-y. Jej elektryczna historia obejmuje hybrydy plug-in i elektryczny model Torcal.",
+    "f": [
+     "Wyścigowego Blowera sfinansowała Dorothy Paget, a jego sprężarkę opracował Amherst Villiers.",
+     "Prototyp R Type Continental nosił przydomek Olga, wzięty od numeru rejestracyjnego."
+    ],
+    "e": [
+     [
+      2018,
+      "Bentayga Hybrid otworzyła gamę hybryd plug-in Bentleya."
+     ],
+     [
+      2021,
+      "Flying Spur Hybrid połączył silnik V6 z napędem elektrycznym."
+     ],
+     [
+      2024,
+      "Continental GT Speed i GTC Speed otrzymały napęd hybrydowy plug-in z silnikiem V8."
+     ],
+     [
+      2026,
+      "Torcal wszedł do oficjalnej oferty jako pierwszy elektryczny Bentley."
+     ]
+    ]
+   },
+   "ROLLS-ROYCE": {
+    "t": "Rolls-Royce to brytyjska marka luksusowych samochodów, której początki sięgają 1904 roku. Dzisiejsza firma należy do BMW Group i produkuje samochody w Goodwood. Po elektrycznych eksperymentach 102EX i 103EX w 2023 roku wprowadziła seryjne coupé Spectre.",
+    "f": [
+     "Nazwa Silver Ghost pierwotnie oznaczała jeden konkretny egzemplarz modelu 40/50.",
+     "Eksperymentalny Phantom 102EX testował także bezprzewodowe ładowanie indukcyjne."
+    ],
+    "e": [
+     [
+      2011,
+      "Phantom Experimental Electric 102EX służył jako elektryczne stanowisko badawcze."
+     ],
+     [
+      2016,
+      "Studium 103EX przedstawiło elektryczną i autonomiczną wizję marki."
+     ],
+     [
+      2021,
+      "Producent zapowiedział Spectre i ówczesny cel w pełni elektrycznej gamy do 2030 roku."
+     ],
+     [
+      2023,
+      "Rozpoczęły się dostawy seryjnego Spectre do klientów."
+     ],
+     [
+      2025,
+      "Do gamy dołączył mocniejszy Black Badge Spectre."
+     ],
+     [
+      2026,
+      "Spectre Series II wprowadził zmodernizowany napęd i większy zasięg."
+     ]
+    ]
+   },
+   "LAMBORGHINI": {
+    "t": "Lamborghini to włoska marka samochodów założona przez Ferruccia Lamborghiniego w 1963 roku. Ma siedzibę w Sant’Agata Bolognese i poprzez Audi należy do Grupy Volkswagen. Jej elektryczna historia obejmuje studia badawcze oraz seryjne hybrydy plug-in Revuelto, Urus SE i Temerario.",
+    "f": [
+     "Asterion łączył silnik V10 z trzema maszynami elektrycznymi i akumulatorami w tunelu środkowym.",
+     "W 2019 roku Lamborghini i MIT ogłosiły wspólne zgłoszenie patentowe materiału do superkondensatorów."
+    ],
+    "e": [
+     [
+      2014,
+      "Asterion zaprezentował napęd hybrydowy plug-in w paryskim samochodzie koncepcyjnym."
+     ],
+     [
+      2017,
+      "Terzo Millennio połączyło elektryczną wizję z badaniami materiałowymi MIT."
+     ],
+     [
+      2021,
+      "Direzione Cor Tauri wyznaczyło program hybrydyzacji gamy."
+     ],
+     [
+      2023,
+      "Revuelto wprowadziło napęd hybrydowy plug-in do seryjnej linii V12."
+     ],
+     [
+      2023,
+      "Lanzador pokazał elektryczny koncept z układem siedzeń 2+2."
+     ],
+     [
+      2024,
+      "Urus SE rozszerzył ofertę hybryd plug-in o SUV-y."
+     ],
+     [
+      2024,
+      "Temerario uzupełniło gamę hybryd plug-in o model z silnikiem V8."
+     ]
+    ]
+   },
+   "RIMAC": {
+    "t": "Rimac to chorwacka marka elektrycznych samochodów sportowych założona przez Mate Rimaca w 2009 roku. Jej rozwój zaczął się od elektrycznej przeróbki BMW i był kontynuowany modelami Concept_One i Nevera. Działalność samochodową prowadzi Bugatti Rimac, a Rimac Technology dostarcza technikę elektryczną innym producentom.",
+    "f": [
+     "Nazwa Nevera pochodzi od określenia nagłej burzy na Adriatyku.",
+     "Akumulator podstawowej Nevery zawiera 6960 cylindrycznych ogniw w formacie 21700."
+    ],
+    "e": [
+     [
+      2007,
+      "Mate Rimac rozpoczął elektryczną przeróbkę swojego BMW E30."
+     ],
+     [
+      2011,
+      "Concept_One pojawił się na salonie we Frankfurcie."
+     ],
+     [
+      2016,
+      "W Genewie zaprezentowano seryjny Concept_One."
+     ],
+     [
+      2018,
+      "C_Two przedstawił nową generację elektrycznego samochodu sportowego."
+     ],
+     [
+      2021,
+      "Seryjny C_Two otrzymał nazwę Nevera."
+     ],
+     [
+      2024,
+      "Nevera R rozwinęła koncepcję czterech silników z naciskiem na prowadzenie w zakrętach."
+     ],
+     [
+      2024,
+      "Rimac Technology ogłosiła współpracę z BMW Group przy zespołach akumulatorów."
+     ]
+    ]
+   },
+   "MAXUS": {
+    "t": "Maxus to chińska marka koncernu SAIC, która korzysta z dziedzictwa inżynieryjnego brytyjskiego LDV. Oferuje osobowe vany obok samochodów dostawczych i pick-upów. Jej europejska historia elektryczna obejmuje EV80, gamę eDELIVER, T90 EV i MIFA 9.",
+    "f": [
+     "Europejski eDELIVER 3 nosi inną nazwę handlową niż chiński EV30.",
+     "Brytyjska Royal Mail otrzymała EV80 na wystawie w Birmingham."
+    ],
+    "e": [
+     [
+      2015,
+      "EV80 dodał do gamy elektryczny samochód dostawczy."
+     ],
+     [
+      2016,
+      "Akumulator EV80 uzyskał europejską homologację według regulaminu R100."
+     ],
+     [
+      2020,
+      "Elektryczny eDELIVER 3 został zaprezentowany klientom w Europie."
+     ],
+     [
+      2022,
+      "Elektryczny eDELIVER 9 był częścią europejskiej ekspozycji na targach IAA Transportation."
+     ],
+     [
+      2022,
+      "T90 EV pojawił się w europejskim programie jako elektryczny pick-up kategorii N1."
+     ],
+     [
+      2022,
+      "Osobowy MIFA 9 trafił do europejskiej oferty jako elektryczny van kategorii M1."
      ]
     ]
    }
@@ -11108,6 +11768,171 @@
       "La Spiaggina ouverte a rejoint l’offre."
      ]
     ]
+   },
+   "BENTLEY": {
+    "t": "Bentley est une marque automobile britannique fondée en 1919 et basée à Crewe. Elle appartient au groupe Volkswagen et construit des voitures de grand tourisme et des SUV de luxe. Son histoire électrique comprend des hybrides rechargeables et le Torcal électrique.",
+    "f": [
+     "Dorothy Paget a financé la Blower de course, dont Amherst Villiers a mis au point le compresseur.",
+     "Le prototype de la R Type Continental était surnommé Olga, d’après son immatriculation."
+    ],
+    "e": [
+     [
+      2018,
+      "Le Bentayga Hybrid a ouvert la gamme hybride rechargeable de Bentley."
+     ],
+     [
+      2021,
+      "La Flying Spur Hybrid a associé un moteur V6 à une propulsion électrique."
+     ],
+     [
+      2024,
+      "Les Continental GT Speed et GTC Speed sont passées à une motorisation hybride rechargeable V8."
+     ],
+     [
+      2026,
+      "Le Torcal est entré dans la gamme officielle comme premier Bentley électrique."
+     ]
+    ]
+   },
+   "ROLLS-ROYCE": {
+    "t": "Rolls-Royce est une marque britannique de voitures de luxe dont les origines remontent à 1904. L’entreprise actuelle appartient au BMW Group et produit à Goodwood. Après les expériences électriques 102EX et 103EX, elle a lancé en 2023 le coupé de série Spectre.",
+    "f": [
+     "Le nom Silver Ghost désignait à l’origine un exemplaire précis du modèle 40/50.",
+     "Le Phantom expérimental 102EX a aussi testé la recharge par induction sans contact."
+    ],
+    "e": [
+     [
+      2011,
+      "Le Phantom Experimental Electric 102EX a servi de banc d’essai électrique."
+     ],
+     [
+      2016,
+      "L’étude 103EX a présenté une vision électrique et autonome de la marque."
+     ],
+     [
+      2021,
+      "Le constructeur a annoncé le Spectre et son objectif d’alors d’une gamme entièrement électrique d’ici 2030."
+     ],
+     [
+      2023,
+      "Les livraisons du Spectre de série aux clients ont commencé."
+     ],
+     [
+      2025,
+      "Le Black Badge Spectre, plus puissant, a rejoint la gamme."
+     ],
+     [
+      2026,
+      "Le Spectre Series II a apporté une motorisation révisée et une autonomie accrue."
+     ]
+    ]
+   },
+   "LAMBORGHINI": {
+    "t": "Lamborghini est une marque automobile italienne fondée par Ferruccio Lamborghini en 1963. Basée à Sant’Agata Bolognese, elle appartient au groupe Volkswagen par l’intermédiaire d’Audi. Son histoire électrique comprend des études de recherche et les hybrides rechargeables de série Revuelto, Urus SE et Temerario.",
+    "f": [
+     "L’Asterion associait un V10 à trois machines électriques et à des batteries logées dans le tunnel central.",
+     "En 2019, Lamborghini et le MIT ont annoncé une demande de brevet commune pour un matériau de supercondensateur."
+    ],
+    "e": [
+     [
+      2014,
+      "L’Asterion a présenté une motorisation hybride rechargeable dans un concept-car à Paris."
+     ],
+     [
+      2017,
+      "La Terzo Millennio a relié une vision électrique aux recherches du MIT sur les matériaux."
+     ],
+     [
+      2021,
+      "Direzione Cor Tauri a fixé le programme d’hybridation de la gamme."
+     ],
+     [
+      2023,
+      "La Revuelto a introduit la propulsion hybride rechargeable dans la lignée V12 de série."
+     ],
+     [
+      2023,
+      "Le Lanzador a présenté un concept électrique à quatre places 2+2."
+     ],
+     [
+      2024,
+      "L’Urus SE a étendu l’offre hybride rechargeable aux SUV."
+     ],
+     [
+      2024,
+      "La Temerario a complété la gamme hybride rechargeable avec un moteur V8."
+     ]
+    ]
+   },
+   "RIMAC": {
+    "t": "Rimac est une marque croate de voitures de sport électriques fondée par Mate Rimac en 2009. Son développement a commencé par la conversion électrique d’une BMW et s’est poursuivi avec la Concept_One et la Nevera. Bugatti Rimac regroupe l’activité automobile, tandis que Rimac Technology fournit des technologies électriques à d’autres constructeurs.",
+    "f": [
+     "Le nom Nevera désigne une tempête soudaine sur l’Adriatique.",
+     "La batterie de la Nevera de base contient 6 960 cellules cylindriques au format 21700."
+    ],
+    "e": [
+     [
+      2007,
+      "Mate Rimac a commencé la conversion électrique de sa BMW E30."
+     ],
+     [
+      2011,
+      "La Concept_One est apparue au salon de Francfort."
+     ],
+     [
+      2016,
+      "Genève a accueilli la présentation de la Concept_One de série."
+     ],
+     [
+      2018,
+      "La C_Two a présenté une nouvelle génération de voiture de sport électrique."
+     ],
+     [
+      2021,
+      "La C_Two de série a reçu le nom de Nevera."
+     ],
+     [
+      2024,
+      "La Nevera R a fait évoluer le concept à quatre moteurs en privilégiant le comportement en virage."
+     ],
+     [
+      2024,
+      "Rimac Technology a annoncé une collaboration avec BMW Group sur des ensembles de batteries."
+     ]
+    ]
+   },
+   "MAXUS": {
+    "t": "Maxus est une marque chinoise du groupe SAIC qui s’appuie sur l’héritage technique du britannique LDV. Elle propose des monospaces aux côtés de fourgons et de pick-up. Son histoire électrique en Europe comprend l’EV80, la gamme eDELIVER, le T90 EV et le MIFA 9.",
+    "f": [
+     "L’eDELIVER 3 européen porte un nom commercial différent de sa désignation chinoise EV30.",
+     "La Royal Mail britannique a reçu un EV80 lors de l’exposition de Birmingham."
+    ],
+    "e": [
+     [
+      2015,
+      "L’EV80 a ajouté un fourgon électrique à la gamme."
+     ],
+     [
+      2016,
+      "La batterie de l’EV80 a obtenu l’homologation européenne selon le règlement R100."
+     ],
+     [
+      2020,
+      "L’eDELIVER 3 électrique a été présenté aux clients européens."
+     ],
+     [
+      2022,
+      "L’eDELIVER 9 électrique faisait partie de l’exposition européenne au salon IAA Transportation."
+     ],
+     [
+      2022,
+      "Le T90 EV est apparu dans le programme européen comme pick-up électrique de catégorie N1."
+     ],
+     [
+      2022,
+      "Le monospace MIFA 9 est entré dans l’offre européenne comme véhicule électrique de catégorie M1."
+     ]
+    ]
    }
   },
   "es": {
@@ -13329,6 +14154,171 @@
       "El Spiaggina abierto se sumó a la oferta."
      ]
     ]
+   },
+   "BENTLEY": {
+    "t": "Bentley es una marca británica de automóviles fundada en 1919 y con sede en Crewe. Pertenece al Grupo Volkswagen y fabrica gran turismos y SUV de lujo. Su historia eléctrica incluye híbridos enchufables y el eléctrico Torcal.",
+    "f": [
+     "Dorothy Paget financió el Blower de carreras y Amherst Villiers desarrolló su compresor.",
+     "El prototipo del R Type Continental recibió el apodo de Olga por su matrícula."
+    ],
+    "e": [
+     [
+      2018,
+      "El Bentayga Hybrid inauguró la gama híbrida enchufable de Bentley."
+     ],
+     [
+      2021,
+      "El Flying Spur Hybrid combinó un motor V6 con propulsión eléctrica."
+     ],
+     [
+      2024,
+      "Los Continental GT Speed y GTC Speed adoptaron una motorización híbrida enchufable V8."
+     ],
+     [
+      2026,
+      "El Torcal entró en la oferta oficial como primer Bentley eléctrico."
+     ]
+    ]
+   },
+   "ROLLS-ROYCE": {
+    "t": "Rolls-Royce es una marca británica de automóviles de lujo con orígenes en 1904. La empresa actual pertenece a BMW Group y fabrica en Goodwood. Tras los experimentos eléctricos 102EX y 103EX, lanzó en 2023 el coupé de serie Spectre.",
+    "f": [
+     "Silver Ghost era originalmente el nombre de una unidad concreta del modelo 40/50.",
+     "El Phantom experimental 102EX probó también la carga inductiva sin contacto."
+    ],
+    "e": [
+     [
+      2011,
+      "El Phantom Experimental Electric 102EX sirvió como banco de pruebas eléctrico."
+     ],
+     [
+      2016,
+      "El estudio 103EX presentó una visión eléctrica y autónoma de la marca."
+     ],
+     [
+      2021,
+      "El fabricante anunció el Spectre y su objetivo de entonces de una gama totalmente eléctrica en 2030."
+     ],
+     [
+      2023,
+      "Comenzaron las entregas del Spectre de serie a los clientes."
+     ],
+     [
+      2025,
+      "El Black Badge Spectre, más potente, se sumó a la gama."
+     ],
+     [
+      2026,
+      "El Spectre Series II introdujo una motorización revisada y más autonomía."
+     ]
+    ]
+   },
+   "LAMBORGHINI": {
+    "t": "Lamborghini es una marca italiana de automóviles fundada por Ferruccio Lamborghini en 1963. Tiene su sede en Sant’Agata Bolognese y pertenece al Grupo Volkswagen a través de Audi. Su historia eléctrica incluye estudios de investigación y los híbridos enchufables de serie Revuelto, Urus SE y Temerario.",
+    "f": [
+     "El Asterion combinaba un V10 con tres máquinas eléctricas y baterías en el túnel central.",
+     "En 2019, Lamborghini y el MIT anunciaron una solicitud de patente conjunta para un material de supercondensadores."
+    ],
+    "e": [
+     [
+      2014,
+      "El Asterion mostró una motorización híbrida enchufable en un prototipo en París."
+     ],
+     [
+      2017,
+      "El Terzo Millennio unió una visión eléctrica con la investigación de materiales del MIT."
+     ],
+     [
+      2021,
+      "Direzione Cor Tauri fijó el programa de hibridación de la gama."
+     ],
+     [
+      2023,
+      "El Revuelto llevó la propulsión híbrida enchufable a la línea V12 de serie."
+     ],
+     [
+      2023,
+      "El Lanzador presentó un prototipo eléctrico con asientos 2+2."
+     ],
+     [
+      2024,
+      "El Urus SE amplió la oferta híbrida enchufable a los SUV."
+     ],
+     [
+      2024,
+      "El Temerario completó la gama híbrida enchufable con un motor V8."
+     ]
+    ]
+   },
+   "RIMAC": {
+    "t": "Rimac es una marca croata de deportivos eléctricos fundada por Mate Rimac en 2009. Su desarrollo empezó con la conversión eléctrica de un BMW y continuó con el Concept_One y el Nevera. Bugatti Rimac agrupa el negocio de automóviles, mientras que Rimac Technology suministra tecnología eléctrica a otros fabricantes.",
+    "f": [
+     "El nombre Nevera procede del término para una tormenta repentina en el Adriático.",
+     "La batería del Nevera básico contiene 6960 celdas cilíndricas de formato 21700."
+    ],
+    "e": [
+     [
+      2007,
+      "Mate Rimac empezó a convertir su BMW E30 a propulsión eléctrica."
+     ],
+     [
+      2011,
+      "El Concept_One apareció en el Salón de Fráncfort."
+     ],
+     [
+      2016,
+      "Ginebra acogió la presentación del Concept_One de serie."
+     ],
+     [
+      2018,
+      "El C_Two presentó una nueva generación de deportivo eléctrico."
+     ],
+     [
+      2021,
+      "El C_Two de serie recibió el nombre de Nevera."
+     ],
+     [
+      2024,
+      "El Nevera R desarrolló el concepto de cuatro motores con el foco en el paso por curva."
+     ],
+     [
+      2024,
+      "Rimac Technology anunció una colaboración con BMW Group en conjuntos de baterías."
+     ]
+    ]
+   },
+   "MAXUS": {
+    "t": "Maxus es una marca china del grupo SAIC que aprovecha el legado técnico de la británica LDV. Ofrece monovolúmenes junto a furgonetas y pick-ups. Su historia eléctrica en Europa incluye el EV80, la gama eDELIVER, el T90 EV y el MIFA 9.",
+    "f": [
+     "El eDELIVER 3 europeo lleva un nombre comercial distinto de su denominación china EV30.",
+     "El Royal Mail británico recibió un EV80 en la exposición de Birmingham."
+    ],
+    "e": [
+     [
+      2015,
+      "El EV80 añadió una furgoneta eléctrica a la gama."
+     ],
+     [
+      2016,
+      "La batería del EV80 obtuvo la homologación europea según el reglamento R100."
+     ],
+     [
+      2020,
+      "La eDELIVER 3 eléctrica se presentó a los clientes europeos."
+     ],
+     [
+      2022,
+      "La eDELIVER 9 eléctrica formó parte de la exposición europea en IAA Transportation."
+     ],
+     [
+      2022,
+      "El T90 EV apareció en el programa europeo como pick-up eléctrico de la categoría N1."
+     ],
+     [
+      2022,
+      "El monovolumen MIFA 9 entró en la oferta europea como vehículo eléctrico de la categoría M1."
+     ]
+    ]
    }
   },
   "it": {
@@ -15548,6 +16538,171 @@
      [
       2025,
       "L’offerta si è ampliata con la Spiaggina aperta."
+     ]
+    ]
+   },
+   "BENTLEY": {
+    "t": "Bentley è un marchio automobilistico britannico fondato nel 1919 e con sede a Crewe. Appartiene al Gruppo Volkswagen e costruisce granturismo e SUV di lusso. La sua storia elettrica comprende ibride plug-in e l’elettrica Torcal.",
+    "f": [
+     "Dorothy Paget finanziò la Blower da corsa, il cui compressore fu sviluppato da Amherst Villiers.",
+     "Il prototipo della R Type Continental era soprannominato Olga per via della targa."
+    ],
+    "e": [
+     [
+      2018,
+      "La Bentayga Hybrid aprì la gamma ibrida plug-in di Bentley."
+     ],
+     [
+      2021,
+      "La Flying Spur Hybrid unì un motore V6 alla propulsione elettrica."
+     ],
+     [
+      2024,
+      "Le Continental GT Speed e GTC Speed adottarono un’ibrida plug-in V8."
+     ],
+     [
+      2026,
+      "La Torcal entrò nell’offerta ufficiale come prima Bentley elettrica."
+     ]
+    ]
+   },
+   "ROLLS-ROYCE": {
+    "t": "Rolls-Royce è un marchio britannico di auto di lusso con origini nel 1904. L’azienda attuale appartiene a BMW Group e produce a Goodwood. Dopo gli esperimenti elettrici 102EX e 103EX, nel 2023 ha lanciato la coupé di serie Spectre.",
+    "f": [
+     "Silver Ghost indicava in origine un singolo esemplare del modello 40/50.",
+     "La Phantom sperimentale 102EX provò anche la ricarica induttiva senza contatto."
+    ],
+    "e": [
+     [
+      2011,
+      "La Phantom Experimental Electric 102EX servì da banco di prova elettrico."
+     ],
+     [
+      2016,
+      "Lo studio 103EX presentò una visione elettrica e autonoma del marchio."
+     ],
+     [
+      2021,
+      "Il costruttore annunciò la Spectre e l’allora obiettivo di una gamma interamente elettrica entro il 2030."
+     ],
+     [
+      2023,
+      "Iniziarono le consegne ai clienti della Spectre di serie."
+     ],
+     [
+      2025,
+      "La più potente Black Badge Spectre entrò in gamma."
+     ],
+     [
+      2026,
+      "La Spectre Series II introdusse una motorizzazione rivista e un’autonomia maggiore."
+     ]
+    ]
+   },
+   "LAMBORGHINI": {
+    "t": "Lamborghini è un marchio automobilistico italiano fondato da Ferruccio Lamborghini nel 1963. Ha sede a Sant’Agata Bolognese e appartiene al Gruppo Volkswagen tramite Audi. La sua storia elettrica comprende studi di ricerca e le ibride plug-in di serie Revuelto, Urus SE e Temerario.",
+    "f": [
+     "L’Asterion univa un V10 a tre macchine elettriche e a batterie collocate nel tunnel centrale.",
+     "Nel 2019 Lamborghini e il MIT annunciarono una domanda di brevetto congiunta per un materiale per supercondensatori."
+    ],
+    "e": [
+     [
+      2014,
+      "L’Asterion mostrò una motorizzazione ibrida plug-in in una concept car a Parigi."
+     ],
+     [
+      2017,
+      "La Terzo Millennio unì una visione elettrica alla ricerca sui materiali del MIT."
+     ],
+     [
+      2021,
+      "Direzione Cor Tauri definì il programma di ibridazione della gamma."
+     ],
+     [
+      2023,
+      "La Revuelto portò la propulsione ibrida plug-in nella linea V12 di serie."
+     ],
+     [
+      2023,
+      "La Lanzador presentò una concept elettrica con posti 2+2."
+     ],
+     [
+      2024,
+      "La Urus SE estese l’offerta ibrida plug-in ai SUV."
+     ],
+     [
+      2024,
+      "La Temerario completò la gamma ibrida plug-in con un motore V8."
+     ]
+    ]
+   },
+   "RIMAC": {
+    "t": "Rimac è un marchio croato di auto sportive elettriche fondato da Mate Rimac nel 2009. Il suo sviluppo partì dalla conversione elettrica di una BMW e proseguì con Concept_One e Nevera. Bugatti Rimac raccoglie l’attività automobilistica, mentre Rimac Technology fornisce tecnologia elettrica ad altri costruttori.",
+    "f": [
+     "Il nome Nevera indica un improvviso temporale sull’Adriatico.",
+     "La batteria della Nevera base contiene 6.960 celle cilindriche in formato 21700."
+    ],
+    "e": [
+     [
+      2007,
+      "Mate Rimac iniziò a convertire la sua BMW E30 alla trazione elettrica."
+     ],
+     [
+      2011,
+      "La Concept_One apparve al Salone di Francoforte."
+     ],
+     [
+      2016,
+      "Ginevra ospitò la presentazione della Concept_One di serie."
+     ],
+     [
+      2018,
+      "La C_Two presentò una nuova generazione di sportiva elettrica."
+     ],
+     [
+      2021,
+      "La C_Two di serie prese il nome di Nevera."
+     ],
+     [
+      2024,
+      "La Nevera R sviluppò il concetto a quattro motori puntando sul comportamento in curva."
+     ],
+     [
+      2024,
+      "Rimac Technology annunciò una collaborazione con BMW Group sui gruppi batteria."
+     ]
+    ]
+   },
+   "MAXUS": {
+    "t": "Maxus è un marchio cinese del gruppo SAIC che si richiama all’eredità tecnica della britannica LDV. Offre monovolume accanto a furgoni e pick-up. La sua storia elettrica in Europa comprende EV80, la gamma eDELIVER, T90 EV e MIFA 9.",
+    "f": [
+     "L’eDELIVER 3 europeo ha un nome commerciale diverso dalla denominazione cinese EV30.",
+     "La Royal Mail britannica ricevette un EV80 all’esposizione di Birmingham."
+    ],
+    "e": [
+     [
+      2015,
+      "L’EV80 aggiunse un furgone elettrico alla gamma."
+     ],
+     [
+      2016,
+      "La batteria dell’EV80 ottenne l’omologazione europea secondo il regolamento R100."
+     ],
+     [
+      2020,
+      "L’eDELIVER 3 elettrico fu presentato ai clienti europei."
+     ],
+     [
+      2022,
+      "L’eDELIVER 9 elettrico fece parte dell’esposizione europea alla IAA Transportation."
+     ],
+     [
+      2022,
+      "Il T90 EV comparve nel programma europeo come pick-up elettrico di categoria N1."
+     ],
+     [
+      2022,
+      "Il monovolume MIFA 9 entrò nell’offerta europea come veicolo elettrico di categoria M1."
      ]
     ]
    }
@@ -18246,6 +19401,304 @@
      "https://microlino-car.com/en-pt/new-microlino-models-for-the-summer"
     ]
    }
+  ],
+  "BENTLEY": [
+   {
+    "n": "Flying Spur Hybrid",
+    "v": "V6 plug-in hybrid, launch specification 2021",
+    "mk": "EU",
+    "kw": 400,
+    "kwh": null,
+    "kb": "",
+    "tech": "PHEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://cdn.bentleymotors.com/downloads/en/brochure/global/flying-spur/BEN-FS-21-017_FlyingSpurMullinerCustomerBookUpdate_EN_v17_AW%28Digital%29_clean.pdf"
+    ]
+   },
+   {
+    "n": "Continental GT Speed",
+    "v": "V8 plug-in hybrid, European specification accessed December 2026",
+    "mk": "EU",
+    "kw": null,
+    "kwh": null,
+    "kb": "",
+    "tech": "PHEV",
+    "r": 81,
+    "dc": null,
+    "s": [
+     "https://www.bentleymotors.com/en/models/continental-gt/continental-gt-speed.html"
+    ]
+   },
+   {
+    "n": "Torcal",
+    "v": "Standard dual-motor version, announced specification December 2026",
+    "mk": "EU",
+    "kw": 604,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://www.bentleymotors.com/en/models/torcal/torcal.html"
+    ]
+   }
+  ],
+  "ROLLS-ROYCE": [
+   {
+    "n": "102EX",
+    "v": "Phantom Experimental Electric, experimental vehicle 2011",
+    "mk": "XX",
+    "kw": null,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://www.press.rolls-roycemotorcars.com/rolls-royce-motor-cars-pressclub/article/detail/T0449580EN?language=en",
+     "https://www.press.rolls-roycemotorcars.com/rolls-royce-motor-cars-pressclub/article/detail/T0456937EN/rolls-royce-marks-triple-anniversary-of-goodwood-era-experimental-motor-cars?language=en"
+    ]
+   },
+   {
+    "n": "Spectre",
+    "v": "Original European launch specification 2023",
+    "mk": "EU",
+    "kw": 430,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": 530,
+    "dc": 195,
+    "s": [
+     "https://newsroom.rolls-roycemotorcars.com/rolls-royce-spectre-the-rolls-royce-that-changes-everything"
+    ]
+   },
+   {
+    "n": "Black Badge Spectre",
+    "v": "Infinity Mode, launch specification 2025",
+    "mk": "EU",
+    "kw": 485,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://newsroom.rolls-roycemotorcars.com/rolls-royce-announces-black-badge-spectre-the-alter-ego-amplified_20260727074944689/"
+    ]
+   },
+   {
+    "n": "Spectre Series II",
+    "v": "Standard version, announced June 2026",
+    "mk": "EU",
+    "kw": 442,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": 628,
+    "dc": null,
+    "s": [
+     "https://newsroom.rolls-roycemotorcars.com/rolls-royce-presents-spectre-series-ii-the-relentless-pursuit-of-perfection-continues/"
+    ]
+   },
+   {
+    "n": "Black Badge Spectre Series II",
+    "v": "Infinity Mode, announced June 2026",
+    "mk": "EU",
+    "kw": 500,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://newsroom.rolls-roycemotorcars.com/rolls-royce-presents-spectre-series-ii-the-relentless-pursuit-of-perfection-continues/"
+    ]
+   }
+  ],
+  "LAMBORGHINI": [
+   {
+    "n": "Asterion",
+    "v": "LPI 910-4, plug-in hybrid concept 2014",
+    "mk": "XX",
+    "kw": null,
+    "kwh": null,
+    "kb": "",
+    "tech": "PHEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://www.lamborghini.com/en-en/news/lamborghini-asterion-hybrid-concept-car"
+    ]
+   },
+   {
+    "n": "Revuelto",
+    "v": "V12 plug-in hybrid, European model brochure 2026",
+    "mk": "EU",
+    "kw": 747,
+    "kwh": null,
+    "kb": "",
+    "tech": "PHEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://www.lamborghini.com/en-en/models/revuelto",
+     "https://www.lamborghini.com/original/DAM/lamborghini/0_facelift_2025/model_details/revuelto/2026/brochure/03_05/Lamborghini_REVUELTO_DIGITAL_BROCHURE_EN_2026_WCAG.pdf"
+    ]
+   },
+   {
+    "n": "Urus SE",
+    "v": "V8 plug-in hybrid, European brochure 2025",
+    "mk": "EU",
+    "kw": null,
+    "kwh": null,
+    "kb": "",
+    "tech": "PHEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://www.lamborghini.com/en-en/models/urus/urus-se",
+     "https://www.lamborghini.com/original/DAM/lamborghini/facelift_2019/model_detail/gateway_urus/se/2025/brochure/11_18/Lamborghini%20URUS_PHEV_2024_EN.pdf"
+    ]
+   },
+   {
+    "n": "Temerario",
+    "v": "V8 plug-in hybrid, European specification accessed December 2026",
+    "mk": "EU",
+    "kw": 677,
+    "kwh": null,
+    "kb": "",
+    "tech": "PHEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://www.lamborghini.com/en-en/models/temerario-models/temerario"
+    ]
+   },
+   {
+    "n": "Lanzador",
+    "v": "Battery-electric concept presented August 2023",
+    "mk": "XX",
+    "kw": null,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://www.lamborghini.com/es-en/noticias/lamborghini-presenta-lanzador-la-futura-emocion-electrica"
+    ]
+   }
+  ],
+  "RIMAC": [
+   {
+    "n": "Concept_One",
+    "v": "Production version unveiled February/March 2016",
+    "mk": "EU",
+    "kw": 800,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://www.rimac-newsroom.com/press-releases/rimac-automobili/concept-one-production-version-to-be-unveiled-in-geneva",
+     "https://www.rimac-newsroom.com/press-releases/rimac-automobili/rimac-automobili-unveils-the-production-version-of-the-concept-one-at-the-geneva"
+    ]
+   },
+   {
+    "n": "Nevera",
+    "v": "Standard version, manufacturer technical overview accessed December 2026",
+    "mk": "EU",
+    "kw": 1408,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": 489,
+    "dc": 500,
+    "s": [
+     "https://www.rimac-automobili.com/nevera/"
+    ]
+   },
+   {
+    "n": "Nevera R",
+    "v": "Manufacturer model overview accessed December 2026",
+    "mk": "EU",
+    "kw": 1550,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://www.rimac-automobili.com/nevera/",
+     "https://www.rimac-newsroom.com/press-releases/rimac-nevera-r/rimac-introduces-nevera-r-a-new-2107-hp-hypercar"
+    ]
+   }
+  ],
+  "MAXUS": [
+   {
+    "n": "eDELIVER 3",
+    "v": "N1 L1 H1 panel van, 50 kWh designation, UK brochure accessed December 2026",
+    "mk": "UK",
+    "kw": 118,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": 227,
+    "dc": 57,
+    "s": [
+     "https://www.saicmaxus.co.uk/our-range/new-vans/edeliver-3/",
+     "https://bluesky-cogcms-prodb.cdn.imgeng.in/media/tvhfdbyu/900434-harris-maxus-edeliver-3-a4-print-high-res.pdf"
+    ]
+   },
+   {
+    "n": "eDELIVER 9",
+    "v": "N1 L2 H2 FWD, 77 kWh designation, UK brochure accessed December 2026",
+    "mk": "UK",
+    "kw": 150,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": 304,
+    "dc": 78,
+    "s": [
+     "https://www.saicmaxus.co.uk/our-range/new-vans/edeliver-9/",
+     "https://bluesky-cogcms-prodb.cdn.imgeng.in/media/pivnjol1/900434-harris-maxus-edeliver-9-n1-a4-print-high-res.pdf"
+    ]
+   },
+   {
+    "n": "T90 EV",
+    "v": "N1 European IAA display specification, September 2022",
+    "mk": "EU",
+    "kw": 150,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": 330,
+    "dc": null,
+    "s": [
+     "https://www.iaa-transportation.com/en/newsroom/saic-maxus-debuts-at-iaa-transportation-2022"
+    ]
+   },
+   {
+    "n": "MIFA 9",
+    "v": "M1 Elite seven-seat, UK brochure accessed December 2026",
+    "mk": "UK",
+    "kw": 180,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": 435,
+    "dc": 120,
+    "s": [
+     "https://www.saicmaxus.co.uk/our-range/new-vans/mifa-9/",
+     "https://bluesky-cogcms-prodb.cdn.imgeng.in/media/igthtd3b/900434-harris-maxus-mifa-9-a4-print-high-res.pdf"
+    ]
+   }
   ]
  },
  "src": {
@@ -18920,6 +20373,95 @@
    "https://www.micro-mobility.com/en/sustainability/governance/family-driven",
    "https://microlino-car.com/en-uk/impressum",
    "https://microlino-car.com/en-it/microlino"
+  ],
+  "BENTLEY": [
+   "https://www.bentleymotors.com/en/about-bentley/history-and-heritage/w-o-bentley.html",
+   "https://www.bentleymotors.com/en/about-bentley/history-and-heritage/bentley-story.html",
+   "https://www.bentleymotors.com/en/about-bentley/history-and-heritage.html",
+   "https://www.press.bmwgroup.com/usa/article/attachment/T0451873EN_US/635250",
+   "https://www.bentleymotors.com/en/about-bentley/history-and-heritage/bentayga.html",
+   "https://cdn.bentleymotors.com/downloads/en/brochure/global/flying-spur/BEN-FS-21-017_FlyingSpurMullinerCustomerBookUpdate_EN_v17_AW%28Digital%29_clean.pdf",
+   "https://cdn.bentleymotors.com/downloads/corporate/Bentley_Sustainability_Report_2022.pdf",
+   "https://www.bentleymedia.com/attachment/18e768b0-1772-458c-bb7f-3c42c5eabad9#page=1",
+   "https://www.bentleymedia.com/attachment/df95a29a-0b7c-43ca-a614-de30343cb67e#page=1",
+   "https://www.bentleymotors.com/en/models/continental-gt/continental-gt-speed.html",
+   "https://www.bentleymotors.com/en/models/torcal/torcal.html"
+  ],
+  "ROLLS-ROYCE": [
+   "https://newsroom.rolls-roycemotorcars.com/rolls-royce-heritage-from-1904-to-today---and-beyond/",
+   "https://www.bmwgroup.com/content/dam/grpw/websites/bmwgroup_com/ir/downloads/en/2022/ir-events/RR_CMD_Factsheet.pdf",
+   "https://newsroom.rolls-roycemotorcars.com/rolls-royce-motor-cars-shaping-the-world-for-120-years/",
+   "https://newsroom.rolls-roycemotorcars.com/models-of-the-marque---the-1960s-the-rolls-royce-silver-shadow/",
+   "https://www.press.bmwgroup.com/usa/article/attachment/T0451873EN_US/635250",
+   "https://www.press.rolls-roycemotorcars.com/rolls-royce-motor-cars-pressclub/article/detail/T0449580EN?language=en",
+   "https://www.press.rolls-roycemotorcars.com/rolls-royce-motor-cars-pressclub/article/detail/T0456937EN/rolls-royce-marks-triple-anniversary-of-goodwood-era-experimental-motor-cars?language=en",
+   "https://newsroom.rolls-roycemotorcars.com/a-prophecy-fulfilled-a-promise-kept-a-remarkable-undertaking-underway-rolls-royce-motor-cars-announces-first-fully-electric-car",
+   "https://newsroom.rolls-roycemotorcars.com/rolls-royce-spectre-unveiled-the-marques-first-fully-electric-motor-car/",
+   "https://newsroom.rolls-roycemotorcars.com/rolls-royce-spectre-the-rolls-royce-that-changes-everything",
+   "https://newsroom.rolls-roycemotorcars.com/rolls-royce-motor-cars-in-2023-a-year-of-success",
+   "https://newsroom.rolls-roycemotorcars.com/rolls-royce-announces-black-badge-spectre-the-alter-ego-amplified_20260727074944689/",
+   "https://newsroom.rolls-roycemotorcars.com/rolls-royce-presents-spectre-series-ii-the-relentless-pursuit-of-perfection-continues/",
+   "https://newsroom.rolls-roycemotorcars.com/spectre-series-ii-makes-its-debut-on-public-roads-in-stockholm/",
+   "https://www.bmwgroup.com/en/report/2025/downloads/BMW-Group-Report-2025-en.pdf"
+  ],
+  "LAMBORGHINI": [
+   "https://www.lamborghini.com/en-en/history/milestones",
+   "https://www.lamborghini.com/en-en/history/miura?sword_list%5B%5D=Bertone",
+   "https://www.lamborghini.com/en-en/history/company",
+   "https://www.lamborghini.com/en-en/news/lamborghini-asterion-hybrid-concept-car",
+   "https://news.mit.edu/2017/mit-and-lamborghini-developing-terzo-millenio-electric-car-of-the-future-1117",
+   "https://news.mit.edu/2019/lamborghini-mit-pave-way-electric-supercar-future-1119",
+   "https://www.lamborghini.com/it-en/news/lamborghini-sian-fkp-37-la-prima-few-ibrida",
+   "https://www.lamborghini.com/original/DAM/lamborghini/sustainability/download/Lamborghini_Sustainability%20Report%202024.pdf",
+   "https://www.lamborghini.com/en-en/models/revuelto",
+   "https://www.lamborghini.com/original/DAM/lamborghini/0_facelift_2025/model_details/revuelto/2026/brochure/03_05/Lamborghini_REVUELTO_DIGITAL_BROCHURE_EN_2026_WCAG.pdf",
+   "https://www.lamborghini.com/en-en/models/urus/urus-se",
+   "https://www.lamborghini.com/original/DAM/lamborghini/facelift_2019/model_detail/gateway_urus/se/2025/brochure/11_18/Lamborghini%20URUS_PHEV_2024_EN.pdf",
+   "https://www.lamborghini.com/en-en/models/temerario-models/temerario",
+   "https://www.audi.com/en/automobili-lamborghini-spa-5567/profile-of-lamborghini-14562",
+   "https://www.lamborghini.com/original/DAM/lamborghini/financial/2026/communication/q3/audi-quarterly-update-Q3-2026.pdf",
+   "https://www.lamborghini.com/es-en/noticias/lamborghini-presenta-lanzador-la-futura-emocion-electrica"
+  ],
+  "RIMAC": [
+   "https://newsroom.porsche.com/en/campus/development-partnership-rimac-18779.html",
+   "https://www.rimac-group.com/",
+   "https://www.rimac-newsroom.com/press-releases/rimac-automobili/concept-one-production-version-to-be-unveiled-in-geneva",
+   "https://www.rimac-newsroom.com/press-releases/rimac-automobili/rimac-automobili-unveils-the-production-version-of-the-concept-one-at-the-geneva",
+   "https://www.rimac-newsroom.com/press-releases/rimac-automobili/rimac-nevera-takes-the-hypercar-market-by-storm",
+   "https://www.rimac-newsroom.com/press-releases/rimac-technology/rimac-to-supply-ev-technology-to-automobili-pininfarina",
+   "https://www.automobili-pininfarina.com/partners",
+   "https://www.kiamedia.com/us/en/media/pressreleases/15135/hyundai-motor-group-partners-with-rimac-to-accelerate-development-of-high-performance-evs",
+   "https://www.rimac-technology.com/en/company",
+   "https://www.rimac-newsroom.com/press-releases/rimac-technology/rimac-technology-and-bmw-group-to-collaborate-on-next-generation-battery-packs-fo",
+   "https://www.rimac-automobili.com/nevera/",
+   "https://www.rimac-newsroom.com/press-releases/rimac-nevera/first-uk-customer-takes-delivery-of-the-rimac-nevera",
+   "https://www.rimac-newsroom.com/press-releases/rimac-automobili/rimac-nevera-heads-to-the-us-for-the-next-stage-of-world-tour",
+   "https://newsroom.bugatti.com/press-releases/bugatti-rimac-bugatti-and-rimac-begin-cooperation-in-a-new-company",
+   "https://newsroom.porsche.com/en/2026/company/porsche-bugatti-rimac-stakes-42221.html",
+   "https://www.rimac-newsroom.com/press-releases/rimac-group/transaction-completed-hof-capital-consortium-completes-the-acquisition-of-porsche",
+   "https://newsroom.porsche.com/en/2026/company/porsche-completes-sale-of-bugatti-rimac-43231.html",
+   "https://www.rimac-newsroom.com/press-releases/rimac-group/rimac-campus-phase-one-is-complete-with-production-already-underway",
+   "https://www.rimac-newsroom.com/press-releases/rimac-nevera-r/rimac-introduces-nevera-r-a-new-2107-hp-hypercar"
+  ],
+  "MAXUS": [
+   "https://www.saicmotor.com/chinese/history/y1.html",
+   "https://www.saicmotor.com/english/history/m1.html",
+   "https://en.saicmaxus.com/",
+   "https://www.saicmotor.com/english/latest_news/maxus/46163.shtml",
+   "https://www.saicmotor.com/english/latest_news/maxus/50954.shtml",
+   "https://www.saicmotor.com/m/xwzx/xwk/2020/53514.shtml",
+   "https://www.iaa-transportation.com/en/newsroom/saic-maxus-debuts-at-iaa-transportation-2022",
+   "https://www.saicmaxus.co.uk/our-range/new-vans/edeliver-3/",
+   "https://bluesky-cogcms-prodb.cdn.imgeng.in/media/tvhfdbyu/900434-harris-maxus-edeliver-3-a4-print-high-res.pdf",
+   "https://www.saicmaxus.co.uk/our-range/new-vans/edeliver-9/",
+   "https://bluesky-cogcms-prodb.cdn.imgeng.in/media/pivnjol1/900434-harris-maxus-edeliver-9-n1-a4-print-high-res.pdf",
+   "https://saicmaxus.co.uk/wp-content/uploads/2023/04/Harris-MAXUS-Newsletter-%E2%80%93-Spring-2023.pdf",
+   "https://www.saicmaxus.co.uk/about/",
+   "https://www.saicmaxus.co.uk/our-range/",
+   "https://www.maxus.de/de",
+   "https://www.saicmaxus.co.uk/our-range/new-vans/mifa-9/",
+   "https://bluesky-cogcms-prodb.cdn.imgeng.in/media/igthtd3b/900434-harris-maxus-mifa-9-a4-print-high-res.pdf",
+   "https://maxus.sa/wp-content/uploads/2024/05/MAXUS-T60-BROCHURE-ENGLISH.pdf"
   ]
  },
  "ev_src": {
@@ -20154,6 +21696,110 @@
     "https://microlino-car.com/en-it/microlino-spiaggina",
     "https://microlino-car.com/en-pt/new-microlino-models-for-the-summer"
    ]
+  ],
+  "BENTLEY": [
+   [
+    "https://www.bentleymotors.com/en/about-bentley/history-and-heritage/bentayga.html"
+   ],
+   [
+    "https://cdn.bentleymotors.com/downloads/en/brochure/global/flying-spur/BEN-FS-21-017_FlyingSpurMullinerCustomerBookUpdate_EN_v17_AW%28Digital%29_clean.pdf"
+   ],
+   [
+    "https://www.bentleymedia.com/attachment/18e768b0-1772-458c-bb7f-3c42c5eabad9#page=1"
+   ],
+   [
+    "https://www.bentleymotors.com/en/models/torcal/torcal.html"
+   ]
+  ],
+  "ROLLS-ROYCE": [
+   [
+    "https://www.press.rolls-roycemotorcars.com/rolls-royce-motor-cars-pressclub/article/detail/T0449580EN?language=en",
+    "https://www.press.rolls-roycemotorcars.com/rolls-royce-motor-cars-pressclub/article/detail/T0456937EN/rolls-royce-marks-triple-anniversary-of-goodwood-era-experimental-motor-cars?language=en"
+   ],
+   [
+    "https://www.press.rolls-roycemotorcars.com/rolls-royce-motor-cars-pressclub/article/detail/T0449580EN?language=en",
+    "https://www.press.rolls-roycemotorcars.com/rolls-royce-motor-cars-pressclub/article/detail/T0456937EN/rolls-royce-marks-triple-anniversary-of-goodwood-era-experimental-motor-cars?language=en"
+   ],
+   [
+    "https://newsroom.rolls-roycemotorcars.com/a-prophecy-fulfilled-a-promise-kept-a-remarkable-undertaking-underway-rolls-royce-motor-cars-announces-first-fully-electric-car"
+   ],
+   [
+    "https://newsroom.rolls-roycemotorcars.com/rolls-royce-motor-cars-in-2023-a-year-of-success"
+   ],
+   [
+    "https://newsroom.rolls-roycemotorcars.com/rolls-royce-announces-black-badge-spectre-the-alter-ego-amplified_20260727074944689/"
+   ],
+   [
+    "https://newsroom.rolls-roycemotorcars.com/rolls-royce-presents-spectre-series-ii-the-relentless-pursuit-of-perfection-continues/"
+   ]
+  ],
+  "LAMBORGHINI": [
+   [
+    "https://www.lamborghini.com/en-en/news/lamborghini-asterion-hybrid-concept-car"
+   ],
+   [
+    "https://news.mit.edu/2017/mit-and-lamborghini-developing-terzo-millenio-electric-car-of-the-future-1117"
+   ],
+   [
+    "https://www.lamborghini.com/original/DAM/lamborghini/sustainability/download/Lamborghini_Sustainability%20Report%202024.pdf"
+   ],
+   [
+    "https://www.lamborghini.com/en-en/models/revuelto"
+   ],
+   [
+    "https://www.lamborghini.com/es-en/noticias/lamborghini-presenta-lanzador-la-futura-emocion-electrica"
+   ],
+   [
+    "https://www.lamborghini.com/en-en/models/urus/urus-se"
+   ],
+   [
+    "https://www.lamborghini.com/en-en/models/temerario-models/temerario"
+   ]
+  ],
+  "RIMAC": [
+   [
+    "https://newsroom.porsche.com/en/campus/development-partnership-rimac-18779.html"
+   ],
+   [
+    "https://newsroom.porsche.com/en/campus/development-partnership-rimac-18779.html",
+    "https://www.rimac-group.com/"
+   ],
+   [
+    "https://www.rimac-newsroom.com/press-releases/rimac-automobili/concept-one-production-version-to-be-unveiled-in-geneva"
+   ],
+   [
+    "https://www.rimac-newsroom.com/press-releases/rimac-automobili/rimac-nevera-takes-the-hypercar-market-by-storm"
+   ],
+   [
+    "https://www.rimac-newsroom.com/press-releases/rimac-automobili/rimac-nevera-takes-the-hypercar-market-by-storm"
+   ],
+   [
+    "https://www.rimac-newsroom.com/press-releases/rimac-nevera-r/rimac-introduces-nevera-r-a-new-2107-hp-hypercar"
+   ],
+   [
+    "https://www.rimac-newsroom.com/press-releases/rimac-technology/rimac-technology-and-bmw-group-to-collaborate-on-next-generation-battery-packs-fo"
+   ]
+  ],
+  "MAXUS": [
+   [
+    "https://www.saicmotor.com/english/latest_news/maxus/46163.shtml",
+    "https://maxus.sa/wp-content/uploads/2024/05/MAXUS-T60-BROCHURE-ENGLISH.pdf"
+   ],
+   [
+    "https://www.saicmotor.com/english/latest_news/maxus/46163.shtml"
+   ],
+   [
+    "https://www.saicmotor.com/m/xwzx/xwk/2020/53514.shtml"
+   ],
+   [
+    "https://www.iaa-transportation.com/en/newsroom/saic-maxus-debuts-at-iaa-transportation-2022"
+   ],
+   [
+    "https://www.iaa-transportation.com/en/newsroom/saic-maxus-debuts-at-iaa-transportation-2022"
+   ],
+   [
+    "https://www.iaa-transportation.com/en/newsroom/saic-maxus-debuts-at-iaa-transportation-2022"
+   ]
   ]
  },
  "ev_chem": {
@@ -20662,6 +22308,46 @@
    "Li-ion",
    null,
    "Li-ion"
+  ],
+  "BENTLEY": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "ROLLS-ROYCE": [
+   null,
+   null,
+   null,
+   "Li-ion",
+   "Li-ion",
+   null
+  ],
+  "LAMBORGHINI": [
+   "Li-ion",
+   null,
+   null,
+   "Li-ion",
+   null,
+   "Li-ion",
+   null
+  ],
+  "RIMAC": [
+   null,
+   null,
+   null,
+   null,
+   "Li-ion",
+   null,
+   null
+  ],
+  "MAXUS": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   "Li-ion"
   ]
  },
  "page": {
@@ -20678,7 +22364,7 @@
    "desc": "{b} v Autopedii FutureOfCars.eu: historie značky, elektromobily v její historii, vybrané modely s bateriemi a podíl na evropském trhu elektromobilů.",
    "allH1": "Značky aut a jejich elektromobily",
    "allTitle": "Značky aut a elektromobily | Autopedie FutureOfCars.eu",
-   "allLead": "107 automobilových značek: historie, elektromobily v jejich historii, modely s bateriemi a podíl na evropském trhu.",
+   "allLead": "112 automobilových značek: historie, elektromobily v jejich historii, modely s bateriemi a podíl na evropském trhu.",
    "histH": "Úplná historie",
    "histMeta": "{n} {ch} · asi {m} min čtení",
    "histEn": "Úplná historie je zatím jen v angličtině.",
@@ -20707,7 +22393,7 @@
    "desc": "{b} in the FutureOfCars.eu Autopedia: brand history, electric cars in its history, selected models with batteries and share of the European EV market.",
    "allH1": "Car brands and their electric cars",
    "allTitle": "Car brands and electric cars | FutureOfCars.eu Autopedia",
-   "allLead": "107 car brands: history, electric cars in their history, models with batteries and share of the European market.",
+   "allLead": "112 car brands: history, electric cars in their history, models with batteries and share of the European market.",
    "histH": "Full history",
    "histMeta": "{n} {ch} · about {m} min read",
    "histEn": "",
@@ -20736,7 +22422,7 @@
    "desc": "{b} in der Autopedia von FutureOfCars.eu: Markengeschichte, Elektroautos in ihrer Geschichte, ausgewählte Modelle mit Batterien und Anteil am europäischen E-Auto-Markt.",
    "allH1": "Automarken und ihre Elektroautos",
    "allTitle": "Automarken und Elektroautos | Autopedia FutureOfCars.eu",
-   "allLead": "107 Automarken: Geschichte, Elektroautos in ihrer Geschichte, Modelle mit Batterien und Anteil am europäischen Markt.",
+   "allLead": "112 Automarken: Geschichte, Elektroautos in ihrer Geschichte, Modelle mit Batterien und Anteil am europäischen Markt.",
    "histH": "Vollständige Geschichte",
    "histMeta": "{n} {ch} · etwa {m} Min. Lesezeit",
    "histEn": "Die vollständige Geschichte gibt es vorerst nur auf Englisch.",
@@ -20765,7 +22451,7 @@
    "desc": "{b} w Autopedii FutureOfCars.eu: historia marki, samochody elektryczne w jej historii, wybrane modele z bateriami i udział w europejskim rynku elektryków.",
    "allH1": "Marki samochodów i ich elektryki",
    "allTitle": "Marki samochodów i elektryki | Autopedia FutureOfCars.eu",
-   "allLead": "107 marek samochodów: historia, elektryki w ich historii, modele z bateriami i udział w rynku europejskim.",
+   "allLead": "112 marek samochodów: historia, elektryki w ich historii, modele z bateriami i udział w rynku europejskim.",
    "histH": "Pełna historia",
    "histMeta": "{n} {ch} · ok. {m} min czytania",
    "histEn": "Pełna historia jest na razie dostępna tylko po angielsku.",
@@ -20794,7 +22480,7 @@
    "desc": "{b} dans l’Autopédie de FutureOfCars.eu : histoire de la marque, voitures électriques dans son histoire, modèles choisis avec batteries et part du marché européen des VE.",
    "allH1": "Marques automobiles et leurs voitures électriques",
    "allTitle": "Marques automobiles et voitures électriques | Autopédie FutureOfCars.eu",
-   "allLead": "107 marques automobiles : histoire, voitures électriques dans leur histoire, modèles avec batteries et part du marché européen.",
+   "allLead": "112 marques automobiles : histoire, voitures électriques dans leur histoire, modèles avec batteries et part du marché européen.",
    "histH": "Histoire complète",
    "histMeta": "{n} {ch} · environ {m} min de lecture",
    "histEn": "L’histoire complète n’existe pour l’instant qu’en anglais.",
@@ -20823,7 +22509,7 @@
    "desc": "{b} en la Autopedia de FutureOfCars.eu: historia de la marca, eléctricos en su historia, modelos seleccionados con baterías y cuota del mercado europeo de eléctricos.",
    "allH1": "Marcas de coches y sus eléctricos",
    "allTitle": "Marcas de coches y eléctricos | Autopedia FutureOfCars.eu",
-   "allLead": "107 marcas de coches: historia, eléctricos en su historia, modelos con baterías y cuota del mercado europeo.",
+   "allLead": "112 marcas de coches: historia, eléctricos en su historia, modelos con baterías y cuota del mercado europeo.",
    "histH": "Historia completa",
    "histMeta": "{n} {ch} · unos {m} min de lectura",
    "histEn": "Por ahora la historia completa solo está en inglés.",
@@ -20852,7 +22538,7 @@
    "desc": "{b} nell’Autopedia di FutureOfCars.eu: storia del marchio, auto elettriche nella sua storia, modelli scelti con batterie e quota del mercato europeo delle elettriche.",
    "allH1": "Marchi auto e le loro elettriche",
    "allTitle": "Marchi auto ed elettriche | Autopedia FutureOfCars.eu",
-   "allLead": "107 marchi auto: storia, elettriche nella loro storia, modelli con batterie e quota del mercato europeo.",
+   "allLead": "112 marchi auto: storia, elettriche nella loro storia, modelli con batterie e quota del mercato europeo.",
    "histH": "Storia completa",
    "histMeta": "{n} {ch} · circa {m} min di lettura",
    "histEn": "Per ora la storia completa è disponibile solo in inglese.",
@@ -21230,6 +22916,21 @@
    "c": "B"
   },
   "MICROLINO": {
+   "c": "B"
+  },
+  "BENTLEY": {
+   "c": "B"
+  },
+  "ROLLS-ROYCE": {
+   "c": "B"
+  },
+  "LAMBORGHINI": {
+   "c": "B"
+  },
+  "RIMAC": {
+   "c": "B"
+  },
+  "MAXUS": {
    "c": "B"
   }
  }
