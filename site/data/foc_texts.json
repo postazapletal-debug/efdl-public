@@ -622,8 +622,8 @@
     "b7Sh": "podíl BEV v prodejích značky",
     "b7Rk": "pořadí podle počtu BEV",
     "b7Sum": "{o}: {m} trhu · {b} všech BEV",
-    "b7ObsT": "Pozorováno",
-    "b7Obs": "Podíl na trhu BEV mezi {q0} a {q1}:",
+    "b7ObsT": "Podíl elektromobilů podle původu značky",
+    "b7Obs": "Pruh = podíl na konci období, svislá čárka = podíl na začátku. Podíl na všech nových BEV v zemích s daty o značkách, změna v procentních bodech.",
     "b7OpenT": "Největší posuny podílů na trhu elektromobilů",
     "b7Open": "Změna podílu na všech BEV v procentních bodech. Podíl je koláč: co jedni získají, jiní ztratí. Proto ze samotných podílů neurčíme, kdo komu bere zákazníky.",
     "b7Wait": "Data o značkách se připravují (první načtení databáze).",
@@ -726,7 +726,11 @@
     "citeK": "Jak citovat",
     "citeCopy": "Kopírovat citaci",
     "citeDone": "Zkopírováno ✓",
-    "citeTpl": "ZAPLETAL, Jan. {t}. FutureOfCars.eu [online]. 2026, aktualizováno {u} [cit. {c}]. Dostupné z: {url}"
+    "citeTpl": "ZAPLETAL, Jan. {t}. FutureOfCars.eu [online]. 2026, aktualizováno {u} [cit. {c}]. Dostupné z: {url}",
+    "b7OrgR": "{o} značky",
+    "b7HdO": "původ značky",
+    "b7HdS": "podíl na všech BEV",
+    "b7HdD": "změna"
    },
    "metaDesc": "Interaktivní datová prezentace o elektromobilech v Evropě 2020–2050: podíl BEV v 31 zemích z registrací ACEA a národních registrů, mild-hybridy, dotace, ojeté spalováky a výhled do roku 2030.",
    "cp": {
@@ -1282,8 +1286,8 @@
     "b7Sh": "BEV share of the brand’s sales",
     "b7Rk": "rank by BEV volume",
     "b7Sum": "{o}: {m} of the market · {b} of all BEVs",
-    "b7ObsT": "Observed",
-    "b7Obs": "Share of the BEV market between {q0} and {q1}:",
+    "b7ObsT": "Electric car share by brand origin",
+    "b7Obs": "Bar = share at the end of the period, tick = share at the start. Share of all new BEVs in countries with brand data; change in percentage points.",
     "b7OpenT": "Biggest share shifts in the electric car market",
     "b7Open": "Change in share of all BEVs, in percentage points. Shares are a pie: what some gain, others lose. Shares alone therefore cannot tell who takes customers from whom.",
     "b7Wait": "Brand data are being prepared (first database load).",
@@ -1386,7 +1390,11 @@
     "citeK": "How to cite",
     "citeCopy": "Copy citation",
     "citeDone": "Copied ✓",
-    "citeTpl": "ZAPLETAL, Jan. {t}. FutureOfCars.eu [online]. 2026, updated {u} [viewed {c}]. Available from: {url}"
+    "citeTpl": "ZAPLETAL, Jan. {t}. FutureOfCars.eu [online]. 2026, updated {u} [viewed {c}]. Available from: {url}",
+    "b7OrgR": "{o} brands",
+    "b7HdO": "brand origin",
+    "b7HdS": "share of all BEVs",
+    "b7HdD": "change"
    },
    "metaDesc": "Interactive data presentation on electric cars in Europe 2020–2050: BEV share in 31 countries from ACEA and national registries, mild hybrids, subsidies, used-car flows and the 2030 outlook.",
    "cp": {
@@ -1942,8 +1950,8 @@
     "b7Sh": "BEV-Anteil an den Verkäufen der Marke",
     "b7Rk": "Rang nach BEV-Zahl",
     "b7Sum": "{o}: {m} des Markts · {b} aller BEV",
-    "b7ObsT": "Beobachtet",
-    "b7Obs": "Anteil am BEV-Markt zwischen {q0} und {q1}:",
+    "b7ObsT": "Anteil an Elektroautos nach Herkunft der Marke",
+    "b7Obs": "Balken = Anteil am Ende des Zeitraums, Strich = Anteil am Anfang. Anteil an allen neuen BEV in Ländern mit Markendaten; Änderung in Prozentpunkten.",
     "b7OpenT": "Größte Anteilsverschiebungen im Elektroautomarkt",
     "b7Open": "Veränderung des Anteils an allen BEV in Prozentpunkten. Anteile sind ein Kuchen: Was die einen gewinnen, verlieren andere. Aus Anteilen allein lässt sich daher nicht ablesen, wer wem Kunden abnimmt.",
     "b7Wait": "Markendaten werden vorbereitet (erstes Laden der Datenbank).",
@@ -2046,7 +2054,11 @@
     "citeK": "Zitieren",
     "citeCopy": "Zitat kopieren",
     "citeDone": "Kopiert ✓",
-    "citeTpl": "ZAPLETAL, Jan. {t}. FutureOfCars.eu [online]. 2026, aktualisiert {u} [Zugriff am {c}]. Verfügbar unter: {url}"
+    "citeTpl": "ZAPLETAL, Jan. {t}. FutureOfCars.eu [online]. 2026, aktualisiert {u} [Zugriff am {c}]. Verfügbar unter: {url}",
+    "b7OrgR": "{o} Marken",
+    "b7HdO": "Herkunft der Marke",
+    "b7HdS": "Anteil an allen BEV",
+    "b7HdD": "Änderung"
    },
    "metaDesc": "Interaktive Datenpräsentation zu Elektroautos in Europa 2020–2050: BEV-Anteil in 31 Ländern aus ACEA- und nationalen Zulassungsdaten, Mild-Hybride, Förderungen, Gebrauchtwagenströme und Ausblick 2030.",
    "cp": {
@@ -2606,8 +2618,8 @@
     "b7Sh": "udział BEV w sprzedaży marki",
     "b7Rk": "pozycja według liczby BEV",
     "b7Sum": "{o}: {m} rynku · {b} wszystkich BEV",
-    "b7ObsT": "Zaobserwowano",
-    "b7Obs": "Udział w rynku BEV między {q0} a {q1}:",
+    "b7ObsT": "Udział samochodów elektrycznych według pochodzenia marki",
+    "b7Obs": "Pasek = udział na końcu okresu, kreska = udział na początku. Udział we wszystkich nowych BEV w krajach z danymi o markach; zmiana w punktach procentowych.",
     "b7OpenT": "Największe zmiany udziałów na rynku samochodów elektrycznych",
     "b7Open": "Zmiana udziału we wszystkich BEV w punktach procentowych. Udziały to tort: co jedni zyskają, inni tracą. Same udziały nie pokażą więc, kto komu odbiera klientów.",
     "b7Wait": "Dane o markach są przygotowywane (pierwsze ładowanie bazy).",
@@ -2710,7 +2722,11 @@
     "citeK": "Jak cytować",
     "citeCopy": "Kopiuj cytowanie",
     "citeDone": "Skopiowano ✓",
-    "citeTpl": "ZAPLETAL, Jan. {t}. FutureOfCars.eu [online]. 2026, aktualizacja {u} [dostęp {c}]. Dostępny w: {url}"
+    "citeTpl": "ZAPLETAL, Jan. {t}. FutureOfCars.eu [online]. 2026, aktualizacja {u} [dostęp {c}]. Dostępny w: {url}",
+    "b7OrgR": "{o} marki",
+    "b7HdO": "pochodzenie marki",
+    "b7HdS": "udział we wszystkich BEV",
+    "b7HdD": "zmiana"
    },
    "metaDesc": "Interaktywna prezentacja danych o samochodach elektrycznych w Europie 2020–2050: udział BEV w 31 krajach z rejestracji ACEA i rejestrów krajowych, miękkie hybrydy, dopłaty, przepływy aut używanych i prognoza na 2030.",
    "cp": {
@@ -3266,8 +3282,8 @@
     "b7Sh": "part des BEV dans les ventes de la marque",
     "b7Rk": "rang selon le nombre de BEV",
     "b7Sum": "{o} : {m} du marché · {b} de tous les BEV",
-    "b7ObsT": "Observé",
-    "b7Obs": "Part du marché des BEV entre {q0} et {q1} :",
+    "b7ObsT": "Part des voitures électriques selon l’origine de la marque",
+    "b7Obs": "Barre = part en fin de période, trait = part en début de période. Part de tous les BEV neufs dans les pays disposant de données par marque ; variation en points de pourcentage.",
     "b7OpenT": "Plus forts glissements de parts sur le marché des voitures électriques",
     "b7Open": "Variation de la part de tous les BEV, en points de pourcentage. Les parts forment un gâteau : ce que les uns gagnent, d’autres le perdent. Les parts seules ne disent donc pas qui prend des clients à qui.",
     "b7Wait": "Les données par marque sont en préparation (premier chargement de la base).",
@@ -3370,7 +3386,11 @@
     "citeK": "Comment citer",
     "citeCopy": "Copier la citation",
     "citeDone": "Copié ✓",
-    "citeTpl": "ZAPLETAL, Jan. {t}. FutureOfCars.eu [en ligne]. 2026, mis à jour le {u} [consulté le {c}]. Disponible à l'adresse : {url}"
+    "citeTpl": "ZAPLETAL, Jan. {t}. FutureOfCars.eu [en ligne]. 2026, mis à jour le {u} [consulté le {c}]. Disponible à l'adresse : {url}",
+    "b7OrgR": "marques {o}",
+    "b7HdO": "origine de la marque",
+    "b7HdS": "part de tous les BEV",
+    "b7HdD": "variation"
    },
    "metaDesc": "Présentation interactive sur les voitures électriques en Europe de 2020 à 2050 : part des BEV dans 31 pays selon l’ACEA et les registres nationaux, hybrides légères, aides, flux de voitures d’occasion et perspectives pour 2030.",
    "cp": {
@@ -3926,8 +3946,8 @@
     "b7Sh": "cuota BEV en las ventas de la marca",
     "b7Rk": "posición por número de BEV",
     "b7Sum": "{o}: {m} del mercado · {b} de todos los BEV",
-    "b7ObsT": "Observado",
-    "b7Obs": "Cuota del mercado BEV entre {q0} y {q1}:",
+    "b7ObsT": "Cuota de coches eléctricos según el origen de la marca",
+    "b7Obs": "Barra = cuota al final del periodo, raya = cuota al inicio. Cuota sobre todos los BEV nuevos en los países con datos por marca; cambio en puntos porcentuales.",
     "b7OpenT": "Mayores cambios de cuota en el mercado de coches eléctricos",
     "b7Open": "Cambio de cuota sobre todos los BEV, en puntos porcentuales. Las cuotas son un pastel: lo que unos ganan, otros lo pierden. Por eso las cuotas por sí solas no dicen quién quita clientes a quién.",
     "b7Wait": "Los datos por marca se están preparando (primera carga de la base de datos).",
@@ -4030,7 +4050,11 @@
     "citeK": "Cómo citar",
     "citeCopy": "Copiar cita",
     "citeDone": "Copiado ✓",
-    "citeTpl": "ZAPLETAL, Jan. {t}. FutureOfCars.eu [en línea]. 2026, actualizado {u} [consulta: {c}]. Disponible en: {url}"
+    "citeTpl": "ZAPLETAL, Jan. {t}. FutureOfCars.eu [en línea]. 2026, actualizado {u} [consulta: {c}]. Disponible en: {url}",
+    "b7OrgR": "marcas {o}",
+    "b7HdO": "origen de la marca",
+    "b7HdS": "cuota sobre todos los BEV",
+    "b7HdD": "cambio"
    },
    "metaDesc": "Presentación interactiva sobre los coches eléctricos en Europa de 2020 a 2050: cuota de BEV en 31 países a partir de ACEA y registros nacionales, híbridos ligeros, ayudas, flujos de coches de segunda mano y perspectivas para 2030.",
    "cp": {
@@ -4586,8 +4610,8 @@
     "b7Sh": "quota BEV nelle vendite del marchio",
     "b7Rk": "posizione per numero di BEV",
     "b7Sum": "{o}: {m} del mercato · {b} di tutte le BEV",
-    "b7ObsT": "Osservato",
-    "b7Obs": "Quota del mercato BEV tra {q0} e {q1}:",
+    "b7ObsT": "Quota di auto elettriche per origine del marchio",
+    "b7Obs": "Barra = quota a fine periodo, trattino = quota a inizio periodo. Quota su tutte le nuove BEV nei paesi con dati per marchio; variazione in punti percentuali.",
     "b7OpenT": "Maggiori spostamenti di quota nel mercato delle auto elettriche",
     "b7Open": "Variazione della quota su tutte le BEV, in punti percentuali. Le quote sono una torta: ciò che alcuni guadagnano, altri lo perdono. Dalle sole quote non si può quindi dire chi sottrae clienti a chi.",
     "b7Wait": "I dati per marchio sono in preparazione (primo caricamento del database).",
@@ -4690,7 +4714,11 @@
     "citeK": "Come citare",
     "citeCopy": "Copia citazione",
     "citeDone": "Copiato ✓",
-    "citeTpl": "ZAPLETAL, Jan. {t}. FutureOfCars.eu [online]. 2026, aggiornato il {u} [consultato il {c}]. Disponibile all'indirizzo: {url}"
+    "citeTpl": "ZAPLETAL, Jan. {t}. FutureOfCars.eu [online]. 2026, aggiornato il {u} [consultato il {c}]. Disponibile all'indirizzo: {url}",
+    "b7OrgR": "marchi {o}",
+    "b7HdO": "origine del marchio",
+    "b7HdS": "quota su tutte le BEV",
+    "b7HdD": "variazione"
    },
    "metaDesc": "Presentazione interattiva sulle auto elettriche in Europa dal 2020 al 2050: quota BEV in 31 paesi secondo ACEA e registri nazionali, ibride leggere, incentivi, flussi di auto usate e prospettive per il 2030.",
    "cp": {
