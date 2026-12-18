@@ -2813,6 +2813,200 @@
       "SAMR oznámil svolávací akci E70 kvůli držáku elektromotoru a riziku přerušení pohonu."
      ]
     ]
+   },
+   "LI AUTO": {
+    "t": "Li Auto je pekingská automobilka založená Li Xiangem roku 2015. První Li ONE zahájil sériovou výrobu v roce 2019 s elektrickou trakcí a prodlužovačem dojezdu. Později nabídku rozšířily čistě bateriové modely MEGA a i8.",
+    "f": [
+     "U Li ONE benzinový motor vyráběl elektřinu, zatímco kola roztáčely elektromotory.",
+     "MEGA přešlo na bateriový pohon bez spalovacího generátoru."
+    ],
+    "e": [
+     [
+      2019,
+      "Začala sériová výroba Li ONE."
+     ],
+     [
+      2020,
+      "SAMR oznámil svolávání Li ONE kvůli kulovému čepu předního spodního ramene."
+     ],
+     [
+      2022,
+      "Začaly dodávky SUV L9 s prodlužovačem dojezdu."
+     ],
+     [
+      2024,
+      "MEGA vstoupilo do prodeje i dodávek jako bateriové MPV."
+     ],
+     [
+      2025,
+      "Začaly dodávky bateriového SUV i8."
+     ],
+     [
+      2025,
+      "SAMR oznámil svolávání MEGA kvůli korozi chladicích desek a riziku tepelného úniku baterie."
+     ]
+    ]
+   },
+   "WULING": {
+    "t": "Wuling je čínská značka s průmyslovými kořeny v Liou-čou roku 1958. Automobily vyrábí společný podnik SAIC-GM-Wuling. Její elektrická historie zahrnuje Hongguang Mini EV a vozy vyráběné v Indonésii.",
+    "f": [
+     "Indonéský New Air ev Lite používá baterii LFP se jmenovitým napětím 115 V.",
+     "Evropský ARI Bruni vychází z Hongguang Mini EV a prodává se pod značkou ARI."
+    ],
+    "e": [
+     [
+      2020,
+      "Wuling uvedl první čistě elektrický Hongguang Mini EV."
+     ],
+     [
+      2022,
+      "Air ev měl světovou premiéru v Indonésii a vyráběl se v Cikarangu."
+     ],
+     [
+      2023,
+      "BinguoEV vstoupil na indonéský trh jako druhý místní elektromobil značky."
+     ],
+     [
+      2025,
+      "Darion rozšířil indonéskou nabídku o bateriové a plug-in hybridní MPV."
+     ],
+     [
+      2025,
+      "ARI Motors představil evropský Bruni jako odvozeninu Hongguang Mini EV."
+     ]
+    ]
+   },
+   "AION": {
+    "t": "Aion je elektrická značka skupiny GAC z Kantonu. Její podnik vznikl v roce 2017 a první sedan S uvedl roku 2019. V Evropě nabízí bateriové vozy V a UT, vyráběné také v Rakousku.",
+    "f": [
+     "Magazine označuje ochrannou konstrukci bateriové soustavy; chemii článků určuje konkrétní model.",
+     "Evropské UT má výslovně rozlišenou využitelnou a hrubou kapacitu baterie."
+    ],
+    "e": [
+     [
+      2017,
+      "Vznikla společnost GAC New Energy."
+     ],
+     [
+      2019,
+      "Na čínský trh vstoupily Aion S a LX."
+     ],
+     [
+      2021,
+      "Aion Y uvedl ochrannou bateriovou soustavu Magazine."
+     ],
+     [
+      2025,
+      "Aion V vstoupil na evropské trhy včetně Finska."
+     ],
+     [
+      2025,
+      "Magna zahájila výrobu Aionu V v Rakousku."
+     ],
+     [
+      2026,
+      "V Rakousku začala výroba Aionu UT."
+     ]
+    ]
+   },
+   "JAC": {
+    "t": "JAC je čínská automobilka s kořeny v roce 1964 a sídlem v Che-feji. Elektrické osobní vozy rozvíjí od demonstračního programu roku 2010. Její historie zahrnuje rodinu iEV, sodíkové Yiwei a evropské e-JS4.",
+    "f": [
+     "Sodíkové Hua Xianzi přešlo od zkušebního vozu k výrobnímu provedení.",
+     "Podíl Volkswagenu ve společném podniku není podílem v celé automobilce JAC."
+    ],
+    "e": [
+     [
+      2010,
+      "Začal demonstrační provoz bateriových osobních vozů."
+     ],
+     [
+      2017,
+      "JAC a Volkswagen podepsaly dohodu o společném elektrickém podniku."
+     ],
+     [
+      2018,
+      "Úřad oznámil svolávání iEV5 kvůli přehřívání elektrických součástí baterie."
+     ],
+     [
+      2023,
+      "Sodíkové Hua Xianzi od Yiwei a HiNa sjelo z výrobní linky."
+     ],
+     [
+      2025,
+      "Začala hromadná výroba Maextra S800 vyvinutého s Huawei."
+     ]
+    ]
+   },
+   "XIAOMI": {
+    "t": "Xiaomi vstoupilo do automobilového vývoje oznámením v roce 2021. Pekingská technologická skupina zahájila prodej sedanu SU7 roku 2024 a SUV YU7 roku 2025. Evropský prodej plánuje na rok 2027.",
+    "f": [
+     "HyperEngine V6 je elektromotor; označení nepopisuje počet válců.",
+     "Původní SU7 a modernizovaná řada mají různé baterie i pohonné soustavy."
+    ],
+    "e": [
+     [
+      2021,
+      "Xiaomi oznámilo založení elektrické automobilové větve."
+     ],
+     [
+      2024,
+      "SU7 vstoupilo na čínský trh."
+     ],
+     [
+      2025,
+      "Xiaomi začalo prodávat SUV YU7."
+     ],
+     [
+      2025,
+      "SAMR oznámil svolávání SU7 Standard kvůli detekci překážek při parkování."
+     ],
+     [
+      2025,
+      "SAMR oznámil svolávání SU7 Standard kvůli dálniční asistenci L2."
+     ],
+     [
+      2026,
+      "Na trh přišlo modernizované SU7."
+     ],
+     [
+      2026,
+      "SAMR oznámil svolávání původního SU7 kvůli nouzovým mechanickým klikám."
+     ]
+    ]
+   },
+   "AITO": {
+    "t": "Aito je automobilová značka z Čchung-čchingu vytvořená Seresem a Huawei roku 2021. Nabízí bateriové vozy i elektrické automobily s prodlužovačem dojezdu. Práva k jejím ochranným známkám převzal Seres v roce 2024.",
+    "f": [
+     "M5 se nabízelo s prodlužovačem dojezdu i jako čistě bateriové EV.",
+     "Převod ochranných známek neukončil technickou spolupráci s Huawei."
+    ],
+    "e": [
+     [
+      2021,
+      "Aito představilo první SUV M5."
+     ],
+     [
+      2022,
+      "Začaly zákaznické dodávky M5 s prodlužovačem dojezdu."
+     ],
+     [
+      2022,
+      "Nabídku rozšířilo M7 a bateriové M5 EV."
+     ],
+     [
+      2023,
+      "Značka představila velké SUV M9."
+     ],
+     [
+      2024,
+      "Začaly hromadné zákaznické dodávky M9."
+     ],
+     [
+      2026,
+      "Seres uvedl M6 a novou generaci M9."
+     ]
+    ]
    }
   },
   "en": {
@@ -5621,6 +5815,200 @@
      [
       2024,
       "SAMR announced an E70 recall over the motor mounting bracket and risk of propulsion loss."
+     ]
+    ]
+   },
+   "LI AUTO": {
+    "t": "Li Auto is a Beijing carmaker founded by Li Xiang in 2015. Its first Li ONE entered series production in 2019 with electric traction and a range extender. The battery-electric MEGA and i8 subsequently expanded the range.",
+    "f": [
+     "In Li ONE, the petrol engine generated electricity while electric motors drove the wheels.",
+     "MEGA adopted battery-electric propulsion without a combustion generator."
+    ],
+    "e": [
+     [
+      2019,
+      "Li ONE entered series production."
+     ],
+     [
+      2020,
+      "SAMR announced a Li ONE recall concerning the lower front suspension arm ball joint."
+     ],
+     [
+      2022,
+      "Deliveries of the range-extended L9 SUV began."
+     ],
+     [
+      2024,
+      "MEGA entered sale and delivery as a battery-electric MPV."
+     ],
+     [
+      2025,
+      "Deliveries of the i8 battery-electric SUV began."
+     ],
+     [
+      2025,
+      "SAMR announced a MEGA recall over cooling plate corrosion and battery thermal runaway risk."
+     ]
+    ]
+   },
+   "WULING": {
+    "t": "Wuling is a Chinese marque with industrial roots in Liuzhou in 1958. Its vehicles are produced by the SAIC-GM-Wuling joint venture. Its electric history encompasses Hongguang Mini EV and vehicles manufactured in Indonesia.",
+    "f": [
+     "Indonesia’s New Air ev Lite uses an LFP battery with a rated voltage of 115 V.",
+     "Europe’s ARI Bruni derives from Hongguang Mini EV and is sold under the ARI marque."
+    ],
+    "e": [
+     [
+      2020,
+      "Wuling introduced its first entirely electric Hongguang Mini EV."
+     ],
+     [
+      2022,
+      "Air ev made its global debut in Indonesia and was manufactured in Cikarang."
+     ],
+     [
+      2023,
+      "BinguoEV entered Indonesia as the marque’s second local electric car."
+     ],
+     [
+      2025,
+      "Darion added a battery-electric and plug-in hybrid MPV to the Indonesian range."
+     ],
+     [
+      2025,
+      "ARI Motors presented Europe’s Bruni as a Hongguang Mini EV derivative."
+     ]
+    ]
+   },
+   "AION": {
+    "t": "Aion is GAC’s electric marque from Guangzhou. Its business was established in 2017 and introduced the S saloon in 2019. In Europe, it offers the battery-electric V and UT, also manufactured in Austria.",
+    "f": [
+     "Magazine describes battery system protection; the particular model determines cell chemistry.",
+     "The European UT explicitly distinguishes usable and gross battery capacity."
+    ],
+    "e": [
+     [
+      2017,
+      "GAC New Energy was established."
+     ],
+     [
+      2019,
+      "Aion S and LX entered the Chinese market."
+     ],
+     [
+      2021,
+      "Aion Y introduced the Magazine battery protection system."
+     ],
+     [
+      2025,
+      "Aion V entered European markets including Finland."
+     ],
+     [
+      2025,
+      "Magna began manufacturing Aion V in Austria."
+     ],
+     [
+      2026,
+      "Aion UT production began in Austria."
+     ]
+    ]
+   },
+   "JAC": {
+    "t": "JAC is a Chinese carmaker with roots in 1964 and headquarters in Hefei. It has developed electric passenger cars since its 2010 demonstration programme. Its history includes the iEV family, sodium-ion Yiwei and Europe’s e-JS4.",
+    "f": [
+     "The sodium-ion Hua Xianzi progressed from an experimental car to a production version.",
+     "Volkswagen’s venture holding is not a holding in the entire JAC carmaker."
+    ],
+    "e": [
+     [
+      2010,
+      "Demonstration operation of battery-electric passenger cars began."
+     ],
+     [
+      2017,
+      "JAC and Volkswagen signed an electric vehicle joint-venture agreement."
+     ],
+     [
+      2018,
+      "The regulator announced an iEV5 recall over overheating electrical battery components."
+     ],
+     [
+      2023,
+      "The sodium-ion Hua Xianzi by Yiwei and HiNa rolled off the production line."
+     ],
+     [
+      2025,
+      "Volume production of Maextro S800, developed with Huawei, began."
+     ]
+    ]
+   },
+   "XIAOMI": {
+    "t": "Xiaomi announced its entry into automotive development in 2021. The Beijing technology group began selling the SU7 saloon in 2024 and YU7 SUV in 2025. European sales are planned for 2027.",
+    "f": [
+     "HyperEngine V6 is an electric motor; its name does not describe a cylinder count.",
+     "Original and updated SU7 versions have different batteries and powertrains."
+    ],
+    "e": [
+     [
+      2021,
+      "Xiaomi announced the establishment of an electric vehicle business."
+     ],
+     [
+      2024,
+      "SU7 entered the Chinese market."
+     ],
+     [
+      2025,
+      "Xiaomi began selling the YU7 SUV."
+     ],
+     [
+      2025,
+      "SAMR announced an SU7 Standard recall concerning parking obstacle detection."
+     ],
+     [
+      2025,
+      "SAMR announced an SU7 Standard recall concerning L2 highway assistance."
+     ],
+     [
+      2026,
+      "The updated SU7 entered the market."
+     ],
+     [
+      2026,
+      "SAMR announced an original SU7 recall concerning emergency mechanical door releases."
+     ]
+    ]
+   },
+   "AITO": {
+    "t": "Aito is a Chongqing automotive marque created by Seres and Huawei in 2021. It offers battery-electric and range-extended electric vehicles. Seres acquired rights to its trademarks in 2024.",
+    "f": [
+     "M5 was offered with a range extender and as a battery-only EV.",
+     "The trademark transfer did not end technical cooperation with Huawei."
+    ],
+    "e": [
+     [
+      2021,
+      "Aito presented its first SUV, M5."
+     ],
+     [
+      2022,
+      "Customer deliveries of range-extended M5 began."
+     ],
+     [
+      2022,
+      "M7 and battery-electric M5 EV expanded the range."
+     ],
+     [
+      2023,
+      "The marque presented the large M9 SUV."
+     ],
+     [
+      2024,
+      "Volume customer deliveries of M9 began."
+     ],
+     [
+      2026,
+      "Seres introduced M6 and a new M9 generation."
      ]
     ]
    }
@@ -8433,6 +8821,200 @@
       "SAMR meldete einen E70-Rückruf wegen der Motorhalterung und möglichem Antriebsausfall."
      ]
     ]
+   },
+   "LI AUTO": {
+    "t": "Li Auto ist ein 2015 von Li Xiang gegründeter Pekinger Autohersteller. Der erste Li ONE ging 2019 mit elektrischem Antrieb und Reichweitenverlängerer in Serie. Später ergänzten die batterieelektrischen Modelle MEGA und i8 die Palette.",
+    "f": [
+     "Beim Li ONE erzeugte der Benzinmotor Strom, während Elektromotoren die Räder antrieben.",
+     "Der MEGA erhielt einen batterieelektrischen Antrieb ohne Verbrennungsgenerator."
+    ],
+    "e": [
+     [
+      2019,
+      "Die Serienfertigung des Li ONE begann."
+     ],
+     [
+      2020,
+      "SAMR meldete einen Li-ONE-Rückruf wegen des Kugelgelenks am vorderen unteren Querlenker."
+     ],
+     [
+      2022,
+      "Die Auslieferungen des L9 mit Reichweitenverlängerer begannen."
+     ],
+     [
+      2024,
+      "Der batterieelektrische Van MEGA kam in Verkauf und Auslieferung."
+     ],
+     [
+      2025,
+      "Die Auslieferungen des batterieelektrischen SUV i8 begannen."
+     ],
+     [
+      2025,
+      "SAMR meldete einen MEGA-Rückruf wegen korrodierender Kühlplatten und drohendem thermischem Durchgehen der Batterie."
+     ]
+    ]
+   },
+   "WULING": {
+    "t": "Wuling ist eine chinesische Marke mit industriellen Wurzeln im Jahr 1958 in Liuzhou. Ihre Fahrzeuge produziert das Gemeinschaftsunternehmen SAIC-GM-Wuling. Zur Elektrogeschichte gehören der Hongguang Mini EV und in Indonesien gefertigte Modelle.",
+    "f": [
+     "Der indonesische New Air ev Lite nutzt eine LFP-Batterie mit 115 V Nennspannung.",
+     "Der europäische ARI Bruni basiert auf dem Hongguang Mini EV und wird unter der Marke ARI verkauft."
+    ],
+    "e": [
+     [
+      2020,
+      "Wuling führte mit dem Hongguang Mini EV sein erstes reines Elektroauto ein."
+     ],
+     [
+      2022,
+      "Der Air ev feierte in Indonesien Weltpremiere und wurde in Cikarang gefertigt."
+     ],
+     [
+      2023,
+      "Der BinguoEV kam als zweites örtliches Elektroauto der Marke nach Indonesien."
+     ],
+     [
+      2025,
+      "Der Darion ergänzte das indonesische Angebot um einen batterieelektrischen und einen Plug-in-Hybrid-Van."
+     ],
+     [
+      2025,
+      "ARI Motors stellte den europäischen Bruni als Ableitung des Hongguang Mini EV vor."
+     ]
+    ]
+   },
+   "AION": {
+    "t": "Aion ist die Elektromarke der GAC-Gruppe aus Guangzhou. Ihr Unternehmen entstand 2017 und führte 2019 die Limousine S ein. In Europa bietet sie die batterieelektrischen Modelle V und UT an, die auch in Österreich gefertigt werden.",
+    "f": [
+     "Magazine bezeichnet den Schutzaufbau des Batteriesystems; die Zellchemie hängt vom Modell ab.",
+     "Beim europäischen UT werden nutzbare und Bruttokapazität ausdrücklich getrennt angegeben."
+    ],
+    "e": [
+     [
+      2017,
+      "GAC New Energy wurde gegründet."
+     ],
+     [
+      2019,
+      "Aion S und LX kamen in China auf den Markt."
+     ],
+     [
+      2021,
+      "Der Aion Y führte das Magazine-Batterieschutzsystem ein."
+     ],
+     [
+      2025,
+      "Der Aion V kam auf europäische Märkte einschließlich Finnlands."
+     ],
+     [
+      2025,
+      "Magna begann mit der Fertigung des Aion V in Österreich."
+     ],
+     [
+      2026,
+      "Die Fertigung des Aion UT begann in Österreich."
+     ]
+    ]
+   },
+   "JAC": {
+    "t": "JAC ist ein chinesischer Autohersteller mit Wurzeln im Jahr 1964 und Sitz in Hefei. Seit dem Demonstrationsprogramm von 2010 entwickelt er elektrische Personenwagen. Zur Geschichte gehören die iEV-Familie, Yiwei mit Natrium-Ionen-Batterie und der europäische e-JS4.",
+    "f": [
+     "Der Natrium-Ionen-Hua-Xianzi entwickelte sich vom Versuchsauto zum Serienfahrzeug.",
+     "Volkswagens Anteil am Gemeinschaftsunternehmen ist kein Anteil am gesamten Autohersteller JAC."
+    ],
+    "e": [
+     [
+      2010,
+      "Der Demonstrationsbetrieb batterieelektrischer Personenwagen begann."
+     ],
+     [
+      2017,
+      "JAC und Volkswagen unterzeichneten einen Vertrag für ein Elektroauto-Gemeinschaftsunternehmen."
+     ],
+     [
+      2018,
+      "Die Behörde meldete einen iEV5-Rückruf wegen überhitzender elektrischer Batteriebauteile."
+     ],
+     [
+      2023,
+      "Der Natrium-Ionen-Hua-Xianzi von Yiwei und HiNa lief vom Band."
+     ],
+     [
+      2025,
+      "Die Serienfertigung des mit Huawei entwickelten Maextro S800 begann."
+     ]
+    ]
+   },
+   "XIAOMI": {
+    "t": "Xiaomi kündigte 2021 den Einstieg in die Fahrzeugentwicklung an. Die Pekinger Technologiegruppe begann 2024 mit dem Verkauf der Limousine SU7 und 2025 des SUV YU7. Europäische Verkäufe sind für 2027 geplant.",
+    "f": [
+     "HyperEngine V6 ist ein Elektromotor; der Name bezeichnet keine Zylinderzahl.",
+     "Ursprüngliche und überarbeitete SU7-Versionen haben unterschiedliche Batterien und Antriebe."
+    ],
+    "e": [
+     [
+      2021,
+      "Xiaomi kündigte die Gründung eines Elektroautogeschäfts an."
+     ],
+     [
+      2024,
+      "Der SU7 kam in China auf den Markt."
+     ],
+     [
+      2025,
+      "Xiaomi begann mit dem Verkauf des SUV YU7."
+     ],
+     [
+      2025,
+      "SAMR meldete einen SU7-Standard-Rückruf wegen der Hinderniserkennung beim Parken."
+     ],
+     [
+      2025,
+      "SAMR meldete einen SU7-Standard-Rückruf wegen der Autobahnassistenz L2."
+     ],
+     [
+      2026,
+      "Der überarbeitete SU7 kam auf den Markt."
+     ],
+     [
+      2026,
+      "SAMR meldete einen Rückruf des ursprünglichen SU7 wegen der mechanischen Notentriegelungen."
+     ]
+    ]
+   },
+   "AITO": {
+    "t": "Aito ist eine 2021 von Seres und Huawei geschaffene Automarke aus Chongqing. Sie bietet batterieelektrische Fahrzeuge und Elektroautos mit Reichweitenverlängerer an. Seres übernahm 2024 die Rechte an ihren Marken.",
+    "f": [
+     "Der M5 wurde mit Reichweitenverlängerer und als reines Batterieauto angeboten.",
+     "Die Markenübertragung beendete die technische Zusammenarbeit mit Huawei nicht."
+    ],
+    "e": [
+     [
+      2021,
+      "Aito stellte sein erstes SUV M5 vor."
+     ],
+     [
+      2022,
+      "Kundenauslieferungen des M5 mit Reichweitenverlängerer begannen."
+     ],
+     [
+      2022,
+      "M7 und batterieelektrischer M5 EV erweiterten das Angebot."
+     ],
+     [
+      2023,
+      "Die Marke stellte das große SUV M9 vor."
+     ],
+     [
+      2024,
+      "Die regulären Kundenauslieferungen des M9 begannen."
+     ],
+     [
+      2026,
+      "Seres führte M6 und eine neue Generation des M9 ein."
+     ]
+    ]
    }
   },
   "pl": {
@@ -11241,6 +11823,200 @@
      [
       2024,
       "SAMR ogłosił akcję przywoławczą E70 dotyczącą mocowania silnika i ryzyka utraty napędu."
+     ]
+    ]
+   },
+   "LI AUTO": {
+    "t": "Li Auto to pekiński producent założony przez Li Xianga w 2015 roku. Pierwsze Li ONE weszło do produkcji seryjnej w 2019 roku z napędem elektrycznym i generatorem zwiększającym zasięg. Później ofertę poszerzyły akumulatorowe modele MEGA i i8.",
+    "f": [
+     "W Li ONE silnik benzynowy wytwarzał prąd, a koła napędzały silniki elektryczne.",
+     "MEGA otrzymało napęd akumulatorowy bez generatora spalinowego."
+    ],
+    "e": [
+     [
+      2019,
+      "Rozpoczęła się seryjna produkcja Li ONE."
+     ],
+     [
+      2020,
+      "SAMR ogłosił akcję przywoławczą Li ONE dotyczącą sworznia dolnego wahacza przedniego zawieszenia."
+     ],
+     [
+      2022,
+      "Ruszyły dostawy SUV-a L9 z generatorem zwiększającym zasięg."
+     ],
+     [
+      2024,
+      "Akumulatorowy van MEGA trafił do sprzedaży i klientów."
+     ],
+     [
+      2025,
+      "Rozpoczęły się dostawy akumulatorowego SUV-a i8."
+     ],
+     [
+      2025,
+      "SAMR ogłosił akcję przywoławczą MEGA z powodu korozji płyt chłodzących i ryzyka niestabilności termicznej akumulatora."
+     ]
+    ]
+   },
+   "WULING": {
+    "t": "Wuling to chińska marka o przemysłowych korzeniach sięgających 1958 roku w Liuzhou. Jej samochody produkuje spółka SAIC-GM-Wuling. Elektryczna historia obejmuje Hongguang Mini EV i modele wytwarzane w Indonezji.",
+    "f": [
+     "Indonezyjski New Air ev Lite korzysta z baterii LFP o napięciu znamionowym 115 V.",
+     "Europejski ARI Bruni wywodzi się z Hongguang Mini EV i jest sprzedawany pod marką ARI."
+    ],
+    "e": [
+     [
+      2020,
+      "Wuling wprowadził swój pierwszy całkowicie elektryczny Hongguang Mini EV."
+     ],
+     [
+      2022,
+      "Air ev miał światową premierę w Indonezji i był produkowany w Cikarang."
+     ],
+     [
+      2023,
+      "BinguoEV wszedł do Indonezji jako drugi lokalny samochód elektryczny marki."
+     ],
+     [
+      2025,
+      "Darion uzupełnił indonezyjską ofertę o akumulatorowego i hybrydowego vana plug-in."
+     ],
+     [
+      2025,
+      "ARI Motors przedstawił europejskiego Bruni jako pochodną Hongguang Mini EV."
+     ]
+    ]
+   },
+   "AION": {
+    "t": "Aion to elektryczna marka grupy GAC z Kantonu. Jej spółka powstała w 2017 roku, a sedan S trafił na rynek w 2019 roku. W Europie oferuje akumulatorowe modele V i UT, produkowane również w Austrii.",
+    "f": [
+     "Magazine oznacza konstrukcję ochronną baterii; chemię ogniw określa konkretny model.",
+     "Europejskie UT wyraźnie rozróżnia pojemność użytkową i brutto akumulatora."
+    ],
+    "e": [
+     [
+      2017,
+      "Powstała spółka GAC New Energy."
+     ],
+     [
+      2019,
+      "Aion S i LX trafiły na rynek chiński."
+     ],
+     [
+      2021,
+      "Aion Y wprowadził system ochrony baterii Magazine."
+     ],
+     [
+      2025,
+      "Aion V wszedł na rynki europejskie, w tym fiński."
+     ],
+     [
+      2025,
+      "Magna rozpoczęła produkcję Aiona V w Austrii."
+     ],
+     [
+      2026,
+      "W Austrii ruszyła produkcja Aiona UT."
+     ]
+    ]
+   },
+   "JAC": {
+    "t": "JAC to chiński producent o korzeniach sięgających 1964 roku, z siedzibą w Hefei. Rozwija samochody elektryczne od programu demonstracyjnego z 2010 roku. Jego historia obejmuje rodzinę iEV, sodowe Yiwei i europejskie e-JS4.",
+    "f": [
+     "Sodowe Hua Xianzi przeszło od auta doświadczalnego do wersji produkcyjnej.",
+     "Udział Volkswagena we wspólnej spółce nie jest udziałem w całym producencie JAC."
+    ],
+    "e": [
+     [
+      2010,
+      "Rozpoczęła się demonstracyjna eksploatacja akumulatorowych aut osobowych."
+     ],
+     [
+      2017,
+      "JAC i Volkswagen podpisały umowę o wspólnej spółce elektromobilowej."
+     ],
+     [
+      2018,
+      "Urząd ogłosił akcję przywoławczą iEV5 z powodu przegrzewania elektrycznych części baterii."
+     ],
+     [
+      2023,
+      "Sodowe Hua Xianzi firm Yiwei i HiNa zjechało z linii produkcyjnej."
+     ],
+     [
+      2025,
+      "Rozpoczęła się seryjna produkcja Maextro S800 opracowanego z Huawei."
+     ]
+    ]
+   },
+   "XIAOMI": {
+    "t": "Xiaomi ogłosiło wejście w rozwój samochodów w 2021 roku. Pekińska grupa technologiczna rozpoczęła sprzedaż sedana SU7 w 2024 roku i SUV-a YU7 w 2025 roku. Sprzedaż europejską planuje na 2027 rok.",
+    "f": [
+     "HyperEngine V6 jest silnikiem elektrycznym; nazwa nie określa liczby cylindrów.",
+     "Pierwotne i zmodernizowane SU7 różnią się akumulatorami i napędem."
+    ],
+    "e": [
+     [
+      2021,
+      "Xiaomi ogłosiło utworzenie działu samochodów elektrycznych."
+     ],
+     [
+      2024,
+      "SU7 trafiło na rynek chiński."
+     ],
+     [
+      2025,
+      "Xiaomi rozpoczęło sprzedaż SUV-a YU7."
+     ],
+     [
+      2025,
+      "SAMR ogłosił akcję przywoławczą SU7 Standard dotyczącą wykrywania przeszkód przy parkowaniu."
+     ],
+     [
+      2025,
+      "SAMR ogłosił akcję przywoławczą SU7 Standard dotyczącą asysty autostradowej L2."
+     ],
+     [
+      2026,
+      "Na rynek weszło zmodernizowane SU7."
+     ],
+     [
+      2026,
+      "SAMR ogłosił akcję przywoławczą pierwotnego SU7 dotyczącą mechanicznych klamek awaryjnych."
+     ]
+    ]
+   },
+   "AITO": {
+    "t": "Aito to marka samochodowa z Chongqingu stworzona przez Seres i Huawei w 2021 roku. Oferuje auta akumulatorowe i elektryczne z generatorem zwiększającym zasięg. Seres przejęło prawa do jej znaków towarowych w 2024 roku.",
+    "f": [
+     "M5 oferowano z generatorem zwiększającym zasięg i jako auto wyłącznie akumulatorowe.",
+     "Przeniesienie znaków towarowych nie zakończyło współpracy technicznej z Huawei."
+    ],
+    "e": [
+     [
+      2021,
+      "Aito przedstawiło swój pierwszy SUV M5."
+     ],
+     [
+      2022,
+      "Rozpoczęły się dostawy M5 z generatorem zwiększającym zasięg."
+     ],
+     [
+      2022,
+      "Ofertę poszerzyły M7 i akumulatorowe M5 EV."
+     ],
+     [
+      2023,
+      "Marka przedstawiła dużego SUV-a M9."
+     ],
+     [
+      2024,
+      "Ruszyły regularne dostawy M9 klientom."
+     ],
+     [
+      2026,
+      "Seres wprowadziło M6 i nową generację M9."
      ]
     ]
    }
@@ -14053,6 +14829,200 @@
       "La SAMR a annoncé un rappel de l’E70 concernant le support moteur et un risque de perte de propulsion."
      ]
     ]
+   },
+   "LI AUTO": {
+    "t": "Li Auto est un constructeur pékinois fondé par Li Xiang en 2015. Son premier Li ONE est entré en série en 2019 avec traction électrique et prolongateur d’autonomie. Les modèles à batterie MEGA et i8 ont ensuite élargi la gamme.",
+    "f": [
+     "Dans le Li ONE, le moteur à essence produisait l’électricité et les moteurs électriques entraînaient les roues.",
+     "Le MEGA a adopté une propulsion à batterie sans générateur thermique."
+    ],
+    "e": [
+     [
+      2019,
+      "La production en série du Li ONE a commencé."
+     ],
+     [
+      2020,
+      "La SAMR a annoncé un rappel du Li ONE concernant la rotule du bras inférieur avant."
+     ],
+     [
+      2022,
+      "Les livraisons du SUV L9 à prolongateur d’autonomie ont commencé."
+     ],
+     [
+      2024,
+      "Le MEGA a été commercialisé et livré comme monospace à batterie."
+     ],
+     [
+      2025,
+      "Les livraisons du SUV à batterie i8 ont commencé."
+     ],
+     [
+      2025,
+      "La SAMR a annoncé un rappel du MEGA pour corrosion des plaques de refroidissement et risque d’emballement thermique de la batterie."
+     ]
+    ]
+   },
+   "WULING": {
+    "t": "Wuling est une marque chinoise aux origines industrielles remontant à 1958 à Liuzhou. Ses véhicules sont produits par la coentreprise SAIC-GM-Wuling. Son histoire électrique comprend la Hongguang Mini EV et des modèles fabriqués en Indonésie.",
+    "f": [
+     "Le New Air ev Lite indonésien utilise une batterie LFP de tension nominale 115 V.",
+     "L’ARI Bruni européen dérive de la Hongguang Mini EV et se vend sous la marque ARI."
+    ],
+    "e": [
+     [
+      2020,
+      "Wuling a lancé sa première voiture entièrement électrique, la Hongguang Mini EV."
+     ],
+     [
+      2022,
+      "L’Air ev a fait ses débuts mondiaux en Indonésie, avec une production à Cikarang."
+     ],
+     [
+      2023,
+      "La BinguoEV est arrivée en Indonésie comme deuxième voiture électrique locale de la marque."
+     ],
+     [
+      2025,
+      "La Darion a ajouté un monospace à batterie et hybride rechargeable à la gamme indonésienne."
+     ],
+     [
+      2025,
+      "ARI Motors a présenté la Bruni européenne comme une dérivée de la Hongguang Mini EV."
+     ]
+    ]
+   },
+   "AION": {
+    "t": "Aion est la marque électrique du groupe GAC, établie à Canton. Son entreprise est née en 2017 et a lancé la berline S en 2019. Elle propose en Europe les modèles à batterie V et UT, également fabriqués en Autriche.",
+    "f": [
+     "Magazine désigne la protection structurelle de la batterie ; la chimie dépend du modèle.",
+     "L’UT européenne distingue explicitement capacité utile et capacité brute."
+    ],
+    "e": [
+     [
+      2017,
+      "GAC New Energy a été créée."
+     ],
+     [
+      2019,
+      "Les Aion S et LX sont arrivées sur le marché chinois."
+     ],
+     [
+      2021,
+      "L’Aion Y a introduit la protection de batterie Magazine."
+     ],
+     [
+      2025,
+      "L’Aion V est arrivée sur les marchés européens, dont la Finlande."
+     ],
+     [
+      2025,
+      "Magna a commencé à fabriquer l’Aion V en Autriche."
+     ],
+     [
+      2026,
+      "La production de l’Aion UT a commencé en Autriche."
+     ]
+    ]
+   },
+   "JAC": {
+    "t": "JAC est un constructeur chinois aux origines remontant à 1964, établi à Hefei. Il développe des voitures électriques depuis son programme de démonstration de 2010. Son histoire comprend la famille iEV, Yiwei à batterie sodium-ion et l’e-JS4 européen.",
+    "f": [
+     "La Hua Xianzi sodium-ion est passée d’un prototype à une version de production.",
+     "La participation de Volkswagen dans la coentreprise ne correspond pas à une participation dans tout JAC."
+    ],
+    "e": [
+     [
+      2010,
+      "L’exploitation de démonstration de voitures à batterie a commencé."
+     ],
+     [
+      2017,
+      "JAC et Volkswagen ont signé un accord de coentreprise électrique."
+     ],
+     [
+      2018,
+      "L’autorité a annoncé un rappel de l’iEV5 pour surchauffe de composants électriques de batterie."
+     ],
+     [
+      2023,
+      "La Hua Xianzi sodium-ion de Yiwei et HiNa est sortie de chaîne."
+     ],
+     [
+      2025,
+      "La production en série de la Maextro S800 développée avec Huawei a commencé."
+     ]
+    ]
+   },
+   "XIAOMI": {
+    "t": "Xiaomi a annoncé son entrée dans le développement automobile en 2021. Le groupe technologique pékinois a commercialisé la berline SU7 en 2024 et le SUV YU7 en 2025. Les ventes européennes sont prévues pour 2027.",
+    "f": [
+     "HyperEngine V6 est un moteur électrique ; son nom ne désigne pas un nombre de cylindres.",
+     "Les SU7 d’origine et modernisées ont des batteries et des motorisations différentes."
+    ],
+    "e": [
+     [
+      2021,
+      "Xiaomi a annoncé la création d’une activité de véhicules électriques."
+     ],
+     [
+      2024,
+      "La SU7 est arrivée sur le marché chinois."
+     ],
+     [
+      2025,
+      "Xiaomi a commencé à commercialiser le SUV YU7."
+     ],
+     [
+      2025,
+      "La SAMR a annoncé un rappel de la SU7 Standard concernant la détection d’obstacles au stationnement."
+     ],
+     [
+      2025,
+      "La SAMR a annoncé un rappel de la SU7 Standard concernant l’assistance autoroutière L2."
+     ],
+     [
+      2026,
+      "La SU7 modernisée est arrivée sur le marché."
+     ],
+     [
+      2026,
+      "La SAMR a annoncé un rappel de la SU7 d’origine concernant les commandes mécaniques d’ouverture de secours."
+     ]
+    ]
+   },
+   "AITO": {
+    "t": "Aito est une marque automobile de Chongqing créée par Seres et Huawei en 2021. Elle propose des véhicules à batterie et des voitures électriques à prolongateur d’autonomie. Seres a acquis les droits sur ses marques en 2024.",
+    "f": [
+     "Le M5 était proposé à prolongateur d’autonomie et en version uniquement à batterie.",
+     "Le transfert des marques n’a pas mis fin à la coopération technique avec Huawei."
+    ],
+    "e": [
+     [
+      2021,
+      "Aito a présenté son premier SUV M5."
+     ],
+     [
+      2022,
+      "Les livraisons du M5 à prolongateur d’autonomie ont commencé."
+     ],
+     [
+      2022,
+      "Le M7 et le M5 EV à batterie ont élargi la gamme."
+     ],
+     [
+      2023,
+      "La marque a présenté le grand SUV M9."
+     ],
+     [
+      2024,
+      "Les livraisons en série du M9 aux clients ont commencé."
+     ],
+     [
+      2026,
+      "Seres a lancé le M6 et une nouvelle génération du M9."
+     ]
+    ]
    }
   },
   "es": {
@@ -16863,6 +17833,200 @@
       "SAMR anunció una llamada a revisión del E70 por el soporte del motor y el riesgo de pérdida de propulsión."
      ]
     ]
+   },
+   "LI AUTO": {
+    "t": "Li Auto es un fabricante de Pekín fundado por Li Xiang en 2015. Su primer Li ONE entró en producción en serie en 2019 con tracción eléctrica y extensor de autonomía. Más tarde ampliaron la gama los modelos de batería MEGA e i8.",
+    "f": [
+     "En el Li ONE, el motor de gasolina generaba electricidad y los motores eléctricos movían las ruedas.",
+     "El MEGA adoptó propulsión de batería sin generador de combustión."
+    ],
+    "e": [
+     [
+      2019,
+      "Comenzó la producción en serie del Li ONE."
+     ],
+     [
+      2020,
+      "SAMR anunció una llamada a revisión del Li ONE por la rótula del brazo inferior delantero."
+     ],
+     [
+      2022,
+      "Comenzaron las entregas del SUV L9 con extensor de autonomía."
+     ],
+     [
+      2024,
+      "El MEGA comenzó a venderse y entregarse como monovolumen de batería."
+     ],
+     [
+      2025,
+      "Comenzaron las entregas del SUV de batería i8."
+     ],
+     [
+      2025,
+      "SAMR anunció una llamada a revisión del MEGA por corrosión de placas de refrigeración y riesgo de fuga térmica de la batería."
+     ]
+    ]
+   },
+   "WULING": {
+    "t": "Wuling es una marca china con raíces industriales en Liuzhou desde 1958. Sus vehículos los produce la empresa conjunta SAIC-GM-Wuling. Su historia eléctrica abarca el Hongguang Mini EV y modelos fabricados en Indonesia.",
+    "f": [
+     "El New Air ev Lite indonesio utiliza una batería LFP con tensión nominal de 115 V.",
+     "El ARI Bruni europeo deriva del Hongguang Mini EV y se vende bajo la marca ARI."
+    ],
+    "e": [
+     [
+      2020,
+      "Wuling presentó su primer coche totalmente eléctrico, el Hongguang Mini EV."
+     ],
+     [
+      2022,
+      "El Air ev debutó mundialmente en Indonesia y se fabricó en Cikarang."
+     ],
+     [
+      2023,
+      "El BinguoEV llegó a Indonesia como segundo eléctrico local de la marca."
+     ],
+     [
+      2025,
+      "El Darion añadió un monovolumen eléctrico y de híbrido enchufable a la gama indonesia."
+     ],
+     [
+      2025,
+      "ARI Motors presentó el Bruni europeo como derivado del Hongguang Mini EV."
+     ]
+    ]
+   },
+   "AION": {
+    "t": "Aion es la marca eléctrica del grupo GAC de Cantón. Su empresa nació en 2017 y lanzó el sedán S en 2019. En Europa ofrece los modelos de batería V y UT, también fabricados en Austria.",
+    "f": [
+     "Magazine denomina la estructura de protección de la batería; la química depende del modelo.",
+     "El UT europeo distingue expresamente la capacidad útil y bruta de la batería."
+    ],
+    "e": [
+     [
+      2017,
+      "Se creó GAC New Energy."
+     ],
+     [
+      2019,
+      "Aion S y LX llegaron al mercado chino."
+     ],
+     [
+      2021,
+      "El Aion Y introdujo el sistema de protección de batería Magazine."
+     ],
+     [
+      2025,
+      "El Aion V llegó a mercados europeos, incluida Finlandia."
+     ],
+     [
+      2025,
+      "Magna comenzó a fabricar el Aion V en Austria."
+     ],
+     [
+      2026,
+      "Comenzó la producción del Aion UT en Austria."
+     ]
+    ]
+   },
+   "JAC": {
+    "t": "JAC es un fabricante chino con raíces en 1964 y sede en Hefei. Desarrolla turismos eléctricos desde su programa de demostración de 2010. Su historia incluye la familia iEV, Yiwei de batería de sodio y el e-JS4 europeo.",
+    "f": [
+     "El Hua Xianzi de sodio pasó de coche experimental a versión de producción.",
+     "La participación de Volkswagen en la empresa conjunta no equivale a una participación en todo JAC."
+    ],
+    "e": [
+     [
+      2010,
+      "Comenzó la operación de demostración de turismos de batería."
+     ],
+     [
+      2017,
+      "JAC y Volkswagen firmaron un acuerdo de empresa conjunta eléctrica."
+     ],
+     [
+      2018,
+      "La autoridad anunció una llamada a revisión del iEV5 por sobrecalentamiento de componentes eléctricos de la batería."
+     ],
+     [
+      2023,
+      "El Hua Xianzi de sodio de Yiwei y HiNa salió de la línea de producción."
+     ],
+     [
+      2025,
+      "Comenzó la producción en serie del Maextro S800 desarrollado con Huawei."
+     ]
+    ]
+   },
+   "XIAOMI": {
+    "t": "Xiaomi anunció su entrada en el desarrollo de automóviles en 2021. El grupo tecnológico de Pekín comenzó a vender el sedán SU7 en 2024 y el SUV YU7 en 2025. Prevé ventas europeas para 2027.",
+    "f": [
+     "HyperEngine V6 es un motor eléctrico; el nombre no indica un número de cilindros.",
+     "Los SU7 originales y renovados tienen baterías y sistemas de propulsión diferentes."
+    ],
+    "e": [
+     [
+      2021,
+      "Xiaomi anunció la creación de una división de vehículos eléctricos."
+     ],
+     [
+      2024,
+      "El SU7 llegó al mercado chino."
+     ],
+     [
+      2025,
+      "Xiaomi comenzó a vender el SUV YU7."
+     ],
+     [
+      2025,
+      "SAMR anunció una llamada a revisión del SU7 Standard por detección de obstáculos al aparcar."
+     ],
+     [
+      2025,
+      "SAMR anunció una llamada a revisión del SU7 Standard por la asistencia de autopista L2."
+     ],
+     [
+      2026,
+      "El SU7 renovado llegó al mercado."
+     ],
+     [
+      2026,
+      "SAMR anunció una llamada a revisión del SU7 original por los tiradores mecánicos de emergencia."
+     ]
+    ]
+   },
+   "AITO": {
+    "t": "Aito es una marca de Chongqing creada por Seres y Huawei en 2021. Ofrece vehículos eléctricos de batería y con extensor de autonomía. Seres adquirió los derechos sobre sus marcas en 2024.",
+    "f": [
+     "El M5 se ofrecía con extensor de autonomía y como eléctrico exclusivamente de batería.",
+     "El traspaso de marcas no puso fin a la cooperación técnica con Huawei."
+    ],
+    "e": [
+     [
+      2021,
+      "Aito presentó su primer SUV M5."
+     ],
+     [
+      2022,
+      "Comenzaron las entregas del M5 con extensor de autonomía."
+     ],
+     [
+      2022,
+      "El M7 y el M5 EV de batería ampliaron la gama."
+     ],
+     [
+      2023,
+      "La marca presentó el gran SUV M9."
+     ],
+     [
+      2024,
+      "Comenzaron las entregas en serie del M9 a clientes."
+     ],
+     [
+      2026,
+      "Seres introdujo el M6 y una nueva generación del M9."
+     ]
+    ]
    }
   },
   "it": {
@@ -19671,6 +20835,200 @@
      [
       2024,
       "SAMR annunciò un richiamo della E70 per il supporto motore e il rischio di perdita della propulsione."
+     ]
+    ]
+   },
+   "LI AUTO": {
+    "t": "Li Auto è un costruttore di Pechino fondato da Li Xiang nel 2015. La prima Li ONE entrò in serie nel 2019 con trazione elettrica e generatore di autonomia. I modelli a batteria MEGA e i8 ampliarono poi la gamma.",
+    "f": [
+     "Nella Li ONE il motore a benzina generava elettricità e i motori elettrici muovevano le ruote.",
+     "La MEGA adottò la propulsione a batteria senza generatore termico."
+    ],
+    "e": [
+     [
+      2019,
+      "Iniziò la produzione in serie della Li ONE."
+     ],
+     [
+      2020,
+      "SAMR annunciò un richiamo della Li ONE per il giunto sferico del braccio inferiore anteriore."
+     ],
+     [
+      2022,
+      "Iniziarono le consegne della SUV L9 con generatore di autonomia."
+     ],
+     [
+      2024,
+      "La MEGA entrò in vendita e consegna come monovolume a batteria."
+     ],
+     [
+      2025,
+      "Iniziarono le consegne della SUV a batteria i8."
+     ],
+     [
+      2025,
+      "SAMR annunciò un richiamo della MEGA per corrosione delle piastre di raffreddamento e rischio di fuga termica della batteria."
+     ]
+    ]
+   },
+   "WULING": {
+    "t": "Wuling è un marchio cinese con radici industriali a Liuzhou dal 1958. I suoi veicoli sono prodotti dalla joint venture SAIC-GM-Wuling. La sua storia elettrica comprende la Hongguang Mini EV e modelli costruiti in Indonesia.",
+    "f": [
+     "La New Air ev Lite indonesiana usa una batteria LFP con tensione nominale di 115 V.",
+     "L’ARI Bruni europea deriva dalla Hongguang Mini EV e viene venduta con il marchio ARI."
+    ],
+    "e": [
+     [
+      2020,
+      "Wuling introdusse la sua prima auto interamente elettrica, la Hongguang Mini EV."
+     ],
+     [
+      2022,
+      "La Air ev debuttò a livello mondiale in Indonesia, con produzione a Cikarang."
+     ],
+     [
+      2023,
+      "La BinguoEV arrivò in Indonesia come seconda elettrica locale del marchio."
+     ],
+     [
+      2025,
+      "La Darion aggiunse una monovolume elettrica e ibrida plug-in alla gamma indonesiana."
+     ],
+     [
+      2025,
+      "ARI Motors presentò la Bruni europea come derivata della Hongguang Mini EV."
+     ]
+    ]
+   },
+   "AION": {
+    "t": "Aion è la marca elettrica del gruppo GAC di Guangzhou. La sua società nacque nel 2017 e introdusse la berlina S nel 2019. In Europa offre i modelli a batteria V e UT, prodotti anche in Austria.",
+    "f": [
+     "Magazine indica la struttura protettiva della batteria; la chimica dipende dal modello.",
+     "La UT europea distingue espressamente la capacità utilizzabile da quella lorda."
+    ],
+    "e": [
+     [
+      2017,
+      "Nacque GAC New Energy."
+     ],
+     [
+      2019,
+      "Aion S e LX arrivarono sul mercato cinese."
+     ],
+     [
+      2021,
+      "La Aion Y introdusse il sistema protettivo della batteria Magazine."
+     ],
+     [
+      2025,
+      "La Aion V entrò nei mercati europei, compresa la Finlandia."
+     ],
+     [
+      2025,
+      "Magna iniziò a produrre la Aion V in Austria."
+     ],
+     [
+      2026,
+      "In Austria iniziò la produzione della Aion UT."
+     ]
+    ]
+   },
+   "JAC": {
+    "t": "JAC è un costruttore cinese con radici nel 1964 e sede a Hefei. Sviluppa auto elettriche dal programma dimostrativo del 2010. La sua storia comprende la famiglia iEV, Yiwei a batteria sodio-ione e la e-JS4 europea.",
+    "f": [
+     "La Hua Xianzi al sodio passò da vettura sperimentale a versione produttiva.",
+     "La quota Volkswagen nella joint venture non equivale a una quota nell’intero costruttore JAC."
+    ],
+    "e": [
+     [
+      2010,
+      "Iniziò l’esercizio dimostrativo delle auto a batteria."
+     ],
+     [
+      2017,
+      "JAC e Volkswagen firmarono l’accordo per una joint venture elettrica."
+     ],
+     [
+      2018,
+      "L’autorità annunciò un richiamo della iEV5 per surriscaldamento dei componenti elettrici della batteria."
+     ],
+     [
+      2023,
+      "La Hua Xianzi al sodio di Yiwei e HiNa uscì dalla linea produttiva."
+     ],
+     [
+      2025,
+      "Iniziò la produzione in serie della Maextro S800 sviluppata con Huawei."
+     ]
+    ]
+   },
+   "XIAOMI": {
+    "t": "Xiaomi annunciò l’ingresso nello sviluppo automobilistico nel 2021. Il gruppo tecnologico di Pechino iniziò a vendere la berlina SU7 nel 2024 e la SUV YU7 nel 2025. Le vendite europee sono previste per il 2027.",
+    "f": [
+     "HyperEngine V6 è un motore elettrico; il nome non indica un numero di cilindri.",
+     "Le SU7 originali e aggiornate hanno batterie e sistemi di propulsione differenti."
+    ],
+    "e": [
+     [
+      2021,
+      "Xiaomi annunciò la creazione di un’attività per veicoli elettrici."
+     ],
+     [
+      2024,
+      "La SU7 entrò nel mercato cinese."
+     ],
+     [
+      2025,
+      "Xiaomi iniziò a vendere la SUV YU7."
+     ],
+     [
+      2025,
+      "SAMR annunciò un richiamo della SU7 Standard per il rilevamento degli ostacoli in parcheggio."
+     ],
+     [
+      2025,
+      "SAMR annunciò un richiamo della SU7 Standard per l’assistenza autostradale L2."
+     ],
+     [
+      2026,
+      "La SU7 aggiornata arrivò sul mercato."
+     ],
+     [
+      2026,
+      "SAMR annunciò un richiamo della SU7 originale per i comandi meccanici di apertura d’emergenza."
+     ]
+    ]
+   },
+   "AITO": {
+    "t": "Aito è una marca automobilistica di Chongqing creata da Seres e Huawei nel 2021. Offre veicoli elettrici a batteria e con generatore di autonomia. Seres acquisì i diritti sui suoi marchi nel 2024.",
+    "f": [
+     "La M5 veniva offerta con generatore di autonomia e come elettrica a sola batteria.",
+     "Il trasferimento dei marchi non pose fine alla collaborazione tecnica con Huawei."
+    ],
+    "e": [
+     [
+      2021,
+      "Aito presentò la sua prima SUV M5."
+     ],
+     [
+      2022,
+      "Iniziarono le consegne della M5 con generatore di autonomia."
+     ],
+     [
+      2022,
+      "La M7 e la M5 EV a batteria ampliarono la gamma."
+     ],
+     [
+      2023,
+      "La marca presentò la grande SUV M9."
+     ],
+     [
+      2024,
+      "Iniziarono le consegne in serie della M9 ai clienti."
+     ],
+     [
+      2026,
+      "Seres introdusse la M6 e una nuova generazione della M9."
      ]
     ]
    }
@@ -23253,6 +24611,193 @@
      "https://www.dong-feng.no/box/spesifikasjoner"
     ]
    }
+  ],
+  "LI AUTO": [
+   {
+    "n": "Li MEGA",
+    "v": "Original March 2024 BEV, 800 V, Qilin battery, 710 km CLTC; distinct from September 2026 update",
+    "mk": "CN",
+    "kw": null,
+    "kwh": 102.7,
+    "kb": "g",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://ir.lixiang.com/static-files/60c301e7-250e-498d-ab83-75502941f197",
+     "https://www.sec.gov/Archives/edgar/data/1791706/000141057825000678/li-20241231x20f.htm"
+    ]
+   },
+   {
+    "n": "Li i8",
+    "v": "Unified Chinese BEV specification confirmed August 2025, AWD, ternary lithium-ion, 720 km CLTC",
+    "mk": "CN",
+    "kw": null,
+    "kwh": 97.8,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://ir.lixiang.com/system/files-encrypted/nasdaq_kms/assets/2025/09/08/4-59-02/2025%20Interim%20Report.pdf",
+     "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0410/2026041000366.pdf"
+    ]
+   }
+  ],
+  "WULING": [
+   {
+    "n": "Air ev",
+    "v": "New Lite 200 KM BEV, Indonesian 2025 product page, accessed December 2026; 17.3 kWh LFP, 115 V rated",
+    "mk": "ID",
+    "kw": 30,
+    "kwh": 17.3,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://wuling.id/en/air-ev"
+    ]
+   },
+   {
+    "n": "BinguoEV",
+    "v": "New Pro BEV, introduced July 2025, Indonesian specification accessed December 2026; 31.9 kWh LFP, 333 km CLTC",
+    "mk": "ID",
+    "kw": 50,
+    "kwh": 31.9,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://wuling.id/en/blog/press-release/wuling-launches-new-binguoev-at-the-wuling-8th-anniversary-event-starting-at-rp279-million",
+     "https://wuling.id/id/binguo-ev"
+    ]
+   }
+  ],
+  "AION": [
+   {
+    "n": "Aion V",
+    "v": "European FWD BEV, specification accessed December 2026, LFP, 400 V",
+    "mk": "EU",
+    "kw": 150,
+    "kwh": 75.3,
+    "kb": "",
+    "tech": "BEV",
+    "r": 510,
+    "dc": 180,
+    "s": [
+     "https://www.gacgroup.com/en-eu/configuration/aion-v/2024",
+     "https://www.media.aionauto.co.uk/en/aion-v.html"
+    ]
+   },
+   {
+    "n": "Aion UT",
+    "v": "European FWD BEV, specification accessed December 2026, LFP, 62 kWh gross, 435.2 V rated",
+    "mk": "EU",
+    "kw": 150,
+    "kwh": 60,
+    "kb": "u",
+    "tech": "BEV",
+    "r": 430,
+    "dc": 87,
+    "s": [
+     "https://www.gacgroup.com/en-eu/configuration/AION%20UT/2024"
+    ]
+   }
+  ],
+  "JAC": [
+   {
+    "n": "e-JS4",
+    "v": "Swiss 2025 BEV specification, NCA, accessed December 2026",
+    "mk": "CH",
+    "kw": 142,
+    "kwh": 65.7,
+    "kb": "",
+    "tech": "BEV",
+    "r": 410,
+    "dc": 75,
+    "s": [
+     "https://jac-schweiz.ch/en/e-js4/"
+    ]
+   },
+   {
+    "n": "Yiwei Hua Xianzi",
+    "v": "Sodium-ion production version, roll-off December 2023; cylindrical HiNa cells",
+    "mk": "CN",
+    "kw": null,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://hinabattery.com/en/index.php?id=64"
+    ]
+   }
+  ],
+  "XIAOMI": [
+   {
+    "n": "SU7",
+    "v": "Standard RWD BEV, new generation launched March 2026, 73 kWh LFP, 720 km CLTC",
+    "mk": "CN",
+    "kw": 235,
+    "kwh": 73,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://www.xiaomiev.com/xiaomi/car-config",
+     "https://cdn.cnbj1.fds.api.mi-img.com/staticsfile/svhc/Xiaomi%202025%20AR_EN.pdf?id=0LPGv"
+    ]
+   },
+   {
+    "n": "YU7",
+    "v": "Original RWD version launched June 2025, 96.3 kWh, 800 V class, 835 km CLTC; distinct from cheaper 2026 Standard",
+    "mk": "CN",
+    "kw": null,
+    "kwh": 96.3,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://www.xiaomiauto.com/global/newsroom/33",
+     "https://www.mi.com/ng/discover/article?id=4958",
+     "https://www.mi.com/global/event/human-car-home-launch-event/"
+    ]
+   }
+  ],
+  "AITO": [
+   {
+    "n": "M9",
+    "v": "2026 six-seat standard-body Max+ BEV, 120 kWh ternary lithium-ion, Huawei 800 V platform 3.0",
+    "mk": "CN",
+    "kw": null,
+    "kwh": 120,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://aito.auto/model/m9-new/configuration/"
+    ]
+   },
+   {
+    "n": "M9",
+    "v": "2026 six-seat standard-body Ultra EREV, 75.4 kWh ternary lithium-ion; distinct from Ultimate extended body",
+    "mk": "CN",
+    "kw": null,
+    "kwh": 75.4,
+    "kb": "",
+    "tech": "EREV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://aito.auto/model/m9-new/configuration/"
+    ]
+   }
   ]
  },
  "src": {
@@ -24294,6 +25839,118 @@
    "https://www.dong-feng.no/box/spesifikasjoner",
    "https://www.samr.gov.cn/zw/zh/art/2024/art_ca6628716ca74902bfb3aff6398c1926.html",
    "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0318/2026031800105.pdf"
+  ],
+  "LI AUTO": [
+   "https://www.sec.gov/Archives/edgar/data/1791706/000110465921095612/tm2121015d5_ex99-1.htm",
+   "https://ir.lixiang.com/static-files/3ff38c3d-eff9-43d1-8a2a-aa2def94f2a6",
+   "https://ir.lixiang.com/system/files-encrypted/nasdaq_kms/assets/2022/05/15/21-25-10/Li%20Auto%20Inc.%202021%20Environmental%2C%20Social%20and%20Governance%20Report.pdf",
+   "https://www.samr.gov.cn/zw/zh/art/2023/art_ab74689284974704a5c55a4e4dc73e58.html",
+   "https://www.sec.gov/Archives/edgar/data/1791706/000110465923047986/li-20221231x20f.htm",
+   "https://ir.lixiang.com/news-releases/news-release-details/li-auto-inc-unveils-li-l8-its-six-seat-large-premium-smart-suv/",
+   "https://ir.lixiang.com/static-files/60c301e7-250e-498d-ab83-75502941f197",
+   "https://www.sec.gov/Archives/edgar/data/1791706/000141057825000678/li-20241231x20f.htm",
+   "https://ir.lixiang.com/static-files/55ccff06-d4a5-49af-bbd0-6bba817be4c3",
+   "https://ir.lixiang.com/system/files-encrypted/nasdaq_kms/assets/2025/09/08/4-59-02/2025%20Interim%20Report.pdf",
+   "https://www.samr.gov.cn/zw/zh/art/2025/art_60ee70be50b2453f8caa579feebb40eb.html",
+   "https://ir.lixiang.com/static-files/6a6f227f-bd0b-40cc-bd9f-0051ddcedbc7",
+   "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0410/2026041000366.pdf",
+   "https://ir.lixiang.com/news-releases/news-release-details/li-auto-inc-announces-unaudited-third-quarter-2026-financial"
+  ],
+  "WULING": [
+   "https://www.wuling.com.cn/company-news-329",
+   "https://www.gm.com.cn/en/home/company/operations.html",
+   "https://www.sec.gov/Archives/edgar/data/1467858/000146785812000014/gm201110k.htm",
+   "https://www.sec.gov/Archives/edgar/data/1467858/000146785826000013/gm-20251231.htm",
+   "https://www.saicmotor.com/chinese/images/tzzgx/ggb/dqgg/2025ndqgg/2026/4/1/03D5AE52F7884360BDB6A8A7BC830D5D.pdf",
+   "https://www.wuling.com.cn/company-news-90",
+   "https://investor.gm.com/static-files/3943a800-a1f6-43f9-82aa-800cbb1b3336",
+   "https://wuling.id/en/blog/press-release/wuling-motors-factory-opening-starts-to-mass-produce-confero-s",
+   "https://wuling.id/en/blog/press-release/discover-abc-stories-wulings-three-ev-lineups-manufactured-in-indonesia",
+   "https://wuling.id/en/blog/press-release/wuling-air-ev-battery-has-passed-various-endurance-tests/1000",
+   "https://wuling.id/en/air-ev",
+   "https://wuling.id/en/blog/press-release/wulings-newest-electric-vehicle-in-indonesia-binguoev-officially-launches-in-two-variants",
+   "https://wuling.id/en/blog/press-release/wuling-launches-new-binguoev-at-the-wuling-8th-anniversary-event-starting-at-rp279-million",
+   "https://wuling.id/id/binguo-ev",
+   "https://wuling.id/en/blog/press-release/wuling-strengthens-the-commitment-to-develop-electric-vehicle-ecosystem-in-indonesia",
+   "https://wuling.id/en/blog/press-release/wuling-darion-available-in-ev-and-phev-options-and-offered-in-two-variants",
+   "https://wuling.id/id/blog/press-release/wuling-darion-resmi-meluncur-sebagai-mpv-ev-phev-pertama-yang-diproduksi-di-indonesia",
+   "https://ari-motors.com/en/blog/news/wuling-hongguang-mini-ev-alias-ari-bruni-low-cost-electric-car-for-europe",
+   "https://ari-motors.com/en/electric-cars/ari-bruni",
+   "https://www.wuling.com.hk/media/0wsmaqb0/%E4%BA%94%E8%8F%B1%E6%B1%BD%E8%BD%A62025%E4%B8%AD%E6%9C%9F%E4%B8%9A%E7%BB%A9%E6%BC%94%E7%A4%BA.pdf"
+  ],
+  "AION": [
+   "https://www1.hkexnews.hk/listedco/listconews/sehk/2021/1129/2021112901049.pdf",
+   "https://img.gac.com.cn/topic/file/2021-05-13/1620891045599-2020%20CSR%20Report%20of%20GAC%20Group.pdf",
+   "https://www.nidec.com/files/user/www-nidec-com/ir/library/earnings/2021/FY20Q4_1_en.pdf",
+   "https://jrjgj.gz.gov.cn/gzdt/content/post_8634798.html",
+   "https://www1.hkexnews.hk/listedco/listconews/sehk/2023/0329/2023032902273.pdf",
+   "https://www.hkexnews.hk/listedco/listconews/sehk/2021/0928/2021092800968.pdf",
+   "https://www.gacgroup.com/en-eu/news/article/ev-battery-technology-16",
+   "https://www.media.aionauto.co.uk/en/aion-v.html",
+   "https://www.gacgroup.com/en-eu/news/article/3-3",
+   "https://www.gacgroup.com/en-eu/news/article/gac-unveils-the--gac-solution---accelerates-the--european-market-plan---and-launches-aion-v-in-europe-at-iaa-mobility-2025-23",
+   "https://www.gacgroup.com/en/news/article/aion-v-launches-in-finland--marking-steady-and-rapid-progress-in-gac-s--european-market-plan--187",
+   "https://www.gacgroup.com/en/news/article/gac-accelerates-european-ev-strategy-with-magna-vehicle-assembly-program-345",
+   "https://www.gacgroup.com/en-eu/configuration/aion-v/2024",
+   "https://www.gacgroup.com/en/news/article/gac-marks-sop-and-aion-ut-roll-off-in-austria--advancing-european-localized-cooperation-with-magna-347",
+   "https://www.gacgroup.com/en-eu/configuration/AION%20UT/2024",
+   "https://www.gacgroup.com/en-eu/news/article/aion-officially-launches-in-the-uk--accelerating-global-expansion-and-redefining-smart-mobility-in-europe-90",
+   "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0929/2026092900917.pdf"
+  ],
+  "JAC": [
+   "https://www.jac.com.cn/news/20230518/2855.html",
+   "https://static.cninfo.com.cn/finalpage/2026-04-04/1225079663.PDF",
+   "https://www.jac.com.cn/u/cms/www/201502/26080918ycdb.pdf",
+   "https://www.samrdprc.org.cn/qczh/qczhgg1/201812/t20181207_80822.html",
+   "https://www.volkswagen-group.com/en/press-releases/volkswagen-launches-new-joint-venture-for-e-mobility-in-china-16455",
+   "https://www.volkswagen-group.com/en/press-releases/volkswagen-inaugurates-randd-center-for-e-mobility-in-china-16729",
+   "https://www.volkswagen-group.com/en/press-releases/volkswagen-intensifies-e-mobility-activities-in-china-16684",
+   "https://www.jac.com.cn/news/20240131/5229.html",
+   "https://hinabattery.com/en/index.php?id=64",
+   "https://hinabattery.com/en/index.php?id=63",
+   "https://www.jingjinji.cn/xwzx/ywbb/7b7782f2732841288b0fe6c8621c038d.htm",
+   "https://www.jac.com.cn/news/20230112/2794.html",
+   "https://jac-schweiz.ch/en/e-js4/",
+   "https://jac-schweiz.ch/en/about/",
+   "https://jac-schweiz.ch/wp-content/uploads/2022/04/JAC_e-JS4_Broschuere.pdf",
+   "https://www.jac.com.cn/news/20250531/6252.html",
+   "https://www.jac.com.cn/news/20250618/6263.html",
+   "https://www.jac.com.cn/news/20250220/6037.html",
+   "https://www.jac.com.cn/news/20251216/7903.html"
+  ],
+  "XIAOMI": [
+   "https://ir.mi.com/static-files/6c2215a4-3712-4ec9-b748-f80551baae6a",
+   "https://www.xiaomiauto.com/global/our-story",
+   "https://cdn.cnbj1.fds.api.mi-img.com/staticsfile/svhc/Xiaomi%202025%20AR_EN.pdf?id=0LPGv",
+   "https://www.xiaomiauto.com/global/factory",
+   "https://s1.xiaomiev.com/activity-outer-assets/0328/env/SU7%E5%8F%82%E6%95%B0%E9%85%8D%E7%BD%AE%E8%A1%A8328.pdf",
+   "https://www.xiaomiauto.com/global/hyperengine",
+   "https://www.xiaomiauto.com/global/battery",
+   "https://www.xiaomiauto.com/global/newsroom/33",
+   "https://www.mi.com/ng/discover/article?id=4958",
+   "https://www.mi.com/global/event/human-car-home-launch-event/",
+   "https://www.samr.gov.cn/zw/zh/art/2025/art_589f94caf6ad48a484fcf97135ca3eb5.html",
+   "https://www.samr.gov.cn/zw/zh/art/2025/art_2152a981c72a430b9d10d6ef5cd9c09b.html",
+   "https://www.xiaomiev.com/xiaomi/car-config",
+   "https://www.samr.gov.cn/zlfzj/qxcpzh/zhdt/art/2026/art_b7c72e145b034f2b972e7b32b612e8d6.html",
+   "https://ir.mi.com/static-files/e0d8d0c0-ee3e-40b3-9c2c-b31833e2abc9",
+   "https://www.xiaomiauto.com/global"
+  ],
+  "AITO": [
+   "https://www.seres.cn/uploads/20230504/1d5261685fbbf61d68d312d82ec6f3fb.pdf",
+   "https://www.seres.cn/uploads/20230504/7dfff77e89f9827a03b8a06b5d04324a.pdf",
+   "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1027/2025102700059.pdf",
+   "https://en.seres.cn/p/overview.html",
+   "https://www.seres.cn/uploads/soft/20220822/1661138044.pdf",
+   "https://cdn-web.seres.cn/uploads/20250109/f65444b4e5c67a343892fcfd100d60bd.pdf",
+   "https://cdn-web.seres.cn/uploads/20250401/9c05dc0f0c01305ba155683e6899caeb.pdf",
+   "https://www.seres.cn/uploads/20240829/97f2f1504fe627a83f118933a9ac3f98.pdf",
+   "https://big5.sse.com.cn/site/cht/www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2024-07-04/601127_20240704_F914.pdf",
+   "https://ised-isde.canada.ca/cipo/trademark-search/2146480",
+   "https://aito.auto/model/m9-new/configuration/",
+   "https://aito.auto/model/m9-new/",
+   "https://www.catl.com/en/news/7014.html",
+   "https://www.eznewswire.com/newsroom/aito-seres-group-europe-building-automotive-ecosystem"
   ]
  },
  "ev_src": {
@@ -25890,6 +27547,134 @@
    [
     "https://www.samr.gov.cn/zw/zh/art/2024/art_ca6628716ca74902bfb3aff6398c1926.html"
    ]
+  ],
+  "LI AUTO": [
+   [
+    "https://www.sec.gov/Archives/edgar/data/1791706/000110465921095612/tm2121015d5_ex99-1.htm"
+   ],
+   [
+    "https://www.samr.gov.cn/zw/zh/art/2023/art_ab74689284974704a5c55a4e4dc73e58.html"
+   ],
+   [
+    "https://www.sec.gov/Archives/edgar/data/1791706/000110465923047986/li-20221231x20f.htm"
+   ],
+   [
+    "https://ir.lixiang.com/static-files/60c301e7-250e-498d-ab83-75502941f197",
+    "https://www.sec.gov/Archives/edgar/data/1791706/000141057825000678/li-20241231x20f.htm"
+   ],
+   [
+    "https://ir.lixiang.com/system/files-encrypted/nasdaq_kms/assets/2025/09/08/4-59-02/2025%20Interim%20Report.pdf",
+    "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0410/2026041000366.pdf"
+   ],
+   [
+    "https://www.samr.gov.cn/zw/zh/art/2025/art_60ee70be50b2453f8caa579feebb40eb.html"
+   ]
+  ],
+  "WULING": [
+   [
+    "https://investor.gm.com/static-files/3943a800-a1f6-43f9-82aa-800cbb1b3336"
+   ],
+   [
+    "https://wuling.id/en/blog/press-release/discover-abc-stories-wulings-three-ev-lineups-manufactured-in-indonesia",
+    "https://wuling.id/en/blog/press-release/wuling-air-ev-battery-has-passed-various-endurance-tests/1000"
+   ],
+   [
+    "https://wuling.id/en/blog/press-release/wulings-newest-electric-vehicle-in-indonesia-binguoev-officially-launches-in-two-variants"
+   ],
+   [
+    "https://wuling.id/en/blog/press-release/wuling-darion-available-in-ev-and-phev-options-and-offered-in-two-variants",
+    "https://wuling.id/id/blog/press-release/wuling-darion-resmi-meluncur-sebagai-mpv-ev-phev-pertama-yang-diproduksi-di-indonesia"
+   ],
+   [
+    "https://ari-motors.com/en/blog/news/wuling-hongguang-mini-ev-alias-ari-bruni-low-cost-electric-car-for-europe",
+    "https://ari-motors.com/en/electric-cars/ari-bruni"
+   ]
+  ],
+  "AION": [
+   [
+    "https://www1.hkexnews.hk/listedco/listconews/sehk/2021/1129/2021112901049.pdf"
+   ],
+   [
+    "https://www1.hkexnews.hk/listedco/listconews/sehk/2021/1129/2021112901049.pdf",
+    "https://www.nidec.com/files/user/www-nidec-com/ir/library/earnings/2021/FY20Q4_1_en.pdf"
+   ],
+   [
+    "https://www.hkexnews.hk/listedco/listconews/sehk/2021/0928/2021092800968.pdf"
+   ],
+   [
+    "https://www.gacgroup.com/en/news/article/aion-v-launches-in-finland--marking-steady-and-rapid-progress-in-gac-s--european-market-plan--187",
+    "https://www.gacgroup.com/en-eu/news/article/gac-unveils-the--gac-solution---accelerates-the--european-market-plan---and-launches-aion-v-in-europe-at-iaa-mobility-2025-23"
+   ],
+   [
+    "https://www.gacgroup.com/en/news/article/gac-accelerates-european-ev-strategy-with-magna-vehicle-assembly-program-345"
+   ],
+   [
+    "https://www.gacgroup.com/en/news/article/gac-marks-sop-and-aion-ut-roll-off-in-austria--advancing-european-localized-cooperation-with-magna-347"
+   ]
+  ],
+  "JAC": [
+   [
+    "https://www.jac.com.cn/u/cms/www/201502/26080918ycdb.pdf"
+   ],
+   [
+    "https://www.volkswagen-group.com/en/press-releases/volkswagen-launches-new-joint-venture-for-e-mobility-in-china-16455"
+   ],
+   [
+    "https://www.samrdprc.org.cn/qczh/qczhgg1/201812/t20181207_80822.html"
+   ],
+   [
+    "https://hinabattery.com/en/index.php?id=64"
+   ],
+   [
+    "https://www.jac.com.cn/news/20250618/6263.html"
+   ]
+  ],
+  "XIAOMI": [
+   [
+    "https://ir.mi.com/static-files/6c2215a4-3712-4ec9-b748-f80551baae6a"
+   ],
+   [
+    "https://cdn.cnbj1.fds.api.mi-img.com/staticsfile/svhc/Xiaomi%202025%20AR_EN.pdf?id=0LPGv",
+    "https://s1.xiaomiev.com/activity-outer-assets/0328/env/SU7%E5%8F%82%E6%95%B0%E9%85%8D%E7%BD%AE%E8%A1%A8328.pdf"
+   ],
+   [
+    "https://www.xiaomiauto.com/global/newsroom/33"
+   ],
+   [
+    "https://www.samr.gov.cn/zw/zh/art/2025/art_589f94caf6ad48a484fcf97135ca3eb5.html"
+   ],
+   [
+    "https://www.samr.gov.cn/zw/zh/art/2025/art_2152a981c72a430b9d10d6ef5cd9c09b.html"
+   ],
+   [
+    "https://cdn.cnbj1.fds.api.mi-img.com/staticsfile/svhc/Xiaomi%202025%20AR_EN.pdf?id=0LPGv",
+    "https://www.xiaomiev.com/xiaomi/car-config"
+   ],
+   [
+    "https://www.samr.gov.cn/zlfzj/qxcpzh/zhdt/art/2026/art_b7c72e145b034f2b972e7b32b612e8d6.html"
+   ]
+  ],
+  "AITO": [
+   [
+    "https://www.seres.cn/uploads/20230504/1d5261685fbbf61d68d312d82ec6f3fb.pdf"
+   ],
+   [
+    "https://www.seres.cn/uploads/20230504/1d5261685fbbf61d68d312d82ec6f3fb.pdf",
+    "https://www.seres.cn/uploads/20230504/7dfff77e89f9827a03b8a06b5d04324a.pdf"
+   ],
+   [
+    "https://en.seres.cn/p/overview.html",
+    "https://www.seres.cn/uploads/20230504/7dfff77e89f9827a03b8a06b5d04324a.pdf"
+   ],
+   [
+    "https://en.seres.cn/p/overview.html"
+   ],
+   [
+    "https://cdn-web.seres.cn/uploads/20250109/f65444b4e5c67a343892fcfd100d60bd.pdf"
+   ],
+   [
+    "https://en.seres.cn/p/overview.html"
+   ]
   ]
  },
  "ev_chem": {
@@ -26540,6 +28325,53 @@
    null,
    null,
    null
+  ],
+  "LI AUTO": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "WULING": [
+   null,
+   "LFP",
+   null,
+   "LFP",
+   null
+  ],
+  "AION": [
+   null,
+   null,
+   null,
+   "LFP",
+   null,
+   "LFP"
+  ],
+  "JAC": [
+   null,
+   null,
+   null,
+   "Na",
+   null
+  ],
+  "XIAOMI": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   "LFP",
+   null
+  ],
+  "AITO": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
   ]
  },
  "page": {
@@ -26556,7 +28388,7 @@
    "desc": "{b} v Autopedii FutureOfCars.eu: historie značky, elektromobily v její historii, vybrané modely s bateriemi a podíl na evropském trhu elektromobilů.",
    "allH1": "Značky aut a jejich elektromobily",
    "allTitle": "Značky aut a elektromobily | Autopedie FutureOfCars.eu",
-   "allLead": "128 automobilových značek: historie, elektromobily v jejich historii, modely s bateriemi a podíl na evropském trhu.",
+   "allLead": "134 automobilových značek: historie, elektromobily v jejich historii, modely s bateriemi a podíl na evropském trhu.",
    "histH": "Úplná historie",
    "histMeta": "{n} {ch} · asi {m} min čtení",
    "histEn": "Úplná historie je zatím jen v angličtině.",
@@ -26585,7 +28417,7 @@
    "desc": "{b} in the FutureOfCars.eu Autopedia: brand history, electric cars in its history, selected models with batteries and share of the European EV market.",
    "allH1": "Car brands and their electric cars",
    "allTitle": "Car brands and electric cars | FutureOfCars.eu Autopedia",
-   "allLead": "128 car brands: history, electric cars in their history, models with batteries and share of the European market.",
+   "allLead": "134 car brands: history, electric cars in their history, models with batteries and share of the European market.",
    "histH": "Full history",
    "histMeta": "{n} {ch} · about {m} min read",
    "histEn": "",
@@ -26614,7 +28446,7 @@
    "desc": "{b} in der Autopedia von FutureOfCars.eu: Markengeschichte, Elektroautos in ihrer Geschichte, ausgewählte Modelle mit Batterien und Anteil am europäischen E-Auto-Markt.",
    "allH1": "Automarken und ihre Elektroautos",
    "allTitle": "Automarken und Elektroautos | Autopedia FutureOfCars.eu",
-   "allLead": "128 Automarken: Geschichte, Elektroautos in ihrer Geschichte, Modelle mit Batterien und Anteil am europäischen Markt.",
+   "allLead": "134 Automarken: Geschichte, Elektroautos in ihrer Geschichte, Modelle mit Batterien und Anteil am europäischen Markt.",
    "histH": "Vollständige Geschichte",
    "histMeta": "{n} {ch} · etwa {m} Min. Lesezeit",
    "histEn": "Die vollständige Geschichte gibt es vorerst nur auf Englisch.",
@@ -26643,7 +28475,7 @@
    "desc": "{b} w Autopedii FutureOfCars.eu: historia marki, samochody elektryczne w jej historii, wybrane modele z bateriami i udział w europejskim rynku elektryków.",
    "allH1": "Marki samochodów i ich elektryki",
    "allTitle": "Marki samochodów i elektryki | Autopedia FutureOfCars.eu",
-   "allLead": "128 marek samochodów: historia, elektryki w ich historii, modele z bateriami i udział w rynku europejskim.",
+   "allLead": "134 marek samochodów: historia, elektryki w ich historii, modele z bateriami i udział w rynku europejskim.",
    "histH": "Pełna historia",
    "histMeta": "{n} {ch} · ok. {m} min czytania",
    "histEn": "Pełna historia jest na razie dostępna tylko po angielsku.",
@@ -26672,7 +28504,7 @@
    "desc": "{b} dans l’Autopédie de FutureOfCars.eu : histoire de la marque, voitures électriques dans son histoire, modèles choisis avec batteries et part du marché européen des VE.",
    "allH1": "Marques automobiles et leurs voitures électriques",
    "allTitle": "Marques automobiles et voitures électriques | Autopédie FutureOfCars.eu",
-   "allLead": "128 marques automobiles : histoire, voitures électriques dans leur histoire, modèles avec batteries et part du marché européen.",
+   "allLead": "134 marques automobiles : histoire, voitures électriques dans leur histoire, modèles avec batteries et part du marché européen.",
    "histH": "Histoire complète",
    "histMeta": "{n} {ch} · environ {m} min de lecture",
    "histEn": "L’histoire complète n’existe pour l’instant qu’en anglais.",
@@ -26701,7 +28533,7 @@
    "desc": "{b} en la Autopedia de FutureOfCars.eu: historia de la marca, eléctricos en su historia, modelos seleccionados con baterías y cuota del mercado europeo de eléctricos.",
    "allH1": "Marcas de coches y sus eléctricos",
    "allTitle": "Marcas de coches y eléctricos | Autopedia FutureOfCars.eu",
-   "allLead": "128 marcas de coches: historia, eléctricos en su historia, modelos con baterías y cuota del mercado europeo.",
+   "allLead": "134 marcas de coches: historia, eléctricos en su historia, modelos con baterías y cuota del mercado europeo.",
    "histH": "Historia completa",
    "histMeta": "{n} {ch} · unos {m} min de lectura",
    "histEn": "Por ahora la historia completa solo está en inglés.",
@@ -26730,7 +28562,7 @@
    "desc": "{b} nell’Autopedia di FutureOfCars.eu: storia del marchio, auto elettriche nella sua storia, modelli scelti con batterie e quota del mercato europeo delle elettriche.",
    "allH1": "Marchi auto e le loro elettriche",
    "allTitle": "Marchi auto ed elettriche | Autopedia FutureOfCars.eu",
-   "allLead": "128 marchi auto: storia, elettriche nella loro storia, modelli con batterie e quota del mercato europeo.",
+   "allLead": "134 marchi auto: storia, elettriche nella loro storia, modelli con batterie e quota del mercato europeo.",
    "histH": "Storia completa",
    "histMeta": "{n} {ch} · circa {m} min di lettura",
    "histEn": "Per ora la storia completa è disponibile solo in inglese.",
@@ -27171,6 +29003,24 @@
    "c": "B"
   },
   "DONGFENG": {
+   "c": "B"
+  },
+  "LI AUTO": {
+   "c": "B"
+  },
+  "WULING": {
+   "c": "B"
+  },
+  "AION": {
+   "c": "B"
+  },
+  "JAC": {
+   "c": "B"
+  },
+  "XIAOMI": {
+   "c": "B"
+  },
+  "AITO": {
    "c": "B"
   }
  }
