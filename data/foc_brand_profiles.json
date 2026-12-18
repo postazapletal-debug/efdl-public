@@ -3007,6 +3007,155 @@
       "Seres uvedl M6 a novou generaci M9."
      ]
     ]
+   },
+   "BUGATTI": {
+    "t": "Bugatti je automobilová značka založená Ettorem Bugattim v Molsheimu roku 1909. Její ranou elektrickou historii dokládá Type 56 z roku 1931. Novodobou elektrifikaci rozvíjí hybridní Tourbillon ve skupině Bugatti Rimac.",
+    "f": [
+     "Type 56 sloužil osobně Ettoremu Bugattimu.",
+     "Tourbillon spojuje atmosférický šestnáctiválec se třemi elektromotory."
+    ],
+    "e": [
+     [
+      1931,
+      "Vznikl elektrický Type 56 pro Ettoreho Bugattiho."
+     ],
+     [
+      2021,
+      "Začal fungovat společný podnik Bugatti Rimac."
+     ],
+     [
+      2024,
+      "Firma představila Tourbillon a oznámila dodávky na rok 2026; k prosinci 2026 předávání nebylo potvrzené."
+     ],
+     [
+      2026,
+      "Bugatti otevřelo La Manufacture pro připravovanou výrobu Tourbillonu."
+     ]
+    ]
+   },
+   "MCLAREN": {
+    "t": "McLaren je britská značka s kořeny v závodním týmu založeném roku 1963. Silniční automobily vyvíjí a vyrábí ve Wokingu. Nabíjecí elektrifikaci rozvíjel přes P1 a sériovou Arturu.",
+    "f": [
+     "P1 bylo možné nabíjet ze zásuvky.",
+     "Artura používá elektromotor s axiálním magnetickým tokem integrovaný do převodové soustavy."
+    ],
+    "e": [
+     [
+      2013,
+      "McLaren představil nabíjecí hybridní pohon P1."
+     ],
+     [
+      2019,
+      "Úřad zahrnul některé P1 do svolávání kvůli vyvíječům plynu airbagů."
+     ],
+     [
+      2021,
+      "McLaren představil plug-in hybrid Artura."
+     ],
+     [
+      2022,
+      "Úřad potvrdil svolávání Artury kvůli vysokotlakému palivovému potrubí."
+     ],
+     [
+      2023,
+      "Výrobce oznámil svolávání Artury kvůli nízkotlakému palivovému potrubí."
+     ],
+     [
+      2024,
+      "Artura Spider rozšířila nabíjecí hybridní nabídku."
+     ],
+     [
+      2025,
+      "Úřad evidoval svolávání některých Artur kvůli připojení brzdových trubek."
+     ]
+    ]
+   },
+   "ASTON MARTIN": {
+    "t": "Aston Martin je britská automobilka založená roku 1913. Sídlí v Gaydonu a vyvíjí sportovní a cestovní vozy. Její elektrickou historii tvoří vývojový Rapide E a sériový plug-in hybrid Valhalla.",
+    "f": [
+     "Rapide E používal bateriovou soustavu 800 V, ale plánované zákaznické dodávky se neuskutečnily.",
+     "Valhalla kombinuje spalovací motor se třemi elektromotory."
+    ],
+    "e": [
+     [
+      2019,
+      "Rapide E měl veřejnou premiéru a jízdní ukázku v Goodwoodu."
+     ],
+     [
+      2020,
+      "Firma oznámila pozastavení programu Rapide E."
+     ],
+     [
+      2023,
+      "Aston Martin oznámil dohodu s Lucidem a BEV cílený na rok 2025, k prosinci 2026 nedodaný."
+     ],
+     [
+      2025,
+      "Začaly evropské dodávky plug-in hybridní Valhally."
+     ],
+     [
+      2026,
+      "Firma představila Valhallu Spider a oznámila dodávky na rok 2027."
+     ]
+    ]
+   },
+   "KOENIGSEGG": {
+    "t": "Koenigsegg je švédská automobilka založená roku 1994. Sídlo, vývoj a výrobu má v Ängelholmu. Její nabíjecí elektrickou historii dokládá Regera a program čtyřmístné Gemery.",
+    "f": [
+     "Regera má zásuvkové nabíjení a pevný převod namísto běžné vícestupňové převodovky.",
+     "David je výkonový měnič; Quark a Dark Matter jsou elektromotory."
+    ],
+    "e": [
+     [
+      2015,
+      "Koenigsegg představil nabíjecí Regeru s pohonem Direct Drive."
+     ],
+     [
+      2020,
+      "Firma ukázala první čtyřmístnou studii Gemera."
+     ],
+     [
+      2022,
+      "Koenigsegg představil elektromotor Quark, měnič David a jednotku Terrier."
+     ],
+     [
+      2023,
+      "Firma oznámila zákaznickou Gemeru a dodávky na rok 2025; výroční zprávy je posunuly do roku 2026."
+     ],
+     [
+      2025,
+      "Gemera podle výroční zprávy získala evropskou homologaci."
+     ]
+    ]
+   },
+   "LANCIA": {
+    "t": "Lancia je italská automobilová značka založená v Turíně roku 1906. Dnes patří do skupiny Stellantis. Do sériové elektromobility vstoupila novou Ypsilon v roce 2024.",
+    "f": [
+     "Lambda spojovala nosnou karoserii s nezávislým zavěšením předních kol.",
+     "Zkratka ECV označovala experimentální kompozitový vůz se spalovacím motorem."
+    ],
+    "e": [
+     [
+      2023,
+      "Lancia představila elektrickou studii Pu+Ra HPE."
+     ],
+     [
+      2024,
+      "Elektrická Ypsilon vstoupila do oficiální evropské nabídky."
+     ],
+     [
+      2025,
+      "Modernizovaná Ypsilon dostala vylepšenou baterii NMC."
+     ],
+     [
+      2025,
+      "Ypsilon HF měla jízdní premiéru v Baloccu."
+     ],
+     [
+      2026,
+      "Lancia v Paříži otevřela objednávky nové Gammy včetně BEV."
+     ]
+    ]
    }
   },
   "en": {
@@ -6009,6 +6158,155 @@
      [
       2026,
       "Seres introduced M6 and a new M9 generation."
+     ]
+    ]
+   },
+   "BUGATTI": {
+    "t": "Bugatti is a car marque established by Ettore Bugatti in Molsheim in 1909. Its early electric history is documented by the Type 56 of 1931. Modern electrification develops through the hybrid Tourbillon within Bugatti Rimac.",
+    "f": [
+     "Type 56 was used personally by Ettore Bugatti.",
+     "Tourbillon combines a naturally aspirated sixteen-cylinder engine with three electric motors."
+    ],
+    "e": [
+     [
+      1931,
+      "The electric Type 56 was created for Ettore Bugatti."
+     ],
+     [
+      2021,
+      "The Bugatti Rimac joint venture began operating."
+     ],
+     [
+      2024,
+      "The company presented Tourbillon and announced deliveries for 2026; handovers were unconfirmed by December 2026."
+     ],
+     [
+      2026,
+      "Bugatti opened La Manufacture for planned Tourbillon production."
+     ]
+    ]
+   },
+   "MCLAREN": {
+    "t": "McLaren is a British marque rooted in a racing team founded in 1963. It develops and manufactures road cars in Woking. Its plug-in electrification developed through P1 and the series-production Artura.",
+    "f": [
+     "P1 could be charged from a socket.",
+     "Artura uses an axial-flux motor integrated into its transmission system."
+    ],
+    "e": [
+     [
+      2013,
+      "McLaren presented P1’s plug-in hybrid powertrain."
+     ],
+     [
+      2019,
+      "The regulator included certain P1s in an airbag inflator recall."
+     ],
+     [
+      2021,
+      "McLaren presented the Artura plug-in hybrid."
+     ],
+     [
+      2022,
+      "The regulator acknowledged an Artura high-pressure fuel-pipe recall."
+     ],
+     [
+      2023,
+      "The manufacturer announced an Artura low-pressure fuel-pipe recall."
+     ],
+     [
+      2024,
+      "Artura Spider expanded the plug-in hybrid offering."
+     ],
+     [
+      2025,
+      "The regulator recorded a recall of certain Arturas over brake-pipe connections."
+     ]
+    ]
+   },
+   "ASTON MARTIN": {
+    "t": "Aston Martin is a British carmaker founded in 1913. Based in Gaydon, it develops sports and grand touring cars. Its electric history encompasses the development Rapide E and production Valhalla plug-in hybrid.",
+    "f": [
+     "Rapide E used an 800 V battery system, but planned customer deliveries did not materialise.",
+     "Valhalla combines a combustion engine with three electric motors."
+    ],
+    "e": [
+     [
+      2019,
+      "Rapide E made its public debut and a Goodwood dynamic demonstration."
+     ],
+     [
+      2020,
+      "The company announced that the Rapide E programme was paused."
+     ],
+     [
+      2023,
+      "Aston Martin announced a Lucid agreement and a BEV targeted for 2025, undelivered by December 2026."
+     ],
+     [
+      2025,
+      "European deliveries of the Valhalla plug-in hybrid began."
+     ],
+     [
+      2026,
+      "The company presented Valhalla Spider and announced deliveries for 2027."
+     ]
+    ]
+   },
+   "KOENIGSEGG": {
+    "t": "Koenigsegg is a Swedish carmaker founded in 1994. Its headquarters, development and manufacturing are in Ängelholm. Regera and the four-seat Gemera programme document its plug-in electric history.",
+    "f": [
+     "Regera has socket charging and a fixed ratio instead of a conventional multi-speed gearbox.",
+     "David is a power inverter; Quark and Dark Matter are electric motors."
+    ],
+    "e": [
+     [
+      2015,
+      "Koenigsegg presented the plug-in Regera with Direct Drive."
+     ],
+     [
+      2020,
+      "The company displayed its first four-seat Gemera concept."
+     ],
+     [
+      2022,
+      "Koenigsegg presented the Quark motor, David inverter and Terrier unit."
+     ],
+     [
+      2023,
+      "The company announced client-specification Gemera and 2025 deliveries; annual reports moved them into 2026."
+     ],
+     [
+      2025,
+      "Gemera obtained European homologation according to the annual report."
+     ]
+    ]
+   },
+   "LANCIA": {
+    "t": "Lancia is an Italian car marque founded in Turin in 1906. It now belongs to Stellantis. It entered electric series production with the new Ypsilon in 2024.",
+    "f": [
+     "Lambda combined a load-bearing body with independent front suspension.",
+     "ECV denoted an experimental composite vehicle with a combustion engine."
+    ],
+    "e": [
+     [
+      2023,
+      "Lancia presented the electric Pu+Ra HPE concept."
+     ],
+     [
+      2024,
+      "Electric Ypsilon entered the official European offering."
+     ],
+     [
+      2025,
+      "Updated Ypsilon received an enhanced NMC battery."
+     ],
+     [
+      2025,
+      "Ypsilon HF made its dynamic debut at Balocco."
+     ],
+     [
+      2026,
+      "Lancia opened Paris orders for the new Gamma, including BEV specification."
      ]
     ]
    }
@@ -9015,6 +9313,155 @@
       "Seres führte M6 und eine neue Generation des M9 ein."
      ]
     ]
+   },
+   "BUGATTI": {
+    "t": "Bugatti ist eine 1909 von Ettore Bugatti in Molsheim gegründete Automarke. Der Type 56 von 1931 belegt ihre frühe Elektrogeschichte. Die moderne Elektrifizierung führt über den hybriden Tourbillon innerhalb von Bugatti Rimac.",
+    "f": [
+     "Ettore Bugatti nutzte den Type 56 persönlich.",
+     "Der Tourbillon verbindet einen freisaugenden Sechzehnzylinder mit drei Elektromotoren."
+    ],
+    "e": [
+     [
+      1931,
+      "Der elektrische Type 56 entstand für Ettore Bugatti."
+     ],
+     [
+      2021,
+      "Das Gemeinschaftsunternehmen Bugatti Rimac nahm den Betrieb auf."
+     ],
+     [
+      2024,
+      "Das Unternehmen präsentierte den Tourbillon und kündigte Auslieferungen für 2026 an; bis Dezember 2026 waren Übergaben unbestätigt."
+     ],
+     [
+      2026,
+      "Bugatti eröffnete La Manufacture für die geplante Tourbillon-Fertigung."
+     ]
+    ]
+   },
+   "MCLAREN": {
+    "t": "McLaren ist eine britische Marke mit Wurzeln im 1963 gegründeten Rennteam. Straßenwagen entwickelt und fertigt sie in Woking. Die Plug-in-Elektrifizierung führte vom P1 zum Serienmodell Artura.",
+    "f": [
+     "Der P1 ließ sich an der Steckdose laden.",
+     "Der Artura nutzt einen in den Antriebsstrang integrierten Axialflussmotor."
+    ],
+    "e": [
+     [
+      2013,
+      "McLaren stellte den Plug-in-Hybridantrieb des P1 vor."
+     ],
+     [
+      2019,
+      "Die Behörde nahm bestimmte P1 in einen Airbag-Gasgenerator-Rückruf auf."
+     ],
+     [
+      2021,
+      "McLaren präsentierte den Plug-in-Hybrid Artura."
+     ],
+     [
+      2022,
+      "Die Behörde bestätigte einen Artura-Rückruf wegen Hochdruck-Kraftstoffleitungen."
+     ],
+     [
+      2023,
+      "Der Hersteller meldete einen Artura-Rückruf wegen Niederdruck-Kraftstoffleitungen."
+     ],
+     [
+      2024,
+      "Der Artura Spider erweiterte das Plug-in-Hybridangebot."
+     ],
+     [
+      2025,
+      "Die Behörde erfasste einen Rückruf bestimmter Artura wegen Bremsleitungsanschlüssen."
+     ]
+    ]
+   },
+   "ASTON MARTIN": {
+    "t": "Aston Martin ist ein britischer Autohersteller, gegründet 1913. Das Unternehmen entwickelt in Gaydon Sportwagen und Gran Turismo. Zur Elektrogeschichte gehören der Entwicklungswagen Rapide E und der Serien-Plug-in-Hybrid Valhalla.",
+    "f": [
+     "Der Rapide E nutzte ein 800-V-Batteriesystem, doch die geplanten Kundenauslieferungen blieben aus.",
+     "Der Valhalla kombiniert einen Verbrennungsmotor mit drei Elektromotoren."
+    ],
+    "e": [
+     [
+      2019,
+      "Rapide E feierte Premiere und eine Fahrvorführung in Goodwood."
+     ],
+     [
+      2020,
+      "Das Unternehmen meldete die Pause des Rapide-E-Programms."
+     ],
+     [
+      2023,
+      "Aston Martin kündigte einen Lucid-Vertrag und ein BEV für 2025 an, bis Dezember 2026 nicht ausgeliefert."
+     ],
+     [
+      2025,
+      "Europäische Auslieferungen des Plug-in-Hybrids Valhalla begannen."
+     ],
+     [
+      2026,
+      "Das Unternehmen präsentierte den Valhalla Spider und kündigte Auslieferungen für 2027 an."
+     ]
+    ]
+   },
+   "KOENIGSEGG": {
+    "t": "Koenigsegg ist ein schwedischer Autohersteller, gegründet 1994. Sitz, Entwicklung und Fertigung liegen in Ängelholm. Der Regera und das viersitzige Gemera-Programm belegen seine Plug-in-Elektrogeschichte.",
+    "f": [
+     "Der Regera besitzt Steckdosenladung und eine feste Übersetzung statt eines üblichen Mehrganggetriebes.",
+     "David ist ein Wechselrichter; Quark und Dark Matter sind Elektromotoren."
+    ],
+    "e": [
+     [
+      2015,
+      "Koenigsegg präsentierte den Plug-in-Regera mit Direct Drive."
+     ],
+     [
+      2020,
+      "Das Unternehmen zeigte die erste viersitzige Gemera-Studie."
+     ],
+     [
+      2022,
+      "Koenigsegg stellte den Quark-Motor, David-Wechselrichter und die Terrier-Einheit vor."
+     ],
+     [
+      2023,
+      "Das Unternehmen kündigte die Kunden-Gemera und Auslieferungen für 2025 an; Jahresberichte verschoben sie auf 2026."
+     ],
+     [
+      2025,
+      "Der Gemera erhielt laut Jahresbericht die europäische Homologation."
+     ]
+    ]
+   },
+   "LANCIA": {
+    "t": "Lancia ist eine italienische Automarke, die 1906 in Turin gegründet wurde. Heute gehört sie zu Stellantis. Mit dem neuen Ypsilon begann 2024 die Elektroserienfertigung.",
+    "f": [
+     "Der Lambda verband eine selbsttragende Karosserie mit unabhängiger Vorderradaufhängung.",
+     "ECV bezeichnete ein experimentelles Verbundwerkstoff-Fahrzeug mit Verbrennungsmotor."
+    ],
+    "e": [
+     [
+      2023,
+      "Lancia präsentierte die Elektrostudie Pu+Ra HPE."
+     ],
+     [
+      2024,
+      "Der elektrische Ypsilon kam ins offizielle europäische Angebot."
+     ],
+     [
+      2025,
+      "Der überarbeitete Ypsilon erhielt eine verbesserte NMC-Batterie."
+     ],
+     [
+      2025,
+      "Der Ypsilon HF feierte in Balocco seine Fahrpremiere."
+     ],
+     [
+      2026,
+      "Lancia öffnete in Paris die Bestellbücher für den neuen Gamma einschließlich BEV."
+     ]
+    ]
    }
   },
   "pl": {
@@ -12017,6 +12464,155 @@
      [
       2026,
       "Seres wprowadziło M6 i nową generację M9."
+     ]
+    ]
+   },
+   "BUGATTI": {
+    "t": "Bugatti to marka założona przez Ettorego Bugattiego w Molsheim w 1909 roku. Jej wczesną historię elektryczną dokumentuje Type 56 z 1931 roku. Współczesną elektryfikację rozwija hybrydowy Tourbillon w grupie Bugatti Rimac.",
+    "f": [
+     "Ettore Bugatti osobiście używał Type 56.",
+     "Tourbillon łączy wolnossący silnik szesnastocylindrowy z trzema silnikami elektrycznymi."
+    ],
+    "e": [
+     [
+      1931,
+      "Powstał elektryczny Type 56 dla Ettorego Bugattiego."
+     ],
+     [
+      2021,
+      "Rozpoczęła działalność spółka Bugatti Rimac."
+     ],
+     [
+      2024,
+      "Firma pokazała Tourbillon i zapowiedziała dostawy na 2026 rok; do grudnia 2026 nie potwierdzono przekazań."
+     ],
+     [
+      2026,
+      "Bugatti otworzyło La Manufacture dla planowanej produkcji Tourbillona."
+     ]
+    ]
+   },
+   "MCLAREN": {
+    "t": "McLaren to brytyjska marka wywodząca się z zespołu wyścigowego założonego w 1963 roku. Samochody drogowe rozwija i produkuje w Woking. Elektryfikacja plug-in prowadziła od P1 do seryjnej Artury.",
+    "f": [
+     "P1 można było ładować z gniazdka.",
+     "Artura wykorzystuje silnik o strumieniu osiowym zintegrowany z układem przekładniowym."
+    ],
+    "e": [
+     [
+      2013,
+      "McLaren pokazał napęd hybrydowy plug-in P1."
+     ],
+     [
+      2019,
+      "Urząd objął niektóre P1 akcją przywoławczą generatorów gazu poduszek."
+     ],
+     [
+      2021,
+      "McLaren przedstawił hybrydę plug-in Artura."
+     ],
+     [
+      2022,
+      "Urząd potwierdził akcję Artury dotyczącą przewodów paliwowych wysokiego ciśnienia."
+     ],
+     [
+      2023,
+      "Producent ogłosił akcję Artury dotyczącą przewodów paliwowych niskiego ciśnienia."
+     ],
+     [
+      2024,
+      "Artura Spider rozszerzyła ofertę hybryd plug-in."
+     ],
+     [
+      2025,
+      "Urząd odnotował akcję niektórych Artur z powodu połączeń przewodów hamulcowych."
+     ]
+    ]
+   },
+   "ASTON MARTIN": {
+    "t": "Aston Martin to brytyjski producent założony w 1913 roku. W Gaydon rozwija samochody sportowe i gran turismo. Jego elektryczna historia obejmuje rozwojowe Rapide E i seryjną hybrydę plug-in Valhalla.",
+    "f": [
+     "Rapide E korzystało z układu baterii 800 V, ale planowane dostawy do klientów nie nastąpiły.",
+     "Valhalla łączy silnik spalinowy z trzema silnikami elektrycznymi."
+    ],
+    "e": [
+     [
+      2019,
+      "Rapide E zadebiutowało publicznie i odbyło pokaz jazdy w Goodwood."
+     ],
+     [
+      2020,
+      "Firma ogłosiła wstrzymanie programu Rapide E."
+     ],
+     [
+      2023,
+      "Aston Martin ogłosił umowę z Lucidem i BEV planowany na 2025 rok, niedostarczony do grudnia 2026."
+     ],
+     [
+      2025,
+      "Rozpoczęły się europejskie dostawy hybrydy plug-in Valhalla."
+     ],
+     [
+      2026,
+      "Firma pokazała Valhallę Spider i zapowiedziała dostawy na 2027 rok."
+     ]
+    ]
+   },
+   "KOENIGSEGG": {
+    "t": "Koenigsegg to szwedzki producent założony w 1994 roku. Siedziba, rozwój i produkcja znajdują się w Ängelholm. Regera i program czteromiejscowej Gemery dokumentują jego historię napędów plug-in.",
+    "f": [
+     "Regera ma ładowanie z gniazdka i stałe przełożenie zamiast typowej skrzyni wielobiegowej.",
+     "David to falownik, a Quark i Dark Matter to silniki elektryczne."
+    ],
+    "e": [
+     [
+      2015,
+      "Koenigsegg pokazał Regerę plug-in z napędem Direct Drive."
+     ],
+     [
+      2020,
+      "Firma zaprezentowała pierwszy czteromiejscowy prototyp Gemera."
+     ],
+     [
+      2022,
+      "Koenigsegg przedstawił silnik Quark, falownik David i zespół Terrier."
+     ],
+     [
+      2023,
+      "Firma ogłosiła kliencką Gemerę i dostawy na 2025 rok; raporty roczne przesunęły je na 2026."
+     ],
+     [
+      2025,
+      "Według raportu rocznego Gemera uzyskała homologację europejską."
+     ]
+    ]
+   },
+   "LANCIA": {
+    "t": "Lancia to włoska marka założona w Turynie w 1906 roku. Obecnie należy do Stellantisu. Nowy Ypsilon rozpoczął jej seryjną elektromobilność w 2024 roku.",
+    "f": [
+     "Lambda łączyła nadwozie nośne z niezależnym zawieszeniem przednich kół.",
+     "ECV oznaczało eksperymentalny samochód kompozytowy z silnikiem spalinowym."
+    ],
+    "e": [
+     [
+      2023,
+      "Lancia pokazała elektryczny prototyp Pu+Ra HPE."
+     ],
+     [
+      2024,
+      "Elektryczny Ypsilon trafił do oficjalnej oferty europejskiej."
+     ],
+     [
+      2025,
+      "Zmodernizowany Ypsilon otrzymał ulepszoną baterię NMC."
+     ],
+     [
+      2025,
+      "Ypsilon HF zadebiutował dynamicznie w Balocco."
+     ],
+     [
+      2026,
+      "Lancia otworzyła w Paryżu zamówienia na nową Gammę, także jako BEV."
      ]
     ]
    }
@@ -15023,6 +15619,155 @@
       "Seres a lancé le M6 et une nouvelle génération du M9."
      ]
     ]
+   },
+   "BUGATTI": {
+    "t": "Bugatti est une marque fondée par Ettore Bugatti à Molsheim en 1909. La Type 56 de 1931 témoigne de son histoire électrique ancienne. Son électrification moderne se développe avec la Tourbillon hybride au sein de Bugatti Rimac.",
+    "f": [
+     "Ettore Bugatti utilisait personnellement la Type 56.",
+     "La Tourbillon associe un seize-cylindres atmosphérique à trois moteurs électriques."
+    ],
+    "e": [
+     [
+      1931,
+      "La Type 56 électrique a été créée pour Ettore Bugatti."
+     ],
+     [
+      2021,
+      "La coentreprise Bugatti Rimac a commencé ses activités."
+     ],
+     [
+      2024,
+      "La marque a présenté la Tourbillon et annoncé des livraisons pour 2026 ; les remises restaient non confirmées en décembre 2026."
+     ],
+     [
+      2026,
+      "Bugatti a inauguré La Manufacture pour la production prévue de la Tourbillon."
+     ]
+    ]
+   },
+   "MCLAREN": {
+    "t": "McLaren est une marque britannique issue d’une écurie fondée en 1963. Elle développe et produit ses voitures routières à Woking. Son électrification rechargeable s’est développée avec la P1 puis l’Artura de série.",
+    "f": [
+     "La P1 pouvait se recharger sur une prise.",
+     "L’Artura utilise un moteur à flux axial intégré à la transmission."
+    ],
+    "e": [
+     [
+      2013,
+      "McLaren a présenté le groupe hybride rechargeable de la P1."
+     ],
+     [
+      2019,
+      "L’autorité a inclus certaines P1 dans un rappel de gonfleurs d’airbags."
+     ],
+     [
+      2021,
+      "McLaren a présenté l’Artura hybride rechargeable."
+     ],
+     [
+      2022,
+      "L’autorité a confirmé un rappel de conduites de carburant haute pression de l’Artura."
+     ],
+     [
+      2023,
+      "Le constructeur a annoncé un rappel de conduites de carburant basse pression de l’Artura."
+     ],
+     [
+      2024,
+      "L’Artura Spider a élargi l’offre hybride rechargeable."
+     ],
+     [
+      2025,
+      "L’autorité a enregistré un rappel de certaines Artura pour les raccordements de freinage."
+     ]
+    ]
+   },
+   "ASTON MARTIN": {
+    "t": "Aston Martin est un constructeur britannique fondé en 1913. Établi à Gaydon, il développe des sportives et des grandes routières. Son histoire électrique comprend la Rapide E de développement et la Valhalla hybride rechargeable de série.",
+    "f": [
+     "La Rapide E utilisait une batterie de 800 V, mais les livraisons clients prévues n’ont pas eu lieu.",
+     "La Valhalla associe un moteur thermique à trois moteurs électriques."
+    ],
+    "e": [
+     [
+      2019,
+      "La Rapide E a fait ses débuts publics et une démonstration dynamique à Goodwood."
+     ],
+     [
+      2020,
+      "L’entreprise a annoncé la suspension du programme Rapide E."
+     ],
+     [
+      2023,
+      "Aston Martin a annoncé un accord Lucid et une BEV prévue pour 2025, non livrée en décembre 2026."
+     ],
+     [
+      2025,
+      "Les livraisons européennes de la Valhalla hybride rechargeable ont commencé."
+     ],
+     [
+      2026,
+      "L’entreprise a présenté la Valhalla Spider et annoncé ses livraisons pour 2027."
+     ]
+    ]
+   },
+   "KOENIGSEGG": {
+    "t": "Koenigsegg est un constructeur suédois fondé en 1994. Son siège, son développement et sa production se situent à Ängelholm. La Regera et le programme Gemera à quatre places témoignent de son histoire rechargeable.",
+    "f": [
+     "La Regera se recharge sur prise et utilise un rapport fixe au lieu d’une boîte classique à plusieurs rapports.",
+     "David est un onduleur ; Quark et Dark Matter sont des moteurs électriques."
+    ],
+    "e": [
+     [
+      2015,
+      "Koenigsegg a présenté la Regera rechargeable à transmission Direct Drive."
+     ],
+     [
+      2020,
+      "L’entreprise a montré son premier concept Gemera à quatre places."
+     ],
+     [
+      2022,
+      "Koenigsegg a présenté le moteur Quark, l’onduleur David et l’unité Terrier."
+     ],
+     [
+      2023,
+      "La marque a annoncé la Gemera client et des livraisons pour 2025 ; les rapports annuels les ont reportées à 2026."
+     ],
+     [
+      2025,
+      "La Gemera a obtenu l’homologation européenne selon le rapport annuel."
+     ]
+    ]
+   },
+   "LANCIA": {
+    "t": "Lancia est une marque italienne fondée à Turin en 1906. Elle appartient aujourd’hui à Stellantis. La nouvelle Ypsilon a marqué son entrée dans la production électrique en série en 2024.",
+    "f": [
+     "La Lambda associait une carrosserie porteuse à des roues avant indépendantes.",
+     "ECV désignait un véhicule expérimental en composites à moteur thermique."
+    ],
+    "e": [
+     [
+      2023,
+      "Lancia a présenté le concept électrique Pu+Ra HPE."
+     ],
+     [
+      2024,
+      "L’Ypsilon électrique est entrée dans l’offre européenne officielle."
+     ],
+     [
+      2025,
+      "L’Ypsilon actualisée a reçu une batterie NMC améliorée."
+     ],
+     [
+      2025,
+      "L’Ypsilon HF a effectué ses débuts dynamiques à Balocco."
+     ],
+     [
+      2026,
+      "Lancia a ouvert à Paris les commandes de la nouvelle Gamma, dont la version BEV."
+     ]
+    ]
    }
   },
   "es": {
@@ -18027,6 +18772,155 @@
       "Seres introdujo el M6 y una nueva generación del M9."
      ]
     ]
+   },
+   "BUGATTI": {
+    "t": "Bugatti es una marca fundada por Ettore Bugatti en Molsheim en 1909. El Type 56 de 1931 documenta su temprana historia eléctrica. La electrificación moderna se desarrolla con el Tourbillon híbrido dentro de Bugatti Rimac.",
+    "f": [
+     "Ettore Bugatti utilizó personalmente el Type 56.",
+     "El Tourbillon combina un motor atmosférico de dieciséis cilindros con tres motores eléctricos."
+    ],
+    "e": [
+     [
+      1931,
+      "Se creó el Type 56 eléctrico para Ettore Bugatti."
+     ],
+     [
+      2021,
+      "La empresa conjunta Bugatti Rimac comenzó a operar."
+     ],
+     [
+      2024,
+      "La empresa presentó el Tourbillon y anunció entregas para 2026; no estaban confirmadas en diciembre de 2026."
+     ],
+     [
+      2026,
+      "Bugatti abrió La Manufacture para la producción prevista del Tourbillon."
+     ]
+    ]
+   },
+   "MCLAREN": {
+    "t": "McLaren es una marca británica con raíces en una escudería fundada en 1963. Desarrolla y fabrica coches de carretera en Woking. Su electrificación enchufable evolucionó con el P1 y el Artura de serie.",
+    "f": [
+     "El P1 podía cargarse en un enchufe.",
+     "El Artura utiliza un motor de flujo axial integrado en la transmisión."
+    ],
+    "e": [
+     [
+      2013,
+      "McLaren presentó el sistema híbrido enchufable del P1."
+     ],
+     [
+      2019,
+      "La autoridad incluyó algunos P1 en una llamada a revisión de infladores de airbag."
+     ],
+     [
+      2021,
+      "McLaren presentó el Artura híbrido enchufable."
+     ],
+     [
+      2022,
+      "La autoridad confirmó una llamada a revisión del Artura por tuberías de combustible de alta presión."
+     ],
+     [
+      2023,
+      "El fabricante anunció una llamada a revisión del Artura por tuberías de combustible de baja presión."
+     ],
+     [
+      2024,
+      "El Artura Spider amplió la oferta híbrida enchufable."
+     ],
+     [
+      2025,
+      "La autoridad registró una llamada a revisión de algunos Artura por conexiones de los frenos."
+     ]
+    ]
+   },
+   "ASTON MARTIN": {
+    "t": "Aston Martin es un fabricante británico fundado en 1913. Desde Gaydon desarrolla deportivos y gran turismos. Su historia eléctrica comprende el Rapide E de desarrollo y el híbrido enchufable de serie Valhalla.",
+    "f": [
+     "El Rapide E utilizaba un sistema de batería de 800 V, pero las entregas previstas no se realizaron.",
+     "El Valhalla combina un motor de combustión con tres motores eléctricos."
+    ],
+    "e": [
+     [
+      2019,
+      "El Rapide E debutó públicamente y realizó una demostración dinámica en Goodwood."
+     ],
+     [
+      2020,
+      "La empresa anunció la suspensión del programa Rapide E."
+     ],
+     [
+      2023,
+      "Aston Martin anunció un acuerdo con Lucid y un BEV para 2025, no entregado en diciembre de 2026."
+     ],
+     [
+      2025,
+      "Comenzaron las entregas europeas del Valhalla híbrido enchufable."
+     ],
+     [
+      2026,
+      "La empresa presentó el Valhalla Spider y anunció entregas para 2027."
+     ]
+    ]
+   },
+   "KOENIGSEGG": {
+    "t": "Koenigsegg es un fabricante sueco fundado en 1994. Tiene su sede, desarrollo y producción en Ängelholm. El Regera y el programa Gemera de cuatro plazas documentan su historia eléctrica enchufable.",
+    "f": [
+     "El Regera tiene carga por enchufe y una relación fija en lugar de una caja convencional de varias marchas.",
+     "David es un inversor; Quark y Dark Matter son motores eléctricos."
+    ],
+    "e": [
+     [
+      2015,
+      "Koenigsegg presentó el Regera enchufable con Direct Drive."
+     ],
+     [
+      2020,
+      "La empresa mostró su primer prototipo Gemera de cuatro plazas."
+     ],
+     [
+      2022,
+      "Koenigsegg presentó el motor Quark, el inversor David y la unidad Terrier."
+     ],
+     [
+      2023,
+      "La empresa anunció el Gemera cliente y entregas para 2025; los informes anuales las trasladaron a 2026."
+     ],
+     [
+      2025,
+      "El Gemera obtuvo homologación europea según el informe anual."
+     ]
+    ]
+   },
+   "LANCIA": {
+    "t": "Lancia es una marca italiana fundada en Turín en 1906. Hoy pertenece a Stellantis. Entró en la producción eléctrica en serie con el nuevo Ypsilon en 2024.",
+    "f": [
+     "El Lambda combinaba carrocería portante y suspensión delantera independiente.",
+     "ECV designaba un vehículo experimental de materiales compuestos con motor de combustión."
+    ],
+    "e": [
+     [
+      2023,
+      "Lancia presentó el prototipo eléctrico Pu+Ra HPE."
+     ],
+     [
+      2024,
+      "El Ypsilon eléctrico entró en la oferta europea oficial."
+     ],
+     [
+      2025,
+      "El Ypsilon actualizado recibió una batería NMC mejorada."
+     ],
+     [
+      2025,
+      "El Ypsilon HF debutó dinámicamente en Balocco."
+     ],
+     [
+      2026,
+      "Lancia abrió en París los pedidos del nuevo Gamma, incluida la versión BEV."
+     ]
+    ]
    }
   },
   "it": {
@@ -21029,6 +21923,155 @@
      [
       2026,
       "Seres introdusse la M6 e una nuova generazione della M9."
+     ]
+    ]
+   },
+   "BUGATTI": {
+    "t": "Bugatti è un marchio fondato da Ettore Bugatti a Molsheim nel 1909. La Type 56 del 1931 documenta la sua prima storia elettrica. L’elettrificazione moderna si sviluppa con la Tourbillon ibrida nel gruppo Bugatti Rimac.",
+    "f": [
+     "Ettore Bugatti usava personalmente la Type 56.",
+     "La Tourbillon abbina un sedici cilindri aspirato a tre motori elettrici."
+    ],
+    "e": [
+     [
+      1931,
+      "Nacque la Type 56 elettrica per Ettore Bugatti."
+     ],
+     [
+      2021,
+      "Iniziò l’attività della joint venture Bugatti Rimac."
+     ],
+     [
+      2024,
+      "L’azienda presentò la Tourbillon e annunciò consegne per il 2026; a dicembre 2026 non erano confermate."
+     ],
+     [
+      2026,
+      "Bugatti inaugurò La Manufacture per la prevista produzione della Tourbillon."
+     ]
+    ]
+   },
+   "MCLAREN": {
+    "t": "McLaren è un marchio britannico nato da una scuderia fondata nel 1963. Sviluppa e produce auto stradali a Woking. La sua elettrificazione plug-in si è sviluppata con la P1 e l’Artura di serie.",
+    "f": [
+     "La P1 poteva essere ricaricata dalla presa.",
+     "L’Artura usa un motore a flusso assiale integrato nella trasmissione."
+    ],
+    "e": [
+     [
+      2013,
+      "McLaren presentò il gruppo ibrido plug-in della P1."
+     ],
+     [
+      2019,
+      "L’autorità incluse alcune P1 in un richiamo dei generatori degli airbag."
+     ],
+     [
+      2021,
+      "McLaren presentò l’Artura ibrida plug-in."
+     ],
+     [
+      2022,
+      "L’autorità confermò un richiamo Artura per i tubi del carburante ad alta pressione."
+     ],
+     [
+      2023,
+      "Il costruttore annunciò un richiamo Artura per i tubi del carburante a bassa pressione."
+     ],
+     [
+      2024,
+      "L’Artura Spider ampliò l’offerta ibrida plug-in."
+     ],
+     [
+      2025,
+      "L’autorità registrò un richiamo di alcune Artura per i collegamenti dei tubi dei freni."
+     ]
+    ]
+   },
+   "ASTON MARTIN": {
+    "t": "Aston Martin è un costruttore britannico fondato nel 1913. A Gaydon sviluppa sportive e gran turismo. La sua storia elettrica comprende la Rapide E sperimentale e la Valhalla ibrida plug-in di serie.",
+    "f": [
+     "La Rapide E usava un sistema batteria da 800 V, ma le consegne previste non avvennero.",
+     "La Valhalla abbina un motore termico a tre motori elettrici."
+    ],
+    "e": [
+     [
+      2019,
+      "La Rapide E debuttò pubblicamente e si esibì a Goodwood."
+     ],
+     [
+      2020,
+      "L’azienda annunciò la sospensione del programma Rapide E."
+     ],
+     [
+      2023,
+      "Aston Martin annunciò un accordo Lucid e una BEV prevista per il 2025, non consegnata a dicembre 2026."
+     ],
+     [
+      2025,
+      "Iniziarono le consegne europee della Valhalla ibrida plug-in."
+     ],
+     [
+      2026,
+      "L’azienda presentò la Valhalla Spider e annunciò consegne per il 2027."
+     ]
+    ]
+   },
+   "KOENIGSEGG": {
+    "t": "Koenigsegg è un costruttore svedese fondato nel 1994. Sede, sviluppo e produzione si trovano a Ängelholm. La Regera e il programma Gemera a quattro posti documentano la sua storia elettrica plug-in.",
+    "f": [
+     "La Regera si ricarica dalla presa e usa un rapporto fisso anziché un cambio convenzionale a più marce.",
+     "David è un inverter; Quark e Dark Matter sono motori elettrici."
+    ],
+    "e": [
+     [
+      2015,
+      "Koenigsegg presentò la Regera plug-in con Direct Drive."
+     ],
+     [
+      2020,
+      "L’azienda mostrò il primo concept Gemera a quattro posti."
+     ],
+     [
+      2022,
+      "Koenigsegg presentò il motore Quark, l’inverter David e l’unità Terrier."
+     ],
+     [
+      2023,
+      "L’azienda annunciò la Gemera cliente e consegne per il 2025; i bilanci le spostarono al 2026."
+     ],
+     [
+      2025,
+      "La Gemera ottenne l’omologazione europea secondo il bilancio."
+     ]
+    ]
+   },
+   "LANCIA": {
+    "t": "Lancia è un marchio italiano fondato a Torino nel 1906. Oggi appartiene a Stellantis. La nuova Ypsilon ha segnato il suo ingresso nella produzione elettrica di serie nel 2024.",
+    "f": [
+     "La Lambda abbinava scocca portante e sospensioni anteriori indipendenti.",
+     "ECV indicava un veicolo sperimentale in materiali compositi con motore termico."
+    ],
+    "e": [
+     [
+      2023,
+      "Lancia presentò il concept elettrico Pu+Ra HPE."
+     ],
+     [
+      2024,
+      "La Ypsilon elettrica entrò nell’offerta europea ufficiale."
+     ],
+     [
+      2025,
+      "La Ypsilon aggiornata ricevette una batteria NMC migliorata."
+     ],
+     [
+      2025,
+      "La Ypsilon HF debuttò dinamicamente a Balocco."
+     ],
+     [
+      2026,
+      "Lancia aprì a Parigi gli ordini della nuova Gamma, anche BEV."
      ]
     ]
    }
@@ -24798,6 +25841,171 @@
      "https://aito.auto/model/m9-new/configuration/"
     ]
    }
+  ],
+  "BUGATTI": [
+   {
+    "n": "Type 56",
+    "v": "1931 personal battery-electric vehicle; historical manufacturer heritage record",
+    "mk": "FR",
+    "kw": null,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://newsroom.bugatti.com/press-releases/history-schlumpf-how-the-biggest-bugatti-collection-was-returned-to-france"
+    ]
+   },
+   {
+    "n": "Tourbillon",
+    "v": "June 2024 announced plug-in hybrid development specification; 800 V, 24.8 kWh gross; customer handovers unconfirmed December 2026",
+    "mk": "FR",
+    "kw": null,
+    "kwh": 24.8,
+    "kb": "g",
+    "tech": "PHEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://newsroom.bugatti.com/en/press-releases/the-bugatti-tourbillon-an-automotive-icon-pour-leternite",
+     "https://bugatti-newsroom.imgix.net/667517898f9399fbd36b30c4/technical-specifications-bugatti-TB-de.pdf",
+     "https://www.rimac-newsroom.com/press-releases/rimac-technology/rimac-technology-powers-the-bugatti-tourbillon-with-cutting-edge-battery-and-powe"
+    ]
+   }
+  ],
+  "MCLAREN": [
+   {
+    "n": "Artura",
+    "v": "European 700 PS Coupe, updated MY25 configuration, checked December 2026; output converted to kW; Li-ion refrigerant-cooled battery",
+    "mk": "GB",
+    "kw": 514.8,
+    "kwh": 7.4,
+    "kb": "",
+    "tech": "PHEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://www.mclaren.com/cars/gl_en/artura",
+     "https://www.mclaren.com/cars/gl_en/post/artura-spider-performance-amplified"
+    ]
+   },
+   {
+    "n": "P1",
+    "v": "2013 roadgoing plug-in hybrid, 916 PS converted to kW; historical specification",
+    "mk": "GB",
+    "kw": 673.7,
+    "kwh": null,
+    "kb": "",
+    "tech": "PHEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://www.mclaren.com/cars/gl_en/ultimate-models/mclaren-p1",
+     "https://www.prnewswire.com/news-releases/mclaren-automotive-announces-powertrain-for-the-mclaren-p1-192043171.html"
+    ]
+   }
+  ],
+  "ASTON MARTIN": [
+   {
+    "n": "Valhalla",
+    "v": "Coupe PHEV, European deliveries Q4 2025; current December 2026 specification, 400 V; output converted from 1079 PS",
+    "mk": "GB",
+    "kw": 793.6,
+    "kwh": 6.1,
+    "kb": "",
+    "tech": "PHEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://www.astonmartin.com/en/models/valhalla",
+     "https://www.astonmartin.com/en/our-world/news/2024/12/11/valhalla-the-ultimate-drivers-supercar",
+     "https://www.astonmartin.com/-/media/corporate/documents/fy-results-2025/aston-martin-lagonda-fy-2025-results-transcript.pdf?rev=f14abf01158242c78dd68098f8f73d7b"
+    ]
+   },
+   {
+    "n": "Rapide E",
+    "v": "2019 demonstrated development BEV, planned customer programme paused January 2020; 800 V, 65 kWh installed capacity",
+    "mk": "GB",
+    "kw": null,
+    "kwh": 65,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://www.astonmartin.com/en-gb/our-world/news/2019/04/30/production-ready-rapide-e-given-world-debut-at-auto-shanghai",
+     "https://media.astonmartin.com/aston-martin-accelerates-towards-goodwood-festival-of-speed/?lang=eng",
+     "https://www.astonmartin.com/-/media/corporate/documents/results-centre/2020---results-centre/equity-investment-and-right-issue/equity-investment-and-rights-issue---press-release.pdf?rev=422e28d6ed684f288a7e3606534382f7"
+    ]
+   }
+  ],
+  "KOENIGSEGG": [
+   {
+    "n": "Regera",
+    "v": "Production plug-in hybrid, 2016 engineering iteration and manufacturer legacy page; 800 V, 4.5 kWh stated capacity",
+    "mk": "SE",
+    "kw": null,
+    "kwh": 4.5,
+    "kb": "",
+    "tech": "PHEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://www.koenigsegg.com/model/regera",
+     "https://www.koenigseggchicago.com/contentimages/media/c2066e1dbcb8f4cec5cb2db015e398ee.pdf",
+     "https://www.koenigsegg.com/800v-battery-pack"
+    ]
+   },
+   {
+    "n": "Gemera",
+    "v": "HV8 Client Specification announced July 2023, current manufacturer sheet accessed December 2026; 850 V, 14 kWh; homologation late 2025",
+    "mk": "SE",
+    "kw": null,
+    "kwh": 14,
+    "kb": "",
+    "tech": "PHEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://www.koenigsegg.com/technical-specifications-gemera-2023",
+     "https://mb.cision.com/Public/18511/3803118/a133700e8ff48be5.pdf",
+     "https://news.cision.com/koenigsegg/r/koenigsegg-proudly-unveils-the-client-specification-gemera-and-inaugurates-its-birthplace---the-grip,c3803128",
+     "https://cms.accumeo.com/media/Koenigsegg%20Annual%20report%202025_SVE_260505.pdf"
+    ]
+   }
+  ],
+  "LANCIA": [
+   {
+    "n": "Ypsilon",
+    "v": "Electric 115 kW, April 2025 European update, NMC; 54 kWh gross / 51 kWh usable",
+    "mk": "NL",
+    "kw": 115,
+    "kwh": 51,
+    "kb": "u",
+    "tech": "BEV",
+    "r": 425,
+    "dc": 100,
+    "s": [
+     "https://www.media.stellantis.com/em-en/lancia/press/new-lancia-ypsilon-the-electric-version-more-efficient-and-the-hybrid-more-powerfull",
+     "https://www.media.stellantis.com/uploads/nl/attachment/2764/consumentenprijslijst_lanciaypsilon_my25_-67f77d4c426b0.pdf"
+    ]
+   },
+   {
+    "n": "Ypsilon HF",
+    "v": "European BEV, June 2025 dynamic debut; 400 V, 54 kWh stated capacity",
+    "mk": "IT",
+    "kw": 207,
+    "kwh": 54,
+    "kb": "",
+    "tech": "BEV",
+    "r": 370,
+    "dc": null,
+    "s": [
+     "https://www.media.stellantis.com/it-it/lancia/press/lancia-ypsilon-hf-e-hf-line-doppia-anima-sportiva-sul-circuito-di-balocco",
+     "https://www.media.stellantis.com/es-es/lancia/press/lancia-ypsilon-hf-toda-la-emocion-de-los-rallies-en-un-automovil-de-serie-con-280-cv-de-potencia"
+    ]
+   }
   ]
  },
  "src": {
@@ -25951,6 +27159,100 @@
    "https://aito.auto/model/m9-new/",
    "https://www.catl.com/en/news/7014.html",
    "https://www.eznewswire.com/newsroom/aito-seres-group-europe-building-automotive-ecosystem"
+  ],
+  "BUGATTI": [
+   "https://newsroom.bugatti.com/press-releases/history-schlumpf-how-the-biggest-bugatti-collection-was-returned-to-france",
+   "https://newsroom.bugatti.com/en/press-releases/bugatti-baby-reborn-the-bugatti-baby-for-a-new-generation",
+   "https://newsroom.bugatti.com/en/press-releases/30-years-of-the-bugatti-eb-110-the-first-super-sports-car-of-the-modern-era",
+   "https://newsroom.bugatti.com/press-releases/romano-artioli-the-man-who-breathed-life-into-bugatti",
+   "https://newsroom.bugatti.com/en/press-releases/bugatti-rimac-bugatti-and-rimac-begin-cooperation-in-a-new-company",
+   "https://newsroom.bugatti.com/en/press-releases/the-bugatti-tourbillon-an-automotive-icon-pour-leternite",
+   "https://bugatti-newsroom.imgix.net/667517898f9399fbd36b30c4/technical-specifications-bugatti-TB-de.pdf",
+   "https://newsroom.bugatti.com/en/press-releases/a-new-foundation-for-a-new-era",
+   "https://www.rimac-newsroom.com/press-releases/rimac-technology/rimac-technology-powers-the-bugatti-tourbillon-with-cutting-edge-battery-and-powe",
+   "https://newsroom.bugatti.com/en/press-releases/the-packaging-strategy-behind-the-bugatti-tourbillon",
+   "https://newsroom.bugatti.com/press-releases/la-manufacture-bugatti-inaugurates-the-new-home-of-the-tourbillon-era",
+   "https://newsroom.bugatti.com/en/press-releases/bugatti-rimac-ownership-transition-new-leadership",
+   "https://newsroom.bugatti.com/press-releases/mastering-the-heat-bugatti-tourbillon-spain",
+   "https://newsroom.bugatti.com/press-releases/shaping-the-sound"
+  ],
+  "MCLAREN": [
+   "https://www.mclaren.com/racing/heritage/",
+   "https://www.mclaren.com/racing/heritage/bruce-mclaren/",
+   "https://www.mclaren.com/cars/gl_en/corporate/mclaren-group-holdings",
+   "https://www.prnewswire.co.uk/news-releases/mclaren-unveils-all-new-next-generation-high-performance-hybrid-supercar-the-mclaren-artura-816466301.html",
+   "https://www.mclaren.com/cars/gl_en/ultimate-models/mclaren-p1",
+   "https://www.prnewswire.com/news-releases/mclaren-automotive-announces-powertrain-for-the-mclaren-p1-192043171.html",
+   "https://static.nhtsa.gov/odi/rcl/2019/RCAK-19V141-4032.pdf",
+   "https://www.mclaren.com/cars/gl_en/artura",
+   "https://investors.mclaren.com/~/media/Files/M/McLaren-Services/results-centre/2021/interim-report-sep-2021.pdf",
+   "https://xiamen.mclarencars.cn/content/dam/mclaren-automotive/models/p16/pdp/files/FINAL%20Artura%20Technical%20Specification.pdf",
+   "https://kommunikasjon.ntb.no/pressemelding/17890635/lumen-freedom-announces-the-supply-of-their-first-wireless-electric-vehicle-charging-wevc-system-for-mclarens-ultimate-series-hyper-gt-the-speedtail?publisherId=90063",
+   "https://www.mclaren.com/cars/gl_en/post/artura-spider-performance-amplified",
+   "https://static.nhtsa.gov/odi/rcl/2022/RCAK-22V908-1374.pdf",
+   "https://static.nhtsa.gov/odi/rcl/2023/RCLRPT-23V796-5597.PDF",
+   "https://static.nhtsa.gov/odi/rcl/2023/RCONL-23V796-9610.pdf",
+   "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V216-6534.PDF",
+   "https://www.mclaren.com/cars/gl_en/w1",
+   "https://www.mclaren.com/cars/me_en/post/the-new-mclaren-1-car-mclaren-w1",
+   "https://www.mclaren.com/racing/latest-news/2025/mclaren-racing-welcomes-cyvn-holdings-as-minority-shareholder/",
+   "https://find-and-update.company-information.service.gov.uk/company/14925259/filing-history/MzQ4Mzc3ODMwOWFkaXF6a2N4/document",
+   "https://www.sec.gov/Archives/edgar/data/1736541/000110465926041765/nio-20251231xex4d46.htm"
+  ],
+  "ASTON MARTIN": [
+   "https://astonmartin.blob.core.windows.net/magazine/issue-21/archive/am20/feature-timeline.html",
+   "https://www.astonmartin.com/-/media/corporate/corporate---archive/documents/bondholders/final-offering-memorandum-13-march-2024.pdf?rev=a245d702dbd2401eafaadb26f9e3f2ac",
+   "https://www.astonmartin.com/-/media/corporate/corporatearchive/documents/annual-reports/aston-martin-lagonda-annual-report-2025.pdf?rev=481f11aaed454601b437f2d2730eb377",
+   "https://www.astonmartin.com/en-gb/our-world/news/2019/04/30/production-ready-rapide-e-given-world-debut-at-auto-shanghai",
+   "https://media.astonmartin.com/aston-martin-accelerates-towards-goodwood-festival-of-speed/?lang=eng",
+   "https://www.astonmartin.com/-/media/corporate/documents/results-centre/2020---results-centre/equity-investment-and-right-issue/equity-investment-and-rights-issue---press-release.pdf?rev=422e28d6ed684f288a7e3606534382f7",
+   "https://www.astonmartin.com/-/media/corporate/corporatearchive/documents/annual-reports/astonmartinlagonda_2019ar_200316.pdf?rev=434251e99b3843948aed77212fe6602f",
+   "https://media.astonmartin.com/valhalla-sensational-hybrid-supercar-defines-the-mastery-of-driving/?lang=eng",
+   "https://www.astonmartin.com/en/our-world/news/2024/12/11/valhalla-the-ultimate-drivers-supercar",
+   "https://www.astonmartin.com/-/media/corporate/documents/fy-results-2025/aston-martin-lagonda-fy-2025-results-transcript.pdf?rev=f14abf01158242c78dd68098f8f73d7b",
+   "https://www.astonmartin.com/en/models/valhalla",
+   "https://www.astonmartin.com/-/media/corporate/documents/q3-2025/aston-martin-lagonda-q3-2025-results-transcript.pdf?rev=abf39c56b75a43c0ae6dea8adf2f5ad9",
+   "https://www.astonmartin.com/-/media/corporate/documents/2026/aston-martin-lagonda-q3-2026-results-transcript.pdf?rev=e201efdb5c7a48f383136b32d773f074",
+   "https://www.astonmartin.com//en/our-world/news/2026/10/28/aston-martin-valhalla-spider-the-ultimate-open-top-supercar",
+   "https://www.astonmartin.com/en-us/our-world/news/2023/6/26/aston-martin-to-create-industry-leading-ultra-luxury-high-performance-electric-vehicles",
+   "https://www.astonmartin.com/-/media/corporate/documents/annual-reports/aston-martin_annual-report-24.pdf"
+  ],
+  "KOENIGSEGG": [
+   "https://www.koenigsegg.com/history",
+   "https://www.koenigseggchicago.com/wp-content/uploads/2018/07/84e020cce9bc9f10c39a121d6f5fd872.pdf",
+   "https://www.koenigseggchicago.com/contentimages/media/c2066e1dbcb8f4cec5cb2db015e398ee.pdf",
+   "https://www.koenigsegg.com/model/regera",
+   "https://www.koenigsegg.com/koenigsegg-direct-drive",
+   "https://www.koenigsegg.com/800v-battery-pack",
+   "https://news.cision.com/koenigsegg/r/quark-and-terrier--koenigsegg-s-first-in-house-e-motor-and-ev-drive-unit-with-pioneering--raxial-flu,c3495628",
+   "https://news.cision.com/koenigsegg/r/koenigsegg-proudly-unveils-the-client-specification-gemera-and-inaugurates-its-birthplace---the-grip,c3803128",
+   "https://mb.cision.com/Public/18511/3803118/a133700e8ff48be5.pdf",
+   "https://www.koenigsegg.com/technical-specifications-gemera-2023",
+   "https://www.koenigsegg.com/investor-relations-0",
+   "https://koenigsegg-cdn-g7eehhd6f0ewcaff.z02.azurefd.net/drupal/2025-06/koenigsegg-merged.pdf",
+   "https://koenigsegg-cdn-g7eehhd6f0ewcaff.z02.azurefd.net/drupal/2026-11/Annual%20report%202025.pdf",
+   "https://cms.accumeo.com/media/Koenigsegg%20Annual%20report%202025_SVE_260505.pdf",
+   "https://www.koenigsegg.com/model/gemera",
+   "https://news.cision.com/koenigsegg/r/koenigsegg-automotive-secures-new-investment-from-65-equity-partners,c4428093",
+   "https://www.hkexnews.hk/listedco/listconews/sehk/2019/0426/ltn201904262779.pdf"
+  ],
+  "LANCIA": [
+   "https://www.media.stellantis.com/em-en/lancia/press/happy-birthday-lancia-119-years-of-style-and-innovation",
+   "https://www.stellantisheritage.com/en-uk/heritage/stories/lancia-lambda",
+   "https://www.centrostoricofiat.com/assets/Lancia_A_story_of_technological_innovation_in_the_car_industry.pdf",
+   "https://www.stellantisheritage.com/en-uk/heritage/events/fuoriconcorso-2021",
+   "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000021/stellantis-20251231.htm",
+   "https://www.media.stellantis.com/em-en/lancia/press/lancia-pu-ra-hpe-the-first-car-in-lancia-s-new-era",
+   "https://www.media.stellantis.com/em-en/lancia/press/new-lancia-ypsilon-unveiled-today",
+   "https://www.media.stellantis.com/fr-fr/lancia/press/lancia-ypsilon-premier-modele-de-la-renaissance-d-une-marque-mythique",
+   "https://www.media.stellantis.com/es-es/lancia/press/lancia-regresa-a-espana",
+   "https://www.media.stellantis.com/em-en/lancia/press/new-lancia-ypsilon-the-electric-version-more-efficient-and-the-hybrid-more-powerfull",
+   "https://www.media.stellantis.com/uploads/nl/attachment/2764/consumentenprijslijst_lanciaypsilon_my25_-67f77d4c426b0.pdf",
+   "https://www.media.stellantis.com/it-it/lancia/press/lancia-ypsilon-hf-e-hf-line-doppia-anima-sportiva-sul-circuito-di-balocco",
+   "https://www.media.stellantis.com/es-es/lancia/press/lancia-ypsilon-hf-toda-la-emocion-de-los-rallies-en-un-automovil-de-serie-con-280-cv-de-potencia",
+   "https://www.media.stellantis.com/it-it/lancia/press/lancia-al-salone-di-parigi-2026",
+   "https://www.media.stellantis.com/it-it/corporate/press/nuova-lancia-gamma-presentata-al-mimit-l-italia-al-centro-del-progetto-corporate",
+   "https://www.media.stellantis.com/it-it/lancia/press/la-nuova-lancia-gamma-prodotta-nello-stabilimento-stellantis-di-melfi"
   ]
  },
  "ev_src": {
@@ -27675,6 +28977,112 @@
    [
     "https://en.seres.cn/p/overview.html"
    ]
+  ],
+  "BUGATTI": [
+   [
+    "https://newsroom.bugatti.com/press-releases/history-schlumpf-how-the-biggest-bugatti-collection-was-returned-to-france"
+   ],
+   [
+    "https://newsroom.bugatti.com/en/press-releases/bugatti-rimac-bugatti-and-rimac-begin-cooperation-in-a-new-company"
+   ],
+   [
+    "https://newsroom.bugatti.com/en/press-releases/the-bugatti-tourbillon-an-automotive-icon-pour-leternite",
+    "https://newsroom.bugatti.com/press-releases/mastering-the-heat-bugatti-tourbillon-spain",
+    "https://newsroom.bugatti.com/press-releases/shaping-the-sound"
+   ],
+   [
+    "https://newsroom.bugatti.com/press-releases/la-manufacture-bugatti-inaugurates-the-new-home-of-the-tourbillon-era"
+   ]
+  ],
+  "MCLAREN": [
+   [
+    "https://www.prnewswire.com/news-releases/mclaren-automotive-announces-powertrain-for-the-mclaren-p1-192043171.html"
+   ],
+   [
+    "https://static.nhtsa.gov/odi/rcl/2019/RCAK-19V141-4032.pdf"
+   ],
+   [
+    "https://www.prnewswire.co.uk/news-releases/mclaren-unveils-all-new-next-generation-high-performance-hybrid-supercar-the-mclaren-artura-816466301.html",
+    "https://investors.mclaren.com/~/media/Files/M/McLaren-Services/results-centre/2021/interim-report-sep-2021.pdf"
+   ],
+   [
+    "https://static.nhtsa.gov/odi/rcl/2022/RCAK-22V908-1374.pdf"
+   ],
+   [
+    "https://static.nhtsa.gov/odi/rcl/2023/RCLRPT-23V796-5597.PDF",
+    "https://static.nhtsa.gov/odi/rcl/2023/RCONL-23V796-9610.pdf"
+   ],
+   [
+    "https://www.mclaren.com/cars/gl_en/post/artura-spider-performance-amplified"
+   ],
+   [
+    "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V216-6534.PDF"
+   ]
+  ],
+  "ASTON MARTIN": [
+   [
+    "https://www.astonmartin.com/en-gb/our-world/news/2019/04/30/production-ready-rapide-e-given-world-debut-at-auto-shanghai",
+    "https://media.astonmartin.com/aston-martin-accelerates-towards-goodwood-festival-of-speed/?lang=eng"
+   ],
+   [
+    "https://www.astonmartin.com/-/media/corporate/documents/results-centre/2020---results-centre/equity-investment-and-right-issue/equity-investment-and-rights-issue---press-release.pdf?rev=422e28d6ed684f288a7e3606534382f7",
+    "https://www.astonmartin.com/-/media/corporate/corporatearchive/documents/annual-reports/astonmartinlagonda_2019ar_200316.pdf?rev=434251e99b3843948aed77212fe6602f"
+   ],
+   [
+    "https://www.astonmartin.com/en-us/our-world/news/2023/6/26/aston-martin-to-create-industry-leading-ultra-luxury-high-performance-electric-vehicles",
+    "https://www.astonmartin.com/-/media/corporate/documents/annual-reports/aston-martin_annual-report-24.pdf",
+    "https://www.astonmartin.com/-/media/corporate/corporatearchive/documents/annual-reports/aston-martin-lagonda-annual-report-2025.pdf?rev=481f11aaed454601b437f2d2730eb377",
+    "https://www.astonmartin.com/-/media/corporate/documents/fy-results-2025/aston-martin-lagonda-fy-2025-results-transcript.pdf?rev=f14abf01158242c78dd68098f8f73d7b"
+   ],
+   [
+    "https://www.astonmartin.com/-/media/corporate/documents/q3-2025/aston-martin-lagonda-q3-2025-results-transcript.pdf?rev=abf39c56b75a43c0ae6dea8adf2f5ad9",
+    "https://www.astonmartin.com/-/media/corporate/documents/fy-results-2025/aston-martin-lagonda-fy-2025-results-transcript.pdf?rev=f14abf01158242c78dd68098f8f73d7b"
+   ],
+   [
+    "https://www.astonmartin.com//en/our-world/news/2026/10/28/aston-martin-valhalla-spider-the-ultimate-open-top-supercar",
+    "https://www.astonmartin.com/-/media/corporate/documents/2026/aston-martin-lagonda-q3-2026-results-transcript.pdf?rev=e201efdb5c7a48f383136b32d773f074"
+   ]
+  ],
+  "KOENIGSEGG": [
+   [
+    "https://www.koenigsegg.com/history",
+    "https://www.koenigseggchicago.com/wp-content/uploads/2018/07/84e020cce9bc9f10c39a121d6f5fd872.pdf"
+   ],
+   [
+    "https://www.koenigsegg.com/history"
+   ],
+   [
+    "https://news.cision.com/koenigsegg/r/quark-and-terrier--koenigsegg-s-first-in-house-e-motor-and-ev-drive-unit-with-pioneering--raxial-flu,c3495628"
+   ],
+   [
+    "https://news.cision.com/koenigsegg/r/koenigsegg-proudly-unveils-the-client-specification-gemera-and-inaugurates-its-birthplace---the-grip,c3803128",
+    "https://koenigsegg-cdn-g7eehhd6f0ewcaff.z02.azurefd.net/drupal/2025-06/koenigsegg-merged.pdf",
+    "https://koenigsegg-cdn-g7eehhd6f0ewcaff.z02.azurefd.net/drupal/2026-11/Annual%20report%202025.pdf",
+    "https://cms.accumeo.com/media/Koenigsegg%20Annual%20report%202025_SVE_260505.pdf"
+   ],
+   [
+    "https://cms.accumeo.com/media/Koenigsegg%20Annual%20report%202025_SVE_260505.pdf",
+    "https://koenigsegg-cdn-g7eehhd6f0ewcaff.z02.azurefd.net/drupal/2026-11/Annual%20report%202025.pdf",
+    "https://www.koenigsegg.com/model/gemera"
+   ]
+  ],
+  "LANCIA": [
+   [
+    "https://www.media.stellantis.com/em-en/lancia/press/lancia-pu-ra-hpe-the-first-car-in-lancia-s-new-era"
+   ],
+   [
+    "https://www.media.stellantis.com/em-en/lancia/press/new-lancia-ypsilon-unveiled-today",
+    "https://www.media.stellantis.com/fr-fr/lancia/press/lancia-ypsilon-premier-modele-de-la-renaissance-d-une-marque-mythique"
+   ],
+   [
+    "https://www.media.stellantis.com/em-en/lancia/press/new-lancia-ypsilon-the-electric-version-more-efficient-and-the-hybrid-more-powerfull"
+   ],
+   [
+    "https://www.media.stellantis.com/it-it/lancia/press/lancia-ypsilon-hf-e-hf-line-doppia-anima-sportiva-sul-circuito-di-balocco"
+   ],
+   [
+    "https://www.media.stellantis.com/it-it/lancia/press/lancia-al-salone-di-parigi-2026"
+   ]
   ]
  },
  "ev_chem": {
@@ -28372,6 +29780,42 @@
    null,
    null,
    null
+  ],
+  "BUGATTI": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "MCLAREN": [
+   "Li-ion",
+   null,
+   "Li-ion",
+   null,
+   null,
+   "Li-ion",
+   null
+  ],
+  "ASTON MARTIN": [
+   "Li-ion",
+   null,
+   null,
+   null,
+   null
+  ],
+  "KOENIGSEGG": [
+   "Li-ion",
+   null,
+   null,
+   null,
+   null
+  ],
+  "LANCIA": [
+   null,
+   null,
+   "NMC",
+   "Li-ion",
+   null
   ]
  },
  "page": {
@@ -28388,7 +29832,7 @@
    "desc": "{b} v Autopedii FutureOfCars.eu: historie značky, elektromobily v její historii, vybrané modely s bateriemi a podíl na evropském trhu elektromobilů.",
    "allH1": "Značky aut a jejich elektromobily",
    "allTitle": "Značky aut a elektromobily | Autopedie FutureOfCars.eu",
-   "allLead": "134 automobilových značek: historie, elektromobily v jejich historii, modely s bateriemi a podíl na evropském trhu.",
+   "allLead": "139 automobilových značek: historie, elektromobily v jejich historii, modely s bateriemi a podíl na evropském trhu.",
    "histH": "Úplná historie",
    "histMeta": "{n} {ch} · asi {m} min čtení",
    "histEn": "Úplná historie je zatím jen v angličtině.",
@@ -28417,7 +29861,7 @@
    "desc": "{b} in the FutureOfCars.eu Autopedia: brand history, electric cars in its history, selected models with batteries and share of the European EV market.",
    "allH1": "Car brands and their electric cars",
    "allTitle": "Car brands and electric cars | FutureOfCars.eu Autopedia",
-   "allLead": "134 car brands: history, electric cars in their history, models with batteries and share of the European market.",
+   "allLead": "139 car brands: history, electric cars in their history, models with batteries and share of the European market.",
    "histH": "Full history",
    "histMeta": "{n} {ch} · about {m} min read",
    "histEn": "",
@@ -28446,7 +29890,7 @@
    "desc": "{b} in der Autopedia von FutureOfCars.eu: Markengeschichte, Elektroautos in ihrer Geschichte, ausgewählte Modelle mit Batterien und Anteil am europäischen E-Auto-Markt.",
    "allH1": "Automarken und ihre Elektroautos",
    "allTitle": "Automarken und Elektroautos | Autopedia FutureOfCars.eu",
-   "allLead": "134 Automarken: Geschichte, Elektroautos in ihrer Geschichte, Modelle mit Batterien und Anteil am europäischen Markt.",
+   "allLead": "139 Automarken: Geschichte, Elektroautos in ihrer Geschichte, Modelle mit Batterien und Anteil am europäischen Markt.",
    "histH": "Vollständige Geschichte",
    "histMeta": "{n} {ch} · etwa {m} Min. Lesezeit",
    "histEn": "Die vollständige Geschichte gibt es vorerst nur auf Englisch.",
@@ -28475,7 +29919,7 @@
    "desc": "{b} w Autopedii FutureOfCars.eu: historia marki, samochody elektryczne w jej historii, wybrane modele z bateriami i udział w europejskim rynku elektryków.",
    "allH1": "Marki samochodów i ich elektryki",
    "allTitle": "Marki samochodów i elektryki | Autopedia FutureOfCars.eu",
-   "allLead": "134 marek samochodów: historia, elektryki w ich historii, modele z bateriami i udział w rynku europejskim.",
+   "allLead": "139 marek samochodów: historia, elektryki w ich historii, modele z bateriami i udział w rynku europejskim.",
    "histH": "Pełna historia",
    "histMeta": "{n} {ch} · ok. {m} min czytania",
    "histEn": "Pełna historia jest na razie dostępna tylko po angielsku.",
@@ -28504,7 +29948,7 @@
    "desc": "{b} dans l’Autopédie de FutureOfCars.eu : histoire de la marque, voitures électriques dans son histoire, modèles choisis avec batteries et part du marché européen des VE.",
    "allH1": "Marques automobiles et leurs voitures électriques",
    "allTitle": "Marques automobiles et voitures électriques | Autopédie FutureOfCars.eu",
-   "allLead": "134 marques automobiles : histoire, voitures électriques dans leur histoire, modèles avec batteries et part du marché européen.",
+   "allLead": "139 marques automobiles : histoire, voitures électriques dans leur histoire, modèles avec batteries et part du marché européen.",
    "histH": "Histoire complète",
    "histMeta": "{n} {ch} · environ {m} min de lecture",
    "histEn": "L’histoire complète n’existe pour l’instant qu’en anglais.",
@@ -28533,7 +29977,7 @@
    "desc": "{b} en la Autopedia de FutureOfCars.eu: historia de la marca, eléctricos en su historia, modelos seleccionados con baterías y cuota del mercado europeo de eléctricos.",
    "allH1": "Marcas de coches y sus eléctricos",
    "allTitle": "Marcas de coches y eléctricos | Autopedia FutureOfCars.eu",
-   "allLead": "134 marcas de coches: historia, eléctricos en su historia, modelos con baterías y cuota del mercado europeo.",
+   "allLead": "139 marcas de coches: historia, eléctricos en su historia, modelos con baterías y cuota del mercado europeo.",
    "histH": "Historia completa",
    "histMeta": "{n} {ch} · unos {m} min de lectura",
    "histEn": "Por ahora la historia completa solo está en inglés.",
@@ -28562,7 +30006,7 @@
    "desc": "{b} nell’Autopedia di FutureOfCars.eu: storia del marchio, auto elettriche nella sua storia, modelli scelti con batterie e quota del mercato europeo delle elettriche.",
    "allH1": "Marchi auto e le loro elettriche",
    "allTitle": "Marchi auto ed elettriche | Autopedia FutureOfCars.eu",
-   "allLead": "134 marchi auto: storia, elettriche nella loro storia, modelli con batterie e quota del mercato europeo.",
+   "allLead": "139 marchi auto: storia, elettriche nella loro storia, modelli con batterie e quota del mercato europeo.",
    "histH": "Storia completa",
    "histMeta": "{n} {ch} · circa {m} min di lettura",
    "histEn": "Per ora la storia completa è disponibile solo in inglese.",
@@ -29021,6 +30465,21 @@
    "c": "B"
   },
   "AITO": {
+   "c": "B"
+  },
+  "BUGATTI": {
+   "c": "B"
+  },
+  "MCLAREN": {
+   "c": "B"
+  },
+  "ASTON MARTIN": {
+   "c": "B"
+  },
+  "KOENIGSEGG": {
+   "c": "B"
+  },
+  "LANCIA": {
    "c": "B"
   }
  }
