@@ -2631,6 +2631,188 @@
       "Výrobce oznámil připravované předání Spartanu organizaci RSPB."
      ]
     ]
+   },
+   "DEEPAL": {
+    "t": "Deepal vznikla v roce 2022 jako elektrická značka z Čchung-čchingu. Patří do skupiny Changan. Nabízí BEV a vozy s prodlužovačem dojezdu, v Evropě také bateriová SUV S07 a S05.",
+    "f": [
+     "L07 je označení sedanu doloženého při dodávkách v Thajsku, zatímco evropský program začal SUV S07.",
+     "Evropské S07 používá NMC baterii, S05 chemii LFP."
+    ],
+    "e": [
+     [
+      2022,
+      "Deepal uvedla sedan SL03."
+     ],
+     [
+      2023,
+      "Nabídku rozšířilo SUV S7."
+     ],
+     [
+      2024,
+      "V Thajsku začaly zákaznické dodávky modelů L07 a S07."
+     ],
+     [
+      2025,
+      "S07 vstoupilo do prodeje v Norsku a Německu."
+     ],
+     [
+      2026,
+      "Evropskou bateriovou nabídku tvořily S07 a S05."
+     ]
+    ]
+   },
+   "CHANGAN": {
+    "t": "Changan navazuje na průmyslový podnik z roku 1862 a sídlí v Čchung-čchingu. Patří do státní skupiny China Changan Automobile Group. Elektrický program zahrnuje vlastní modely, řadu Nevo a značky Deepal a Avatr.",
+    "f": [
+     "Rok 1862 označuje zbrojního předchůdce; výrobu terénního auta Changjiang uvádí firemní historie pro rok 1958.",
+     "Nevo A07 vzniklo jako BEV i jako vůz s prodlužovačem dojezdu."
+    ],
+    "e": [
+     [
+      2015,
+      "Changan uvedl bateriový Eado EV."
+     ],
+     [
+      2021,
+      "Projekt Avatr získal nové jméno a propojil techniku Changanu, Huawei a CATL."
+     ],
+     [
+      2022,
+      "Do nabídky vstoupily elektrický Lumin a sedan Deepal SL03."
+     ],
+     [
+      2023,
+      "Vznikla produktová rodina Changan Nevo s elektrifikovaným sedanem A07."
+     ],
+     [
+      2025,
+      "Deepal S07 zahájil evropský program elektrických vozů skupiny."
+     ]
+    ]
+   },
+   "CHERY": {
+    "t": "Chery vznikla ve Wu-chu v roce 1997. Značku provozuje Chery Automobile se sídlem ve Wu-chu. Její elektrická historie zahrnuje městské BEV a plug-in hybridy Tiggo prodávané také v Evropě.",
+    "f": [
+     "eQ využil platformu městského QQ; eQ1 se později rozvíjel jako samostatná elektrická řada.",
+     "Nový čínský QQ3 používá pohon zadních kol a LFP baterii."
+    ],
+    "e": [
+     [
+      2014,
+      "Chery uvedla bateriový eQ na platformě QQ."
+     ],
+     [
+      2017,
+      "Na trh vstoupil městský elektromobil eQ1 Little Ant."
+     ],
+     [
+      2021,
+      "Chery dokončila první vlastní hybridní převodovku DHT."
+     ],
+     [
+      2023,
+      "Chery svolala část eQ1 k aktualizaci bateriového softwaru kvůli riziku ztráty pohonu."
+     ],
+     [
+      2026,
+      "Čínská nabídka zahrnovala nový bateriový QQ3 s pohonem zadních kol."
+     ]
+    ]
+   },
+   "BAIC": {
+    "t": "BAIC je automobilová skupina z Pekingu s výrobními kořeny v roce 1958. Její elektrická společnost BJEV vznikla roku 2009. Vedle řad EC, EU a EX rozvinula značku Arcfox a s Huawei také Stelato.",
+    "f": [
+     "Arcfox Alpha T se vyráběl ve společném podniku BAIC a Magny v Čen-ťiangu.",
+     "Stelato S9 nabízí bateriový pohon i prodlužovač dojezdu; jednotlivé verze používají odlišná napětí a baterie."
+    ],
+    "e": [
+     [
+      2009,
+      "Vznikla společnost BJEV pro vývoj a výrobu elektrických automobilů."
+     ],
+     [
+      2020,
+      "Arcfox Alpha T vstoupil do sériové výroby a prodeje."
+     ],
+     [
+      2021,
+      "Do výroby se přidal sedan Arcfox Alpha S."
+     ],
+     [
+      2021,
+      "Úřad oznámil svolávání EX360 a EU400 kvůli riziku požáru trakční baterie."
+     ],
+     [
+      2024,
+      "BJEV podepsala první exportní objednávku Arcfox pro Španělsko."
+     ],
+     [
+      2024,
+      "V Číně se začal prodávat bateriový sedan Stelato S9 vyvinutý s Huawei."
+     ]
+    ]
+   },
+   "DENZA": {
+    "t": "Denza vzešla v roce 2010 ze spolupráce BYD a Daimleru. Dnes patří BYD a sídlí v Šen-čenu. Její nabídka zahrnuje bateriové elektromobily a plug-in hybridy včetně D9 a Z9GT.",
+    "f": [
+     "První sériový vůz Denzy byl bateriový elektromobil pro čínský trh.",
+     "Z9GT používá nezávislé zadní elektromotory a aktivní řízení zadních kol."
+    ],
+    "e": [
+     [
+      2012,
+      "Denza představila elektrický koncept na pekingském autosalonu."
+     ],
+     [
+      2014,
+      "V Šen-čenu začala výroba prvního sériového elektromobilu Denza."
+     ],
+     [
+      2022,
+      "Denza uvedla velkoprostorový D9 včetně plug-in hybridního pohonu."
+     ],
+     [
+      2024,
+      "Na pekingském autosalonu se představilo Z9GT."
+     ],
+     [
+      2025,
+      "Denza v Miláně představila evropský program značky."
+     ],
+     [
+      2026,
+      "BYD zveřejnilo evropskou specifikaci Z9GT BEV; německý konfigurátor u DM nadále uváděl nedokončenou homologaci."
+     ]
+    ]
+   },
+   "DONGFENG": {
+    "t": "Dongfeng má kořeny v nákladní automobilce založené roku 1969 v Š’-jenu. Dnešní skupina sídlí ve Wu-chanu. Její elektrickou historii tvoří sedan E70 i kompaktní Box, oficiálně nabízený také v Evropě.",
+    "f": [
+     "E70 dostalo také provedení s výměnným trakčním akumulátorem pro stanice Aulton.",
+     "Norský Box GO a Long Range používají LFP baterie s výslovně uvedenou využitelnou kapacitou."
+    ],
+    "e": [
+     [
+      2017,
+      "Začala sériová výroba bateriového sedanu E70."
+     ],
+     [
+      2021,
+      "Výměnná verze E70 se dostala do provozu ve Wu-chanu."
+     ],
+     [
+      2023,
+      "Dongfeng představil značku Nammi a vůz Nammi 01."
+     ],
+     [
+      2024,
+      "Box vstoupil na italský trh."
+     ],
+     [
+      2024,
+      "SAMR oznámil svolávací akci E70 kvůli držáku elektromotoru a riziku přerušení pohonu."
+     ]
+    ]
    }
   },
   "en": {
@@ -5257,6 +5439,188 @@
      [
       2026,
       "The manufacturer announced the forthcoming Spartan handover to the RSPB."
+     ]
+    ]
+   },
+   "DEEPAL": {
+    "t": "Deepal emerged in 2022 as an electric marque based in Chongqing. It belongs to the Changan group. It offers BEVs and range-extended vehicles, including the battery-electric S07 and S05 SUVs in Europe.",
+    "f": [
+     "L07 names a saloon documented in Thai deliveries, while the European programme began with the S07 SUV.",
+     "The European S07 uses an NMC battery, while S05 uses LFP chemistry."
+    ],
+    "e": [
+     [
+      2022,
+      "Deepal launched the SL03 saloon."
+     ],
+     [
+      2023,
+      "The S7 SUV expanded the range."
+     ],
+     [
+      2024,
+      "Customer deliveries of L07 and S07 began in Thailand."
+     ],
+     [
+      2025,
+      "S07 entered the Norwegian and German markets."
+     ],
+     [
+      2026,
+      "S07 and S05 formed the European battery-electric offering."
+     ]
+    ]
+   },
+   "CHANGAN": {
+    "t": "Changan traces its industrial origins to 1862 and is based in Chongqing. It belongs to the state-owned China Changan Automobile Group. Its electric programme includes homegrown models, the Nevo line and the Deepal and Avatr marques.",
+    "f": [
+     "The year 1862 refers to an armaments predecessor; corporate history dates the Changjiang off-road vehicle to 1958.",
+     "Nevo A07 was developed as both a BEV and a range-extended vehicle."
+    ],
+    "e": [
+     [
+      2015,
+      "Changan launched the battery-electric Eado EV."
+     ],
+     [
+      2021,
+      "The Avatr project adopted its new name and combined Changan, Huawei and CATL technologies."
+     ],
+     [
+      2022,
+      "The electric Lumin and Deepal SL03 saloon entered the range."
+     ],
+     [
+      2023,
+      "The Changan Nevo product family was established with the electrified A07 saloon."
+     ],
+     [
+      2025,
+      "Deepal S07 began the group’s European electric vehicle programme."
+     ]
+    ]
+   },
+   "CHERY": {
+    "t": "Chery was established in Wuhu in 1997. The marque is operated by Chery Automobile, based in Wuhu. Its electric history includes urban BEVs and Tiggo plug-in hybrids also sold in Europe.",
+    "f": [
+     "eQ used the urban QQ platform; eQ1 subsequently developed as a separate electric model family.",
+     "The new Chinese QQ3 uses rear-wheel drive and an LFP battery."
+    ],
+    "e": [
+     [
+      2014,
+      "Chery launched the battery-electric eQ on the QQ platform."
+     ],
+     [
+      2017,
+      "The eQ1 Little Ant urban electric car entered the market."
+     ],
+     [
+      2021,
+      "Chery completed its first in-house DHT hybrid transmission."
+     ],
+     [
+      2023,
+      "Chery recalled certain eQ1 cars for a battery software update because of a risk of losing propulsion."
+     ],
+     [
+      2026,
+      "The Chinese range included a new rear-wheel-drive battery-electric QQ3."
+     ]
+    ]
+   },
+   "BAIC": {
+    "t": "BAIC is a Beijing automotive group with manufacturing roots in 1958. Its electric vehicle company BJEV was established in 2009. Alongside the EC, EU and EX families, it developed Arcfox and, with Huawei, Stelato.",
+    "f": [
+     "Arcfox Alpha T was manufactured in the BAIC–Magna joint venture in Zhenjiang.",
+     "Stelato S9 offers battery-electric and range-extended propulsion; individual versions use different voltages and batteries."
+    ],
+    "e": [
+     [
+      2009,
+      "BJEV was established to develop and manufacture electric vehicles."
+     ],
+     [
+      2020,
+      "Arcfox Alpha T entered series production and sale."
+     ],
+     [
+      2021,
+      "The Arcfox Alpha S saloon joined production."
+     ],
+     [
+      2021,
+      "The regulator announced EX360 and EU400 recalls over traction battery fire risk."
+     ],
+     [
+      2024,
+      "BJEV signed its first Arcfox export order for Spain."
+     ],
+     [
+      2024,
+      "The battery-electric Stelato S9 saloon, developed with Huawei, went on sale in China."
+     ]
+    ]
+   },
+   "DENZA": {
+    "t": "Denza emerged from cooperation between BYD and Daimler in 2010. It now belongs to BYD and is based in Shenzhen. Its range includes battery-electric cars and plug-in hybrids, including D9 and Z9GT.",
+    "f": [
+     "Denza’s first production car was a battery-electric vehicle for China.",
+     "Z9GT uses independent rear electric motors and active rear-wheel steering."
+    ],
+    "e": [
+     [
+      2012,
+      "Denza presented an electric concept at the Beijing motor show."
+     ],
+     [
+      2014,
+      "Production of Denza’s first series electric car began in Shenzhen."
+     ],
+     [
+      2022,
+      "Denza introduced the D9 people carrier, including plug-in hybrid propulsion."
+     ],
+     [
+      2024,
+      "Z9GT was presented at the Beijing motor show."
+     ],
+     [
+      2025,
+      "Denza presented its European brand programme in Milan."
+     ],
+     [
+      2026,
+      "BYD published European Z9GT BEV specifications; the German configurator continued to describe DM approval as incomplete."
+     ]
+    ]
+   },
+   "DONGFENG": {
+    "t": "Dongfeng originated in a truck manufacturer founded in Shiyan in 1969. The present group is based in Wuhan. Its electric history includes the E70 saloon and compact Box, officially offered in Europe too.",
+    "f": [
+     "E70 also gained a version with a swappable traction battery for Aulton stations.",
+     "The Norwegian Box GO and Long Range use LFP batteries with explicitly stated usable capacities."
+    ],
+    "e": [
+     [
+      2017,
+      "Series production of the battery-electric E70 saloon began."
+     ],
+     [
+      2021,
+      "The battery-swapping E70 entered operation in Wuhan."
+     ],
+     [
+      2023,
+      "Dongfeng presented the Nammi marque and Nammi 01 car."
+     ],
+     [
+      2024,
+      "Box entered the Italian market."
+     ],
+     [
+      2024,
+      "SAMR announced an E70 recall over the motor mounting bracket and risk of propulsion loss."
      ]
     ]
    }
@@ -7887,6 +8251,188 @@
       "Der Hersteller kündigte die bevorstehende Übergabe eines Spartan an die RSPB an."
      ]
     ]
+   },
+   "DEEPAL": {
+    "t": "Deepal entstand 2022 als Elektromarke mit Sitz in Chongqing. Sie gehört zur Changan-Gruppe. Das Angebot umfasst BEV und Fahrzeuge mit Reichweitenverlängerer sowie in Europa die batterieelektrischen SUV S07 und S05.",
+    "f": [
+     "L07 bezeichnet eine bei thailändischen Auslieferungen dokumentierte Limousine; das Europaprogramm begann dagegen mit dem SUV S07.",
+     "Der europäische S07 hat eine NMC-Batterie, der S05 nutzt LFP."
+    ],
+    "e": [
+     [
+      2022,
+      "Deepal führte die Limousine SL03 ein."
+     ],
+     [
+      2023,
+      "Das SUV S7 erweiterte die Modellpalette."
+     ],
+     [
+      2024,
+      "In Thailand begannen Kundenauslieferungen von L07 und S07."
+     ],
+     [
+      2025,
+      "Der S07 kam in Norwegen und Deutschland auf den Markt."
+     ],
+     [
+      2026,
+      "S07 und S05 bildeten das europäische batterieelektrische Angebot."
+     ]
+    ]
+   },
+   "CHANGAN": {
+    "t": "Changan führt seine industriellen Wurzeln auf 1862 zurück und hat seinen Sitz in Chongqing. Das Unternehmen gehört zur staatlichen China Changan Automobile Group. Sein Elektroprogramm umfasst eigene Modelle, die Nevo-Reihe sowie Deepal und Avatr.",
+    "f": [
+     "1862 bezeichnet einen Rüstungsbetrieb als Vorgänger; die Unternehmensgeschichte datiert das Changjiang-Geländefahrzeug auf 1958.",
+     "Den Nevo A07 gab es als BEV und mit Reichweitenverlängerer."
+    ],
+    "e": [
+     [
+      2015,
+      "Changan führte den batterieelektrischen Eado EV ein."
+     ],
+     [
+      2021,
+      "Das Projekt Avatr erhielt seinen neuen Namen und verband Technologien von Changan, Huawei und CATL."
+     ],
+     [
+      2022,
+      "Der elektrische Lumin und die Limousine Deepal SL03 ergänzten das Angebot."
+     ],
+     [
+      2023,
+      "Die Produktfamilie Changan Nevo entstand mit der elektrifizierten Limousine A07."
+     ],
+     [
+      2025,
+      "Der Deepal S07 eröffnete das europäische Elektroautoprogramm der Gruppe."
+     ]
+    ]
+   },
+   "CHERY": {
+    "t": "Chery entstand 1997 in Wuhu. Die Marke wird von Chery Automobile mit Sitz in Wuhu geführt. Ihre Elektrogeschichte umfasst städtische BEV und auch in Europa angebotene Tiggo-Plug-in-Hybride.",
+    "f": [
+     "Der eQ nutzte die Plattform des Stadtwagens QQ; der eQ1 entwickelte sich später als eigenständige Elektrobaureihe.",
+     "Der neue chinesische QQ3 hat Hinterradantrieb und eine LFP-Batterie."
+    ],
+    "e": [
+     [
+      2014,
+      "Chery brachte den batterieelektrischen eQ auf der QQ-Plattform heraus."
+     ],
+     [
+      2017,
+      "Das elektrische Stadtauto eQ1 Little Ant kam auf den Markt."
+     ],
+     [
+      2021,
+      "Chery stellte sein erstes eigenes DHT-Hybridgetriebe fertig."
+     ],
+     [
+      2023,
+      "Chery rief bestimmte eQ1 wegen eines möglichen Antriebsverlusts für ein Update der Batteriesoftware zurück."
+     ],
+     [
+      2026,
+      "Das chinesische Angebot umfasste einen neuen batterieelektrischen QQ3 mit Hinterradantrieb."
+     ]
+    ]
+   },
+   "BAIC": {
+    "t": "BAIC ist eine Pekinger Automobilgruppe mit Produktionswurzeln im Jahr 1958. Ihr Elektroautounternehmen BJEV entstand 2009. Neben den Baureihen EC, EU und EX entwickelte sie Arcfox und gemeinsam mit Huawei Stelato.",
+    "f": [
+     "Der Arcfox Alpha T wurde im Gemeinschaftsunternehmen von BAIC und Magna in Zhenjiang gefertigt.",
+     "Der Stelato S9 bietet batterieelektrischen Antrieb und einen Reichweitenverlängerer; die Versionen nutzen unterschiedliche Spannungen und Batterien."
+    ],
+    "e": [
+     [
+      2009,
+      "BJEV wurde zur Entwicklung und Fertigung von Elektroautos gegründet."
+     ],
+     [
+      2020,
+      "Der Arcfox Alpha T ging in Serienproduktion und Verkauf."
+     ],
+     [
+      2021,
+      "Die Limousine Arcfox Alpha S ergänzte die Produktion."
+     ],
+     [
+      2021,
+      "Die Behörde meldete Rückrufe von EX360 und EU400 wegen Brandgefahr der Traktionsbatterie."
+     ],
+     [
+      2024,
+      "BJEV unterzeichnete den ersten Arcfox-Exportauftrag für Spanien."
+     ],
+     [
+      2024,
+      "Die mit Huawei entwickelte batterieelektrische Limousine Stelato S9 kam in China auf den Markt."
+     ]
+    ]
+   },
+   "DENZA": {
+    "t": "Denza entstand 2010 aus der Zusammenarbeit von BYD und Daimler. Heute gehört die Marke zu BYD und hat ihren Sitz in Shenzhen. Sie bietet batterieelektrische Autos und Plug-in-Hybride wie D9 und Z9GT an.",
+    "f": [
+     "Denzas erstes Serienauto war ein batterieelektrisches Fahrzeug für China.",
+     "Der Z9GT hat unabhängige hintere Elektromotoren und eine aktive Hinterradlenkung."
+    ],
+    "e": [
+     [
+      2012,
+      "Denza zeigte auf der Pekinger Automesse ein Elektrokonzept."
+     ],
+     [
+      2014,
+      "In Shenzhen begann die Produktion von Denzas erstem Serienelektroauto."
+     ],
+     [
+      2022,
+      "Denza führte den Großraumwagen D9 einschließlich Plug-in-Hybridantrieb ein."
+     ],
+     [
+      2024,
+      "Der Z9GT wurde auf der Pekinger Automesse vorgestellt."
+     ],
+     [
+      2025,
+      "Denza präsentierte in Mailand sein europäisches Markenprogramm."
+     ],
+     [
+      2026,
+      "BYD veröffentlichte europäische Z9GT-BEV-Daten; der deutsche Konfigurator bezeichnete die DM-Homologation weiterhin als unvollständig."
+     ]
+    ]
+   },
+   "DONGFENG": {
+    "t": "Dongfeng geht auf einen 1969 in Shiyan gegründeten Lastwagenhersteller zurück. Die heutige Gruppe hat ihren Sitz in Wuhan. Ihre Elektrogeschichte umfasst die Limousine E70 und den kompakten Box, der auch offiziell in Europa angeboten wird.",
+    "f": [
+     "Vom E70 gab es auch eine Version mit austauschbarer Traktionsbatterie für Aulton-Stationen.",
+     "Die norwegischen Box GO und Long Range nutzen LFP-Batterien mit ausdrücklich angegebener nutzbarer Kapazität."
+    ],
+    "e": [
+     [
+      2017,
+      "Die Serienfertigung der batterieelektrischen Limousine E70 begann."
+     ],
+     [
+      2021,
+      "Der E70 mit Wechselbatterie ging in Wuhan in Betrieb."
+     ],
+     [
+      2023,
+      "Dongfeng stellte die Marke Nammi und den Nammi 01 vor."
+     ],
+     [
+      2024,
+      "Der Box kam auf den italienischen Markt."
+     ],
+     [
+      2024,
+      "SAMR meldete einen E70-Rückruf wegen der Motorhalterung und möglichem Antriebsausfall."
+     ]
+    ]
    }
   },
   "pl": {
@@ -10513,6 +11059,188 @@
      [
       2026,
       "Producent zapowiedział zbliżające się przekazanie Spartana organizacji RSPB."
+     ]
+    ]
+   },
+   "DEEPAL": {
+    "t": "Deepal powstało w 2022 roku jako marka elektryczna z siedzibą w Chongqingu. Należy do grupy Changan. Oferuje BEV i pojazdy z generatorem zwiększającym zasięg, a w Europie akumulatorowe SUV-y S07 i S05.",
+    "f": [
+     "L07 to nazwa sedana udokumentowanego przy dostawach w Tajlandii, natomiast program europejski rozpoczął SUV S07.",
+     "Europejskie S07 wykorzystuje akumulator NMC, a S05 chemię LFP."
+    ],
+    "e": [
+     [
+      2022,
+      "Deepal wprowadziło sedan SL03."
+     ],
+     [
+      2023,
+      "SUV S7 poszerzył gamę."
+     ],
+     [
+      2024,
+      "W Tajlandii rozpoczęły się dostawy modeli L07 i S07 klientom."
+     ],
+     [
+      2025,
+      "S07 weszło do sprzedaży w Norwegii i Niemczech."
+     ],
+     [
+      2026,
+      "S07 i S05 tworzyły europejską ofertę samochodów akumulatorowych."
+     ]
+    ]
+   },
+   "CHANGAN": {
+    "t": "Przemysłowe korzenie Changanu sięgają 1862 roku, a jego siedziba znajduje się w Chongqingu. Firma należy do państwowej China Changan Automobile Group. Program elektryczny obejmuje własne modele, rodzinę Nevo oraz marki Deepal i Avatr.",
+    "f": [
+     "Rok 1862 dotyczy poprzednika produkującego uzbrojenie; historia firmy datuje terenowego Changjianga na 1958 rok.",
+     "Nevo A07 powstało jako BEV i jako samochód z generatorem zwiększającym zasięg."
+    ],
+    "e": [
+     [
+      2015,
+      "Changan wprowadził akumulatorowego Eado EV."
+     ],
+     [
+      2021,
+      "Projekt Avatr otrzymał nową nazwę i połączył technologie Changanu, Huawei oraz CATL."
+     ],
+     [
+      2022,
+      "Do oferty weszły elektryczny Lumin i sedan Deepal SL03."
+     ],
+     [
+      2023,
+      "Powstała rodzina Changan Nevo ze zelektryfikowanym sedanem A07."
+     ],
+     [
+      2025,
+      "Deepal S07 rozpoczął europejski program samochodów elektrycznych grupy."
+     ]
+    ]
+   },
+   "CHERY": {
+    "t": "Chery powstało w Wuhu w 1997 roku. Marką zarządza Chery Automobile z siedzibą w Wuhu. Jej elektryczna historia obejmuje miejskie BEV oraz hybrydy plug-in Tiggo sprzedawane także w Europie.",
+    "f": [
+     "eQ wykorzystywało platformę miejskiego QQ, a eQ1 rozwijało się później jako osobna rodzina samochodów elektrycznych.",
+     "Nowe chińskie QQ3 ma napęd na tylne koła i akumulator LFP."
+    ],
+    "e": [
+     [
+      2014,
+      "Chery wprowadziło akumulatorowe eQ na platformie QQ."
+     ],
+     [
+      2017,
+      "Na rynek wszedł miejski samochód elektryczny eQ1 Little Ant."
+     ],
+     [
+      2021,
+      "Chery ukończyło pierwszą własną przekładnię hybrydową DHT."
+     ],
+     [
+      2023,
+      "Chery objęło część eQ1 akcją aktualizacji oprogramowania akumulatora z powodu ryzyka utraty napędu."
+     ],
+     [
+      2026,
+      "Chińska oferta obejmowała nowe akumulatorowe QQ3 z napędem na tylne koła."
+     ]
+    ]
+   },
+   "BAIC": {
+    "t": "BAIC to pekińska grupa motoryzacyjna o korzeniach produkcyjnych sięgających 1958 roku. Jej spółka pojazdów elektrycznych BJEV powstała w 2009 roku. Oprócz rodzin EC, EU i EX rozwinęła Arcfox oraz, wspólnie z Huawei, Stelato.",
+    "f": [
+     "Arcfox Alpha T powstawał we wspólnym zakładzie BAIC i Magny w Zhenjiangu.",
+     "Stelato S9 oferuje napęd akumulatorowy lub generator zwiększający zasięg; wersje różnią się napięciem i akumulatorami."
+    ],
+    "e": [
+     [
+      2009,
+      "Powstała spółka BJEV zajmująca się rozwojem i produkcją samochodów elektrycznych."
+     ],
+     [
+      2020,
+      "Arcfox Alpha T wszedł do seryjnej produkcji i sprzedaży."
+     ],
+     [
+      2021,
+      "Do produkcji dołączył sedan Arcfox Alpha S."
+     ],
+     [
+      2021,
+      "Urząd ogłosił akcje przywoławcze EX360 i EU400 z powodu ryzyka pożaru akumulatora trakcyjnego."
+     ],
+     [
+      2024,
+      "BJEV podpisała pierwsze zamówienie eksportowe Arcfox do Hiszpanii."
+     ],
+     [
+      2024,
+      "W Chinach ruszyła sprzedaż akumulatorowego sedana Stelato S9 opracowanego z Huawei."
+     ]
+    ]
+   },
+   "DENZA": {
+    "t": "Denza powstała ze współpracy BYD i Daimlera w 2010 roku. Dziś należy do BYD i ma siedzibę w Shenzhen. Oferuje samochody akumulatorowe oraz hybrydy plug-in, w tym D9 i Z9GT.",
+    "f": [
+     "Pierwszym seryjnym samochodem Denzy był pojazd akumulatorowy przeznaczony dla Chin.",
+     "Z9GT wykorzystuje niezależne tylne silniki elektryczne i aktywną tylną oś skrętną."
+    ],
+    "e": [
+     [
+      2012,
+      "Denza zaprezentowała elektryczny koncept na salonie w Pekinie."
+     ],
+     [
+      2014,
+      "W Shenzhen rozpoczęto produkcję pierwszego seryjnego samochodu elektrycznego Denzy."
+     ],
+     [
+      2022,
+      "Denza wprowadziła vana D9, również z napędem hybrydowym plug-in."
+     ],
+     [
+      2024,
+      "Z9GT zaprezentowano na salonie w Pekinie."
+     ],
+     [
+      2025,
+      "Denza przedstawiła w Mediolanie europejski program marki."
+     ],
+     [
+      2026,
+      "BYD opublikowało europejską specyfikację Z9GT BEV; niemiecki konfigurator nadal wskazywał nieukończoną homologację DM."
+     ]
+    ]
+   },
+   "DONGFENG": {
+    "t": "Dongfeng wywodzi się z producenta ciężarówek założonego w Shiyan w 1969 roku. Dzisiejsza grupa ma siedzibę w Wuhanie. Jej elektryczna historia obejmuje sedan E70 i kompaktowy Box, oficjalnie oferowany również w Europie.",
+    "f": [
+     "E70 otrzymało także wersję z wymiennym akumulatorem trakcyjnym do stacji Aulton.",
+     "Norweskie Box GO i Long Range korzystają z akumulatorów LFP o wyraźnie podanej pojemności użytkowej."
+    ],
+    "e": [
+     [
+      2017,
+      "Rozpoczęła się seryjna produkcja akumulatorowego sedana E70."
+     ],
+     [
+      2021,
+      "E70 z wymiennym akumulatorem rozpoczęło eksploatację w Wuhanie."
+     ],
+     [
+      2023,
+      "Dongfeng przedstawiło markę Nammi i samochód Nammi 01."
+     ],
+     [
+      2024,
+      "Box trafił na rynek włoski."
+     ],
+     [
+      2024,
+      "SAMR ogłosił akcję przywoławczą E70 dotyczącą mocowania silnika i ryzyka utraty napędu."
      ]
     ]
    }
@@ -13143,6 +13871,188 @@
       "Le constructeur a annoncé la remise prochaine d’un Spartan à la RSPB."
      ]
     ]
+   },
+   "DEEPAL": {
+    "t": "Deepal est née en 2022 comme marque électrique établie à Chongqing. Elle appartient au groupe Changan. Elle propose des BEV et des véhicules à prolongateur d’autonomie, dont les SUV à batterie S07 et S05 en Europe.",
+    "f": [
+     "L07 désigne une berline livrée en Thaïlande, tandis que le programme européen a commencé avec le SUV S07.",
+     "Le S07 européen utilise une batterie NMC, contre une chimie LFP pour le S05."
+    ],
+    "e": [
+     [
+      2022,
+      "Deepal a lancé la berline SL03."
+     ],
+     [
+      2023,
+      "Le SUV S7 a élargi la gamme."
+     ],
+     [
+      2024,
+      "Les livraisons des L07 et S07 aux clients ont commencé en Thaïlande."
+     ],
+     [
+      2025,
+      "Le S07 a été commercialisé en Norvège et en Allemagne."
+     ],
+     [
+      2026,
+      "Les S07 et S05 constituaient l’offre européenne électrique à batterie."
+     ]
+    ]
+   },
+   "CHANGAN": {
+    "t": "Changan fait remonter ses origines industrielles à 1862 et siège à Chongqing. L’entreprise appartient au groupe public China Changan Automobile Group. Son programme électrique comprend ses propres modèles, la gamme Nevo et les marques Deepal et Avatr.",
+    "f": [
+     "1862 désigne un prédécesseur fabricant d’armements ; l’histoire de l’entreprise date le tout-terrain Changjiang de 1958.",
+     "Le Nevo A07 a été développé en BEV et en version à prolongateur d’autonomie."
+    ],
+    "e": [
+     [
+      2015,
+      "Changan a lancé l’Eado EV électrique à batterie."
+     ],
+     [
+      2021,
+      "Le projet Avatr a adopté son nouveau nom et réuni les technologies de Changan, Huawei et CATL."
+     ],
+     [
+      2022,
+      "Le Lumin électrique et la berline Deepal SL03 ont rejoint la gamme."
+     ],
+     [
+      2023,
+      "La famille Changan Nevo est née avec la berline électrifiée A07."
+     ],
+     [
+      2025,
+      "Le Deepal S07 a inauguré le programme européen de voitures électriques du groupe."
+     ]
+    ]
+   },
+   "CHERY": {
+    "t": "Chery est née à Wuhu en 1997. La marque est exploitée par Chery Automobile, établie à Wuhu. Son histoire électrique comprend des citadines BEV et des Tiggo hybrides rechargeables également commercialisés en Europe.",
+    "f": [
+     "L’eQ utilisait la plateforme de la citadine QQ ; l’eQ1 a ensuite constitué une famille électrique distincte.",
+     "La nouvelle QQ3 chinoise possède une propulsion arrière et une batterie LFP."
+    ],
+    "e": [
+     [
+      2014,
+      "Chery a lancé l’eQ électrique à batterie sur la plateforme QQ."
+     ],
+     [
+      2017,
+      "La citadine électrique eQ1 Little Ant est arrivée sur le marché."
+     ],
+     [
+      2021,
+      "Chery a achevé sa première transmission hybride DHT développée en interne."
+     ],
+     [
+      2023,
+      "Chery a rappelé certaines eQ1 pour actualiser le logiciel de batterie en raison d’un risque de perte de propulsion."
+     ],
+     [
+      2026,
+      "La gamme chinoise comprenait une nouvelle QQ3 électrique à batterie et à propulsion arrière."
+     ]
+    ]
+   },
+   "BAIC": {
+    "t": "BAIC est un groupe automobile pékinois dont les origines industrielles remontent à 1958. Sa société de véhicules électriques BJEV a été créée en 2009. Outre les familles EC, EU et EX, elle a développé Arcfox et, avec Huawei, Stelato.",
+    "f": [
+     "L’Arcfox Alpha T était fabriquée dans la coentreprise BAIC–Magna à Zhenjiang.",
+     "La Stelato S9 propose une propulsion à batterie ou à prolongateur d’autonomie ; les versions emploient des tensions et des batteries différentes."
+    ],
+    "e": [
+     [
+      2009,
+      "BJEV a été créée pour développer et fabriquer des véhicules électriques."
+     ],
+     [
+      2020,
+      "L’Arcfox Alpha T est entrée en production de série et en commercialisation."
+     ],
+     [
+      2021,
+      "La berline Arcfox Alpha S a rejoint la production."
+     ],
+     [
+      2021,
+      "L’autorité a annoncé des rappels des EX360 et EU400 pour risque d’incendie de la batterie de traction."
+     ],
+     [
+      2024,
+      "BJEV a signé sa première commande d’exportation Arcfox pour l’Espagne."
+     ],
+     [
+      2024,
+      "La berline à batterie Stelato S9, développée avec Huawei, a été commercialisée en Chine."
+     ]
+    ]
+   },
+   "DENZA": {
+    "t": "Denza est née de la coopération entre BYD et Daimler en 2010. Elle appartient désormais à BYD et siège à Shenzhen. Sa gamme comprend des véhicules électriques à batterie et des hybrides rechargeables, dont les D9 et Z9GT.",
+    "f": [
+     "La première voiture de série Denza était un véhicule à batterie destiné à la Chine.",
+     "La Z9GT utilise des moteurs arrière indépendants et une direction active des roues arrière."
+    ],
+    "e": [
+     [
+      2012,
+      "Denza a présenté un concept électrique au salon de Pékin."
+     ],
+     [
+      2014,
+      "La production de la première voiture électrique de série Denza a commencé à Shenzhen."
+     ],
+     [
+      2022,
+      "Denza a lancé le monospace D9, notamment en hybride rechargeable."
+     ],
+     [
+      2024,
+      "La Z9GT a été présentée au salon de Pékin."
+     ],
+     [
+      2025,
+      "Denza a présenté son programme européen à Milan."
+     ],
+     [
+      2026,
+      "BYD a publié les caractéristiques européennes de la Z9GT BEV ; le configurateur allemand indiquait toujours une homologation DM inachevée."
+     ]
+    ]
+   },
+   "DONGFENG": {
+    "t": "Dongfeng trouve ses origines dans un constructeur de camions fondé à Shiyan en 1969. Le groupe actuel est établi à Wuhan. Son histoire électrique comprend la berline E70 et la compacte Box, également commercialisée officiellement en Europe.",
+    "f": [
+     "Une version de l’E70 a aussi reçu une batterie de traction échangeable dans les stations Aulton.",
+     "Les Box GO et Long Range norvégiennes utilisent des batteries LFP dont la capacité utile est explicitement indiquée."
+    ],
+    "e": [
+     [
+      2017,
+      "La production en série de la berline électrique à batterie E70 a commencé."
+     ],
+     [
+      2021,
+      "L’E70 à batterie échangeable est entrée en service à Wuhan."
+     ],
+     [
+      2023,
+      "Dongfeng a présenté la marque Nammi et la voiture Nammi 01."
+     ],
+     [
+      2024,
+      "La Box est arrivée sur le marché italien."
+     ],
+     [
+      2024,
+      "La SAMR a annoncé un rappel de l’E70 concernant le support moteur et un risque de perte de propulsion."
+     ]
+    ]
    }
   },
   "es": {
@@ -15771,6 +16681,188 @@
       "El fabricante anunció la próxima entrega de un Spartan a la RSPB."
      ]
     ]
+   },
+   "DEEPAL": {
+    "t": "Deepal nació en 2022 como marca eléctrica con sede en Chongqing. Pertenece al grupo Changan. Ofrece BEV y vehículos con extensor de autonomía, incluidos los SUV eléctricos de batería S07 y S05 en Europa.",
+    "f": [
+     "L07 denomina un sedán documentado en entregas tailandesas, mientras que el programa europeo comenzó con el SUV S07.",
+     "El S07 europeo utiliza batería NMC y el S05 química LFP."
+    ],
+    "e": [
+     [
+      2022,
+      "Deepal lanzó el sedán SL03."
+     ],
+     [
+      2023,
+      "El SUV S7 amplió la gama."
+     ],
+     [
+      2024,
+      "Comenzaron las entregas de L07 y S07 a clientes en Tailandia."
+     ],
+     [
+      2025,
+      "El S07 llegó al mercado noruego y alemán."
+     ],
+     [
+      2026,
+      "S07 y S05 formaban la oferta europea de eléctricos de batería."
+     ]
+    ]
+   },
+   "CHANGAN": {
+    "t": "Changan remonta sus orígenes industriales a 1862 y tiene su sede en Chongqing. Pertenece al grupo estatal China Changan Automobile Group. Su programa eléctrico incluye modelos propios, la gama Nevo y las marcas Deepal y Avatr.",
+    "f": [
+     "1862 corresponde a un fabricante de armamento predecesor; la historia de la empresa fecha el todoterreno Changjiang en 1958.",
+     "El Nevo A07 se desarrolló como BEV y como vehículo con extensor de autonomía."
+    ],
+    "e": [
+     [
+      2015,
+      "Changan lanzó el Eado EV eléctrico de batería."
+     ],
+     [
+      2021,
+      "El proyecto Avatr adoptó su nuevo nombre y combinó tecnologías de Changan, Huawei y CATL."
+     ],
+     [
+      2022,
+      "El Lumin eléctrico y el sedán Deepal SL03 llegaron a la gama."
+     ],
+     [
+      2023,
+      "Nació la familia Changan Nevo con el sedán electrificado A07."
+     ],
+     [
+      2025,
+      "El Deepal S07 inició el programa europeo de vehículos eléctricos del grupo."
+     ]
+    ]
+   },
+   "CHERY": {
+    "t": "Chery nació en Wuhu en 1997. La marca pertenece a Chery Automobile, con sede en Wuhu. Su historia eléctrica incluye urbanos BEV e híbridos enchufables Tiggo comercializados también en Europa.",
+    "f": [
+     "El eQ utilizaba la plataforma del urbano QQ; el eQ1 se desarrolló después como una familia eléctrica independiente.",
+     "El nuevo QQ3 chino tiene propulsión trasera y batería LFP."
+    ],
+    "e": [
+     [
+      2014,
+      "Chery lanzó el eQ eléctrico de batería sobre la plataforma QQ."
+     ],
+     [
+      2017,
+      "El urbano eléctrico eQ1 Little Ant llegó al mercado."
+     ],
+     [
+      2021,
+      "Chery completó su primera transmisión híbrida DHT de desarrollo propio."
+     ],
+     [
+      2023,
+      "Chery llamó a revisión determinados eQ1 para actualizar el software de batería por riesgo de pérdida de propulsión."
+     ],
+     [
+      2026,
+      "La oferta china incluía un nuevo QQ3 eléctrico de batería y propulsión trasera."
+     ]
+    ]
+   },
+   "BAIC": {
+    "t": "BAIC es un grupo automovilístico de Pekín con raíces industriales en 1958. Su empresa de vehículos eléctricos BJEV nació en 2009. Además de las familias EC, EU y EX, desarrolló Arcfox y, junto con Huawei, Stelato.",
+    "f": [
+     "El Arcfox Alpha T se fabricaba en la empresa conjunta de BAIC y Magna en Zhenjiang.",
+     "El Stelato S9 ofrece propulsión de batería o con extensor de autonomía; las versiones utilizan distintos voltajes y baterías."
+    ],
+    "e": [
+     [
+      2009,
+      "Se creó BJEV para desarrollar y fabricar vehículos eléctricos."
+     ],
+     [
+      2020,
+      "El Arcfox Alpha T entró en producción en serie y venta."
+     ],
+     [
+      2021,
+      "El sedán Arcfox Alpha S se incorporó a la producción."
+     ],
+     [
+      2021,
+      "La autoridad anunció llamadas a revisión de EX360 y EU400 por riesgo de incendio de la batería de tracción."
+     ],
+     [
+      2024,
+      "BJEV firmó su primer pedido de exportación de Arcfox para España."
+     ],
+     [
+      2024,
+      "El sedán de batería Stelato S9, desarrollado con Huawei, salió a la venta en China."
+     ]
+    ]
+   },
+   "DENZA": {
+    "t": "Denza nació de la cooperación entre BYD y Daimler en 2010. Actualmente pertenece a BYD y tiene su sede en Shenzhen. Su gama incluye eléctricos de batería e híbridos enchufables, como D9 y Z9GT.",
+    "f": [
+     "El primer coche de producción de Denza fue un eléctrico de batería para China.",
+     "El Z9GT utiliza motores eléctricos traseros independientes y dirección activa en las ruedas traseras."
+    ],
+    "e": [
+     [
+      2012,
+      "Denza presentó un concepto eléctrico en el salón de Pekín."
+     ],
+     [
+      2014,
+      "Comenzó en Shenzhen la producción del primer eléctrico de serie de Denza."
+     ],
+     [
+      2022,
+      "Denza lanzó el monovolumen D9, incluida una versión híbrida enchufable."
+     ],
+     [
+      2024,
+      "El Z9GT se presentó en el salón de Pekín."
+     ],
+     [
+      2025,
+      "Denza presentó su programa europeo en Milán."
+     ],
+     [
+      2026,
+      "BYD publicó las especificaciones europeas del Z9GT BEV; el configurador alemán seguía indicando una homologación DM incompleta."
+     ]
+    ]
+   },
+   "DONGFENG": {
+    "t": "Dongfeng tiene sus orígenes en un fabricante de camiones fundado en Shiyan en 1969. El grupo actual tiene su sede en Wuhan. Su historia eléctrica incluye el sedán E70 y el compacto Box, también ofrecido oficialmente en Europa.",
+    "f": [
+     "El E70 también tuvo una versión con batería de tracción intercambiable en estaciones Aulton.",
+     "Los Box GO y Long Range noruegos utilizan baterías LFP con capacidad útil expresamente indicada."
+    ],
+    "e": [
+     [
+      2017,
+      "Comenzó la producción en serie del sedán eléctrico de batería E70."
+     ],
+     [
+      2021,
+      "El E70 con batería intercambiable entró en servicio en Wuhan."
+     ],
+     [
+      2023,
+      "Dongfeng presentó la marca Nammi y el automóvil Nammi 01."
+     ],
+     [
+      2024,
+      "El Box llegó al mercado italiano."
+     ],
+     [
+      2024,
+      "SAMR anunció una llamada a revisión del E70 por el soporte del motor y el riesgo de pérdida de propulsión."
+     ]
+    ]
    }
   },
   "it": {
@@ -18397,6 +19489,188 @@
      [
       2026,
       "Il costruttore ha annunciato l’imminente consegna di uno Spartan alla RSPB."
+     ]
+    ]
+   },
+   "DEEPAL": {
+    "t": "Deepal nacque nel 2022 come marca elettrica con sede a Chongqing. Appartiene al gruppo Changan. Offre BEV e veicoli con generatore per estendere l’autonomia, comprese le SUV elettriche a batteria S07 e S05 in Europa.",
+    "f": [
+     "L07 indica una berlina documentata nelle consegne thailandesi, mentre il programma europeo iniziò con la SUV S07.",
+     "La S07 europea utilizza una batteria NMC, mentre la S05 impiega la chimica LFP."
+    ],
+    "e": [
+     [
+      2022,
+      "Deepal introdusse la berlina SL03."
+     ],
+     [
+      2023,
+      "La SUV S7 ampliò la gamma."
+     ],
+     [
+      2024,
+      "In Thailandia iniziarono le consegne di L07 e S07 ai clienti."
+     ],
+     [
+      2025,
+      "La S07 arrivò sui mercati norvegese e tedesco."
+     ],
+     [
+      2026,
+      "S07 e S05 costituivano l’offerta europea elettrica a batteria."
+     ]
+    ]
+   },
+   "CHANGAN": {
+    "t": "Changan fa risalire le proprie origini industriali al 1862 e ha sede a Chongqing. Appartiene al gruppo pubblico China Changan Automobile Group. Il programma elettrico comprende modelli propri, la gamma Nevo e le marche Deepal e Avatr.",
+    "f": [
+     "Il 1862 riguarda un predecessore attivo negli armamenti; la storia aziendale colloca il fuoristrada Changjiang nel 1958.",
+     "La Nevo A07 nacque sia come BEV sia con un generatore per estendere l’autonomia."
+    ],
+    "e": [
+     [
+      2015,
+      "Changan introdusse la Eado EV elettrica a batteria."
+     ],
+     [
+      2021,
+      "Il progetto Avatr adottò il nuovo nome e riunì tecnologie di Changan, Huawei e CATL."
+     ],
+     [
+      2022,
+      "La Lumin elettrica e la berlina Deepal SL03 entrarono in gamma."
+     ],
+     [
+      2023,
+      "Nacque la famiglia Changan Nevo con la berlina elettrificata A07."
+     ],
+     [
+      2025,
+      "La Deepal S07 inaugurò il programma europeo di auto elettriche del gruppo."
+     ]
+    ]
+   },
+   "CHERY": {
+    "t": "Chery nacque a Wuhu nel 1997. La marca fa capo a Chery Automobile, con sede a Wuhu. La sua storia elettrica comprende citycar BEV e Tiggo ibride plug-in vendute anche in Europa.",
+    "f": [
+     "La eQ utilizzava la piattaforma della citycar QQ; la eQ1 si sviluppò poi come famiglia elettrica distinta.",
+     "La nuova QQ3 cinese ha trazione posteriore e batteria LFP."
+    ],
+    "e": [
+     [
+      2014,
+      "Chery introdusse la eQ elettrica a batteria sulla piattaforma QQ."
+     ],
+     [
+      2017,
+      "La citycar elettrica eQ1 Little Ant arrivò sul mercato."
+     ],
+     [
+      2021,
+      "Chery completò la prima trasmissione ibrida DHT sviluppata internamente."
+     ],
+     [
+      2023,
+      "Chery richiamò alcune eQ1 per aggiornare il software della batteria a causa del rischio di perdita della propulsione."
+     ],
+     [
+      2026,
+      "La gamma cinese comprendeva una nuova QQ3 elettrica a batteria con trazione posteriore."
+     ]
+    ]
+   },
+   "BAIC": {
+    "t": "BAIC è un gruppo automobilistico di Pechino con radici produttive nel 1958. La sua società di veicoli elettrici BJEV nacque nel 2009. Oltre alle famiglie EC, EU ed EX, sviluppò Arcfox e, con Huawei, Stelato.",
+    "f": [
+     "La Arcfox Alpha T veniva prodotta nella joint venture BAIC–Magna a Zhenjiang.",
+     "La Stelato S9 offre propulsione a batteria o con generatore di autonomia; le versioni utilizzano tensioni e batterie diverse."
+    ],
+    "e": [
+     [
+      2009,
+      "Nacque BJEV per sviluppare e produrre veicoli elettrici."
+     ],
+     [
+      2020,
+      "La Arcfox Alpha T entrò in produzione di serie e in vendita."
+     ],
+     [
+      2021,
+      "Alla produzione si aggiunse la berlina Arcfox Alpha S."
+     ],
+     [
+      2021,
+      "L’autorità annunciò richiami di EX360 ed EU400 per il rischio di incendio della batteria di trazione."
+     ],
+     [
+      2024,
+      "BJEV firmò il primo ordine di esportazione Arcfox per la Spagna."
+     ],
+     [
+      2024,
+      "La berlina a batteria Stelato S9, sviluppata con Huawei, entrò in vendita in Cina."
+     ]
+    ]
+   },
+   "DENZA": {
+    "t": "Denza nacque dalla collaborazione tra BYD e Daimler nel 2010. Oggi appartiene a BYD e ha sede a Shenzhen. La gamma comprende elettriche a batteria e ibride plug-in, fra cui D9 e Z9GT.",
+    "f": [
+     "La prima automobile di serie Denza era un’elettrica a batteria destinata alla Cina.",
+     "La Z9GT utilizza motori elettrici posteriori indipendenti e sterzatura attiva delle ruote posteriori."
+    ],
+    "e": [
+     [
+      2012,
+      "Denza presentò un concept elettrico al salone di Pechino."
+     ],
+     [
+      2014,
+      "A Shenzhen iniziò la produzione della prima elettrica di serie Denza."
+     ],
+     [
+      2022,
+      "Denza introdusse la monovolume D9, anche con propulsione ibrida plug-in."
+     ],
+     [
+      2024,
+      "La Z9GT venne presentata al salone di Pechino."
+     ],
+     [
+      2025,
+      "Denza presentò a Milano il programma europeo della marca."
+     ],
+     [
+      2026,
+      "BYD pubblicò le specifiche europee della Z9GT BEV; il configuratore tedesco indicava ancora un’omologazione DM incompleta."
+     ]
+    ]
+   },
+   "DONGFENG": {
+    "t": "Dongfeng trae origine da un costruttore di autocarri fondato a Shiyan nel 1969. Il gruppo attuale ha sede a Wuhan. La sua storia elettrica comprende la berlina E70 e la compatta Box, offerta ufficialmente anche in Europa.",
+    "f": [
+     "La E70 ebbe anche una versione con batteria di trazione sostituibile nelle stazioni Aulton.",
+     "Le Box GO e Long Range norvegesi utilizzano batterie LFP con capacità utilizzabile esplicitamente indicata."
+    ],
+    "e": [
+     [
+      2017,
+      "Iniziò la produzione in serie della berlina elettrica a batteria E70."
+     ],
+     [
+      2021,
+      "La E70 con batteria sostituibile entrò in servizio a Wuhan."
+     ],
+     [
+      2023,
+      "Dongfeng presentò la marca Nammi e l’auto Nammi 01."
+     ],
+     [
+      2024,
+      "La Box entrò nel mercato italiano."
+     ],
+     [
+      2024,
+      "SAMR annunciò un richiamo della E70 per il supporto motore e il rischio di perdita della propulsione."
      ]
     ]
    }
@@ -21811,6 +23085,174 @@
      "https://mwmotors.cz/spartan-ev-5/"
     ]
    }
+  ],
+  "DEEPAL": [
+   {
+    "n": "S07",
+    "v": "RWD BEV, Italian specification dated January 2026, NMC",
+    "mk": "IT",
+    "kw": 160,
+    "kwh": 79.97,
+    "kb": "",
+    "tech": "BEV",
+    "r": 475,
+    "dc": 93,
+    "s": [
+     "https://www.changaneurope.com/Portals/7/adam/ContentBlocks/b7bXpJV0pkC7XzWSp4iQSQ/Path/LISTINO-DEEPAL%20S07-Gennaio%202026.pdf"
+    ]
+   },
+   {
+    "n": "S05",
+    "v": "RWD Max BEV, European specification accessed December 2026, LFP, 400 V",
+    "mk": "GB",
+    "kw": 200,
+    "kwh": 68.8,
+    "kb": "",
+    "tech": "BEV",
+    "r": 485,
+    "dc": 200,
+    "s": [
+     "https://www.changaneurope.com/uk/models/changan-deepal-s05-bev/specifications",
+     "https://cdn.uc.assets.prezly.com/7d4f3df8-aad4-407c-8316-e6f982b19a45/-/inline/no/changan-deepal-s05-product-overview-en.pdf"
+    ]
+   }
+  ],
+  "CHANGAN": [
+   {
+    "n": "NEVO A07",
+    "v": "BEV, 190 kW configuration described in 2023 annual report",
+    "mk": "CN",
+    "kw": 190,
+    "kwh": null,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://disc.static.szse.cn/download/disc/disk03/finalpage/2024-04-18/b46ab805-0c61-4a7e-af19-c5cac4d76162.PDF"
+    ]
+   }
+  ],
+  "CHERY": [
+   {
+    "n": "TIGGO 7 Super Hybrid",
+    "v": "Aspire/Summit PHEV, UK specification accessed December 2026",
+    "mk": "GB",
+    "kw": 150,
+    "kwh": 18.4,
+    "kb": "",
+    "tech": "PHEV",
+    "r": 90,
+    "dc": null,
+    "s": [
+     "https://www.cherycar.co.uk/models/tiggo-7-csh"
+    ]
+   },
+   {
+    "n": "QQ3",
+    "v": "420 Zhixing, Gotion cells, CN specification accessed December 2026; 420 km CLTC",
+    "mk": "CN",
+    "kw": 90,
+    "kwh": 41.278,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://qq.chery.cn/vehicles/newqq3/config/"
+    ]
+   }
+  ],
+  "BAIC": [
+   {
+    "n": "Stelato S9",
+    "v": "Max BEV RWD, Chinese specification accessed December 2026, 800 V, ternary lithium-ion, 816 km CLTC",
+    "mk": "CN",
+    "kw": 227,
+    "kwh": 100,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://hima.auto/xiangjie/s9/configuration/"
+    ]
+   },
+   {
+    "n": "Stelato S9",
+    "v": "Max EREV RWD, standard 37 kWh LFP battery, Chinese specification accessed December 2026, 400 V, electric range 260 km CLTC",
+    "mk": "CN",
+    "kw": 227,
+    "kwh": 37,
+    "kb": "",
+    "tech": "EREV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://hima.auto/xiangjie/s9/configuration/"
+    ]
+   }
+  ],
+  "DENZA": [
+   {
+    "n": "Z9GT",
+    "v": "EV AWD, European launch specification 2026, LFP",
+    "mk": "DE",
+    "kw": 850,
+    "kwh": 122.49,
+    "kb": "",
+    "tech": "BEV",
+    "r": 600,
+    "dc": null,
+    "s": [
+     "https://media.byd.com/denza-z9gt-arrives-in-europe-to-inspire-through-technology-522515/?lang=pol",
+     "https://www.denza.com/de/configurator/z9gt"
+    ]
+   },
+   {
+    "n": "D9",
+    "v": "FWD BEV, MY2026 Australian specification, LFP; 520 km WLTC",
+    "mk": "AU",
+    "kw": 230,
+    "kwh": 103.36,
+    "kb": "",
+    "tech": "BEV",
+    "r": null,
+    "dc": null,
+    "s": [
+     "https://www.denza.com/material/__CN/denza-site/au/spec-sheet/MY26_DENZAD9_SpecSheetAU_260922.pdf"
+    ]
+   }
+  ],
+  "DONGFENG": [
+   {
+    "n": "Box",
+    "v": "GO BEV, Norwegian specification accessed December 2026, LFP",
+    "mk": "NO",
+    "kw": 70,
+    "kwh": 31.4,
+    "kb": "u",
+    "tech": "BEV",
+    "r": 230,
+    "dc": 70,
+    "s": [
+     "https://www.dong-feng.no/box/spesifikasjoner"
+    ]
+   },
+   {
+    "n": "Box",
+    "v": "Long Range BEV, Norwegian specification accessed December 2026, LFP",
+    "mk": "NO",
+    "kw": 70,
+    "kwh": 42.3,
+    "kb": "u",
+    "tech": "BEV",
+    "r": 310,
+    "dc": 70,
+    "s": [
+     "https://www.dong-feng.no/box/spesifikasjoner"
+    ]
+   }
   ]
  },
  "src": {
@@ -22743,6 +24185,115 @@
    "https://mwmotors.cz/manufacturing-supply-chain/",
    "https://mwmotors.cz/homologation-approval/",
    "https://mwmotors.cz/complete-turn-key-services/"
+  ],
+  "DEEPAL": [
+   "https://www.globalchangan.com/static/clientlibs/changancms/images/esg/CHANGAN-Automobile-2022-Social-Responsibility-Report.pdf",
+   "https://www.globalchangan.com/static/clientlibs/changancms/pdf/ChangAn_Automobile_ESG_Report_2023.pdf",
+   "https://disc.static.szse.cn/disc/disk03/finalpage/2024-04-18/b46ab805-0c61-4a7e-af19-c5cac4d76162.PDF",
+   "https://www.globalchangan.com/newsroom/the-vast-ocean-plan-first-batch-of-the-deepal-handover-in-thailand.html",
+   "https://www.globalchangan.com/newsroom/changans-southeast-asia-debut.html",
+   "https://www.changaneurope.com/es/explora-changan/diseno",
+   "https://www.globalchangan.com/newsroom/changan-automobile-launches-changan-deepal-and-avatr-in-europe-ushering-in-a-new-era-of-evs.html",
+   "https://www.globalchangan.com/newsroom/changan-accelerates-european-expansion-with-diverse-tech-and-product-portfolio-at-iaa-mobility-2025.html",
+   "https://www.globalchangan.com/static/clientlibs/changancms/pdf/ChangAn_Automobile_ESG_Report_2025_EN_0509.pdf",
+   "https://www.changaneurope.com/Portals/7/adam/ContentBlocks/b7bXpJV0pkC7XzWSp4iQSQ/Path/LISTINO-DEEPAL%20S07-Gennaio%202026.pdf",
+   "https://www.changaneurope.com/uk/models/changan-deepal-s05-bev/specifications",
+   "https://cdn.uc.assets.prezly.com/7d4f3df8-aad4-407c-8316-e6f982b19a45/-/inline/no/changan-deepal-s05-product-overview-en.pdf",
+   "https://www.globalchangan.com/newsroom/Changan-Automobile-Unveils-Multiple-New-Models-at-Mondial-de-l%27Auto-2026.html",
+   "https://www.changaneurope.com/de/entdecke-changan/faq",
+   "https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-11/eaabdc5a-5b52-42ac-bdf5-41d602e90995.PDF"
+  ],
+  "CHANGAN": [
+   "https://www.changan.com.cn/uploads_ueditor/file/20200628/changan2019_shzrbgs.pdf",
+   "https://www.changan.com.cn/uploads/chan_investannouncereportfile/1476ce3abe6f385ae4bcc4a34cb58a53.pdf",
+   "https://www.globalsuzuki.com/globalnews/2012/0416.html",
+   "https://newsroom.mazda.com/en/publicity/release/2012/201211/121130b.html",
+   "https://newsroom.mazda.com/en/publicity/release/2006/200604/060404a.html",
+   "https://www.changan.com.cn/uploads/chan_reportreportfile/07141ffa6dc1725f583b4d8bf4b25ba1.pdf",
+   "https://www.changan.com.cn/uploadfile/2016/0418/20160418053658849.pdf",
+   "https://www.globalchangan.com/static/clientlibs/changancms/images/esg/CHANGAN-Automobile-2022-Social-Responsibility-Report.pdf",
+   "https://www.globalsuzuki.com/globalnews/2018/0904.html",
+   "https://www.avatr.com/en/news?newsChId=6cf339a165e4c151a0b4566d929317d0&newsEngId=9118cc5bf81d59077fb9d26db764b190",
+   "https://disc.static.szse.cn/download/disc/disk03/finalpage/2024-04-18/b46ab805-0c61-4a7e-af19-c5cac4d76162.PDF",
+   "https://www.globalchangan.com/newsroom/infinite-evolution-everlasting-success-changan-automobile-2023-sales-surpass.html",
+   "https://www.changaneurope.com/es/explora-changan/diseno",
+   "https://www.globalchangan.com/newsroom/changan-automobile-launches-changan-deepal-and-avatr-in-europe-ushering-in-a-new-era-of-evs.html",
+   "https://www.globalchangan.com/newsroom/china-changan-automobile-group-officially-established-poised-to-lead-global-automotive-innovation.html",
+   "https://disc.static.szse.cn/disc/disk03/finalpage/2026-04-11/eaabdc5a-5b52-42ac-bdf5-41d602e90995.PDF",
+   "https://www.globalchangan.com/static/clientlibs/changancms/pdf/ChangAn_Automobile_ESG_Report_2025_EN_0509.pdf",
+   "https://www.changaneurope.com/de/entdecke-changan/faq",
+   "https://www.globalchangan.com/newsroom/Changan-Automobile-Unveils-Multiple-New-Models-at-Mondial-de-l%27Auto-2026.html"
+  ],
+  "CHERY": [
+   "https://en.cheryholding.com/article/category/%E9%9B%86%E5%9B%A2%E4%BB%8B%E7%BB%8D.html",
+   "https://www.chery.cn/media/cd1ilrcz/chery-2023-esg-report.pdf",
+   "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0917/2025091700013.pdf",
+   "https://en.cheryholding.com/article/435.html",
+   "https://media.jlr.com/corporate/news/2014/10/jaguar-land-rover-inaugurates-its-first-overseas-manufacturing-facility",
+   "https://www.cheryjaguarlandrover.com/en/develop/",
+   "https://www.cheryholding.com/article/852.html",
+   "https://en.cheryholding.com/article/564.html",
+   "https://www.cheryholding.com/article/921.html",
+   "https://www.cheryholding.com/article/970.html",
+   "https://www.samr.gov.cn/zw/zh/art/2023/art_3736057718044e158968fb8da3088dcf.html",
+   "https://www.samrdprc.org.cn/qczh/qczhgg1/202308/t20230821_109907.html",
+   "https://ebroevmotors.com/wp-content/uploads/2025/04/05725_OtraInfRelev_20250430_1.pdf",
+   "https://www.hkexnews.hk/listedco/listconews/sehk/2025/1028/2025102802412.pdf",
+   "https://www.cherycar.co.uk/models/tiggo-7-csh",
+   "https://www.cherycar.co.uk/models/tiggo-8-csh",
+   "https://qq.chery.cn/vehicles/newqq3/config/",
+   "https://qq.chery.cn/vehicles/newqq3/",
+   "https://media.cheryfrance.com/mondial-de-lauto-paris-2026-chery-auto-franchit-une-nouvelle-etape-de-son-integration-en-europe-entre-durabilite-industrialisation-locale-et-nouveautes-produits/?lang=fra"
+  ],
+  "BAIC": [
+   "https://www.baicgroup.com.cn/baicgroup/ComeIn/Profile/A160002001Gone1.html",
+   "https://www.baicgroup.com.cn/baicgroup/ComeIn/Develop/A160002005Gone1.html",
+   "https://www.bjev.com.cn/about/",
+   "https://www.bjev.com.cn/public/upload/file/20210712/7c1a906cf72b83fd63a44c1502e2c88b.pdf",
+   "https://www.baicmotor.com/Uploads/file/20230425/20230425193855_30494.pdf",
+   "https://static.cninfo.com.cn/finalpage/2025-04-29/1223383884.PDF",
+   "https://www.magna.com/es/sala-de-prensa/news-press-releases/release/2019/07/24/news-release---magna-celebrates-the-signing-of-its-first-complete-vehicle-manufacturing-joint-venture-in-china",
+   "https://www.arcfox.com.cn/brandsl.html",
+   "https://www.bjev.com.cn/langu.html",
+   "https://www.samrdprc.org.cn/qczh/qczhgg1/202103/t20210323_96842.html",
+   "https://www.bjev.com.cn/media/details/175.html",
+   "https://www.baicgroup.com.cn/uploadfile/shezebaogao/baicgroup2024.pdf",
+   "https://static.cninfo.com.cn/finalpage/2026-04-24/1225165304.PDF",
+   "https://hima.auto/xiangjie/s9/configuration/",
+   "https://www.hkexnews.hk/listedco/listconews/sehk/2025/0429/2025042904960.pdf",
+   "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0328/2025032804988.pdf"
+  ],
+  "DENZA": [
+   "https://group.mercedes-benz.com/documents/sustainability/reports/daimler-sustainability-report-2014.pdf",
+   "https://group.mercedes-benz.com/company/tradition/company-history/2012-2015.html",
+   "https://www.denza.com/sg/brand",
+   "https://group.mercedes-benz.com/documents/investors/reports/annual-report/daimler/daimler-ir-annualreport-2016.pdf",
+   "https://group.mercedes-benz.com/documents/investors/reports/interim-reports/q2/mercedes-benz-ir-interim-report-q2-2022.pdf",
+   "https://media.byd.com/denza-makes-european-debut-in-milan-384261/?lang=fra",
+   "https://www.byd.com/eu/news-list/BYD_Presents_Strong_New_Energy_Vehicle_Line-Up_at_IAA_and_Premieres_the_SEAL_U_in_Europe",
+   "https://www.bydglobal.com/material/group-official-website/file/en/investor-relations/financial-reports/e101_2114%282%29.pdf",
+   "https://media.byd.com/denza-z9gt-arrives-in-europe-to-inspire-through-technology-522515/?lang=pol",
+   "https://media.byd.com/strongdenza-z9gt-arrives-in-europe-to-inspire-through-technologystrong-459546/?lang=fra",
+   "https://www.denza.com/de/configurator/z9gt",
+   "https://www.denza.com/material/__CN/denza-site/au/spec-sheet/MY26_DENZAD9_SpecSheetAU_260922.pdf",
+   "https://www.denza.com/en-th/d9"
+  ],
+  "DONGFENG": [
+   "https://www.dongfeng-global.com/about/intro",
+   "https://www.dfmc.com.cn/dfmc/gywm/qygk/qyjs/index.html",
+   "https://www.stellantis.com/content/dam/stellantis-corporate/archives/psa/financial-documents/2018/Groupe-PSA-Registration-document-2018.pdf",
+   "https://global.nissannews.com/en/releases/030609-01?downloadUrl=%2Fen%2Freleases%2Frelease-43dacb7e9ae456fd2924fb6f0487c433%2Fdownload&la=1",
+   "https://global.honda/en/newsroom/news/2003/c030808-eng.html",
+   "https://www.dfmg.com.cn/en/file/nianbaozhongbao/2016qynb.pdf",
+   "https://www.dfmg.com.cn/cn/file/cn2017esg.pdf",
+   "https://www.dfmc.com.cn/news/company/news_20211201_0952.html",
+   "https://www.dfmc.com.cn/news/company/news_20181207_0906.html",
+   "https://www.dfmc.com.cn/news/company/news_20230824_1501.html",
+   "https://www.dongfeng-global.com/news/292",
+   "https://www.dongfeng-global.com/news/378",
+   "https://www.dong-feng.no/box/spesifikasjoner",
+   "https://www.samr.gov.cn/zw/zh/art/2024/art_ca6628716ca74902bfb3aff6398c1926.html",
+   "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0318/2026031800105.pdf"
   ]
  },
  "ev_src": {
@@ -24218,6 +25769,127 @@
    [
     "https://mwmotors.cz/2026/03/01/spartan-ev-2-0-is-an-important-step-forward-in-sustainable-mobility/"
    ]
+  ],
+  "DEEPAL": [
+   [
+    "https://www.globalchangan.com/static/clientlibs/changancms/images/esg/CHANGAN-Automobile-2022-Social-Responsibility-Report.pdf"
+   ],
+   [
+    "https://disc.static.szse.cn/disc/disk03/finalpage/2024-04-18/b46ab805-0c61-4a7e-af19-c5cac4d76162.PDF"
+   ],
+   [
+    "https://www.globalchangan.com/newsroom/the-vast-ocean-plan-first-batch-of-the-deepal-handover-in-thailand.html"
+   ],
+   [
+    "https://www.globalchangan.com/newsroom/changan-accelerates-european-expansion-with-diverse-tech-and-product-portfolio-at-iaa-mobility-2025.html",
+    "https://www.globalchangan.com/static/clientlibs/changancms/pdf/ChangAn_Automobile_ESG_Report_2025_EN_0509.pdf"
+   ],
+   [
+    "https://www.changaneurope.com/uk/models/changan-deepal-s05-bev/specifications",
+    "https://www.changaneurope.com/Portals/7/adam/ContentBlocks/b7bXpJV0pkC7XzWSp4iQSQ/Path/LISTINO-DEEPAL%20S07-Gennaio%202026.pdf"
+   ]
+  ],
+  "CHANGAN": [
+   [
+    "https://www.changan.com.cn/uploadfile/2016/0418/20160418053658849.pdf"
+   ],
+   [
+    "https://www.avatr.com/en/news?newsChId=6cf339a165e4c151a0b4566d929317d0&newsEngId=9118cc5bf81d59077fb9d26db764b190"
+   ],
+   [
+    "https://www.globalchangan.com/static/clientlibs/changancms/images/esg/CHANGAN-Automobile-2022-Social-Responsibility-Report.pdf"
+   ],
+   [
+    "https://www.globalchangan.com/newsroom/infinite-evolution-everlasting-success-changan-automobile-2023-sales-surpass.html",
+    "https://disc.static.szse.cn/download/disc/disk03/finalpage/2024-04-18/b46ab805-0c61-4a7e-af19-c5cac4d76162.PDF"
+   ],
+   [
+    "https://www.globalchangan.com/newsroom/changan-automobile-launches-changan-deepal-and-avatr-in-europe-ushering-in-a-new-era-of-evs.html",
+    "https://www.globalchangan.com/static/clientlibs/changancms/pdf/ChangAn_Automobile_ESG_Report_2025_EN_0509.pdf"
+   ]
+  ],
+  "CHERY": [
+   [
+    "https://en.cheryholding.com/article/435.html"
+   ],
+   [
+    "https://www.cheryholding.com/article/852.html"
+   ],
+   [
+    "https://www.cheryholding.com/article/852.html"
+   ],
+   [
+    "https://www.samr.gov.cn/zw/zh/art/2023/art_3736057718044e158968fb8da3088dcf.html",
+    "https://www.samrdprc.org.cn/qczh/qczhgg1/202308/t20230821_109907.html"
+   ],
+   [
+    "https://qq.chery.cn/vehicles/newqq3/config/",
+    "https://qq.chery.cn/vehicles/newqq3/"
+   ]
+  ],
+  "BAIC": [
+   [
+    "https://www.bjev.com.cn/about/",
+    "https://www.baicgroup.com.cn/baicgroup/ComeIn/Develop/A160002005Gone1.html"
+   ],
+   [
+    "https://www.arcfox.com.cn/brandsl.html"
+   ],
+   [
+    "https://www.arcfox.com.cn/brandsl.html"
+   ],
+   [
+    "https://www.samrdprc.org.cn/qczh/qczhgg1/202103/t20210323_96842.html"
+   ],
+   [
+    "https://www.bjev.com.cn/media/details/175.html",
+    "https://www.baicgroup.com.cn/uploadfile/shezebaogao/baicgroup2024.pdf"
+   ],
+   [
+    "https://www.bjev.com.cn/about/",
+    "https://static.cninfo.com.cn/finalpage/2025-04-29/1223383884.PDF"
+   ]
+  ],
+  "DENZA": [
+   [
+    "https://group.mercedes-benz.com/company/tradition/company-history/2012-2015.html",
+    "https://www.denza.com/sg/brand"
+   ],
+   [
+    "https://group.mercedes-benz.com/documents/sustainability/reports/daimler-sustainability-report-2014.pdf"
+   ],
+   [
+    "https://media.byd.com/denza-makes-european-debut-in-milan-384261/?lang=fra",
+    "https://www.denza.com/sg/brand"
+   ],
+   [
+    "https://media.byd.com/denza-makes-european-debut-in-milan-384261/?lang=fra"
+   ],
+   [
+    "https://media.byd.com/denza-makes-european-debut-in-milan-384261/?lang=fra",
+    "https://www.bydglobal.com/material/group-official-website/file/en/investor-relations/financial-reports/e101_2114%282%29.pdf"
+   ],
+   [
+    "https://media.byd.com/denza-z9gt-arrives-in-europe-to-inspire-through-technology-522515/?lang=pol",
+    "https://www.denza.com/de/configurator/z9gt"
+   ]
+  ],
+  "DONGFENG": [
+   [
+    "https://www.dfmg.com.cn/cn/file/cn2017esg.pdf"
+   ],
+   [
+    "https://www.dfmc.com.cn/news/company/news_20211201_0952.html"
+   ],
+   [
+    "https://www.dfmc.com.cn/news/company/news_20230824_1501.html"
+   ],
+   [
+    "https://www.dongfeng-global.com/news/292"
+   ],
+   [
+    "https://www.samr.gov.cn/zw/zh/art/2024/art_ca6628716ca74902bfb3aff6398c1926.html"
+   ]
   ]
  },
  "ev_chem": {
@@ -24824,6 +26496,50 @@
    null,
    null,
    null
+  ],
+  "DEEPAL": [
+   null,
+   null,
+   null,
+   "NMC",
+   null
+  ],
+  "CHANGAN": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "CHERY": [
+   null,
+   null,
+   null,
+   null,
+   "LFP"
+  ],
+  "BAIC": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   "Li-ion"
+  ],
+  "DENZA": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   "LFP"
+  ],
+  "DONGFENG": [
+   null,
+   null,
+   null,
+   null,
+   null
   ]
  },
  "page": {
@@ -24840,7 +26556,7 @@
    "desc": "{b} v Autopedii FutureOfCars.eu: historie značky, elektromobily v její historii, vybrané modely s bateriemi a podíl na evropském trhu elektromobilů.",
    "allH1": "Značky aut a jejich elektromobily",
    "allTitle": "Značky aut a elektromobily | Autopedie FutureOfCars.eu",
-   "allLead": "122 automobilových značek: historie, elektromobily v jejich historii, modely s bateriemi a podíl na evropském trhu.",
+   "allLead": "128 automobilových značek: historie, elektromobily v jejich historii, modely s bateriemi a podíl na evropském trhu.",
    "histH": "Úplná historie",
    "histMeta": "{n} {ch} · asi {m} min čtení",
    "histEn": "Úplná historie je zatím jen v angličtině.",
@@ -24869,7 +26585,7 @@
    "desc": "{b} in the FutureOfCars.eu Autopedia: brand history, electric cars in its history, selected models with batteries and share of the European EV market.",
    "allH1": "Car brands and their electric cars",
    "allTitle": "Car brands and electric cars | FutureOfCars.eu Autopedia",
-   "allLead": "122 car brands: history, electric cars in their history, models with batteries and share of the European market.",
+   "allLead": "128 car brands: history, electric cars in their history, models with batteries and share of the European market.",
    "histH": "Full history",
    "histMeta": "{n} {ch} · about {m} min read",
    "histEn": "",
@@ -24898,7 +26614,7 @@
    "desc": "{b} in der Autopedia von FutureOfCars.eu: Markengeschichte, Elektroautos in ihrer Geschichte, ausgewählte Modelle mit Batterien und Anteil am europäischen E-Auto-Markt.",
    "allH1": "Automarken und ihre Elektroautos",
    "allTitle": "Automarken und Elektroautos | Autopedia FutureOfCars.eu",
-   "allLead": "122 Automarken: Geschichte, Elektroautos in ihrer Geschichte, Modelle mit Batterien und Anteil am europäischen Markt.",
+   "allLead": "128 Automarken: Geschichte, Elektroautos in ihrer Geschichte, Modelle mit Batterien und Anteil am europäischen Markt.",
    "histH": "Vollständige Geschichte",
    "histMeta": "{n} {ch} · etwa {m} Min. Lesezeit",
    "histEn": "Die vollständige Geschichte gibt es vorerst nur auf Englisch.",
@@ -24927,7 +26643,7 @@
    "desc": "{b} w Autopedii FutureOfCars.eu: historia marki, samochody elektryczne w jej historii, wybrane modele z bateriami i udział w europejskim rynku elektryków.",
    "allH1": "Marki samochodów i ich elektryki",
    "allTitle": "Marki samochodów i elektryki | Autopedia FutureOfCars.eu",
-   "allLead": "122 marek samochodów: historia, elektryki w ich historii, modele z bateriami i udział w rynku europejskim.",
+   "allLead": "128 marek samochodów: historia, elektryki w ich historii, modele z bateriami i udział w rynku europejskim.",
    "histH": "Pełna historia",
    "histMeta": "{n} {ch} · ok. {m} min czytania",
    "histEn": "Pełna historia jest na razie dostępna tylko po angielsku.",
@@ -24956,7 +26672,7 @@
    "desc": "{b} dans l’Autopédie de FutureOfCars.eu : histoire de la marque, voitures électriques dans son histoire, modèles choisis avec batteries et part du marché européen des VE.",
    "allH1": "Marques automobiles et leurs voitures électriques",
    "allTitle": "Marques automobiles et voitures électriques | Autopédie FutureOfCars.eu",
-   "allLead": "122 marques automobiles : histoire, voitures électriques dans leur histoire, modèles avec batteries et part du marché européen.",
+   "allLead": "128 marques automobiles : histoire, voitures électriques dans leur histoire, modèles avec batteries et part du marché européen.",
    "histH": "Histoire complète",
    "histMeta": "{n} {ch} · environ {m} min de lecture",
    "histEn": "L’histoire complète n’existe pour l’instant qu’en anglais.",
@@ -24985,7 +26701,7 @@
    "desc": "{b} en la Autopedia de FutureOfCars.eu: historia de la marca, eléctricos en su historia, modelos seleccionados con baterías y cuota del mercado europeo de eléctricos.",
    "allH1": "Marcas de coches y sus eléctricos",
    "allTitle": "Marcas de coches y eléctricos | Autopedia FutureOfCars.eu",
-   "allLead": "122 marcas de coches: historia, eléctricos en su historia, modelos con baterías y cuota del mercado europeo.",
+   "allLead": "128 marcas de coches: historia, eléctricos en su historia, modelos con baterías y cuota del mercado europeo.",
    "histH": "Historia completa",
    "histMeta": "{n} {ch} · unos {m} min de lectura",
    "histEn": "Por ahora la historia completa solo está en inglés.",
@@ -25014,7 +26730,7 @@
    "desc": "{b} nell’Autopedia di FutureOfCars.eu: storia del marchio, auto elettriche nella sua storia, modelli scelti con batterie e quota del mercato europeo delle elettriche.",
    "allH1": "Marchi auto e le loro elettriche",
    "allTitle": "Marchi auto ed elettriche | Autopedia FutureOfCars.eu",
-   "allLead": "122 marchi auto: storia, elettriche nella loro storia, modelli con batterie e quota del mercato europeo.",
+   "allLead": "128 marchi auto: storia, elettriche nella loro storia, modelli con batterie e quota del mercato europeo.",
    "histH": "Storia completa",
    "histMeta": "{n} {ch} · circa {m} min di lettura",
    "histEn": "Per ora la storia completa è disponibile solo in inglese.",
@@ -25437,6 +27153,24 @@
    "c": "B"
   },
   "MW MOTORS": {
+   "c": "B"
+  },
+  "DEEPAL": {
+   "c": "B"
+  },
+  "CHANGAN": {
+   "c": "B"
+  },
+  "CHERY": {
+   "c": "B"
+  },
+  "BAIC": {
+   "c": "B"
+  },
+  "DENZA": {
+   "c": "B"
+  },
+  "DONGFENG": {
    "c": "B"
   }
  }
