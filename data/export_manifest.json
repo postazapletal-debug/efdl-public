@@ -3,15 +3,15 @@
   "foc_web": "2.2",
   "citation": "Source: ACEA, new passenger-car registrations; calculations and frozen baseline: EuroFleet Data Lab (EFDL).",
   "historical_anchor": "2026-Q3",
-  "db_updated_at": "2026-12-18T04:17:18Z",
+  "db_updated_at": "2026-12-21T04:24:38Z",
   "files": {
     "foc_market_series.csv": "8729233765a9558d520f1895d9f73129aba5820360b2d0d9c4ae84c10f8fc691",
-    "efdl_explorer_facts.csv": "7882f8762d450374ad12cbcf4f1a8f1af83a56ac3ec1b70e817afeee145904a6",
+    "efdl_explorer_facts.csv": "eac2c0d889f8aed380beaaf4d992dfecd092f2f28a8106aea19165511b992e4c",
     "foc_mhev_share_by_market.csv": "93e4bafffbe7ef15fee35be1d8f87e82345126986c97b2d6d9147827fa5d7495",
     "foc_fleet_projection.csv": "d85e2504cdb00a3a3223ca5d367605437a68875e6368eeb02f36896cc1908678",
     "foc_fuel.csv": "e3fb820d4ad67b1bf9f85ccea9f0ffa8a567cbb99e678354ae547f38e4b14afe",
     "foc_elec.csv": "df39625f459903594a1c921228a93b1948d6ae27d7678c4b37f9624d45f53ad3",
-    "foc_brands.csv": "017494bff7ec32ee634869b3a9798002886ac3ec161a1c62e67dc1e91e2818e3",
+    "foc_brands.csv": "cdc42922fa23bdfec5d22fdbfe7f2a4187c9a9977ca7a27968c3ed5031d2c9ba",
     "foc_market_bev_t5.csv": "7e010402a0a5a69f3db309d88669e03d51f28b7d2522149336298710647bb751",
     "foc_market_bev_ytd.csv": "129e927a8dc82cf84614f5f5885f1ff5a47d6c89df38dc5b8d4ac1a235ae482e",
     "foc_powertrain_split_ytd.csv": "49b633a142d1886078b565c305a9ea3a5d0baec7cb8eed0452c046f755b92f6d",
@@ -39,11 +39,11 @@
     "foc_used_trade_flows.csv": "01446808559a4e0af670fe597b7996555b954dcb1e9cff7fcd8ec57ddc240202",
     "foc_used_unit_value.csv": "ebc25d7986eaceb878d9550053c83a165593ec79ea65ec1b810f6690c3a0221c",
     "foc_used_price_index.csv": "7d7f73ea14d030d95c23c97dc320d09df4b8e6d3378c638e53a7dd0ebfba9caa",
-    "foc_texts.json": "bae7070d35eaee77270fd179c97de07dc62813507704b3b91b1356f51f4f9ada"
+    "foc_texts.json": "68b34b84248bc825188a836992fb0266cc7a9142bf48b9dedfac35e0c6d390be"
   },
   "rows": {
     "foc_market_series.csv": 45702,
-    "efdl_explorer_facts.csv": 42017,
+    "efdl_explorer_facts.csv": 42053,
     "foc_mhev_share_by_market.csv": 32,
     "foc_fleet_projection.csv": 15168,
     "foc_fuel.csv": 3888,
